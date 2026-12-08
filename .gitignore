@@ -13,3 +13,8 @@ state/holfuy_catalogue.json
 
 # A Holfuy-inclusive match run; the shipped CSV is the licensed output.
 app/site_weather_stations.holfuy-preview.csv
+
+# The discovered WU key is a secret. `state/` is committed by the weekly sync,
+# so the key cache must never be tracked.
+state/wu_api_key.json
+state/wu_probe_budget.json

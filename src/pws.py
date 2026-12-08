@@ -38,6 +38,16 @@ ON_SITE_RADIUS_M = 200.0
 #: downhill does not describe the wind on the hill.
 NEARBY_RADIUS_M = 2000.0
 
+#: The catalogue radius: every station the discovery endpoint returns within
+#: this distance of a site. Deliberately wider than the tier-2 match, because
+#: the catalogue is map data, while the published CSV carries one station.
+CATALOGUE_RADIUS_M = 5000.0
+
+#: ``v3/location/near`` answers with at most this many stations. A full answer
+#: whose farthest hit is still inside the catalogue radius may have been cut
+#: short - the site is flagged ``truncated`` rather than promised complete.
+NEAR_HIT_LIMIT = 10
+
 NEAR_URL = "https://api.weather.com/v3/location/near"
 DASHBOARD_URL_TEMPLATE = "https://www.wunderground.com/dashboard/pws/{station_id}"
 OBS_SOURCE = WU_PWS = "wu-pws"
@@ -217,14 +227,16 @@ class Cache:
         lat: float,
         lon: float,
         pool: frozenset[str] | set[str] | None = None,
+        radius_m: float = NEARBY_RADIUS_M,
     ) -> bool:
         """True when the cache can already answer for this point: a station
-        within the tier-2 radius, or a probe that came back empty nearby.
+        within ``radius_m``, or a probe that came back empty nearby.
 
         ``pool`` must match what the caller will match against, or a station
-        we are not allowed to use would suppress a probe we do want to spend."""
+        we are not allowed to use would suppress a probe we do want to spend.
+        """
         hit = self.nearest(lat, lon, pool=pool)
-        if hit is not None and hit[1] <= NEARBY_RADIUS_M:
+        if hit is not None and hit[1] <= radius_m:
             return True
         return any(
             haversine_m(lat, lon, p[0], p[1]) <= EMPTY_PROBE_RADIUS_M
@@ -239,21 +251,23 @@ class Site:
     lat: float
     lon: float
     alt: str
+    country: str = ""
 
 
 def load_sites(
     sites_path: Path = SITES_PATH,
-    prefixes: tuple[str, ...] = ("ansg:",),
+    prefixes: tuple[str, ...] | None = ("ansg:",),
     countries: frozenset[str] | None = None,
 ) -> list[Site]:
-    """Catalog rows to enrich. ``prefixes`` selects guides by ref; when
-    ``countries`` is given the ref prefixes must also match that country's
-    rows - how PGE (worldwide) contributes just its Australian sites."""
+    """Catalog rows to enrich. ``prefixes`` selects guides by ref (``None``
+    keeps every guide); when ``countries`` is given the ref prefixes must also
+    match that country's rows - how PGE (worldwide) contributes just its
+    Australian sites."""
     sites: list[Site] = []
     with open(sites_path, newline="", encoding="utf-8") as f:
         for row in csv.DictReader(f):
             ref = row.get("ref", "")
-            if not any(ref.startswith(p) for p in prefixes):
+            if prefixes is not None and not any(ref.startswith(p) for p in prefixes):
                 continue
             if countries is not None and row.get("country") not in countries:
                 continue
@@ -268,6 +282,7 @@ def load_sites(
                     lat=lat,
                     lon=lon,
                     alt=row.get("altitude", ""),
+                    country=row.get("country", ""),
                 )
             )
     return sites
@@ -506,12 +521,106 @@ def run(
         needing = sum(1 for s in sites if not cache.covered(s.lat, s.lon, pool=pool))
         if needing:
             raise SystemExit(
-                f"WUNDERGROUND_API_KEY is not set and the cache cannot answer "
-                f"for {needing} site(s) - set the key, or use --cache-only to "
-                f"write the partial match"
+                f"no working WU key could be discovered and the cache cannot "
+                f"answer for {needing} site(s) - set WUNDERGROUND_API_KEY, "
+                f"check the wundermap page, or use --cache-only to write the "
+                f"partial match"
             )
     if cache_only:
         api_key = None
     stats = enrich(sites, cache, api_key, transport, clock, pool=pool)
     write_output(sites, cache, output_path, generated_utc, now, pool=pool)
     return stats
+
+
+def tier_for(distance_m: float) -> str:
+    """The published tier label for a station-to-site distance."""
+    if distance_m <= ON_SITE_RADIUS_M:
+        return "on-site"
+    if distance_m <= NEARBY_RADIUS_M:
+        return "nearby"
+    return "extended"
+
+
+def station_payload(station: Station) -> dict:
+    """One station as the catalogue's ``stations`` entry."""
+    return {
+        "lat": station.lat,
+        "lon": station.lon,
+        "qc": station.qc_status,
+        "last_obs_epoch": station.update_time_utc,
+        "network": station.network,
+        "url": station.url
+        or DASHBOARD_URL_TEMPLATE.format(station_id=station.station_id),
+    }
+
+
+def build_catalogue(
+    sites: list[Site],
+    cache: Cache,
+    country: str,
+    radius_m: float = CATALOGUE_RADIUS_M,
+    generated_utc: str = "",
+    pool: frozenset[str] | set[str] | None = None,
+) -> dict:
+    """Every station within ``radius_m`` of each site in ``country``.
+
+    The catalogue is a view of the cache: it spends no quota and adds no
+    stations. A site with ten in-radius stations whose farthest is still inside
+    the radius is flagged ``truncated`` - the endpoint's 10-nearest answer may
+    have hidden more. A site with fewer than ten is complete within the radius.
+
+    Output is deterministic: stations and sites are keyed and sorted, and the
+    per-site station list is ordered by distance then id.
+    """
+    stations: dict[str, dict] = {}
+    site_rows: dict[str, dict] = {}
+    matched = 0
+    truncated = 0
+    for site in sites:
+        hits = []
+        for station in cache.stations.values():
+            if pool is not None and station.network not in pool:
+                continue
+            distance = haversine_m(site.lat, site.lon, station.lat, station.lon)
+            if distance <= radius_m:
+                hits.append((station, distance))
+        hits.sort(key=lambda pair: (pair[1], pair[0].station_id))
+        links = [
+            {
+                "id": station.station_id,
+                "distance_m": round(distance),
+                "tier": tier_for(distance),
+            }
+            for station, distance in hits
+        ]
+        row = {
+            "name": site.name,
+            "lat": site.lat,
+            "lon": site.lon,
+            "alt": site.alt,
+            "stations": links,
+        }
+        if links:
+            matched += 1
+        # Ten hits all inside the radius: the endpoint may have had more.
+        if len(hits) >= NEAR_HIT_LIMIT and hits[-1][1] < radius_m:
+            row["truncated"] = True
+            truncated += 1
+        site_rows[site.ref] = row
+        for station, _distance in hits:
+            stations.setdefault(station.station_id, station_payload(station))
+    return {
+        "country": country,
+        "generated_utc": generated_utc,
+        "radius_m": radius_m,
+        "stats": {
+            "sites": len(sites),
+            "matched": matched,
+            "unmatched": len(sites) - matched,
+            "truncated": truncated,
+            "stations": len(stations),
+        },
+        "stations": dict(sorted(stations.items())),
+        "sites": dict(sorted(site_rows.items())),
+    }

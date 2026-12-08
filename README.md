@@ -366,6 +366,24 @@ curated directory is not. When permission arrives, publishing Holfuy rows is
 `--networks wu-pws,bom,holfuy` plus a live run.
 
 
+## PWS catalogue, country by country
+
+`scripts/pws_catalogue.py` builds a wider WU catalogue for the map: every
+station within 5 km of every launch in a country. It discovers the current API
+key at run time, so it needs no secret in the environment, and it spends quota
+only on sites the station cache cannot already answer.
+
+```bash
+python -m scripts.pws_catalogue --country au
+python -m scripts.pws_catalogue --country au --dry-run
+python -m scripts.pws_catalogue --country au,de --max-probes 800
+```
+
+`--country` is required and explicit: there is no default and no `--all`.
+Output is `app/pws/<cc>.json` plus a manifest. The run checkpoints after every
+probe, so it resumes where it stopped. See
+[docs/PWS_CATALOGUE.md](docs/PWS_CATALOGUE.md).
+
 ## CI
 
 `.github/workflows/sync.yml` runs weekly and on manual dispatch, opening a PR

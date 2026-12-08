@@ -22,12 +22,7 @@ licensing is on file:
 from __future__ import annotations
 
 import argparse
-import json
-import os
 import sys
-import time
-import urllib.error
-import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -35,6 +30,7 @@ from pathlib import Path
 from src import holfuy
 from src.bom import USER_AGENT
 from src.pws import OUTPUT_PATH, SITES_PATH, CACHE_PATH, Cache, load_sites, run
+from src.wu_key import KeyDiscoveryError, http_transport, resolve_key
 
 #: Holfuy rows do not ship until Holfuy's permission is on file, so a
 #: Holfuy-inclusive run writes beside the published CSV rather than over it.
@@ -56,30 +52,6 @@ def resolve_output(requested, networks: tuple[str, ...]):
     if requested is not None:
         return Path(requested), preview
     return (HOLFUY_PREVIEW_PATH if preview else OUTPUT_PATH), preview
-
-
-def http_transport(url: str, params: dict, api_key: str) -> dict:
-    """The real transport. Kept this thin so tests never touch the network.
-
-    HTTP 404 means the geocode has no stations in range - an answer, not an
-    error, so it comes back as an empty response and the caller records the
-    empty probe. 429 is the shared key's rate/quota signal: back off well
-    past the 30/minute window and retry, then fail loudly.
-    """
-    params = {**params, "apiKey": api_key}
-    full_url = f"{url}?{urllib.parse.urlencode(params)}"
-    for attempt in range(3):
-        try:
-            with urllib.request.urlopen(full_url, timeout=30) as response:
-                return json.loads(response.read().decode("utf-8"))
-        except urllib.error.HTTPError as error:
-            if error.code == 404:
-                return {"location": {"stationId": []}}
-            if error.code == 429 and attempt < 2:
-                time.sleep(60 * (attempt + 1))
-                continue
-            raise  # the original error, loud, after the back-offs are spent
-    raise RuntimeError(f"giving up on {url} after repeated 429s")
 
 
 def main() -> int:
@@ -168,9 +140,13 @@ def main() -> int:
     def loader(sites_path):
         return load_sites(sites_path, prefixes=tuple(prefixes), countries=countries)
 
-    api_key = os.environ.get("WUNDERGROUND_API_KEY")
-    if not args.cache_only and not api_key and not args.catalogue_only:
-        parser.error("WUNDERGROUND_API_KEY is not set (or use --cache-only)")
+    api_key = None
+    if not args.cache_only and not args.catalogue_only:
+        try:
+            api_key = resolve_key(log=lambda note: print(note)).key
+        except KeyDiscoveryError as error:
+            # Not fatal here: run() reports the sites it cannot answer for.
+            print(f"[wu-key] {error}", file=sys.stderr)
 
     def bom_fetcher(url: str) -> str:
         request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})

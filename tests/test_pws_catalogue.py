@@ -182,3 +182,22 @@ def test_cache_only_writes_a_catalogue_without_a_key(tmp_path):
     assert payload["stats"]["sites"] == 2
     manifest = json.loads((output_dir / "manifest.json").read_text())
     assert manifest["countries"]["au"]["sites"] == 2
+
+
+def test_bbox_covers_every_station_with_padding():
+    payload = catalogue_for(station("s1", 100), station("s2", 4_000))
+    bbox = payload["bbox"]
+    assert bbox is not None
+    for row in payload["stations"].values():
+        assert bbox["min_lat"] <= row["lat"] <= bbox["max_lat"]
+        assert bbox["min_lon"] <= row["lon"] <= bbox["max_lon"]
+    assert bbox["min_lat"] < bbox["max_lat"]
+    assert bbox["min_lon"] < bbox["max_lon"]
+
+
+def test_bbox_falls_back_to_the_sites_when_no_station_exists():
+    payload = catalogue_for()
+    bbox = payload["bbox"]
+    site = payload["sites"]["ansg:1"]
+    assert bbox["min_lat"] <= site["lat"] <= bbox["max_lat"]
+    assert bbox["min_lon"] <= site["lon"] <= bbox["max_lon"]

@@ -390,3 +390,22 @@ def test_transport_backs_off_on_429_then_gives_up():
         assert raised and len(calls) == 3 and sleeps == [60, 120]
     finally:
         urllib.request.urlopen, time.sleep = real_urlopen, real_sleep
+
+
+def test_a_probed_point_suppresses_a_repeat_probe(tmp_path):
+    cache = Cache(path=tmp_path / "cache.json")
+    assert cache.covered(-31.853, 116.765) is False
+    cache.mark_probed(-31.853, 116.765)
+    assert cache.covered(-31.853, 116.765) is True
+    assert cache.covered(-31.8540, 116.765) is True   # ~111 m away
+    assert cache.covered(-31.860, 116.765) is False   # ~780 m away
+
+
+def test_probed_points_survive_a_cache_roundtrip(tmp_path):
+    path = tmp_path / "cache.json"
+    cache = Cache(path=path)
+    cache.mark_probed(-31.853, 116.765)
+    cache.save()
+    again = Cache.load(path)
+    assert again.probed_points == [(-31.853, 116.765)]
+    assert again.covered(-31.853, 116.765) is True

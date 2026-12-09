@@ -107,6 +107,7 @@ def write_catalogue(output_dir: Path, country: str, payload: dict) -> dict:
         "matched": payload["stats"]["matched"],
         "stations": payload["stats"]["stations"],
         "truncated": payload["stats"]["truncated"],
+        "bbox": payload["bbox"],
         "generated_utc": payload["generated_utc"],
         "sha256": hashlib.sha256(encoded).hexdigest(),
         "bytes": len(encoded),
@@ -279,6 +280,7 @@ def main(argv: list[str] | None = None) -> int:
                 raise
         if not found:
             cache.empty_probes.append((site.lat, site.lon))
+        cache.mark_probed(site.lat, site.lon)
         cache.merge(found)
         cache.save()  # checkpoint: an interrupted run resumes here
         probes += 1

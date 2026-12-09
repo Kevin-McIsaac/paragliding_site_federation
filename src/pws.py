@@ -56,6 +56,11 @@ OBS_SOURCE = WU_PWS = "wu-pws"
 #: nearby points too (see Cache.empty_probes).
 EMPTY_PROBE_RADIUS_M = 2000.0
 
+#: Every probe point is remembered. A repeat probe at the same point returns
+#: the same ten stations and spends quota for nothing; 500 m is small enough
+#: that a genuinely different launch still gets its own probe.
+PROBE_REUSE_RADIUS_M = 500.0
+
 #: ~17 calls/minute against a 30/minute limit the app's map layer shares.
 MIN_PROBE_INTERVAL_S = 3.5
 
@@ -144,6 +149,11 @@ class Cache:
     #: endpoint's search radius turns out smaller than our tier-2 radius, a
     #: later run simply probes again.
     empty_probes: list[tuple[float, float]] = field(default_factory=list)
+    #: Every geocode ever probed, with or without stations. Without this a
+    #: site whose nearest station is 2-5 km away (inside the catalogue radius,
+    #: outside the coverage radius) is probed again on every run: the AU build
+    #: re-spent 311 probes that way.
+    probed_points: list[tuple[float, float]] = field(default_factory=list)
 
     @classmethod
     def load(cls, path: Path) -> "Cache":
@@ -158,6 +168,7 @@ class Cache:
                 station = Station(**s)
                 cache.stations[cache_key(station)] = station
             cache.empty_probes = [tuple(p) for p in raw.get("empty_probes", [])]
+            cache.probed_points = [tuple(p) for p in raw.get("probed_points", [])]
         return cache
 
     def save(self) -> None:
@@ -177,6 +188,7 @@ class Cache:
                 for key, s in self.stations.items()
             },
             "empty_probes": [[lat, lon] for lat, lon in self.empty_probes],
+            "probed_points": [[lat, lon] for lat, lon in self.probed_points],
         }
         tmp = self.path.with_suffix(".tmp")
         tmp.write_text(json.dumps(payload, indent=1), encoding="utf-8")
@@ -222,6 +234,16 @@ class Cache:
                 nearest_alive = (s, d)
         return nearest_alive or nearest_any
 
+    def mark_probed(self, lat: float, lon: float) -> None:
+        self.probed_points.append((lat, lon))
+
+    def was_probed(self, lat: float, lon: float) -> bool:
+        """True when this point already got its own ten-nearest answer."""
+        return any(
+            haversine_m(lat, lon, p[0], p[1]) <= PROBE_REUSE_RADIUS_M
+            for p in self.probed_points
+        )
+
     def covered(
         self,
         lat: float,
@@ -229,12 +251,15 @@ class Cache:
         pool: frozenset[str] | set[str] | None = None,
         radius_m: float = NEARBY_RADIUS_M,
     ) -> bool:
-        """True when the cache can already answer for this point: a station
-        within ``radius_m``, or a probe that came back empty nearby.
+        """True when the cache can already answer for this point: the point
+        was probed, a station is within ``radius_m``, or a probe came back
+        empty nearby.
 
         ``pool`` must match what the caller will match against, or a station
         we are not allowed to use would suppress a probe we do want to spend.
         """
+        if self.was_probed(lat, lon):
+            return True
         hit = self.nearest(lat, lon, pool=pool)
         if hit is not None and hit[1] <= radius_m:
             return True
@@ -406,6 +431,7 @@ def enrich(
         found = probe(site.lat, site.lon, api_key, transport)
         if not found:
             cache.empty_probes.append((site.lat, site.lon))
+        cache.mark_probed(site.lat, site.lon)
         cache.merge(found)
         cache.save()  # checkpoint: the next run resumes here
         stats.probes += 1
@@ -614,6 +640,7 @@ def build_catalogue(
         "country": country,
         "generated_utc": generated_utc,
         "radius_m": radius_m,
+        "bbox": _catalogue_bbox(stations, sites),
         "stats": {
             "sites": len(sites),
             "matched": matched,
@@ -623,4 +650,30 @@ def build_catalogue(
         },
         "stations": dict(sorted(stations.items())),
         "sites": dict(sorted(site_rows.items())),
+    }
+
+
+#: Padding on the catalogue bbox, in degrees (~2 km). A viewport that touches
+#: the edge of the data still asks for the country file that holds it.
+BBOX_PAD_DEG = 0.02
+
+
+def _catalogue_bbox(stations: dict[str, dict], sites: list[Site]) -> dict | None:
+    """Where this catalogue's data lives, so an app can pick files by viewport.
+
+    Prefers the stations, because those are the rows the app draws. Falls back
+    to the sites when a country has no station at all.
+    """
+    points = [(row["lat"], row["lon"]) for row in stations.values()]
+    if not points:
+        points = [(site.lat, site.lon) for site in sites]
+    if not points:
+        return None
+    lats = [lat for lat, _lon in points]
+    lons = [lon for _lat, lon in points]
+    return {
+        "min_lat": round(min(lats) - BBOX_PAD_DEG, 4),
+        "max_lat": round(max(lats) + BBOX_PAD_DEG, 4),
+        "min_lon": round(min(lons) - BBOX_PAD_DEG, 4),
+        "max_lon": round(max(lons) + BBOX_PAD_DEG, 4),
     }

@@ -1,6 +1,7 @@
 """The per-country catalogue: radius, tiers, truncation, determinism, CLI."""
 
 import json
+from datetime import datetime, timezone
 from pathlib import Path
 
 import pytest
@@ -140,6 +141,19 @@ def test_parse_countries_normalises_and_deduplicates():
         parse_countries("a1")
     with pytest.raises(ValueError):
         parse_countries("  ")
+
+
+def test_utc_today_follows_the_utc_clock(monkeypatch):
+    """The budget date is UTC: Perth is already on the next date at 08:00."""
+
+    class FrozenDateTime(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            assert tz is timezone.utc
+            return datetime(2026, 12, 9, 23, 30, tzinfo=timezone.utc)
+
+    monkeypatch.setattr(pws_catalogue, "datetime", FrozenDateTime)
+    assert pws_catalogue.utc_today() == "2026-12-09"
 
 
 def test_cli_requires_country():

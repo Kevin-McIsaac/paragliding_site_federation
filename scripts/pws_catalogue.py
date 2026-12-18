@@ -29,7 +29,7 @@ import json
 import sys
 import time
 import urllib.error
-from datetime import date, datetime, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 
 from src import pws
@@ -72,6 +72,11 @@ def parse_countries(raw: str) -> tuple[str, ...]:
     if not codes:
         raise ValueError("no country codes given")
     return tuple(codes)
+
+
+def utc_today() -> str:
+    """The UTC date. The probe budget and the API quota reset at UTC midnight."""
+    return datetime.now(timezone.utc).date().isoformat()
 
 
 def read_budget(path: Path, today: str) -> int:
@@ -188,7 +193,7 @@ def main(argv: list[str] | None = None) -> int:
     except ValueError as error:
         parser.error(str(error))
 
-    today = date.today().isoformat()
+    today = utc_today()
     generated = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     try:

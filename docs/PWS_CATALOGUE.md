@@ -94,6 +94,8 @@ The documented free entitlement is 1,500 calls/day and 30/minute, shared with
 the app's live map layer. The defaults stay under both: 3.5 s between probes,
 1,200/day, and a validation call counted in the budget.
 
+The budget day is the UTC date, so the cap resets at 08:00 Perth.
+
 The station cache (`state/pws_station_cache.json`) is checkpointed after every
 probe. Killing a run costs only the probe in flight, and a re-run spends nothing
 on sites the cache already covers.

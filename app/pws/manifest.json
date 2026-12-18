@@ -1,5 +1,20 @@
 {
  "countries": {
+  "at": {
+   "bbox": {
+    "max_lat": 48.798,
+    "max_lon": 17.026,
+    "min_lat": 46.461,
+    "min_lon": 9.483
+   },
+   "bytes": 796048,
+   "generated_utc": "2026-12-16T00:30:26Z",
+   "matched": 691,
+   "sha256": "4eb676e267b2b0885dea395ed9fae6b49d1e18fd977e6b7c2642fa2f4d2ebfa2",
+   "sites": 747,
+   "stations": 1544,
+   "truncated": 179
+  },
   "au": {
    "bbox": {
     "max_lat": -17.9113,
@@ -14,7 +29,262 @@
    "sites": 610,
    "stations": 1236,
    "truncated": 155
+  },
+  "be": {
+   "bbox": {
+    "max_lat": 51.2745,
+    "max_lon": 6.1848,
+    "min_lat": 50.108,
+    "min_lon": 2.899
+   },
+   "bytes": 41131,
+   "generated_utc": "2026-12-16T00:30:26Z",
+   "matched": 34,
+   "sha256": "13a1096d1869ea469622e4bc08500293c462090ee669b7cde169f4285a4787f6",
+   "sites": 36,
+   "stations": 102,
+   "truncated": 10
+  },
+  "ch": {
+   "bbox": {
+    "max_lat": 47.836,
+    "max_lon": 10.4099,
+    "min_lat": 45.8097,
+    "min_lon": 6.0213
+   },
+   "bytes": 929874,
+   "generated_utc": "2026-12-14T00:30:28Z",
+   "matched": 1157,
+   "sha256": "452eb479016cc1d1467435e27126d5deb20d3cec6723b783fe6d2bfb5f20a810",
+   "sites": 1323,
+   "stations": 1127,
+   "truncated": 194
+  },
+  "cy": {
+   "bbox": {
+    "max_lat": 35.357,
+    "max_lon": 33.702,
+    "min_lat": 34.6438,
+    "min_lon": 32.674
+   },
+   "bytes": 14877,
+   "generated_utc": "2026-12-16T00:30:26Z",
+   "matched": 21,
+   "sha256": "9a286eb3d337bd2d3f020bbb07702d9d954e372b03cd82b89b11497997d526dd",
+   "sites": 44,
+   "stations": 27,
+   "truncated": 0
+  },
+  "de": {
+   "bbox": {
+    "max_lat": 54.6739,
+    "max_lon": 15.0056,
+    "min_lat": 47.3834,
+    "min_lon": 6.16
+   },
+   "bytes": 2724858,
+   "generated_utc": "2026-12-12T00:30:28Z",
+   "matched": 1992,
+   "sha256": "47e50a3a2a4df5ce051c75d78c3138eee60f6b6604e71b68225b5b66e82f87bc",
+   "sites": 2007,
+   "stations": 5532,
+   "truncated": 784
+  },
+  "dk": {
+   "bbox": {
+    "max_lat": 57.6159,
+    "max_lon": 12.5093,
+    "min_lat": 48.791,
+    "min_lon": 8.108
+   },
+   "bytes": 75573,
+   "generated_utc": "2026-12-16T00:30:26Z",
+   "matched": 70,
+   "sha256": "9b7c22a04d77afbdb1775096369ca06856a3a14710ff398039d3a3f8af05baad",
+   "sites": 79,
+   "stations": 208,
+   "truncated": 9
+  },
+  "es": {
+   "bbox": {
+    "max_lat": 43.762,
+    "max_lon": 4.3205,
+    "min_lat": 27.6815,
+    "min_lon": -18.0389
+   },
+   "bytes": 695209,
+   "generated_utc": "2026-12-15T00:30:25Z",
+   "matched": 612,
+   "sha256": "10a727ddf71defc4aefbe3210edc7b8091d42791d6969c60707bca5990aa03d3",
+   "sites": 781,
+   "stations": 1712,
+   "truncated": 124
+  },
+  "fi": {
+   "bbox": {
+    "max_lat": 62.8562,
+    "max_lon": 25.6519,
+    "min_lat": 60.6022,
+    "min_lon": 22.4993
+   },
+   "bytes": 9742,
+   "generated_utc": "2026-12-17T00:30:29Z",
+   "matched": 10,
+   "sha256": "e0cffbafb695663794f3a7a95b55c981342a5a64608f355c186c96307094593d",
+   "sites": 35,
+   "stations": 17,
+   "truncated": 0
+  },
+  "fr": {
+   "bbox": {
+    "max_lat": 51.1059,
+    "max_lon": 9.469,
+    "min_lat": 18.0668,
+    "min_lon": -63.0448
+   },
+   "bytes": 880752,
+   "generated_utc": "2026-12-12T00:30:28Z",
+   "matched": 1247,
+   "sha256": "05b4913322b0dfa1cd5beae475de616e9e24bd22659f851ac8c0c7c31c06cc10",
+   "sites": 1616,
+   "stations": 1769,
+   "truncated": 52
+  },
+  "gb": {
+   "bbox": {
+    "max_lat": 58.5362,
+    "max_lon": 1.4597,
+    "min_lat": 49.158,
+    "min_lon": -6.8702
+   },
+   "bytes": 616250,
+   "generated_utc": "2026-12-17T00:30:29Z",
+   "matched": 575,
+   "sha256": "0568f88a6ff8a0ed7de246e70f4d3c25c4869ebb451f612a35ea8672e228c89c",
+   "sites": 731,
+   "stations": 1431,
+   "truncated": 98
+  },
+  "im": {
+   "bbox": {
+    "max_lat": 54.3856,
+    "max_lon": -4.3265,
+    "min_lat": 54.051,
+    "min_lon": -4.7778
+   },
+   "bytes": 16268,
+   "generated_utc": "2026-12-17T00:30:29Z",
+   "matched": 25,
+   "sha256": "e7d46319c70f5c56c730c8427208bcc43f7715c5f09c29cc31b72601c051e0b8",
+   "sites": 30,
+   "stations": 30,
+   "truncated": 0
+  },
+  "is": {
+   "bbox": {
+    "max_lat": 66.071,
+    "max_lon": -17.3341,
+    "min_lat": 63.918,
+    "min_lon": -21.856
+   },
+   "bytes": 9365,
+   "generated_utc": "2026-12-17T00:30:29Z",
+   "matched": 10,
+   "sha256": "ec4d30e3cff40f062eef225357a86fdd886b8b0d1c001a4e1d804056649d968a",
+   "sites": 28,
+   "stations": 16,
+   "truncated": 0
+  },
+  "it": {
+   "bbox": {
+    "max_lat": 46.986,
+    "max_lon": 18.3371,
+    "min_lat": 36.8936,
+    "min_lon": 6.9521
+   },
+   "bytes": 839067,
+   "generated_utc": "2026-12-14T00:30:28Z",
+   "matched": 767,
+   "sha256": "1a1501cefe9db0d5375cdf0c70670a7df0d8572f1febbc6198eca280cbc61d46",
+   "sites": 899,
+   "stations": 1951,
+   "truncated": 138
+  },
+  "lu": {
+   "bbox": {
+    "max_lat": 50.0151,
+    "max_lon": 6.3098,
+    "min_lat": 49.809,
+    "min_lon": 5.955
+   },
+   "bytes": 6855,
+   "generated_utc": "2026-12-10T01:35:03Z",
+   "matched": 7,
+   "sha256": "4f40cc2656df55606d81e023b0444e65796ef421045632704f65d40e28ffdaf9",
+   "sites": 7,
+   "stations": 15,
+   "truncated": 0
+  },
+  "mt": {
+   "bbox": {
+    "max_lat": 36.0812,
+    "max_lon": 14.504,
+    "min_lat": 35.831,
+    "min_lon": 14.2243
+   },
+   "bytes": 18709,
+   "generated_utc": "2026-12-17T00:30:29Z",
+   "matched": 15,
+   "sha256": "7a6c0f2f1052e79f62f9142a9040c861530c206a77fad527548f283c202c206e",
+   "sites": 15,
+   "stations": 34,
+   "truncated": 6
+  },
+  "nl": {
+   "bbox": {
+    "max_lat": 52.8078,
+    "max_lon": 6.877,
+    "min_lat": 51.287,
+    "min_lon": 3.306
+   },
+   "bytes": 83904,
+   "generated_utc": "2026-12-17T00:30:29Z",
+   "matched": 43,
+   "sha256": "af04939cac840c208201914494fce8184931e05d0561af792ef6c94b6b826f91",
+   "sites": 43,
+   "stations": 220,
+   "truncated": 34
+  },
+  "se": {
+   "bbox": {
+    "max_lat": 63.9405,
+    "max_lon": 19.0707,
+    "min_lat": 55.64,
+    "min_lon": 11.2684
+   },
+   "bytes": 77675,
+   "generated_utc": "2026-12-15T00:30:25Z",
+   "matched": 78,
+   "sha256": "03b39cde0fcc7e36b8b6a07d52e7ca08e8642415baf1f81a31da762ff0467be4",
+   "sites": 110,
+   "stations": 168,
+   "truncated": 10
+  },
+  "us": {
+   "bbox": {
+    "max_lat": 65.071,
+    "max_lon": -69.9647,
+    "min_lat": 20.689,
+    "min_lon": -159.413
+   },
+   "bytes": 1120778,
+   "generated_utc": "2026-12-18T00:30:45Z",
+   "matched": 718,
+   "sha256": "731b696c214e6bc126083da47778af11f204508c94e360027c3ef8fb5e7e69f0",
+   "sites": 1043,
+   "stations": 2845,
+   "truncated": 248
   }
  },
- "generated_utc": "2026-12-08T23:55:14Z"
+ "generated_utc": "2026-12-18T00:30:45Z"
 }

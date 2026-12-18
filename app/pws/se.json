@@ -1,0 +1,4064 @@
+{
+ "bbox": {
+  "max_lat": 63.9405,
+  "max_lon": 19.0707,
+  "min_lat": 55.64,
+  "min_lon": 11.2684
+ },
+ "country": "se",
+ "generated_utc": "2026-12-15T00:30:25Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10184": {
+   "alt": "105",
+   "lat": 58.0542,
+   "lon": 12.6644,
+   "name": "Kolba\u00a4ck",
+   "stations": []
+  },
+  "pge:10184-lz": {
+   "alt": "105",
+   "lat": 58.0542,
+   "lon": 12.6644,
+   "name": "Kolba\u00a4ck Landing",
+   "stations": []
+  },
+  "pge:10256": {
+   "alt": "52",
+   "lat": 59.3614,
+   "lon": 18.1825,
+   "name": "Ekholmsnas",
+   "stations": [
+    {
+     "distance_m": 2347,
+     "id": "ILIDIN6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2485,
+     "id": "ILIDIN21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2662,
+     "id": "ILIDIN1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3485,
+     "id": "ILIDIN24",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3486,
+     "id": "ILIDIN23",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4404,
+     "id": "INACKA27",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4511,
+     "id": "IVAXHO4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10256-lz": {
+   "alt": "10",
+   "lat": 59.3614,
+   "lon": 18.1873,
+   "name": "Ekholmsnas Landing",
+   "stations": [
+    {
+     "distance_m": 2296,
+     "id": "ILIDIN6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2713,
+     "id": "ILIDIN21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2932,
+     "id": "ILIDIN1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3654,
+     "id": "ILIDIN24",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3656,
+     "id": "ILIDIN23",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4295,
+     "id": "INACKA27",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4560,
+     "id": "IVAXHO4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10350": {
+   "alt": "18",
+   "lat": 59.4155,
+   "lon": 17.89,
+   "name": "Barkarby flygplats",
+   "stations": [
+    {
+     "distance_m": 2132,
+     "id": "IJRFLL3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2561,
+     "id": "IKISTA7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2706,
+     "id": "ISOLLE13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2737,
+     "id": "IJRFLL1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3414,
+     "id": "IJRFLL22",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3579,
+     "id": "ISPNGA14",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3591,
+     "id": "ISPNGA7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3621,
+     "id": "ISPNGA15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3894,
+     "id": "IJRFLL10",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4001,
+     "id": "IABVIKSJ13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4140,
+     "id": "ISPNGA17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4202,
+     "id": "ISPNGA5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4593,
+     "id": "ISPNGA6",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:10350-lz": {
+   "alt": "19",
+   "lat": 59.4167,
+   "lon": 17.8941,
+   "name": "Barkarby flygplats Landing",
+   "stations": [
+    {
+     "distance_m": 2350,
+     "id": "IKISTA7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2396,
+     "id": "IJRFLL3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2455,
+     "id": "ISOLLE13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2995,
+     "id": "IJRFLL1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3605,
+     "id": "IJRFLL22",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3679,
+     "id": "ISPNGA7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3747,
+     "id": "ISPNGA15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3763,
+     "id": "ISPNGA14",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4075,
+     "id": "IJRFLL10",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4250,
+     "id": "IABVIKSJ13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4256,
+     "id": "ISPNGA17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4370,
+     "id": "ISPNGA5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4624,
+     "id": "ISPNGA6",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:10351": {
+   "alt": "42",
+   "lat": 59.4048,
+   "lon": 17.9002,
+   "name": "Granholmstoppen",
+   "stations": [
+    {
+     "distance_m": 2170,
+     "id": "IKISTA7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2214,
+     "id": "IJRFLL3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2323,
+     "id": "ISPNGA7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2449,
+     "id": "ISPNGA15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2614,
+     "id": "IJRFLL1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2660,
+     "id": "ISPNGA14",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2682,
+     "id": "ISOLLE13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2933,
+     "id": "ISPNGA17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3184,
+     "id": "ISPNGA5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3271,
+     "id": "ISPNGA6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4410,
+     "id": "IJRFLL22",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4594,
+     "id": "IABVIKSJ13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4915,
+     "id": "IJRFLL10",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:10351-lz": {
+   "alt": "17",
+   "lat": 59.4081,
+   "lon": 17.9003,
+   "name": "Granholmstoppen Landing",
+   "stations": [
+    {
+     "distance_m": 2038,
+     "id": "IKISTA7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2280,
+     "id": "IJRFLL3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2462,
+     "id": "ISOLLE13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2688,
+     "id": "ISPNGA7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2747,
+     "id": "IJRFLL1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2814,
+     "id": "ISPNGA15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2987,
+     "id": "ISPNGA14",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3300,
+     "id": "ISPNGA17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3531,
+     "id": "ISPNGA5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3606,
+     "id": "ISPNGA6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4249,
+     "id": "IJRFLL22",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4561,
+     "id": "IABVIKSJ13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4748,
+     "id": "IJRFLL10",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:10353": {
+   "alt": "41",
+   "lat": 59.3447,
+   "lon": 18.1054,
+   "name": "Gardet",
+   "stations": [
+    {
+     "distance_m": 2279,
+     "id": "ILIDIN1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2370,
+     "id": "ILIDIN21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2663,
+     "id": "ISTOCK650",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10353-lz": {
+   "alt": "8",
+   "lat": 59.342,
+   "lon": 18.1047,
+   "name": "Gardet Landing",
+   "stations": [
+    {
+     "distance_m": 2481,
+     "id": "ILIDIN21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2513,
+     "id": "ILIDIN1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2613,
+     "id": "ISTOCK650",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10361": {
+   "alt": "91",
+   "lat": 59.2276,
+   "lon": 17.8837,
+   "name": "Flottsbrobacken",
+   "stations": [
+    {
+     "distance_m": 1311,
+     "id": "ITULLI8",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2557,
+     "id": "ITULLI9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2596,
+     "id": "ITULLI21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2832,
+     "id": "ITULLI20",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3181,
+     "id": "ITUMBA23",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3470,
+     "id": "ITULLI22",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4739,
+     "id": "ISTOCKHO236",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4813,
+     "id": "IHUDDI27",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10361-lz": {
+   "alt": "5",
+   "lat": 59.2313,
+   "lon": 17.8804,
+   "name": "Flottsbrobacken Landing",
+   "stations": [
+    {
+     "distance_m": 1678,
+     "id": "ITULLI8",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2998,
+     "id": "ITULLI9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3041,
+     "id": "ITULLI21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3198,
+     "id": "ITULLI20",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3349,
+     "id": "ITUMBA23",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3921,
+     "id": "ITULLI22",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4815,
+     "id": "ISTOCKHO236",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4873,
+     "id": "IHUDDI27",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10402": {
+   "alt": "54",
+   "lat": 59.2897,
+   "lon": 17.8958,
+   "name": "Satrastrand",
+   "stations": [
+    {
+     "distance_m": 2402,
+     "id": "ISEGEL6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2818,
+     "id": "ISEGELTO2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2980,
+     "id": "ISEGEL9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3485,
+     "id": "IHGERS13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4126,
+     "id": "IHGERS2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4248,
+     "id": "IHGERS7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4520,
+     "id": "ISEGEL2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4594,
+     "id": "ISTOCKHO609",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4655,
+     "id": "IEKER37",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4804,
+     "id": "ISEGEL10",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:10402-lz": {
+   "alt": "3",
+   "lat": 59.2872,
+   "lon": 17.893,
+   "name": "Satrastrand Landing",
+   "stations": [
+    {
+     "distance_m": 2486,
+     "id": "ISEGEL6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2770,
+     "id": "ISEGELTO2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3019,
+     "id": "ISEGEL9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3673,
+     "id": "IHGERS13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4389,
+     "id": "IHGERS2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4420,
+     "id": "ISTOCKHO609",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4487,
+     "id": "IEKER37",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4489,
+     "id": "ISEGEL2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4517,
+     "id": "IHGERS7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4748,
+     "id": "ISEGEL10",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4941,
+     "id": "IEKER34",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:10423": {
+   "alt": "53",
+   "lat": 59.2138,
+   "lon": 18.3501,
+   "name": "Klovberget",
+   "stations": [
+    {
+     "distance_m": 3413,
+     "id": "ITYRES63",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4569,
+     "id": "ITYRES69",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4690,
+     "id": "ITYRES65",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10423-lz": {
+   "alt": "11",
+   "lat": 59.213,
+   "lon": 18.3482,
+   "name": "Klovberget Landing",
+   "stations": [
+    {
+     "distance_m": 3323,
+     "id": "ITYRES63",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4592,
+     "id": "ITYRES69",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4647,
+     "id": "ITYRES65",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10428": {
+   "alt": "49",
+   "lat": 59.8253,
+   "lon": 16.7125,
+   "name": "Tarna",
+   "stations": []
+  },
+  "pge:10428-lz": {
+   "alt": "49",
+   "lat": 59.8253,
+   "lon": 16.7125,
+   "name": "Tarna Landing",
+   "stations": []
+  },
+  "pge:10429": {
+   "alt": "1300",
+   "lat": 63.4269,
+   "lon": 13.0817,
+   "name": "\u00c5re",
+   "stations": [
+    {
+     "distance_m": 3929,
+     "id": "IRE270",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10429-lz": {
+   "alt": "379",
+   "lat": 63.4026,
+   "lon": 13.054,
+   "name": "\u00c5re Landing",
+   "stations": [
+    {
+     "distance_m": 2314,
+     "id": "IRE270",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10430": {
+   "alt": "29",
+   "lat": 55.403,
+   "lon": 14.0121,
+   "name": "Hammars backar",
+   "stations": []
+  },
+  "pge:10430-lz": {
+   "alt": "0",
+   "lat": 55.3978,
+   "lon": 14.0103,
+   "name": "Hammars backar Landing",
+   "stations": []
+  },
+  "pge:10450": {
+   "alt": "52",
+   "lat": 59.2662,
+   "lon": 17.8693,
+   "name": "Korpberget",
+   "stations": [
+    {
+     "distance_m": 3328,
+     "id": "IEKER34",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3685,
+     "id": "ISEGELTO2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3787,
+     "id": "ISTOCKHO609",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3901,
+     "id": "IEKER37",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4027,
+     "id": "IEKER36",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4225,
+     "id": "ISEGEL6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4388,
+     "id": "ISEGEL9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4931,
+     "id": "IEKER28",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10450-lz": {
+   "alt": "5",
+   "lat": 59.2658,
+   "lon": 17.866,
+   "name": "Korpberget Landing",
+   "stations": [
+    {
+     "distance_m": 3152,
+     "id": "IEKER34",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3663,
+     "id": "ISTOCKHO609",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3779,
+     "id": "IEKER37",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3869,
+     "id": "IEKER36",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3878,
+     "id": "ISEGELTO2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4413,
+     "id": "ISEGEL6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4580,
+     "id": "ISEGEL9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4790,
+     "id": "IEKER28",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10451": {
+   "alt": "55",
+   "lat": 59.2784,
+   "lon": 17.8326,
+   "name": "Ekebyhov",
+   "stations": [
+    {
+     "distance_m": 1307,
+     "id": "ISTOCKHO609",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1418,
+     "id": "IEKER34",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1425,
+     "id": "IEKER37",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1683,
+     "id": "IEKER36",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2456,
+     "id": "IEKER28",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10451-lz": {
+   "alt": "6",
+   "lat": 59.281,
+   "lon": 17.8319,
+   "name": "Ekebyhov Landing",
+   "stations": [
+    {
+     "distance_m": 1105,
+     "id": "ISTOCKHO609",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1216,
+     "id": "IEKER37",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1564,
+     "id": "IEKER34",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1657,
+     "id": "IEKER36",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2313,
+     "id": "IEKER28",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10509": {
+   "alt": "330",
+   "lat": 59.979,
+   "lon": 13.0888,
+   "name": "Tosseberg",
+   "stations": []
+  },
+  "pge:10509-lz": {
+   "alt": "107",
+   "lat": 59.971,
+   "lon": 13.0796,
+   "name": "Tosseberg Landing",
+   "stations": []
+  },
+  "pge:10647": {
+   "alt": "29",
+   "lat": 59.69,
+   "lon": 17.1878,
+   "name": "Harkeberga",
+   "stations": []
+  },
+  "pge:10647-lz": {
+   "alt": "27",
+   "lat": 59.6865,
+   "lon": 17.1771,
+   "name": "Harkeberga Landing",
+   "stations": []
+  },
+  "pge:10765": {
+   "alt": "500",
+   "lat": 60.8704,
+   "lon": 14.521,
+   "name": "Gesunda",
+   "stations": []
+  },
+  "pge:10765-lz": {
+   "alt": "290",
+   "lat": 60.8784,
+   "lon": 14.5198,
+   "name": "Gesunda Landing",
+   "stations": []
+  },
+  "pge:10766": {
+   "alt": "202",
+   "lat": 61.1936,
+   "lon": 14.72,
+   "name": "Tallhed",
+   "stations": []
+  },
+  "pge:10766-lz": {
+   "alt": "202",
+   "lat": 61.1932,
+   "lon": 14.72,
+   "name": "Tallhed Landing",
+   "stations": []
+  },
+  "pge:10906": {
+   "alt": "109",
+   "lat": 58.3233,
+   "lon": 11.7111,
+   "name": "Havsten",
+   "stations": [
+    {
+     "distance_m": 2685,
+     "id": "IUDDEV21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2719,
+     "id": "IHENN84",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2795,
+     "id": "IORUSTMU4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3718,
+     "id": "IUDDEV34",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10906-lz": {
+   "alt": "4",
+   "lat": 58.3189,
+   "lon": 11.7222,
+   "name": "Havsten Landing",
+   "stations": [
+    {
+     "distance_m": 2660,
+     "id": "IHENN84",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2750,
+     "id": "IORUSTMU4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2912,
+     "id": "IUDDEV21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4514,
+     "id": "IUDDEV34",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11154": {
+   "alt": "350",
+   "lat": 60.3156,
+   "lon": 12.9809,
+   "name": "Astebyhojden",
+   "stations": []
+  },
+  "pge:11156": {
+   "alt": "560",
+   "lat": 60.6533,
+   "lon": 12.9447,
+   "name": "Branas",
+   "stations": []
+  },
+  "pge:11157": {
+   "alt": "185",
+   "lat": 59.2931,
+   "lon": 12.7531,
+   "name": "Hosas",
+   "stations": [
+    {
+     "distance_m": 4091,
+     "id": "ILNGSE1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11158": {
+   "alt": "201",
+   "lat": 59.6963,
+   "lon": 12.3675,
+   "name": "Rankesnipen",
+   "stations": []
+  },
+  "pge:11158-lz": {
+   "alt": "97",
+   "lat": 59.6884,
+   "lon": 12.3634,
+   "name": "Rankesnipen Landing",
+   "stations": []
+  },
+  "pge:11159": {
+   "alt": "225",
+   "lat": 60.2933,
+   "lon": 12.6885,
+   "name": "Lambacken",
+   "stations": []
+  },
+  "pge:11162": {
+   "alt": "358",
+   "lat": 60.7111,
+   "lon": 12.9028,
+   "name": "Syssleback",
+   "stations": []
+  },
+  "pge:11162-lz": {
+   "alt": "250",
+   "lat": 60.7091,
+   "lon": 12.8882,
+   "name": "Syssleback Landing",
+   "stations": []
+  },
+  "pge:11163": {
+   "alt": "184",
+   "lat": 59.6089,
+   "lon": 13.9136,
+   "name": "Brattfors",
+   "stations": []
+  },
+  "pge:11163-lz": {
+   "alt": "184",
+   "lat": 59.6089,
+   "lon": 13.9136,
+   "name": "Brattfors Landing",
+   "stations": []
+  },
+  "pge:11242": {
+   "alt": "293",
+   "lat": 59.8016,
+   "lon": 13.0239,
+   "name": "Ski Sunne",
+   "stations": []
+  },
+  "pge:11242-lz": {
+   "alt": "123",
+   "lat": 59.8031,
+   "lon": 13.0372,
+   "name": "Ski Sunne Landing",
+   "stations": []
+  },
+  "pge:11655": {
+   "alt": "26",
+   "lat": 59.1846,
+   "lon": 15.2885,
+   "name": "Nasby",
+   "stations": [
+    {
+     "distance_m": 3897,
+     "id": "IREBRO101",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11655-lz": {
+   "alt": "26",
+   "lat": 59.1846,
+   "lon": 15.289,
+   "name": "Nasby Landing",
+   "stations": [
+    {
+     "distance_m": 3876,
+     "id": "IREBRO101",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11714": {
+   "alt": "85",
+   "lat": 55.8508,
+   "lon": 13.3251,
+   "name": "Esl\u00f6v",
+   "stations": [
+    {
+     "distance_m": 178,
+     "id": "IESLV16",
+     "tier": "on-site"
+    },
+    {
+     "distance_m": 193,
+     "id": "IESLV12",
+     "tier": "on-site"
+    },
+    {
+     "distance_m": 1007,
+     "id": "IESLV20",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3235,
+     "id": "IESLV24",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12083": {
+   "alt": "20",
+   "lat": 59.1471,
+   "lon": 17.5951,
+   "name": "Tvetaberg",
+   "stations": [
+    {
+     "distance_m": 3981,
+     "id": "IJRNA12",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12146": {
+   "alt": "115",
+   "lat": 56.3882,
+   "lon": 13.4707,
+   "name": "Sk\u00e5nes Fagerhult",
+   "stations": [
+    {
+     "distance_m": 2691,
+     "id": "ISKNES2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12209": {
+   "alt": "14",
+   "lat": 59.5796,
+   "lon": 16.4991,
+   "name": "ESSX",
+   "stations": [
+    {
+     "distance_m": 707,
+     "id": "IVSTERS40",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2314,
+     "id": "IVSTER50",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3123,
+     "id": "IVSTER43",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4906,
+     "id": "IVSTER11",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12420": {
+   "alt": "20",
+   "lat": 59.5811,
+   "lon": 16.4405,
+   "name": "ESSX",
+   "stations": [
+    {
+     "distance_m": 2284,
+     "id": "IVSTER50",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2744,
+     "id": "IVSTER43",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2782,
+     "id": "IVSTERS40",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4945,
+     "id": "IVSTER11",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12915": {
+   "alt": "45",
+   "lat": 58.0585,
+   "lon": 11.7392,
+   "name": "Myggen\u00e4s",
+   "stations": [
+    {
+     "distance_m": 759,
+     "id": "IMYGGE2",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1066,
+     "id": "IHJLTE2",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2055,
+     "id": "IHVIKS2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2299,
+     "id": "IMYGGE1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4630,
+     "id": "IHAKEN1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12929": {
+   "alt": "151",
+   "lat": 57.8221,
+   "lon": 14.2725,
+   "name": "brunstorp",
+   "stations": [
+    {
+     "distance_m": 1528,
+     "id": "IJNKPING9",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2746,
+     "id": "IHUSKV17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3945,
+     "id": "IHUSKV7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4385,
+     "id": "IHUSKV10",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12970": {
+   "alt": "49",
+   "lat": 57.8044,
+   "lon": 12.0174,
+   "name": "Agnesberg",
+   "stations": [
+    {
+     "distance_m": 4002,
+     "id": "IHISIN3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12971": {
+   "alt": "297",
+   "lat": 58.136,
+   "lon": 13.6115,
+   "name": "Alleberg",
+   "stations": []
+  },
+  "pge:12973": {
+   "alt": "12",
+   "lat": 55.7351,
+   "lon": 14.1935,
+   "name": "Ravlunda",
+   "stations": [
+    {
+     "distance_m": 3283,
+     "id": "IKIVIK6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14042": {
+   "alt": "22",
+   "lat": 55.3857,
+   "lon": 14.0809,
+   "name": "Kaseberga S\u00fcdhang",
+   "stations": []
+  },
+  "pge:14043": {
+   "alt": "1",
+   "lat": 55.7703,
+   "lon": 12.9245,
+   "name": "Barseb\u00e4ck",
+   "stations": [
+    {
+     "distance_m": 2489,
+     "id": "IBARSE1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4018,
+     "id": "ILDDEK6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4441,
+     "id": "ILDDEK9",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14473": {
+   "alt": "58",
+   "lat": 59.4705,
+   "lon": 18.1419,
+   "name": "Ullnabacken",
+   "stations": [
+    {
+     "distance_m": 2464,
+     "id": "ITBY132",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2612,
+     "id": "IKERSB15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2995,
+     "id": "ITBY169",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4537,
+     "id": "ITBY144",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4571,
+     "id": "ITBY143",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14482": {
+   "alt": "33",
+   "lat": 59.0023,
+   "lon": 17.7535,
+   "name": "Rangsta",
+   "stations": [
+    {
+     "distance_m": 2095,
+     "id": "ISORUN12",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14483": {
+   "alt": "152",
+   "lat": 58.0539,
+   "lon": 14.5006,
+   "name": "Brahehus",
+   "stations": [
+    {
+     "distance_m": 3452,
+     "id": "IGRNNA22",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14502": {
+   "alt": "43",
+   "lat": 59.4456,
+   "lon": 17.3588,
+   "name": "R\u00f6llingen",
+   "stations": [
+    {
+     "distance_m": 4416,
+     "id": "ISTALL10",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15395": {
+   "alt": "67",
+   "lat": 58.1546,
+   "lon": 12.1377,
+   "name": "Lilla Edet",
+   "stations": [
+    {
+     "distance_m": 3320,
+     "id": "ILILLA12",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3434,
+     "id": "ILILLA9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3529,
+     "id": "ILILLA11",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15687": {
+   "alt": "6",
+   "lat": 58.4998,
+   "lon": 11.3633,
+   "name": "Bottna",
+   "stations": [
+    {
+     "distance_m": 2124,
+     "id": "IHAMBU847",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4616,
+     "id": "IHAMBU779",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15703": {
+   "alt": "11",
+   "lat": 57.844,
+   "lon": 11.7365,
+   "name": "H\u00e5llsunga airport",
+   "stations": [
+    {
+     "distance_m": 2733,
+     "id": "IKRNA11",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3870,
+     "id": "IKRNA12",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4825,
+     "id": "IKRNA6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15704": {
+   "alt": "0",
+   "lat": 57.8738,
+   "lon": 11.713,
+   "name": "Tofta airport",
+   "stations": [
+    {
+     "distance_m": 2649,
+     "id": "ILYCKE14",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2964,
+     "id": "ILYCKE1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3019,
+     "id": "ILYCKE5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15705": {
+   "alt": "51",
+   "lat": 58.3675,
+   "lon": 11.7731,
+   "name": "R\u00f6rk\u00e4rrs flygklubb",
+   "stations": [
+    {
+     "distance_m": 3457,
+     "id": "IUDDEV21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4990,
+     "id": "IUDDEVAL35",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15878": {
+   "alt": "18",
+   "lat": 57.3466,
+   "lon": 12.1153,
+   "name": "Asa Stenvik",
+   "stations": [
+    {
+     "distance_m": 388,
+     "id": "ISA572",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 815,
+     "id": "ISA574",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3945,
+     "id": "IKUNGSBA40",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4711,
+     "id": "IFRILL8",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15949": {
+   "alt": "810",
+   "lat": 61.1741,
+   "lon": 13.0142,
+   "name": "Tand\u00e5dalen",
+   "stations": [
+    {
+     "distance_m": 2577,
+     "id": "ISLEN21",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15949-lz": {
+   "alt": "615",
+   "lat": 61.1728,
+   "lon": 13.0023,
+   "name": "Tand\u00e5dalen Landing",
+   "stations": [
+    {
+     "distance_m": 2962,
+     "id": "ISLEN21",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16412": {
+   "alt": "95",
+   "lat": 55.6731,
+   "lon": 13.7264,
+   "name": "Branstad",
+   "stations": [
+    {
+     "distance_m": 1474,
+     "id": "ISJBO20",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:16465": {
+   "alt": "162",
+   "lat": 56.9492,
+   "lon": 13.921,
+   "name": "Feringe",
+   "stations": []
+  },
+  "pge:16626": {
+   "alt": "6",
+   "lat": 56.9696,
+   "lon": 12.3783,
+   "name": "Larslanda",
+   "stations": [
+    {
+     "distance_m": 2000,
+     "id": "IGLOMM4",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4633,
+     "id": "IGLOMM3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4831,
+     "id": "ITVKER4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16665": {
+   "alt": "10",
+   "lat": 56.4641,
+   "lon": 12.6979,
+   "name": "Hovs Hallar",
+   "stations": [
+    {
+     "distance_m": 1684,
+     "id": "IBSTAD38",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4078,
+     "id": "IBSTAD24",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17476": {
+   "alt": "25",
+   "lat": 57.6738,
+   "lon": 11.8521,
+   "name": "KA4",
+   "stations": [
+    {
+     "distance_m": 1191,
+     "id": "IVSTRA4",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1453,
+     "id": "IVSTRA38",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3676,
+     "id": "IVSTRA16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3940,
+     "id": "IVSTRA1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4698,
+     "id": "IGOTHE44",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17476-lz": {
+   "alt": "0",
+   "lat": 57.6741,
+   "lon": 11.8494,
+   "name": "KA4 Landing",
+   "stations": [
+    {
+     "distance_m": 1168,
+     "id": "IVSTRA4",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1612,
+     "id": "IVSTRA38",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3813,
+     "id": "IVSTRA16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4023,
+     "id": "IVSTRA1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4774,
+     "id": "IGOTHE44",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17478": {
+   "alt": "110",
+   "lat": 57.6994,
+   "lon": 12.0525,
+   "name": "Brudarebacken",
+   "stations": [
+    {
+     "distance_m": 1408,
+     "id": "IGOTHE54",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1715,
+     "id": "IGOTHE16",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2718,
+     "id": "IOORGRYT4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3107,
+     "id": "IGOTHE45",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3258,
+     "id": "IGOTHE62",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3562,
+     "id": "ISVEDA9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3967,
+     "id": "IGOTHENB371",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4000,
+     "id": "IMLNDAL27",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4446,
+     "id": "IJERSJ7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4512,
+     "id": "IGOTHE20",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4958,
+     "id": "IGOTHE10",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:17478-lz": {
+   "alt": "85",
+   "lat": 57.7015,
+   "lon": 12.0553,
+   "name": "Brudarebacken Landing",
+   "stations": [
+    {
+     "distance_m": 1284,
+     "id": "IGOTHE54",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1622,
+     "id": "IGOTHE16",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2871,
+     "id": "IGOTHE45",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2924,
+     "id": "IOORGRYT4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3280,
+     "id": "ISVEDA9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3476,
+     "id": "IGOTHE62",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4141,
+     "id": "IGOTHENB371",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4284,
+     "id": "IMLNDAL27",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4319,
+     "id": "IJERSJ7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4769,
+     "id": "IGOTHE10",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4778,
+     "id": "IGOTHE20",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:17479": {
+   "alt": "19",
+   "lat": 57.6166,
+   "lon": 11.9014,
+   "name": "N\u00e4set",
+   "stations": [
+    {
+     "distance_m": 1284,
+     "id": "IVSTRA36",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2908,
+     "id": "IVSTRA9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3057,
+     "id": "IVGTALAN3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3136,
+     "id": "IVSTRA1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3624,
+     "id": "IASKIM33",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3733,
+     "id": "IVSTRA16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4918,
+     "id": "IBILLD9",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17479-lz": {
+   "alt": "8",
+   "lat": 57.6155,
+   "lon": 11.8995,
+   "name": "N\u00e4set Landing",
+   "stations": [
+    {
+     "distance_m": 1194,
+     "id": "IVSTRA36",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3054,
+     "id": "IVSTRA9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3178,
+     "id": "IVSTRA1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3220,
+     "id": "IVGTALAN3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3784,
+     "id": "IASKIM33",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3846,
+     "id": "IVSTRA16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4918,
+     "id": "IBILLD9",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17480": {
+   "alt": "51",
+   "lat": 57.5936,
+   "lon": 11.993,
+   "name": "Sandsj\u00f6backa",
+   "stations": [
+    {
+     "distance_m": 2086,
+     "id": "IBILLD9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2773,
+     "id": "IKLLER11",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2840,
+     "id": "IBILLDAL8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3344,
+     "id": "IBILLD1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3441,
+     "id": "IKLLER12",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3664,
+     "id": "ILINDO11",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3963,
+     "id": "IBILLD8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4499,
+     "id": "IMLNDA2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4959,
+     "id": "IASKIM33",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17480-lz": {
+   "alt": "38",
+   "lat": 57.5895,
+   "lon": 11.9913,
+   "name": "Sandsj\u00f6backa Landing",
+   "stations": [
+    {
+     "distance_m": 1847,
+     "id": "IBILLD9",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2535,
+     "id": "IBILLDAL8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2943,
+     "id": "IBILLD1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3135,
+     "id": "IKLLER11",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3326,
+     "id": "ILINDO11",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3564,
+     "id": "IBILLD8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3817,
+     "id": "IKLLER12",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4961,
+     "id": "IMLNDA2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17481": {
+   "alt": "2",
+   "lat": 57.6432,
+   "lon": 11.8628,
+   "name": "Fiskeb\u00e4ck",
+   "stations": [
+    {
+     "distance_m": 653,
+     "id": "IVSTRA1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2060,
+     "id": "IVSTRA16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2569,
+     "id": "IVSTRA4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2837,
+     "id": "IVSTRA38",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2983,
+     "id": "IVSTRA36",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2990,
+     "id": "IVSTRA9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4947,
+     "id": "IVGTALAN3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4991,
+     "id": "IBRNN1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17481-lz": {
+   "alt": "3",
+   "lat": 57.6432,
+   "lon": 11.8633,
+   "name": "Fiskeb\u00e4ck Landing",
+   "stations": [
+    {
+     "distance_m": 628,
+     "id": "IVSTRA1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2032,
+     "id": "IVSTRA16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2582,
+     "id": "IVSTRA4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2830,
+     "id": "IVSTRA38",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2961,
+     "id": "IVSTRA9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2973,
+     "id": "IVSTRA36",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4918,
+     "id": "IVGTALAN3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17482": {
+   "alt": "74",
+   "lat": 57.715,
+   "lon": 11.936,
+   "name": "Ramberget",
+   "stations": [
+    {
+     "distance_m": 2261,
+     "id": "IGOTHE44",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2348,
+     "id": "IGOTHE37",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2408,
+     "id": "IVSTRAGT80",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2412,
+     "id": "IGOTHE58",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2925,
+     "id": "IBACKA9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3384,
+     "id": "IGOTHE31",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3441,
+     "id": "IGOTHENB371",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4449,
+     "id": "IBACKA16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4471,
+     "id": "IGOTHE62",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4472,
+     "id": "IBACKA15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4740,
+     "id": "IOORGRYT4",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:17482-lz": {
+   "alt": "8",
+   "lat": 57.7127,
+   "lon": 11.9354,
+   "name": "Ramberget Landing",
+   "stations": [
+    {
+     "distance_m": 2139,
+     "id": "IGOTHE44",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2522,
+     "id": "IGOTHE58",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2605,
+     "id": "IGOTHE37",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2640,
+     "id": "IVSTRAGT80",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3160,
+     "id": "IBACKA9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3202,
+     "id": "IGOTHE31",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3349,
+     "id": "IGOTHENB371",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4368,
+     "id": "IGOTHE62",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4663,
+     "id": "IOORGRYT4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4669,
+     "id": "IBACKA16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4694,
+     "id": "IBACKA15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4966,
+     "id": "IGOTHE20",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:17483": {
+   "alt": "62",
+   "lat": 57.4992,
+   "lon": 12.0259,
+   "name": "Blixered",
+   "stations": [
+    {
+     "distance_m": 2226,
+     "id": "IKUNGS8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2577,
+     "id": "IVALLD39",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4319,
+     "id": "IKUNGS39",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4363,
+     "id": "IVALLD3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4553,
+     "id": "IVALLD13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4575,
+     "id": "IVALLD36",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4793,
+     "id": "ISR66",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17483-lz": {
+   "alt": "5",
+   "lat": 57.4918,
+   "lon": 12.0321,
+   "name": "Blixered Landing",
+   "stations": [
+    {
+     "distance_m": 2111,
+     "id": "IKUNGS8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2364,
+     "id": "IVALLD39",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4098,
+     "id": "IKUNGS39",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4209,
+     "id": "IVALLD3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4272,
+     "id": "IVALLD36",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4463,
+     "id": "IVALLD13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17484": {
+   "alt": "125",
+   "lat": 57.9035,
+   "lon": 12.017,
+   "name": "Alekl\u00e4tten",
+   "stations": [
+    {
+     "distance_m": 2440,
+     "id": "INDING5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2440,
+     "id": "INDING3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3800,
+     "id": "INOL4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4126,
+     "id": "IKUNGL4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4168,
+     "id": "IKUNGL1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4361,
+     "id": "IKUNGL8",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17484-lz": {
+   "alt": "33",
+   "lat": 57.9077,
+   "lon": 12.012,
+   "name": "Alekl\u00e4tten Landing",
+   "stations": [
+    {
+     "distance_m": 2974,
+     "id": "INDING5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2975,
+     "id": "INDING3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3896,
+     "id": "INOL4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4406,
+     "id": "IKUNGL1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4445,
+     "id": "IKUNGL4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4620,
+     "id": "IKUNGL8",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17684": {
+   "alt": "675",
+   "lat": 61.1686,
+   "lon": 12.9811,
+   "name": "Hundfj\u00e4llet",
+   "stations": [
+    {
+     "distance_m": 3991,
+     "id": "ISLEN21",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17684-lz": {
+   "alt": "675",
+   "lat": 61.1734,
+   "lon": 12.9816,
+   "name": "Hundfj\u00e4llet Landing",
+   "stations": [
+    {
+     "distance_m": 3577,
+     "id": "ISLEN21",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19447": {
+   "alt": "443",
+   "lat": 63.9433,
+   "lon": 19.0461,
+   "name": "Balberget SW (Harahemberget)",
+   "stations": [
+    {
+     "distance_m": 2543,
+     "id": "IBJURH6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19447-lz": {
+   "alt": "241",
+   "lat": 63.9359,
+   "lon": 19.0366,
+   "name": "Balberget SW (Harahemberget) Landing",
+   "stations": [
+    {
+     "distance_m": 1843,
+     "id": "IBJURH6",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:19753": {
+   "alt": "6",
+   "lat": 56.2118,
+   "lon": 12.5428,
+   "name": "Margareteberg",
+   "stations": [
+    {
+     "distance_m": 584,
+     "id": "IHGANS25",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2327,
+     "id": "IHGANS23",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3121,
+     "id": "IHGANS24",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21893": {
+   "alt": "182",
+   "lat": 58.1042,
+   "lon": 14.543,
+   "name": "Kleven",
+   "stations": []
+  },
+  "pge:22911": {
+   "alt": "874",
+   "lat": 63.4106,
+   "lon": 13.085,
+   "name": "\u00c5re - Morvikshummeln",
+   "stations": [
+    {
+     "distance_m": 2116,
+     "id": "IRE270",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22912": {
+   "alt": "420",
+   "lat": 63.4024,
+   "lon": 13.0549,
+   "name": "\u00c5re - Skysport",
+   "stations": [
+    {
+     "distance_m": 2264,
+     "id": "IRE270",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23215": {
+   "alt": "10",
+   "lat": 59.7466,
+   "lon": 17.0925,
+   "name": "V\u00e5nsj\u00f6",
+   "stations": [
+    {
+     "distance_m": 1660,
+     "id": "IFJRDH1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2970,
+     "id": "IFJRDHUN6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23216": {
+   "alt": "24",
+   "lat": 55.8925,
+   "lon": 12.7162,
+   "name": "B\u00e4ckviken",
+   "stations": []
+  },
+  "pge:23289": {
+   "alt": "7",
+   "lat": 55.3916,
+   "lon": 14.0345,
+   "name": "Stigsbacken",
+   "stations": []
+  },
+  "pge:23548": {
+   "alt": "12",
+   "lat": 59.7654,
+   "lon": 17.0913,
+   "name": "Myrsj\u00f6",
+   "stations": [
+    {
+     "distance_m": 1327,
+     "id": "IFJRDHUN6",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2501,
+     "id": "IFJRDH1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23548-lz": {
+   "alt": "11",
+   "lat": 59.7621,
+   "lon": 17.0921,
+   "name": "Myrsj\u00f6",
+   "stations": [
+    {
+     "distance_m": 1564,
+     "id": "IFJRDHUN6",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2262,
+     "id": "IFJRDH1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23554": {
+   "alt": "1125",
+   "lat": 62.1295,
+   "lon": 13.3198,
+   "name": "Lofsdalen, Hov\u00e4rken",
+   "stations": []
+  },
+  "pge:23969": {
+   "alt": "122",
+   "lat": 59.3397,
+   "lon": 14.4929,
+   "name": "Karlskoga Flygplats",
+   "stations": [
+    {
+     "distance_m": 2665,
+     "id": "IKARLS101",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2842,
+     "id": "IKARLS170",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3452,
+     "id": "IREBROLN3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3622,
+     "id": "IKARLS287",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3929,
+     "id": "IKARLS242",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4602,
+     "id": "IKARLS408",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23969-lz": {
+   "alt": "124",
+   "lat": 59.3407,
+   "lon": 14.4929,
+   "name": "Karlskoga Flygplats Landing",
+   "stations": [
+    {
+     "distance_m": 2771,
+     "id": "IKARLS101",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2950,
+     "id": "IKARLS170",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3559,
+     "id": "IREBROLN3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3729,
+     "id": "IKARLS287",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4039,
+     "id": "IKARLS242",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4579,
+     "id": "IKARLS408",
+     "tier": "extended"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "IABVIKSJ13": {
+   "last_obs_epoch": 1797261568,
+   "lat": 59.41083,
+   "lon": 17.81988,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IABVIKSJ13"
+  },
+  "IASKIM33": {
+   "last_obs_epoch": 1797261952,
+   "lat": 57.633,
+   "lon": 11.954,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IASKIM33"
+  },
+  "IBACKA15": {
+   "last_obs_epoch": 1797233536,
+   "lat": 57.746,
+   "lon": 11.984,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBACKA15"
+  },
+  "IBACKA16": {
+   "last_obs_epoch": 1797233408,
+   "lat": 57.74559,
+   "lon": 11.9843,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IBACKA16"
+  },
+  "IBACKA9": {
+   "last_obs_epoch": 1797272960,
+   "lat": 57.737,
+   "lon": 11.963,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBACKA9"
+  },
+  "IBARSE1": {
+   "last_obs_epoch": 1797268480,
+   "lat": 55.773,
+   "lon": 12.964,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBARSE1"
+  },
+  "IBILLD1": {
+   "last_obs_epoch": 1797230336,
+   "lat": 57.571,
+   "lon": 11.956,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBILLD1"
+  },
+  "IBILLD8": {
+   "last_obs_epoch": 1797264768,
+   "lat": 57.56704,
+   "lon": 11.94866,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBILLD8"
+  },
+  "IBILLD9": {
+   "last_obs_epoch": 1797271552,
+   "lat": 57.586,
+   "lon": 11.961,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBILLD9"
+  },
+  "IBILLDAL8": {
+   "last_obs_epoch": 1797247360,
+   "lat": 57.58008,
+   "lon": 11.95257,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBILLDAL8"
+  },
+  "IBJURH6": {
+   "last_obs_epoch": 1797282432,
+   "lat": 63.92052,
+   "lon": 19.05065,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBJURH6"
+  },
+  "IBRNN1": {
+   "last_obs_epoch": 1797247744,
+   "lat": 57.6321,
+   "lon": 11.78155,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBRNN1"
+  },
+  "IBSTAD24": {
+   "last_obs_epoch": 1797289856,
+   "lat": 56.434,
+   "lon": 12.66,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBSTAD24"
+  },
+  "IBSTAD38": {
+   "last_obs_epoch": 1797276032,
+   "lat": 56.449,
+   "lon": 12.7,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBSTAD38"
+  },
+  "IEKER28": {
+   "last_obs_epoch": 1797227904,
+   "lat": 59.2876,
+   "lon": 17.79328,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IEKER28"
+  },
+  "IEKER34": {
+   "last_obs_epoch": 1797246208,
+   "lat": 59.27147,
+   "lon": 17.81165,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IEKER34"
+  },
+  "IEKER36": {
+   "last_obs_epoch": 1797243520,
+   "lat": 59.279,
+   "lon": 17.803,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IEKER36"
+  },
+  "IEKER37": {
+   "last_obs_epoch": 1797282176,
+   "lat": 59.287,
+   "lon": 17.814,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IEKER37"
+  },
+  "IESLV12": {
+   "last_obs_epoch": 1797250560,
+   "lat": 55.85194,
+   "lon": 13.32744,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IESLV12"
+  },
+  "IESLV16": {
+   "last_obs_epoch": 1797288192,
+   "lat": 55.84942,
+   "lon": 13.32364,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IESLV16"
+  },
+  "IESLV20": {
+   "last_obs_epoch": 1797252992,
+   "lat": 55.854,
+   "lon": 13.31,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IESLV20"
+  },
+  "IESLV24": {
+   "last_obs_epoch": 1797294208,
+   "lat": 55.83692,
+   "lon": 13.27956,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IESLV24"
+  },
+  "IFJRDH1": {
+   "last_obs_epoch": 1797275136,
+   "lat": 59.748,
+   "lon": 17.063,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFJRDH1"
+  },
+  "IFJRDHUN6": {
+   "last_obs_epoch": 1797253376,
+   "lat": 59.77083,
+   "lon": 17.0702,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFJRDHUN6"
+  },
+  "IFRILL8": {
+   "last_obs_epoch": 1797251712,
+   "lat": 57.31472,
+   "lon": 12.167,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFRILL8"
+  },
+  "IGLOMM3": {
+   "last_obs_epoch": 1797240832,
+   "lat": 56.92991,
+   "lon": 12.35506,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGLOMM3"
+  },
+  "IGLOMM4": {
+   "last_obs_epoch": 1797257216,
+   "lat": 56.95387,
+   "lon": 12.39429,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IGLOMM4"
+  },
+  "IGOTHE10": {
+   "last_obs_epoch": 1797225984,
+   "lat": 57.743,
+   "lon": 12.035,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGOTHE10"
+  },
+  "IGOTHE16": {
+   "last_obs_epoch": 1797257088,
+   "lat": 57.71262,
+   "lon": 12.03762,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGOTHE16"
+  },
+  "IGOTHE20": {
+   "last_obs_epoch": 1797247232,
+   "lat": 57.678,
+   "lon": 11.988,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGOTHE20"
+  },
+  "IGOTHE31": {
+   "last_obs_epoch": 1797264640,
+   "lat": 57.69023,
+   "lon": 11.9691,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGOTHE31"
+  },
+  "IGOTHE37": {
+   "last_obs_epoch": 1797227648,
+   "lat": 57.73609,
+   "lon": 11.93797,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGOTHE37"
+  },
+  "IGOTHE44": {
+   "last_obs_epoch": 1797281920,
+   "lat": 57.707,
+   "lon": 11.901,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGOTHE44"
+  },
+  "IGOTHE45": {
+   "last_obs_epoch": 1797233664,
+   "lat": 57.72732,
+   "lon": 12.05465,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGOTHE45"
+  },
+  "IGOTHE54": {
+   "last_obs_epoch": 1797281280,
+   "lat": 57.711,
+   "lon": 12.043,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGOTHE54"
+  },
+  "IGOTHE58": {
+   "last_obs_epoch": 1797241088,
+   "lat": 57.726,
+   "lon": 11.901,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGOTHE58"
+  },
+  "IGOTHE62": {
+   "last_obs_epoch": 1797255771,
+   "lat": 57.693,
+   "lon": 11.999,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGOTHE62"
+  },
+  "IGOTHENB371": {
+   "last_obs_epoch": 1797213056,
+   "lat": 57.69914,
+   "lon": 11.98574,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IGOTHENB371"
+  },
+  "IGRNNA22": {
+   "last_obs_epoch": 1797271424,
+   "lat": 58.02627,
+   "lon": 14.47386,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGRNNA22"
+  },
+  "IHAKEN1": {
+   "last_obs_epoch": 1797243136,
+   "lat": 58.01753,
+   "lon": 11.75322,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHAKEN1"
+  },
+  "IHAMBU779": {
+   "last_obs_epoch": 1797210112,
+   "lat": 58.51366,
+   "lon": 11.28839,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHAMBU779"
+  },
+  "IHAMBU847": {
+   "last_obs_epoch": 1797233024,
+   "lat": 58.48915,
+   "lon": 11.33296,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHAMBU847"
+  },
+  "IHENN84": {
+   "last_obs_epoch": 1797227520,
+   "lat": 58.301,
+   "lon": 11.692,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHENN84"
+  },
+  "IHGANS23": {
+   "last_obs_epoch": 1797271552,
+   "lat": 56.19268,
+   "lon": 12.5581,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHGANS23"
+  },
+  "IHGANS24": {
+   "last_obs_epoch": 1797236480,
+   "lat": 56.19137,
+   "lon": 12.57739,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHGANS24"
+  },
+  "IHGANS25": {
+   "last_obs_epoch": 1797260928,
+   "lat": 56.213,
+   "lon": 12.552,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHGANS25"
+  },
+  "IHGERS13": {
+   "last_obs_epoch": 1797243392,
+   "lat": 59.292,
+   "lon": 17.957,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHGERS13"
+  },
+  "IHGERS2": {
+   "last_obs_epoch": 1797248640,
+   "lat": 59.305,
+   "lon": 17.962,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHGERS2"
+  },
+  "IHGERS7": {
+   "last_obs_epoch": 1797288832,
+   "lat": 59.30656,
+   "lon": 17.96294,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHGERS7"
+  },
+  "IHISIN3": {
+   "last_obs_epoch": 1797269376,
+   "lat": 57.78025,
+   "lon": 11.96734,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHISIN3"
+  },
+  "IHJLTE2": {
+   "last_obs_epoch": 1797245696,
+   "lat": 58.04989,
+   "lon": 11.74718,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHJLTE2"
+  },
+  "IHUDDI27": {
+   "last_obs_epoch": 1797276416,
+   "lat": 59.24203,
+   "lon": 17.96347,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHUDDI27"
+  },
+  "IHUSKV10": {
+   "last_obs_epoch": 1797271808,
+   "lat": 57.857,
+   "lon": 14.307,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHUSKV10"
+  },
+  "IHUSKV17": {
+   "last_obs_epoch": 1797262848,
+   "lat": 57.79764,
+   "lon": 14.26617,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHUSKV17"
+  },
+  "IHUSKV7": {
+   "last_obs_epoch": 1797223552,
+   "lat": 57.84669,
+   "lon": 14.32055,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHUSKV7"
+  },
+  "IHVIKS2": {
+   "last_obs_epoch": 1797253632,
+   "lat": 58.0415,
+   "lon": 11.75289,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHVIKS2"
+  },
+  "IJERSJ7": {
+   "last_obs_epoch": 1797286400,
+   "lat": 57.69424,
+   "lon": 12.1267,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJERSJ7"
+  },
+  "IJNKPING9": {
+   "last_obs_epoch": 1797258240,
+   "lat": 57.80848,
+   "lon": 14.27588,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJNKPING9"
+  },
+  "IJRFLL1": {
+   "last_obs_epoch": 1797245440,
+   "lat": 59.398,
+   "lon": 17.856,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJRFLL1"
+  },
+  "IJRFLL10": {
+   "last_obs_epoch": 1797247488,
+   "lat": 59.42679,
+   "lon": 17.82484,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJRFLL10"
+  },
+  "IJRFLL22": {
+   "last_obs_epoch": 1797273600,
+   "lat": 59.424,
+   "lon": 17.832,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJRFLL22"
+  },
+  "IJRFLL3": {
+   "last_obs_epoch": 1797220736,
+   "lat": 59.40312,
+   "lon": 17.86122,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJRFLL3"
+  },
+  "IJRNA12": {
+   "last_obs_epoch": 1797245952,
+   "lat": 59.11663,
+   "lon": 17.55847,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJRNA12"
+  },
+  "IKARLS101": {
+   "last_obs_epoch": 1797287168,
+   "lat": 59.317,
+   "lon": 14.508,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKARLS101"
+  },
+  "IKARLS170": {
+   "last_obs_epoch": 1797243264,
+   "lat": 59.315,
+   "lon": 14.48,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKARLS170"
+  },
+  "IKARLS242": {
+   "last_obs_epoch": 1797262848,
+   "lat": 59.305,
+   "lon": 14.506,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKARLS242"
+  },
+  "IKARLS287": {
+   "last_obs_epoch": 1797283328,
+   "lat": 59.30852,
+   "lon": 14.47443,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKARLS287"
+  },
+  "IKARLS408": {
+   "last_obs_epoch": 1797232384,
+   "lat": 59.349,
+   "lon": 14.572,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKARLS408"
+  },
+  "IKERSB15": {
+   "last_obs_epoch": 1797254144,
+   "lat": 59.462,
+   "lon": 18.185,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKERSB15"
+  },
+  "IKISTA7": {
+   "last_obs_epoch": 1797261440,
+   "lat": 59.413,
+   "lon": 17.935,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKISTA7"
+  },
+  "IKIVIK6": {
+   "last_obs_epoch": 1797281408,
+   "lat": 55.709,
+   "lon": 14.169,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKIVIK6"
+  },
+  "IKLLER11": {
+   "last_obs_epoch": 1797235584,
+   "lat": 57.608,
+   "lon": 12.031,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKLLER11"
+  },
+  "IKLLER12": {
+   "last_obs_epoch": 1797247360,
+   "lat": 57.613,
+   "lon": 12.038,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKLLER12"
+  },
+  "IKRNA11": {
+   "last_obs_epoch": 1797268736,
+   "lat": 57.82582,
+   "lon": 11.70542,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKRNA11"
+  },
+  "IKRNA12": {
+   "last_obs_epoch": 1797241984,
+   "lat": 57.824,
+   "lon": 11.79,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKRNA12"
+  },
+  "IKRNA6": {
+   "last_obs_epoch": 1797266560,
+   "lat": 57.843,
+   "lon": 11.818,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKRNA6"
+  },
+  "IKUNGL1": {
+   "last_obs_epoch": 1797239680,
+   "lat": 57.873,
+   "lon": 11.976,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKUNGL1"
+  },
+  "IKUNGL4": {
+   "last_obs_epoch": 1797231232,
+   "lat": 57.87,
+   "lon": 11.987,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKUNGL4"
+  },
+  "IKUNGL8": {
+   "last_obs_epoch": 1797270912,
+   "lat": 57.87056,
+   "lon": 11.97697,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKUNGL8"
+  },
+  "IKUNGS39": {
+   "last_obs_epoch": 1797226880,
+   "lat": 57.502,
+   "lon": 12.098,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKUNGS39"
+  },
+  "IKUNGS8": {
+   "last_obs_epoch": 1797284736,
+   "lat": 57.501,
+   "lon": 12.063,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKUNGS8"
+  },
+  "IKUNGSBA40": {
+   "last_obs_epoch": 1797284864,
+   "lat": 57.31556,
+   "lon": 12.14712,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKUNGSBA40"
+  },
+  "ILDDEK6": {
+   "last_obs_epoch": 1797260160,
+   "lat": 55.794,
+   "lon": 12.973,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILDDEK6"
+  },
+  "ILDDEK9": {
+   "last_obs_epoch": 1797242880,
+   "lat": 55.8,
+   "lon": 12.972,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILDDEK9"
+  },
+  "ILIDIN1": {
+   "last_obs_epoch": 1797275008,
+   "lat": 59.358,
+   "lon": 18.136,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILIDIN1"
+  },
+  "ILIDIN21": {
+   "last_obs_epoch": 1797250048,
+   "lat": 59.34866,
+   "lon": 18.14647,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILIDIN21"
+  },
+  "ILIDIN23": {
+   "last_obs_epoch": 1797245824,
+   "lat": 59.38646,
+   "lon": 18.14552,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILIDIN23"
+  },
+  "ILIDIN24": {
+   "last_obs_epoch": 1797262464,
+   "lat": 59.38662,
+   "lon": 18.14596,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILIDIN24"
+  },
+  "ILIDIN6": {
+   "last_obs_epoch": 1797281280,
+   "lat": 59.38188,
+   "lon": 18.19252,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILIDIN6"
+  },
+  "ILILLA11": {
+   "last_obs_epoch": 1797260928,
+   "lat": 58.127,
+   "lon": 12.108,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/ILILLA11"
+  },
+  "ILILLA12": {
+   "last_obs_epoch": 1797261056,
+   "lat": 58.128,
+   "lon": 12.112,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILILLA12"
+  },
+  "ILILLA9": {
+   "last_obs_epoch": 1797238144,
+   "lat": 58.12903,
+   "lon": 12.10488,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILILLA9"
+  },
+  "ILINDO11": {
+   "last_obs_epoch": 1797257856,
+   "lat": 57.56466,
+   "lon": 12.02238,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILINDO11"
+  },
+  "ILNGSE1": {
+   "last_obs_epoch": 1797250048,
+   "lat": 59.27586,
+   "lon": 12.68946,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILNGSE1"
+  },
+  "ILYCKE1": {
+   "last_obs_epoch": 1797252736,
+   "lat": 57.89265,
+   "lon": 11.74845,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILYCKE1"
+  },
+  "ILYCKE14": {
+   "last_obs_epoch": 1797258624,
+   "lat": 57.891,
+   "lon": 11.682,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILYCKE14"
+  },
+  "ILYCKE5": {
+   "last_obs_epoch": 1783079168,
+   "lat": 57.88585,
+   "lon": 11.66725,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILYCKE5"
+  },
+  "IMLNDA2": {
+   "last_obs_epoch": 1797290112,
+   "lat": 57.6314,
+   "lon": 12.01992,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMLNDA2"
+  },
+  "IMLNDAL27": {
+   "last_obs_epoch": 1797294592,
+   "lat": 57.67334,
+   "lon": 12.00612,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMLNDAL27"
+  },
+  "IMYGGE1": {
+   "last_obs_epoch": 1797257216,
+   "lat": 58.041,
+   "lon": 11.76,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMYGGE1"
+  },
+  "IMYGGE2": {
+   "last_obs_epoch": 1797266944,
+   "lat": 58.05819,
+   "lon": 11.75209,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMYGGE2"
+  },
+  "INACKA27": {
+   "last_obs_epoch": 1797225984,
+   "lat": 59.32558,
+   "lon": 18.21566,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/INACKA27"
+  },
+  "INDING3": {
+   "last_obs_epoch": 1797241088,
+   "lat": 57.889,
+   "lon": 12.048,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/INDING3"
+  },
+  "INDING5": {
+   "last_obs_epoch": 1797231872,
+   "lat": 57.88907,
+   "lon": 12.0481,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/INDING5"
+  },
+  "INOL4": {
+   "last_obs_epoch": 1797271296,
+   "lat": 57.91864,
+   "lon": 12.07467,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOL4"
+  },
+  "IOORGRYT4": {
+   "last_obs_epoch": 1797212160,
+   "lat": 57.69582,
+   "lon": 12.00725,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IOORGRYT4"
+  },
+  "IORUSTMU4": {
+   "last_obs_epoch": 1797279104,
+   "lat": 58.3006,
+   "lon": 11.69054,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IORUSTMU4"
+  },
+  "IRE270": {
+   "last_obs_epoch": 1797218944,
+   "lat": 63.392,
+   "lon": 13.094,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRE270"
+  },
+  "IREBRO101": {
+   "last_obs_epoch": 1797258752,
+   "lat": 59.20849,
+   "lon": 15.33858,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IREBRO101"
+  },
+  "IREBROLN3": {
+   "last_obs_epoch": 1797258240,
+   "lat": 59.30994,
+   "lon": 14.47558,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IREBROLN3"
+  },
+  "ISA572": {
+   "last_obs_epoch": 1797212288,
+   "lat": 57.349,
+   "lon": 12.12,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISA572"
+  },
+  "ISA574": {
+   "last_obs_epoch": 1797222400,
+   "lat": 57.344,
+   "lon": 12.128,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISA574"
+  },
+  "ISEGEL10": {
+   "last_obs_epoch": 1797254016,
+   "lat": 59.261,
+   "lon": 17.959,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISEGEL10"
+  },
+  "ISEGEL2": {
+   "last_obs_epoch": 1797247232,
+   "lat": 59.265,
+   "lon": 17.959,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISEGEL2"
+  },
+  "ISEGEL6": {
+   "last_obs_epoch": 1797274368,
+   "lat": 59.283,
+   "lon": 17.936,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISEGEL6"
+  },
+  "ISEGEL9": {
+   "last_obs_epoch": 1797271296,
+   "lat": 59.278,
+   "lon": 17.943,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISEGEL9"
+  },
+  "ISEGELTO2": {
+   "last_obs_epoch": 1797264384,
+   "lat": 59.27284,
+   "lon": 17.93284,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISEGELTO2"
+  },
+  "ISJBO20": {
+   "last_obs_epoch": 1797213184,
+   "lat": 55.66,
+   "lon": 13.73,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISJBO20"
+  },
+  "ISKNES2": {
+   "last_obs_epoch": 1797291904,
+   "lat": 56.364,
+   "lon": 13.47,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISKNES2"
+  },
+  "ISLEN21": {
+   "last_obs_epoch": 1797245824,
+   "lat": 61.1962,
+   "lon": 13.02869,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISLEN21"
+  },
+  "ISOLLE13": {
+   "last_obs_epoch": 1797253504,
+   "lat": 59.42,
+   "lon": 17.937,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOLLE13"
+  },
+  "ISORUN12": {
+   "last_obs_epoch": 1797261568,
+   "lat": 59.021,
+   "lon": 17.749,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISORUN12"
+  },
+  "ISPNGA14": {
+   "last_obs_epoch": 1797273856,
+   "lat": 59.384,
+   "lon": 17.877,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISPNGA14"
+  },
+  "ISPNGA15": {
+   "last_obs_epoch": 1797262336,
+   "lat": 59.383,
+   "lon": 17.894,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISPNGA15"
+  },
+  "ISPNGA17": {
+   "last_obs_epoch": 1797287296,
+   "lat": 59.37846,
+   "lon": 17.89733,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISPNGA17"
+  },
+  "ISPNGA5": {
+   "last_obs_epoch": 1797261184,
+   "lat": 59.37805,
+   "lon": 17.88013,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISPNGA5"
+  },
+  "ISPNGA6": {
+   "last_obs_epoch": 1797244544,
+   "lat": 59.378,
+   "lon": 17.924,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISPNGA6"
+  },
+  "ISPNGA7": {
+   "last_obs_epoch": 1797288832,
+   "lat": 59.384,
+   "lon": 17.904,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISPNGA7"
+  },
+  "ISR66": {
+   "last_obs_epoch": 1797248000,
+   "lat": 57.507,
+   "lon": 11.947,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISR66"
+  },
+  "ISTALL10": {
+   "last_obs_epoch": 1797211264,
+   "lat": 59.436,
+   "lon": 17.283,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISTALL10"
+  },
+  "ISTOCK650": {
+   "last_obs_epoch": 1783095936,
+   "lat": 59.34258,
+   "lon": 18.05862,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISTOCK650"
+  },
+  "ISTOCKHO236": {
+   "last_obs_epoch": 1797283456,
+   "lat": 59.24045,
+   "lon": 17.96314,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISTOCKHO236"
+  },
+  "ISTOCKHO609": {
+   "last_obs_epoch": 1797255936,
+   "lat": 59.2861,
+   "lon": 17.81521,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISTOCKHO609"
+  },
+  "ISVEDA9": {
+   "last_obs_epoch": 1797272064,
+   "lat": 57.722,
+   "lon": 12.095,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISVEDA9"
+  },
+  "ITBY132": {
+   "last_obs_epoch": 1797278208,
+   "lat": 59.45719,
+   "lon": 18.10704,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITBY132"
+  },
+  "ITBY143": {
+   "last_obs_epoch": 1797257472,
+   "lat": 59.497,
+   "lon": 18.08,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITBY143"
+  },
+  "ITBY144": {
+   "last_obs_epoch": 1797294336,
+   "lat": 59.4646,
+   "lon": 18.06242,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITBY144"
+  },
+  "ITBY169": {
+   "last_obs_epoch": 1797255808,
+   "lat": 59.46226,
+   "lon": 18.09142,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITBY169"
+  },
+  "ITULLI20": {
+   "last_obs_epoch": 1797275392,
+   "lat": 59.216,
+   "lon": 17.928,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITULLI20"
+  },
+  "ITULLI21": {
+   "last_obs_epoch": 1797269248,
+   "lat": 59.2049,
+   "lon": 17.89435,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITULLI21"
+  },
+  "ITULLI22": {
+   "last_obs_epoch": 1797290880,
+   "lat": 59.19811,
+   "lon": 17.90366,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITULLI22"
+  },
+  "ITULLI8": {
+   "last_obs_epoch": 1797272192,
+   "lat": 59.22276,
+   "lon": 17.90471,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITULLI8"
+  },
+  "ITULLI9": {
+   "last_obs_epoch": 1797274240,
+   "lat": 59.205,
+   "lon": 17.892,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITULLI9"
+  },
+  "ITUMBA23": {
+   "last_obs_epoch": 1797269632,
+   "lat": 59.20822,
+   "lon": 17.84259,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITUMBA23"
+  },
+  "ITVKER4": {
+   "last_obs_epoch": 1797259264,
+   "lat": 57.01135,
+   "lon": 12.35622,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/ITVKER4"
+  },
+  "ITYRES63": {
+   "last_obs_epoch": 1797255424,
+   "lat": 59.219,
+   "lon": 18.291,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITYRES63"
+  },
+  "ITYRES65": {
+   "last_obs_epoch": 1797295872,
+   "lat": 59.236,
+   "lon": 18.28,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITYRES65"
+  },
+  "ITYRES69": {
+   "last_obs_epoch": 1797289600,
+   "lat": 59.18639,
+   "lon": 18.40988,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITYRES69"
+  },
+  "IUDDEV21": {
+   "last_obs_epoch": 1797232128,
+   "lat": 58.34442,
+   "lon": 11.7334,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IUDDEV21"
+  },
+  "IUDDEV34": {
+   "last_obs_epoch": 1797274880,
+   "lat": 58.337,
+   "lon": 11.653,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IUDDEV34"
+  },
+  "IUDDEVAL35": {
+   "last_obs_epoch": 1797237888,
+   "lat": 58.35506,
+   "lon": 11.8553,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IUDDEVAL35"
+  },
+  "IVALLD13": {
+   "last_obs_epoch": 1797293568,
+   "lat": 57.47533,
+   "lon": 11.96401,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVALLD13"
+  },
+  "IVALLD3": {
+   "last_obs_epoch": 1797259392,
+   "lat": 57.47398,
+   "lon": 11.96997,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVALLD3"
+  },
+  "IVALLD36": {
+   "last_obs_epoch": 1797257856,
+   "lat": 57.468,
+   "lon": 11.976,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVALLD36"
+  },
+  "IVALLD39": {
+   "last_obs_epoch": 1797288576,
+   "lat": 57.482,
+   "lon": 11.997,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVALLD39"
+  },
+  "IVAXHO4": {
+   "last_obs_epoch": 1797276416,
+   "lat": 59.4015,
+   "lon": 18.17041,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVAXHO4"
+  },
+  "IVGTALAN3": {
+   "last_obs_epoch": 1797264896,
+   "lat": 57.63239,
+   "lon": 11.94342,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IVGTALAN3"
+  },
+  "IVSTER11": {
+   "last_obs_epoch": 1797227136,
+   "lat": 59.622,
+   "lon": 16.475,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVSTER11"
+  },
+  "IVSTER43": {
+   "last_obs_epoch": 1797243776,
+   "lat": 59.60214,
+   "lon": 16.46599,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVSTER43"
+  },
+  "IVSTER50": {
+   "last_obs_epoch": 1797236736,
+   "lat": 59.566,
+   "lon": 16.468,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVSTER50"
+  },
+  "IVSTERS40": {
+   "last_obs_epoch": 1797258112,
+   "lat": 59.58377,
+   "lon": 16.48963,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IVSTERS40"
+  },
+  "IVSTRA1": {
+   "last_obs_epoch": 1783011840,
+   "lat": 57.64,
+   "lon": 11.872,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVSTRA1"
+  },
+  "IVSTRA16": {
+   "last_obs_epoch": 1797270656,
+   "lat": 57.65,
+   "lon": 11.895,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVSTRA16"
+  },
+  "IVSTRA36": {
+   "last_obs_epoch": 1797235584,
+   "lat": 57.618,
+   "lon": 11.88,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVSTRA36"
+  },
+  "IVSTRA38": {
+   "last_obs_epoch": 1797244032,
+   "lat": 57.668,
+   "lon": 11.874,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVSTRA38"
+  },
+  "IVSTRA4": {
+   "last_obs_epoch": 1797250816,
+   "lat": 57.664,
+   "lon": 11.844,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVSTRA4"
+  },
+  "IVSTRA9": {
+   "last_obs_epoch": 1797274240,
+   "lat": 57.642,
+   "lon": 11.913,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVSTRA9"
+  },
+  "IVSTRAGT80": {
+   "last_obs_epoch": 1797224192,
+   "lat": 57.73266,
+   "lon": 11.95948,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVSTRAGT80"
+  }
+ },
+ "stats": {
+  "matched": 78,
+  "sites": 110,
+  "stations": 168,
+  "truncated": 10,
+  "unmatched": 32
+ }
+}

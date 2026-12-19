@@ -165,6 +165,21 @@
    "stations": 1431,
    "truncated": 98
   },
+  "gr": {
+   "bbox": {
+    "max_lat": 41.2279,
+    "max_lon": 28.2509,
+    "min_lat": 34.9726,
+    "min_lon": 19.7721
+   },
+   "bytes": 215088,
+   "generated_utc": "2026-12-19T00:30:55Z",
+   "matched": 232,
+   "sha256": "874b296c1e6cdec5662881e50fdd0a116bc34b8a945292eb5ead79dbd2ea63e8",
+   "sites": 428,
+   "stations": 474,
+   "truncated": 19
+  },
   "im": {
    "bbox": {
     "max_lat": 54.3856,
@@ -255,6 +270,21 @@
    "stations": 220,
    "truncated": 34
   },
+  "pt": {
+   "bbox": {
+    "max_lat": 42.2868,
+    "max_lon": -6.808,
+    "min_lat": 32.627,
+    "min_lon": -28.6713
+   },
+   "bytes": 207991,
+   "generated_utc": "2026-12-19T00:30:55Z",
+   "matched": 234,
+   "sha256": "6a6c37735e85e6acbf9aea1467acb343dca3352e1f0c56a194ca23d3be476345",
+   "sites": 327,
+   "stations": 465,
+   "truncated": 18
+  },
   "se": {
    "bbox": {
     "max_lat": 63.9405,
@@ -270,6 +300,21 @@
    "stations": 168,
    "truncated": 10
   },
+  "si": {
+   "bbox": {
+    "max_lat": 46.5765,
+    "max_lon": 15.8,
+    "min_lat": 45.403,
+    "min_lon": 13.462
+   },
+   "bytes": 124838,
+   "generated_utc": "2026-12-19T00:30:55Z",
+   "matched": 77,
+   "sha256": "87b7c803506d92e45319734186ffa6d8bcac6c68a84171a049d39816031d321c",
+   "sites": 80,
+   "stations": 306,
+   "truncated": 30
+  },
   "us": {
    "bbox": {
     "max_lat": 65.071,
@@ -277,14 +322,14 @@
     "min_lat": 20.689,
     "min_lon": -159.413
    },
-   "bytes": 1120778,
-   "generated_utc": "2026-12-18T00:30:45Z",
-   "matched": 718,
-   "sha256": "731b696c214e6bc126083da47778af11f204508c94e360027c3ef8fb5e7e69f0",
+   "bytes": 1126986,
+   "generated_utc": "2026-12-19T00:30:55Z",
+   "matched": 722,
+   "sha256": "ce583bc6df05448ee6f06343f61c358b6b511d55ab8f4795786e74116bfa70da",
    "sites": 1043,
-   "stations": 2845,
-   "truncated": 248
+   "stations": 2865,
+   "truncated": 251
   }
  },
- "generated_utc": "2026-12-18T00:30:45Z"
+ "generated_utc": "2026-12-19T00:30:55Z"
 }

@@ -6,7 +6,7 @@
   "min_lon": -159.413
  },
  "country": "us",
- "generated_utc": "2026-12-18T00:30:45Z",
+ "generated_utc": "2026-12-19T00:30:55Z",
  "radius_m": 5000.0,
  "sites": {
   "pge:10012": {
@@ -20787,6 +20787,16 @@
      "distance_m": 1692,
      "id": "KVAROSEL56",
      "tier": "nearby"
+    },
+    {
+     "distance_m": 1774,
+     "id": "KVANELLY16",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4254,
+     "id": "KVALYNDH17",
+     "tier": "extended"
     }
    ],
    "truncated": true
@@ -20797,6 +20807,11 @@
    "lon": -78.9532,
    "name": "Main LZ",
    "stations": [
+    {
+     "distance_m": 767,
+     "id": "KVALYNDH17",
+     "tier": "nearby"
+    },
     {
      "distance_m": 3010,
      "id": "KVANELLY33",
@@ -20823,6 +20838,11 @@
      "tier": "extended"
     },
     {
+     "distance_m": 3571,
+     "id": "KVANELLY16",
+     "tier": "extended"
+    },
+    {
      "distance_m": 3704,
      "id": "KVAROSEL31",
      "tier": "extended"
@@ -20842,7 +20862,8 @@
      "id": "KVAWINTE4",
      "tier": "extended"
     }
-   ]
+   ],
+   "truncated": true
   },
   "pge:22249": {
    "alt": "685",
@@ -24846,11 +24867,27 @@
      "tier": "extended"
     },
     {
+     "distance_m": 3664,
+     "id": "KWACHELA117",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3903,
+     "id": "KWACHELA77",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3911,
+     "id": "KWACHELA55",
+     "tier": "extended"
+    },
+    {
      "distance_m": 4280,
      "id": "KWACHELA88",
      "tier": "extended"
     }
-   ]
+   ],
+   "truncated": true
   },
   "pge:6687": {
    "alt": "543",
@@ -25472,6 +25509,11 @@
     {
      "distance_m": 2702,
      "id": "KCATAHOE1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3589,
+     "id": "KCATAHOE37",
      "tier": "extended"
     },
     {
@@ -26197,6 +26239,11 @@
     {
      "distance_m": 4121,
      "id": "KCAMURRI268",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4367,
+     "id": "KCAFALLB314",
      "tier": "extended"
     },
     {
@@ -27326,7 +27373,13 @@
    "lat": 36.7642,
    "lon": -119.098,
    "name": "Dunlap",
-   "stations": []
+   "stations": [
+    {
+     "distance_m": 1885,
+     "id": "KCADUNLA1",
+     "tier": "nearby"
+    }
+   ]
   },
   "pge:7007-lz": {
    "alt": "634",
@@ -27334,6 +27387,11 @@
    "lon": -119.105,
    "name": "Main LZ (and parking)",
    "stations": [
+    {
+     "distance_m": 2822,
+     "id": "KCADUNLA1",
+     "tier": "extended"
+    },
     {
      "distance_m": 4687,
      "id": "KCASQUAW33",
@@ -27893,6 +27951,11 @@
      "tier": "extended"
     },
     {
+     "distance_m": 4288,
+     "id": "KNVWASHO661",
+     "tier": "extended"
+    },
+    {
      "distance_m": 4390,
      "id": "KNVWASHO629",
      "tier": "extended"
@@ -27951,11 +28014,17 @@
      "tier": "extended"
     },
     {
+     "distance_m": 4784,
+     "id": "KNVWASHO661",
+     "tier": "extended"
+    },
+    {
      "distance_m": 4908,
      "id": "KNVWASHO602",
      "tier": "extended"
     }
-   ]
+   ],
+   "truncated": true
   },
   "pge:7077": {
    "alt": "846",
@@ -29032,7 +29101,18 @@
    "lat": 42.0,
    "lon": -77.0,
    "name": "Bristol Landing",
-   "stations": []
+   "stations": [
+    {
+     "distance_m": 1769,
+     "id": "KPALAWRE19",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4169,
+     "id": "KNYPINEC19",
+     "tier": "extended"
+    }
+   ]
   },
   "pge:7266": {
    "alt": "497",
@@ -29820,14 +29900,26 @@
    "lat": 40.2804,
    "lon": -124.353,
    "name": "Mattole",
-   "stations": []
+   "stations": [
+    {
+     "distance_m": 2730,
+     "id": "KCAPETRO9",
+     "tier": "extended"
+    }
+   ]
   },
   "pge:7340-lz": {
    "alt": "3",
    "lat": 40.2889,
    "lon": -124.357,
    "name": "LZ",
-   "stations": []
+   "stations": [
+    {
+     "distance_m": 3647,
+     "id": "KCAPETRO9",
+     "tier": "extended"
+    }
+   ]
   },
   "pge:7341": {
    "alt": "426",
@@ -30412,6 +30504,36 @@
    "name": "Dry Canyon Landing",
    "stations": [
     {
+     "distance_m": 1215,
+     "id": "KNMALAMO124",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1401,
+     "id": "KNMALAMO65",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1447,
+     "id": "KNMALAMO209",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1481,
+     "id": "KNMALAMO193",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1884,
+     "id": "KNMALAMO32",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1944,
+     "id": "KNMALAMO64",
+     "tier": "nearby"
+    },
+    {
      "distance_m": 2089,
      "id": "IALAMO4",
      "tier": "extended"
@@ -30419,6 +30541,16 @@
     {
      "distance_m": 2104,
      "id": "IALAMO3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2299,
+     "id": "KNMALAMO210",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2392,
+     "id": "KNMALAMO177",
      "tier": "extended"
     },
     {
@@ -32257,7 +32389,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/IALAMO3"
   },
   "IALAMO4": {
-   "last_obs_epoch": 1797536256,
+   "last_obs_epoch": 1797616640,
    "lat": 32.91469,
    "lon": -105.9297,
    "network": "wu-pws",
@@ -32521,7 +32653,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/ISANTA2464"
   },
   "ISTATE22": {
-   "last_obs_epoch": 1797495424,
+   "last_obs_epoch": 1797581952,
    "lat": 38.981,
    "lon": -119.891,
    "network": "wu-pws",
@@ -32585,7 +32717,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/IVABENTO1"
   },
   "IVASTANA1": {
-   "last_obs_epoch": 1797542912,
+   "last_obs_epoch": 1797629312,
    "lat": 38.271,
    "lon": -78.494,
    "network": "wu-pws",
@@ -34585,7 +34717,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KALOWENS70"
   },
   "KALSPRIN16": {
-   "last_obs_epoch": 1797504128,
+   "last_obs_epoch": 1797590656,
    "lat": 33.832,
    "lon": -86.392,
    "network": "wu-pws",
@@ -34593,7 +34725,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KALSPRIN16"
   },
   "KALSPRIN30": {
-   "last_obs_epoch": 1797525760,
+   "last_obs_epoch": 1797612160,
    "lat": 33.854,
    "lon": -86.367,
    "network": "wu-pws",
@@ -34601,7 +34733,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KALSPRIN30"
   },
   "KALSPRIN41": {
-   "last_obs_epoch": 1797537792,
+   "last_obs_epoch": 1797619584,
    "lat": 33.86,
    "lon": -86.366,
    "network": "wu-pws",
@@ -34609,7 +34741,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KALSPRIN41"
   },
   "KALSPRIN49": {
-   "last_obs_epoch": 1797551744,
+   "last_obs_epoch": 1797638144,
    "lat": 33.85412,
    "lon": -86.41245,
    "network": "wu-pws",
@@ -34657,7 +34789,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KALWOODV8"
   },
   "KARDARDA39": {
-   "last_obs_epoch": 1797555968,
+   "last_obs_epoch": 1797642624,
    "lat": 35.227,
    "lon": -93.189,
    "network": "wu-pws",
@@ -34745,7 +34877,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KARFORTS53"
   },
   "KARHAVAN7": {
-   "last_obs_epoch": 1797541376,
+   "last_obs_epoch": 1797627776,
    "lat": 35.133,
    "lon": -93.687,
    "network": "wu-pws",
@@ -34753,7 +34885,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KARHAVAN7"
   },
   "KARJASPE11": {
-   "last_obs_epoch": 1797541120,
+   "last_obs_epoch": 1797627520,
    "lat": 35.958,
    "lon": -93.168,
    "network": "wu-pws",
@@ -34761,7 +34893,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KARJASPE11"
   },
   "KARJASPE16": {
-   "last_obs_epoch": 1797505792,
+   "last_obs_epoch": 1797592192,
    "lat": 35.947,
    "lon": -93.157,
    "network": "wu-pws",
@@ -34769,7 +34901,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KARJASPE16"
   },
   "KARJASPE5": {
-   "last_obs_epoch": 1797479936,
+   "last_obs_epoch": 1797566336,
    "lat": 35.96524,
    "lon": -93.15034,
    "network": "wu-pws",
@@ -34777,7 +34909,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KARJASPE5"
   },
   "KARPARIS27": {
-   "last_obs_epoch": 1797516288,
+   "last_obs_epoch": 1797602688,
    "lat": 35.268,
    "lon": -93.724,
    "network": "wu-pws",
@@ -34785,7 +34917,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KARPARIS27"
   },
   "KARPARIS34": {
-   "last_obs_epoch": 1797533568,
+   "last_obs_epoch": 1797616768,
    "lat": 35.30043,
    "lon": -93.72559,
    "network": "wu-pws",
@@ -35225,7 +35357,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KAZPRESC1244"
   },
   "KAZSONOI11": {
-   "last_obs_epoch": 1797547520,
+   "last_obs_epoch": 1797633920,
    "lat": 31.71732,
    "lon": -110.54523,
    "network": "wu-pws",
@@ -35913,7 +36045,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCABIGSU52"
   },
   "KCABISHO118": {
-   "last_obs_epoch": 1797481216,
+   "last_obs_epoch": 1797567616,
    "lat": 37.526,
    "lon": -118.365,
    "network": "wu-pws",
@@ -35921,7 +36053,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCABISHO118"
   },
   "KCABISHO158": {
-   "last_obs_epoch": 1797520384,
+   "last_obs_epoch": 1797606784,
    "lat": 37.553,
    "lon": -118.367,
    "network": "wu-pws",
@@ -35929,7 +36061,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCABISHO158"
   },
   "KCABISHO88": {
-   "last_obs_epoch": 1797546496,
+   "last_obs_epoch": 1797633024,
    "lat": 37.495,
    "lon": -118.343,
    "network": "wu-pws",
@@ -35937,7 +36069,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCABISHO88"
   },
   "KCABISHO91": {
-   "last_obs_epoch": 1797536640,
+   "last_obs_epoch": 1797616768,
    "lat": 37.52184,
    "lon": -118.37813,
    "network": "wu-pws",
@@ -35953,7 +36085,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCACALAB2"
   },
   "KCACALAB41": {
-   "last_obs_epoch": 1797482496,
+   "last_obs_epoch": 1797568896,
    "lat": 34.085,
    "lon": -118.693,
    "network": "wu-pws",
@@ -35993,7 +36125,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCACALAB72"
   },
   "KCACALIF22": {
-   "last_obs_epoch": 1797484160,
+   "last_obs_epoch": 1797570944,
    "lat": 40.81713,
    "lon": -121.46926,
    "network": "wu-pws",
@@ -36321,7 +36453,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCACREST210"
   },
   "KCACROWL20": {
-   "last_obs_epoch": 1797550464,
+   "last_obs_epoch": 1797636864,
    "lat": 37.582,
    "lon": -118.785,
    "network": "wu-pws",
@@ -36407,6 +36539,14 @@
    "network": "wu-pws",
    "qc": 1,
    "url": "https://www.wunderground.com/dashboard/pws/KCADANVI140"
+  },
+  "KCADUNLA1": {
+   "last_obs_epoch": 1797625920,
+   "lat": 36.75302,
+   "lon": -119.08209,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/KCADUNLA1"
   },
   "KCAELCAJ149": {
    "last_obs_epoch": 1797482496,
@@ -36607,6 +36747,14 @@
    "network": "wu-pws",
    "qc": 1,
    "url": "https://www.wunderground.com/dashboard/pws/KCAFAIRF389"
+  },
+  "KCAFALLB314": {
+   "last_obs_epoch": 1797557248,
+   "lat": 33.457,
+   "lon": -117.285,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/KCAFALLB314"
   },
   "KCAFILLM27": {
    "last_obs_epoch": 1797516672,
@@ -37113,7 +37261,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAJOSHU56"
   },
   "KCAJULIA92": {
-   "last_obs_epoch": 1797545856,
+   "last_obs_epoch": 1797632256,
    "lat": 32.939,
    "lon": -116.513,
    "network": "wu-pws",
@@ -37473,7 +37621,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCALEONA8"
   },
   "KCALONEP14": {
-   "last_obs_epoch": 1797552128,
+   "last_obs_epoch": 1797638272,
    "lat": 36.5662,
    "lon": -118.08316,
    "network": "wu-pws",
@@ -37489,7 +37637,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCALONEP15"
   },
   "KCALONEP34": {
-   "last_obs_epoch": 1797476352,
+   "last_obs_epoch": 1797562752,
    "lat": 36.56085,
    "lon": -118.08801,
    "network": "wu-pws",
@@ -37497,7 +37645,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCALONEP34"
   },
   "KCALONEP8": {
-   "last_obs_epoch": 1797494144,
+   "last_obs_epoch": 1797580416,
    "lat": 36.56508,
    "lon": -118.096,
    "network": "wu-pws",
@@ -37825,7 +37973,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAMALIB162"
   },
   "KCAMALIB171": {
-   "last_obs_epoch": 1797550592,
+   "last_obs_epoch": 1797637120,
    "lat": 34.064,
    "lon": -118.648,
    "network": "wu-pws",
@@ -37833,7 +37981,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAMALIB171"
   },
   "KCAMALIB178": {
-   "last_obs_epoch": 1797544064,
+   "last_obs_epoch": 1797630464,
    "lat": 34.075,
    "lon": -118.665,
    "network": "wu-pws",
@@ -37865,7 +38013,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAMALIB43"
   },
   "KCAMALIB62": {
-   "last_obs_epoch": 1797541504,
+   "last_obs_epoch": 1797627904,
    "lat": 34.03677,
    "lon": -118.70931,
    "network": "wu-pws",
@@ -38497,7 +38645,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAMOUNT529"
   },
   "KCAMURRI137": {
-   "last_obs_epoch": 1797501824,
+   "last_obs_epoch": 1797588224,
    "lat": 33.524,
    "lon": -117.333,
    "network": "wu-pws",
@@ -38505,7 +38653,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAMURRI137"
   },
   "KCAMURRI217": {
-   "last_obs_epoch": 1797477888,
+   "last_obs_epoch": 1797564288,
    "lat": 33.542,
    "lon": -117.298,
    "network": "wu-pws",
@@ -38513,7 +38661,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAMURRI217"
   },
   "KCAMURRI268": {
-   "last_obs_epoch": 1797550720,
+   "last_obs_epoch": 1797637120,
    "lat": 33.51,
    "lon": -117.334,
    "network": "wu-pws",
@@ -38521,7 +38669,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAMURRI268"
   },
   "KCAMURRI285": {
-   "last_obs_epoch": 1797532544,
+   "last_obs_epoch": 1797616768,
    "lat": 33.528,
    "lon": -117.327,
    "network": "wu-pws",
@@ -38529,7 +38677,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAMURRI285"
   },
   "KCAMURRI294": {
-   "last_obs_epoch": 1797507584,
+   "last_obs_epoch": 1797593984,
    "lat": 33.522,
    "lon": -117.328,
    "network": "wu-pws",
@@ -38537,7 +38685,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAMURRI294"
   },
   "KCAMURRI322": {
-   "last_obs_epoch": 1797484032,
+   "last_obs_epoch": 1797570432,
    "lat": 33.524,
    "lon": -117.315,
    "network": "wu-pws",
@@ -38545,7 +38693,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAMURRI322"
   },
   "KCAMURRI329": {
-   "last_obs_epoch": 1797473408,
+   "last_obs_epoch": 1797559808,
    "lat": 33.53,
    "lon": -117.318,
    "network": "wu-pws",
@@ -38577,7 +38725,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAOCCID49"
   },
   "KCAOJAI10": {
-   "last_obs_epoch": 1797540864,
+   "last_obs_epoch": 1797627264,
    "lat": 34.46039,
    "lon": -119.25763,
    "network": "wu-pws",
@@ -38593,7 +38741,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAOJAI123"
   },
   "KCAOJAI145": {
-   "last_obs_epoch": 1797481856,
+   "last_obs_epoch": 1797568384,
    "lat": 34.453,
    "lon": -119.265,
    "network": "wu-pws",
@@ -38601,7 +38749,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAOJAI145"
   },
   "KCAOJAI153": {
-   "last_obs_epoch": 1797520000,
+   "last_obs_epoch": 1797606400,
    "lat": 34.46,
    "lon": -119.239,
    "network": "wu-pws",
@@ -38609,7 +38757,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAOJAI153"
   },
   "KCAOJAI162": {
-   "last_obs_epoch": 1797517440,
+   "last_obs_epoch": 1797603840,
    "lat": 34.454,
    "lon": -119.28,
    "network": "wu-pws",
@@ -38617,7 +38765,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAOJAI162"
   },
   "KCAOJAI165": {
-   "last_obs_epoch": 1797480448,
+   "last_obs_epoch": 1797566848,
    "lat": 34.456,
    "lon": -119.279,
    "network": "wu-pws",
@@ -38633,7 +38781,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAOJAI167"
   },
   "KCAOJAI175": {
-   "last_obs_epoch": 1797522560,
+   "last_obs_epoch": 1797608960,
    "lat": 34.454,
    "lon": -119.275,
    "network": "wu-pws",
@@ -38641,7 +38789,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAOJAI175"
   },
   "KCAOJAI177": {
-   "last_obs_epoch": 1797533952,
+   "last_obs_epoch": 1797616768,
    "lat": 34.46,
    "lon": -119.288,
    "network": "wu-pws",
@@ -38673,7 +38821,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAOJAI51"
   },
   "KCAOJAI84": {
-   "last_obs_epoch": 1797475072,
+   "last_obs_epoch": 1797561472,
    "lat": 34.59368,
    "lon": -119.3131,
    "network": "wu-pws",
@@ -38729,7 +38877,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAPACIF348"
   },
   "KCAPAICI33": {
-   "last_obs_epoch": 1797476096,
+   "last_obs_epoch": 1797562624,
    "lat": 36.431,
    "lon": -120.667,
    "network": "wu-pws",
@@ -38737,7 +38885,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAPAICI33"
   },
   "KCAPAICI35": {
-   "last_obs_epoch": 1797529472,
+   "last_obs_epoch": 1797615872,
    "lat": 36.331,
    "lon": -120.738,
    "network": "wu-pws",
@@ -38745,7 +38893,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCAPAICI35"
   },
   "KCAPAICI36": {
-   "last_obs_epoch": 1797551488,
+   "last_obs_epoch": 1797637888,
    "lat": 36.3899,
    "lon": -120.80049,
    "network": "wu-pws",
@@ -38863,6 +39011,14 @@
    "network": "wu-pws",
    "qc": 1,
    "url": "https://www.wunderground.com/dashboard/pws/KCAPAUMA36"
+  },
+  "KCAPETRO9": {
+   "last_obs_epoch": 1797637120,
+   "lat": 40.26389,
+   "lon": -124.32919,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/KCAPETRO9"
   },
   "KCAPILOT13": {
    "last_obs_epoch": 1797555712,
@@ -39001,7 +39157,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCARAMON119"
   },
   "KCARAMON390": {
-   "last_obs_epoch": 1797518592,
+   "last_obs_epoch": 1797604992,
    "lat": 33.091,
    "lon": -116.841,
    "network": "wu-pws",
@@ -39721,7 +39877,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCASANTA2871"
   },
   "KCASANTA2890": {
-   "last_obs_epoch": 1797521408,
+   "last_obs_epoch": 1797607808,
    "lat": 33.18025,
    "lon": -116.80023,
    "network": "wu-pws",
@@ -40049,7 +40205,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCASPRIN266"
   },
   "KCASQUAW33": {
-   "last_obs_epoch": 1797470848,
+   "last_obs_epoch": 1797557248,
    "lat": 36.698,
    "lon": -119.129,
    "network": "wu-pws",
@@ -40057,7 +40213,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCASQUAW33"
   },
   "KCASQUAW36": {
-   "last_obs_epoch": 1797490816,
+   "last_obs_epoch": 1797577216,
    "lat": 36.693,
    "lon": -119.103,
    "network": "wu-pws",
@@ -40249,15 +40405,23 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCASYLMA80"
   },
   "KCATAHOE1": {
-   "last_obs_epoch": 1797510016,
+   "last_obs_epoch": 1797596672,
    "lat": 39.24252,
    "lon": -120.06049,
    "network": "wu-pws",
    "qc": 1,
    "url": "https://www.wunderground.com/dashboard/pws/KCATAHOE1"
   },
+  "KCATAHOE37": {
+   "last_obs_epoch": 1797568640,
+   "lat": 39.25298,
+   "lon": -120.06606,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KCATAHOE37"
+  },
   "KCATEMEC443": {
-   "last_obs_epoch": 1797555584,
+   "last_obs_epoch": 1797641984,
    "lat": 33.5,
    "lon": -117.269,
    "network": "wu-pws",
@@ -40321,7 +40485,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCATOPAN43"
   },
   "KCATOPAN55": {
-   "last_obs_epoch": 1797525376,
+   "last_obs_epoch": 1797611776,
    "lat": 34.07,
    "lon": -118.616,
    "network": "wu-pws",
@@ -40337,7 +40501,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCATOPAN64"
   },
   "KCATOPAN67": {
-   "last_obs_epoch": 1797486848,
+   "last_obs_epoch": 1797573376,
    "lat": 34.073,
    "lon": -118.608,
    "network": "wu-pws",
@@ -40393,7 +40557,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCATOPAN79"
   },
   "KCATOPAN8": {
-   "last_obs_epoch": 1797493120,
+   "last_obs_epoch": 1797579648,
    "lat": 34.07464,
    "lon": -118.62779,
    "network": "wu-pws",
@@ -40401,7 +40565,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCATOPAN8"
   },
   "KCATOPAN84": {
-   "last_obs_epoch": 1797525504,
+   "last_obs_epoch": 1797611904,
    "lat": 34.07,
    "lon": -118.608,
    "network": "wu-pws",
@@ -41409,7 +41573,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCODILLO86"
   },
   "KCOEDWAR107": {
-   "last_obs_epoch": 1797508224,
+   "last_obs_epoch": 1797594624,
    "lat": 39.646,
    "lon": -106.638,
    "network": "wu-pws",
@@ -41425,7 +41589,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCOEDWAR111"
   },
   "KCOEDWAR112": {
-   "last_obs_epoch": 1797541504,
+   "last_obs_epoch": 1797627904,
    "lat": 39.63,
    "lon": -106.667,
    "network": "wu-pws",
@@ -41449,7 +41613,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCOEDWAR38"
   },
   "KCOEDWAR4": {
-   "last_obs_epoch": 1797544960,
+   "last_obs_epoch": 1797631488,
    "lat": 39.6501,
    "lon": -106.6201,
    "network": "wu-pws",
@@ -41457,7 +41621,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCOEDWAR4"
   },
   "KCOEDWAR58": {
-   "last_obs_epoch": 1797525760,
+   "last_obs_epoch": 1797612160,
    "lat": 39.644,
    "lon": -106.602,
    "network": "wu-pws",
@@ -41465,7 +41629,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCOEDWAR58"
   },
   "KCOEDWAR59": {
-   "last_obs_epoch": 1797552000,
+   "last_obs_epoch": 1797639296,
    "lat": 39.635,
    "lon": -106.642,
    "network": "wu-pws",
@@ -41473,7 +41637,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCOEDWAR59"
   },
   "KCOEDWAR65": {
-   "last_obs_epoch": 1797480960,
+   "last_obs_epoch": 1797567360,
    "lat": 39.69883,
    "lon": -106.63483,
    "network": "wu-pws",
@@ -41489,7 +41653,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCOEDWAR80"
   },
   "KCOEDWAR87": {
-   "last_obs_epoch": 1797506304,
+   "last_obs_epoch": 1797592704,
    "lat": 39.63,
    "lon": -106.66,
    "network": "wu-pws",
@@ -42593,7 +42757,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KCOWHITE21"
   },
   "KCOWOLCO1": {
-   "last_obs_epoch": 1797549056,
+   "last_obs_epoch": 1797635584,
    "lat": 39.651,
    "lon": -106.696,
    "network": "wu-pws",
@@ -43953,7 +44117,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KHIWAIMA7"
   },
   "KIDBOISE230": {
-   "last_obs_epoch": 1797500928,
+   "last_obs_epoch": 1797587328,
    "lat": 43.65329,
    "lon": -116.17522,
    "network": "wu-pws",
@@ -43977,7 +44141,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KIDBOISE484"
   },
   "KIDBOISE485": {
-   "last_obs_epoch": 1797515904,
+   "last_obs_epoch": 1797603712,
    "lat": 43.69262,
    "lon": -116.17431,
    "network": "wu-pws",
@@ -44001,7 +44165,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KIDBOISE50"
   },
   "KIDBOISE536": {
-   "last_obs_epoch": 1797474176,
+   "last_obs_epoch": 1797560576,
    "lat": 43.651,
    "lon": -116.179,
    "network": "wu-pws",
@@ -44049,7 +44213,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KIDBOISE718"
   },
   "KIDBOISE727": {
-   "last_obs_epoch": 1797487104,
+   "last_obs_epoch": 1797573632,
    "lat": 43.672,
    "lon": -116.043,
    "network": "wu-pws",
@@ -44065,7 +44229,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KIDBOISE779"
   },
   "KIDBOISE793": {
-   "last_obs_epoch": 1797523712,
+   "last_obs_epoch": 1797610112,
    "lat": 43.65,
    "lon": -116.175,
    "network": "wu-pws",
@@ -44073,7 +44237,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KIDBOISE793"
   },
   "KIDBOISE821": {
-   "last_obs_epoch": 1797521152,
+   "last_obs_epoch": 1797611648,
    "lat": 43.656,
    "lon": -116.065,
    "network": "wu-pws",
@@ -44249,7 +44413,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KIDMELBA9"
   },
   "KIDMOORE18": {
-   "last_obs_epoch": 1797491456,
+   "last_obs_epoch": 1797577856,
    "lat": 43.73409,
    "lon": -113.36879,
    "network": "wu-pws",
@@ -44289,7 +44453,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KIDSUNVA15"
   },
   "KIDSWEET13": {
-   "last_obs_epoch": 1797503488,
+   "last_obs_epoch": 1797589888,
    "lat": 44.007,
    "lon": -116.325,
    "network": "wu-pws",
@@ -45265,7 +45429,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMOSTCHA4"
   },
   "KMTALBER14": {
-   "last_obs_epoch": 1797498368,
+   "last_obs_epoch": 1797584768,
    "lat": 46.997,
    "lon": -114.559,
    "network": "wu-pws",
@@ -45273,7 +45437,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTALBER14"
   },
   "KMTALBER2": {
-   "last_obs_epoch": 1797544832,
+   "last_obs_epoch": 1797631232,
    "lat": 47.00382,
    "lon": -114.48023,
    "network": "wu-pws",
@@ -45329,7 +45493,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTANACO89"
   },
   "KMTBELGR15": {
-   "last_obs_epoch": 1797522304,
+   "last_obs_epoch": 1797609984,
    "lat": 45.87961,
    "lon": -111.06443,
    "network": "wu-pws",
@@ -45337,7 +45501,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTBELGR15"
   },
   "KMTBELGR165": {
-   "last_obs_epoch": 1797476096,
+   "last_obs_epoch": 1797562496,
    "lat": 45.884,
    "lon": -111.043,
    "network": "wu-pws",
@@ -45345,7 +45509,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTBELGR165"
   },
   "KMTBELGR75": {
-   "last_obs_epoch": 1797498240,
+   "last_obs_epoch": 1797584640,
    "lat": 45.99015,
    "lon": -111.05563,
    "network": "wu-pws",
@@ -45353,7 +45517,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTBELGR75"
   },
   "KMTBIGFO105": {
-   "last_obs_epoch": 1797522176,
+   "last_obs_epoch": 1797608704,
    "lat": 48.135,
    "lon": -114.052,
    "network": "wu-pws",
@@ -45361,7 +45525,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTBIGFO105"
   },
   "KMTBIGFO75": {
-   "last_obs_epoch": 1797476224,
+   "last_obs_epoch": 1797562624,
    "lat": 48.122,
    "lon": -114.052,
    "network": "wu-pws",
@@ -45481,7 +45645,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTBOZEM358"
   },
   "KMTBOZEM400": {
-   "last_obs_epoch": 1797497856,
+   "last_obs_epoch": 1797584384,
    "lat": 45.657,
    "lon": -110.95,
    "network": "wu-pws",
@@ -45521,7 +45685,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTBOZEM498"
   },
   "KMTBOZEM502": {
-   "last_obs_epoch": 1797532160,
+   "last_obs_epoch": 1797616640,
    "lat": 45.629,
    "lon": -111.0,
    "network": "wu-pws",
@@ -45537,7 +45701,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTBOZEM521"
   },
   "KMTBOZEM559": {
-   "last_obs_epoch": 1797491456,
+   "last_obs_epoch": 1797577856,
    "lat": 45.647,
    "lon": -111.009,
    "network": "wu-pws",
@@ -45545,7 +45709,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTBOZEM559"
   },
   "KMTBOZEM56": {
-   "last_obs_epoch": 1797483392,
+   "last_obs_epoch": 1797569792,
    "lat": 45.65817,
    "lon": -110.95357,
    "network": "wu-pws",
@@ -45553,7 +45717,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTBOZEM56"
   },
   "KMTBOZEM576": {
-   "last_obs_epoch": 1797541248,
+   "last_obs_epoch": 1797627648,
    "lat": 45.63853,
    "lon": -111.01383,
    "network": "wu-pws",
@@ -45561,7 +45725,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTBOZEM576"
   },
   "KMTBOZEM590": {
-   "last_obs_epoch": 1797553920,
+   "last_obs_epoch": 1797640320,
    "lat": 45.641,
    "lon": -110.926,
    "network": "wu-pws",
@@ -45569,7 +45733,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTBOZEM590"
   },
   "KMTBOZEM620": {
-   "last_obs_epoch": 1797474176,
+   "last_obs_epoch": 1797560704,
    "lat": 45.648,
    "lon": -111.015,
    "network": "wu-pws",
@@ -45577,7 +45741,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTBOZEM620"
   },
   "KMTBOZEM640": {
-   "last_obs_epoch": 1797538432,
+   "last_obs_epoch": 1797624832,
    "lat": 45.637,
    "lon": -110.925,
    "network": "wu-pws",
@@ -45721,7 +45885,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTEUREK6"
   },
   "KMTFORTI10": {
-   "last_obs_epoch": 1797537536,
+   "last_obs_epoch": 1797619328,
    "lat": 48.762,
    "lon": -114.854,
    "network": "wu-pws",
@@ -45729,7 +45893,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTFORTI10"
   },
   "KMTHELEN130": {
-   "last_obs_epoch": 1797552000,
+   "last_obs_epoch": 1797638400,
    "lat": 46.73008,
    "lon": -112.08852,
    "network": "wu-pws",
@@ -45745,7 +45909,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTHELEN331"
   },
   "KMTHELEN336": {
-   "last_obs_epoch": 1797525632,
+   "last_obs_epoch": 1797612032,
    "lat": 46.721,
    "lon": -112.051,
    "network": "wu-pws",
@@ -45857,7 +46021,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTKALIS96"
   },
   "KMTLIVIN140": {
-   "last_obs_epoch": 1797478272,
+   "last_obs_epoch": 1797564672,
    "lat": 45.506,
    "lon": -110.569,
    "network": "wu-pws",
@@ -46073,7 +46237,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTMISSO96"
   },
   "KMTREDLO42": {
-   "last_obs_epoch": 1797529984,
+   "last_obs_epoch": 1797616384,
    "lat": 45.19456,
    "lon": -109.25707,
    "network": "wu-pws",
@@ -46081,7 +46245,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTREDLO42"
   },
   "KMTREDLO61": {
-   "last_obs_epoch": 1797553792,
+   "last_obs_epoch": 1797640192,
    "lat": 45.223,
    "lon": -109.274,
    "network": "wu-pws",
@@ -46089,7 +46253,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTREDLO61"
   },
   "KMTREDLO77": {
-   "last_obs_epoch": 1797474048,
+   "last_obs_epoch": 1797560448,
    "lat": 45.188,
    "lon": -109.269,
    "network": "wu-pws",
@@ -46097,7 +46261,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTREDLO77"
   },
   "KMTREDLO91": {
-   "last_obs_epoch": 1797521280,
+   "last_obs_epoch": 1797607680,
    "lat": 45.199,
    "lon": -109.272,
    "network": "wu-pws",
@@ -46113,7 +46277,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTREDLO93"
   },
   "KMTTOWNS38": {
-   "last_obs_epoch": 1797537280,
+   "last_obs_epoch": 1797616640,
    "lat": 46.47584,
    "lon": -111.31032,
    "network": "wu-pws",
@@ -46121,7 +46285,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTTOWNS38"
   },
   "KMTTOWNS55": {
-   "last_obs_epoch": 1797526016,
+   "last_obs_epoch": 1797612416,
    "lat": 46.47,
    "lon": -111.327,
    "network": "wu-pws",
@@ -46129,7 +46293,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KMTTOWNS55"
   },
   "KMTTREGO8": {
-   "last_obs_epoch": 1797517952,
+   "last_obs_epoch": 1797604352,
    "lat": 48.686,
    "lon": -114.877,
    "network": "wu-pws",
@@ -46488,6 +46652,14 @@
    "qc": 1,
    "url": "https://www.wunderground.com/dashboard/pws/KNHFRANC55"
   },
+  "KNMALAMO124": {
+   "last_obs_epoch": 1797638016,
+   "lat": 32.93314,
+   "lon": -105.95673,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KNMALAMO124"
+  },
   "KNMALAMO139": {
    "last_obs_epoch": 1797471104,
    "lat": 32.907,
@@ -46520,6 +46692,46 @@
    "qc": 1,
    "url": "https://www.wunderground.com/dashboard/pws/KNMALAMO170"
   },
+  "KNMALAMO177": {
+   "last_obs_epoch": 1797570944,
+   "lat": 32.90695,
+   "lon": -105.94687,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KNMALAMO177"
+  },
+  "KNMALAMO193": {
+   "last_obs_epoch": 1797564800,
+   "lat": 32.938,
+   "lon": -105.956,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KNMALAMO193"
+  },
+  "KNMALAMO209": {
+   "last_obs_epoch": 1797616512,
+   "lat": 32.934,
+   "lon": -105.959,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KNMALAMO209"
+  },
+  "KNMALAMO210": {
+   "last_obs_epoch": 1797566336,
+   "lat": 32.908,
+   "lon": -105.941,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/KNMALAMO210"
+  },
+  "KNMALAMO32": {
+   "last_obs_epoch": 1797608704,
+   "lat": 32.94194,
+   "lon": -105.95714,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KNMALAMO32"
+  },
   "KNMALAMO38": {
    "last_obs_epoch": 1797554048,
    "lat": 32.89958,
@@ -46535,6 +46747,22 @@
    "network": "wu-pws",
    "qc": 1,
    "url": "https://www.wunderground.com/dashboard/pws/KNMALAMO54"
+  },
+  "KNMALAMO64": {
+   "last_obs_epoch": 1797595392,
+   "lat": 32.911,
+   "lon": -105.943,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KNMALAMO64"
+  },
+  "KNMALAMO65": {
+   "last_obs_epoch": 1797571712,
+   "lat": 32.919,
+   "lon": -105.955,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KNMALAMO65"
   },
   "KNMALAMO89": {
    "last_obs_epoch": 1797473408,
@@ -46745,7 +46973,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVCARSO327"
   },
   "KNVCARSO338": {
-   "last_obs_epoch": 1797534720,
+   "last_obs_epoch": 1797616640,
    "lat": 39.21,
    "lon": -119.749,
    "network": "wu-pws",
@@ -46753,7 +46981,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVCARSO338"
   },
   "KNVCARSO80": {
-   "last_obs_epoch": 1797542144,
+   "last_obs_epoch": 1797628544,
    "lat": 39.21768,
    "lon": -119.73846,
    "network": "wu-pws",
@@ -46761,7 +46989,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVCARSO80"
   },
   "KNVCRYST5": {
-   "last_obs_epoch": 1797478272,
+   "last_obs_epoch": 1797564672,
    "lat": 39.226,
    "lon": -120.003,
    "network": "wu-pws",
@@ -46769,7 +46997,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVCRYST5"
   },
   "KNVGENOA19": {
-   "last_obs_epoch": 1797490432,
+   "last_obs_epoch": 1797576832,
    "lat": 39.007,
    "lon": -119.842,
    "network": "wu-pws",
@@ -46777,7 +47005,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVGENOA19"
   },
   "KNVGENOA9": {
-   "last_obs_epoch": 1797533696,
+   "last_obs_epoch": 1797616384,
    "lat": 39.006,
    "lon": -119.844,
    "network": "wu-pws",
@@ -46785,7 +47013,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVGENOA9"
   },
   "KNVGLENB25": {
-   "last_obs_epoch": 1797533184,
+   "last_obs_epoch": 1797616640,
    "lat": 39.01811,
    "lon": -119.84096,
    "network": "wu-pws",
@@ -46793,7 +47021,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVGLENB25"
   },
   "KNVINCLI101": {
-   "last_obs_epoch": 1797490816,
+   "last_obs_epoch": 1797577216,
    "lat": 39.254,
    "lon": -119.985,
    "network": "wu-pws",
@@ -46817,7 +47045,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVINCLI119"
   },
   "KNVINCLI15": {
-   "last_obs_epoch": 1797544704,
+   "last_obs_epoch": 1797631104,
    "lat": 39.2481,
    "lon": -119.96555,
    "network": "wu-pws",
@@ -46825,7 +47053,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVINCLI15"
   },
   "KNVINCLI16": {
-   "last_obs_epoch": 1797485440,
+   "last_obs_epoch": 1797571840,
    "lat": 39.25657,
    "lon": -119.98224,
    "network": "wu-pws",
@@ -46833,7 +47061,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVINCLI16"
   },
   "KNVINCLI54": {
-   "last_obs_epoch": 1797548544,
+   "last_obs_epoch": 1797634944,
    "lat": 39.26204,
    "lon": -119.98262,
    "network": "wu-pws",
@@ -46841,7 +47069,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVINCLI54"
   },
   "KNVINCLI81": {
-   "last_obs_epoch": 1797547776,
+   "last_obs_epoch": 1797634560,
    "lat": 39.25193,
    "lon": -119.96696,
    "network": "wu-pws",
@@ -47145,7 +47373,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVRENO980"
   },
   "KNVSTATE27": {
-   "last_obs_epoch": 1797496192,
+   "last_obs_epoch": 1797582592,
    "lat": 38.982,
    "lon": -119.891,
    "network": "wu-pws",
@@ -47153,7 +47381,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVSTATE27"
   },
   "KNVSTATE37": {
-   "last_obs_epoch": 1797474944,
+   "last_obs_epoch": 1797561344,
    "lat": 38.972,
    "lon": -119.891,
    "network": "wu-pws",
@@ -47169,7 +47397,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVSTATE40"
   },
   "KNVSTATE41": {
-   "last_obs_epoch": 1797496960,
+   "last_obs_epoch": 1797583360,
    "lat": 38.989,
    "lon": -119.899,
    "network": "wu-pws",
@@ -47177,7 +47405,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVSTATE41"
   },
   "KNVSTATE7": {
-   "last_obs_epoch": 1797480064,
+   "last_obs_epoch": 1797566464,
    "lat": 38.97397,
    "lon": -119.88897,
    "network": "wu-pws",
@@ -47193,7 +47421,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVWASHO5"
   },
   "KNVWASHO602": {
-   "last_obs_epoch": 1797491968,
+   "last_obs_epoch": 1797578368,
    "lat": 39.246,
    "lon": -119.817,
    "network": "wu-pws",
@@ -47209,7 +47437,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVWASHO606"
   },
   "KNVWASHO627": {
-   "last_obs_epoch": 1797471360,
+   "last_obs_epoch": 1797557760,
    "lat": 39.28,
    "lon": -119.781,
    "network": "wu-pws",
@@ -47217,7 +47445,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVWASHO627"
   },
   "KNVWASHO629": {
-   "last_obs_epoch": 1797475072,
+   "last_obs_epoch": 1797561472,
    "lat": 39.2883,
    "lon": -119.76017,
    "network": "wu-pws",
@@ -47233,7 +47461,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVWASHO630"
   },
   "KNVWASHO647": {
-   "last_obs_epoch": 1797528704,
+   "last_obs_epoch": 1797615104,
    "lat": 39.288,
    "lon": -119.77,
    "network": "wu-pws",
@@ -47241,7 +47469,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNVWASHO647"
   },
   "KNVWASHO653": {
-   "last_obs_epoch": 1797488512,
+   "last_obs_epoch": 1797574912,
    "lat": 39.286,
    "lon": -119.77,
    "network": "wu-pws",
@@ -47255,6 +47483,14 @@
    "network": "wu-pws",
    "qc": 1,
    "url": "https://www.wunderground.com/dashboard/pws/KNVWASHO659"
+  },
+  "KNVWASHO661": {
+   "last_obs_epoch": 1797554816,
+   "lat": 39.289,
+   "lon": -119.758,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KNVWASHO661"
   },
   "KNVWASHO662": {
    "last_obs_epoch": 1797547392,
@@ -47417,7 +47653,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNYCHEMU2"
   },
   "KNYCORNI33": {
-   "last_obs_epoch": 1797538048,
+   "last_obs_epoch": 1797624448,
    "lat": 42.081,
    "lon": -76.961,
    "network": "wu-pws",
@@ -47425,7 +47661,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNYCORNI33"
   },
   "KNYCRAGS8": {
-   "last_obs_epoch": 1797542400,
+   "last_obs_epoch": 1797628928,
    "lat": 41.669,
    "lon": -74.387,
    "network": "wu-pws",
@@ -47457,7 +47693,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNYEASTF34"
   },
   "KNYELLEN21": {
-   "last_obs_epoch": 1797550080,
+   "last_obs_epoch": 1797636608,
    "lat": 41.69,
    "lon": -74.372,
    "network": "wu-pws",
@@ -47649,7 +47885,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNYPETER7"
   },
   "KNYPINEB13": {
-   "last_obs_epoch": 1797553280,
+   "last_obs_epoch": 1797639680,
    "lat": 41.651,
    "lon": -74.359,
    "network": "wu-pws",
@@ -47657,7 +47893,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KNYPINEB13"
   },
   "KNYPINEB35": {
-   "last_obs_epoch": 1797543168,
+   "last_obs_epoch": 1797629568,
    "lat": 41.664,
    "lon": -74.386,
    "network": "wu-pws",
@@ -47671,6 +47907,14 @@
    "network": "wu-pws",
    "qc": 0,
    "url": "https://www.wunderground.com/dashboard/pws/KNYPINEC10"
+  },
+  "KNYPINEC19": {
+   "last_obs_epoch": 1797635200,
+   "lat": 42.03677,
+   "lon": -76.99015,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/KNYPINEC19"
   },
   "KNYPOUGH151": {
    "last_obs_epoch": 1797473792,
@@ -48153,7 +48397,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KOKCAMER4"
   },
   "KOKHEAVE6": {
-   "last_obs_epoch": 1797472768,
+   "last_obs_epoch": 1797559296,
    "lat": 34.915,
    "lon": -94.61,
    "network": "wu-pws",
@@ -48177,7 +48421,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KOKPOCOL6"
   },
   "KOKREDOA4": {
-   "last_obs_epoch": 1797489920,
+   "last_obs_epoch": 1797576960,
    "lat": 34.92779,
    "lon": -95.04178,
    "network": "wu-pws",
@@ -48329,7 +48573,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KORJACKS72"
   },
   "KORJOSEP22": {
-   "last_obs_epoch": 1797483008,
+   "last_obs_epoch": 1797569408,
    "lat": 45.32351,
    "lon": -117.20226,
    "network": "wu-pws",
@@ -48951,6 +49195,14 @@
    "network": "wu-pws",
    "qc": 1,
    "url": "https://www.wunderground.com/dashboard/pws/KPAHONEY45"
+  },
+  "KPALAWRE19": {
+   "last_obs_epoch": 1797632896,
+   "lat": 41.9959,
+   "lon": -76.97931,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KPALAWRE19"
   },
   "KPAMCCON11": {
    "last_obs_epoch": 1797491968,
@@ -52416,8 +52668,24 @@
    "qc": -1,
    "url": "https://www.wunderground.com/dashboard/pws/KVALURAY75"
   },
+  "KVALYNDH17": {
+   "last_obs_epoch": 1797612544,
+   "lat": 37.97176,
+   "lon": -78.95626,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KVALYNDH17"
+  },
+  "KVANELLY16": {
+   "last_obs_epoch": 1797616640,
+   "lat": 37.93735,
+   "lon": -78.93314,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/KVANELLY16"
+  },
   "KVANELLY22": {
-   "last_obs_epoch": 1797471872,
+   "last_obs_epoch": 1797558272,
    "lat": 37.93556,
    "lon": -78.94708,
    "network": "wu-pws",
@@ -52433,7 +52701,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KVANELLY32"
   },
   "KVANELLY33": {
-   "last_obs_epoch": 1797545600,
+   "last_obs_epoch": 1797632000,
    "lat": 37.94,
    "lon": -78.941,
    "network": "wu-pws",
@@ -52441,7 +52709,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KVANELLY33"
   },
   "KVAROSEL29": {
-   "last_obs_epoch": 1797533312,
+   "last_obs_epoch": 1797616640,
    "lat": 37.931,
    "lon": -78.945,
    "network": "wu-pws",
@@ -52449,7 +52717,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KVAROSEL29"
   },
   "KVAROSEL31": {
-   "last_obs_epoch": 1797551232,
+   "last_obs_epoch": 1797637632,
    "lat": 37.932,
    "lon": -78.952,
    "network": "wu-pws",
@@ -52457,7 +52725,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KVAROSEL31"
   },
   "KVAROSEL43": {
-   "last_obs_epoch": 1797471104,
+   "last_obs_epoch": 1797557504,
    "lat": 37.936,
    "lon": -78.939,
    "network": "wu-pws",
@@ -52465,7 +52733,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KVAROSEL43"
   },
   "KVAROSEL50": {
-   "last_obs_epoch": 1797522304,
+   "last_obs_epoch": 1797608704,
    "lat": 37.932,
    "lon": -78.944,
    "network": "wu-pws",
@@ -52473,7 +52741,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KVAROSEL50"
   },
   "KVAROSEL56": {
-   "last_obs_epoch": 1797470464,
+   "last_obs_epoch": 1797556864,
    "lat": 37.937,
    "lon": -78.934,
    "network": "wu-pws",
@@ -52489,7 +52757,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KVASEVEN1"
   },
   "KVASTANA38": {
-   "last_obs_epoch": 1797555456,
+   "last_obs_epoch": 1797641984,
    "lat": 38.332,
    "lon": -78.479,
    "network": "wu-pws",
@@ -52497,7 +52765,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KVASTANA38"
   },
   "KVASTANA55": {
-   "last_obs_epoch": 1797477632,
+   "last_obs_epoch": 1797564032,
    "lat": 38.34131,
    "lon": -78.47876,
    "network": "wu-pws",
@@ -52505,7 +52773,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KVASTANA55"
   },
   "KVASTANA59": {
-   "last_obs_epoch": 1797497088,
+   "last_obs_epoch": 1797583488,
    "lat": 38.26,
    "lon": -78.483,
    "network": "wu-pws",
@@ -52513,7 +52781,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KVASTANA59"
   },
   "KVASTANA61": {
-   "last_obs_epoch": 1797474944,
+   "last_obs_epoch": 1797561344,
    "lat": 38.268,
    "lon": -78.52,
    "network": "wu-pws",
@@ -52521,7 +52789,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KVASTANA61"
   },
   "KVASTANA66": {
-   "last_obs_epoch": 1797539712,
+   "last_obs_epoch": 1797626368,
    "lat": 38.30925,
    "lon": -78.47597,
    "network": "wu-pws",
@@ -52537,7 +52805,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KVAWINTE4"
   },
   "KVAWINTE6": {
-   "last_obs_epoch": 1797520512,
+   "last_obs_epoch": 1797606912,
    "lat": 37.938,
    "lon": -78.945,
    "network": "wu-pws",
@@ -53088,8 +53356,16 @@
    "qc": 1,
    "url": "https://www.wunderground.com/dashboard/pws/KWABRINN6"
   },
+  "KWACHELA117": {
+   "last_obs_epoch": 1797572992,
+   "lat": 47.86,
+   "lon": -120.057,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KWACHELA117"
+  },
   "KWACHELA118": {
-   "last_obs_epoch": 1797547264,
+   "last_obs_epoch": 1797633920,
    "lat": 47.85468,
    "lon": -120.03384,
    "network": "wu-pws",
@@ -53097,7 +53373,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KWACHELA118"
   },
   "KWACHELA130": {
-   "last_obs_epoch": 1797543680,
+   "last_obs_epoch": 1797630080,
    "lat": 47.83031,
    "lon": -120.01295,
    "network": "wu-pws",
@@ -53105,23 +53381,39 @@
    "url": "https://www.wunderground.com/dashboard/pws/KWACHELA130"
   },
   "KWACHELA4": {
-   "last_obs_epoch": 1797543040,
+   "last_obs_epoch": 1797632128,
    "lat": 47.85808,
    "lon": -120.04057,
    "network": "wu-pws",
    "qc": 1,
    "url": "https://www.wunderground.com/dashboard/pws/KWACHELA4"
   },
+  "KWACHELA55": {
+   "last_obs_epoch": 1797627520,
+   "lat": 47.861,
+   "lon": -120.066,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KWACHELA55"
+  },
   "KWACHELA56": {
-   "last_obs_epoch": 1797510272,
+   "last_obs_epoch": 1797596672,
    "lat": 47.854,
    "lon": -120.057,
    "network": "wu-pws",
    "qc": 1,
    "url": "https://www.wunderground.com/dashboard/pws/KWACHELA56"
   },
+  "KWACHELA77": {
+   "last_obs_epoch": 1797616384,
+   "lat": 47.844,
+   "lon": -120.097,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KWACHELA77"
+  },
   "KWACHELA80": {
-   "last_obs_epoch": 1797549312,
+   "last_obs_epoch": 1797635712,
    "lat": 47.85667,
    "lon": -120.04717,
    "network": "wu-pws",
@@ -53129,7 +53421,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KWACHELA80"
   },
   "KWACHELA85": {
-   "last_obs_epoch": 1797473792,
+   "last_obs_epoch": 1797560192,
    "lat": 47.848,
    "lon": -120.039,
    "network": "wu-pws",
@@ -53145,7 +53437,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KWACHELA88"
   },
   "KWACHELA92": {
-   "last_obs_epoch": 1797520256,
+   "last_obs_epoch": 1797606656,
    "lat": 47.842,
    "lon": -120.093,
    "network": "wu-pws",
@@ -54857,7 +55149,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KWYDAYTO21"
   },
   "KWYJACKS15": {
-   "last_obs_epoch": 1797499776,
+   "last_obs_epoch": 1797587072,
    "lat": 43.41498,
    "lon": -110.8073,
    "network": "wu-pws",
@@ -54865,7 +55157,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KWYJACKS15"
   },
   "KWYJACKS31": {
-   "last_obs_epoch": 1797477504,
+   "last_obs_epoch": 1797563904,
    "lat": 43.47507,
    "lon": -110.74607,
    "network": "wu-pws",
@@ -54873,7 +55165,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KWYJACKS31"
   },
   "KWYJACKS36": {
-   "last_obs_epoch": 1797481600,
+   "last_obs_epoch": 1797568000,
    "lat": 43.47617,
    "lon": -110.75542,
    "network": "wu-pws",
@@ -54881,7 +55173,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KWYJACKS36"
   },
   "KWYJACKS4": {
-   "last_obs_epoch": 1797484544,
+   "last_obs_epoch": 1797571840,
    "lat": 43.47485,
    "lon": -110.80381,
    "network": "wu-pws",
@@ -54889,7 +55181,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KWYJACKS4"
   },
   "KWYJACKS70": {
-   "last_obs_epoch": 1797509632,
+   "last_obs_epoch": 1797596032,
    "lat": 43.471,
    "lon": -110.782,
    "network": "wu-pws",
@@ -54897,7 +55189,7 @@
    "url": "https://www.wunderground.com/dashboard/pws/KWYJACKS70"
   },
   "KWYJACKS81": {
-   "last_obs_epoch": 1797486208,
+   "last_obs_epoch": 1797572608,
    "lat": 43.47,
    "lon": -110.746,
    "network": "wu-pws",
@@ -55010,10 +55302,10 @@
   }
  },
  "stats": {
-  "matched": 718,
+  "matched": 722,
   "sites": 1043,
-  "stations": 2845,
-  "truncated": 248,
-  "unmatched": 325
+  "stations": 2865,
+  "truncated": 251,
+  "unmatched": 321
  }
 }

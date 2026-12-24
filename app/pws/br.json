@@ -1,0 +1,7625 @@
+{
+ "bbox": {
+  "max_lat": -3.6787,
+  "max_lon": -35.6722,
+  "min_lat": -29.9207,
+  "min_lon": -54.5968
+ },
+ "country": "br",
+ "generated_utc": "2026-12-22T00:30:50Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10001": {
+   "alt": "477",
+   "lat": -29.6402,
+   "lon": -53.4665,
+   "name": "Silveira Martins Sudeste",
+   "stations": [
+    {
+     "distance_m": 3424,
+     "id": "ISOJOO77",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10001-lz": {
+   "alt": "97",
+   "lat": -29.644,
+   "lon": -53.4518,
+   "name": "Silveira Martins Sudeste Landing",
+   "stations": [
+    {
+     "distance_m": 3197,
+     "id": "ISOJOO77",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10002": {
+   "alt": "505",
+   "lat": -29.5712,
+   "lon": -53.4066,
+   "name": "Faxinal - Cerro Comprido W",
+   "stations": []
+  },
+  "pge:10002-lz": {
+   "alt": "197",
+   "lat": -29.5785,
+   "lon": -53.4153,
+   "name": "Faxinal - Cerro Comprido W Landing",
+   "stations": []
+  },
+  "pge:10176": {
+   "alt": "82",
+   "lat": -27.6091,
+   "lon": -48.4377,
+   "name": "Praia Mole - NE",
+   "stations": [
+    {
+     "distance_m": 206,
+     "id": "IFLORI239",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1015,
+     "id": "IFLORI30",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:10176-lz": {
+   "alt": "4",
+   "lat": -27.6063,
+   "lon": -48.4354,
+   "name": "Praia Mole - NE Landing",
+   "stations": [
+    {
+     "distance_m": 246,
+     "id": "IFLORI239",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1277,
+     "id": "IFLORI30",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:10177": {
+   "alt": "178",
+   "lat": -27.5985,
+   "lon": -48.4796,
+   "name": "Lagoa da Concei\u00e7\u00e3o",
+   "stations": [
+    {
+     "distance_m": 3264,
+     "id": "IFLORI230",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3325,
+     "id": "IFLORI30",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4247,
+     "id": "IFLORI239",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4855,
+     "id": "IFLORI249",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10177-lz": {
+   "alt": "17",
+   "lat": -27.6038,
+   "lon": -48.474,
+   "name": "Lagoa da Concei\u00e7\u00e3o Landing",
+   "stations": [
+    {
+     "distance_m": 2626,
+     "id": "IFLORI30",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3602,
+     "id": "IFLORI239",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3777,
+     "id": "IFLORI230",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10568": {
+   "alt": "108",
+   "lat": -23.0542,
+   "lon": -43.5375,
+   "name": "Grumari (RJ)",
+   "stations": []
+  },
+  "pge:10568-lz": {
+   "alt": "4",
+   "lat": -23.0506,
+   "lon": -43.5352,
+   "name": "Grumari (RJ) Landing",
+   "stations": []
+  },
+  "pge:10628": {
+   "alt": "880",
+   "lat": -23.3963,
+   "lon": -46.9909,
+   "name": "Pirapora Bom Jesus   Capuava Hill",
+   "stations": []
+  },
+  "pge:10628-lz": {
+   "alt": "702",
+   "lat": -23.4032,
+   "lon": -46.98,
+   "name": "Pirapora Bom Jesus   Capuava Hill Landing",
+   "stations": []
+  },
+  "pge:10933": {
+   "alt": "815",
+   "lat": -16.718,
+   "lon": -43.8984,
+   "name": "Pedreira",
+   "stations": [
+    {
+     "distance_m": 1714,
+     "id": "IMONTE128",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3141,
+     "id": "IMONTE1197",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10933-lz": {
+   "alt": "675",
+   "lat": -16.7177,
+   "lon": -43.8924,
+   "name": "Pedreira Landing",
+   "stations": [
+    {
+     "distance_m": 1319,
+     "id": "IMONTE128",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2524,
+     "id": "IMONTE1197",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10950": {
+   "alt": "1139",
+   "lat": -22.3025,
+   "lon": -42.9117,
+   "name": "Teresopolis -Granja Mafra",
+   "stations": []
+  },
+  "pge:11020": {
+   "alt": "820",
+   "lat": -16.3769,
+   "lon": -43.6847,
+   "name": "Rampa do Pai de Cobra",
+   "stations": []
+  },
+  "pge:11020-lz": {
+   "alt": "583",
+   "lat": -16.3802,
+   "lon": -43.6771,
+   "name": "Rampa do Pai de Cobra Landing",
+   "stations": []
+  },
+  "pge:11081": {
+   "alt": "1270",
+   "lat": -22.3413,
+   "lon": -44.5245,
+   "name": "Visconde de Mau\u00e1",
+   "stations": [
+    {
+     "distance_m": 1385,
+     "id": "IRESEN20",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2974,
+     "id": "IRESEN10",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11081-lz": {
+   "alt": "503",
+   "lat": -22.3615,
+   "lon": -44.4989,
+   "name": "Visconde de Mau\u00e1 Landing",
+   "stations": [
+    {
+     "distance_m": 487,
+     "id": "IRESEN10",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4656,
+     "id": "IRESEN20",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11139": {
+   "alt": "23",
+   "lat": -25.5646,
+   "lon": -48.3008,
+   "name": "Morro do Sabao - Ilha do Mel",
+   "stations": []
+  },
+  "pge:11139-lz": {
+   "alt": "0",
+   "lat": -25.5683,
+   "lon": -48.3045,
+   "name": "Morro do Sabao - Ilha do Mel Landing",
+   "stations": []
+  },
+  "pge:11160": {
+   "alt": "625",
+   "lat": -29.3523,
+   "lon": -51.1644,
+   "name": "Ninho das Aguias (Novo Petropolis)",
+   "stations": []
+  },
+  "pge:11160-lz": {
+   "alt": "76",
+   "lat": -29.3372,
+   "lon": -51.1707,
+   "name": "Ninho das Aguias (Novo Petropolis) Landing",
+   "stations": []
+  },
+  "pge:11164": {
+   "alt": "651",
+   "lat": -29.3182,
+   "lon": -51.1515,
+   "name": "Ninho das \u00c1guias Sul (Nova Petropolis)",
+   "stations": []
+  },
+  "pge:11164-lz": {
+   "alt": "76",
+   "lat": -29.3372,
+   "lon": -51.1706,
+   "name": "Ninho das \u00c1guias Sul (Nova Petropolis) Landing",
+   "stations": []
+  },
+  "pge:11606": {
+   "alt": "402",
+   "lat": -21.7935,
+   "lon": -41.4466,
+   "name": "Rampa do Itaoca",
+   "stations": []
+  },
+  "pge:11606-lz": {
+   "alt": "10",
+   "lat": -21.7899,
+   "lon": -41.4289,
+   "name": "Rampa do Itaoca Landing",
+   "stations": []
+  },
+  "pge:11618": {
+   "alt": "989",
+   "lat": -21.2021,
+   "lon": -47.0059,
+   "name": "Monte Santo",
+   "stations": []
+  },
+  "pge:11618-lz": {
+   "alt": "909",
+   "lat": -21.1467,
+   "lon": -46.9452,
+   "name": "Monte Santo Landing",
+   "stations": []
+  },
+  "pge:11632": {
+   "alt": "634",
+   "lat": -20.3175,
+   "lon": -40.5024,
+   "name": "Cariacica - Rampa Secret - Roda D'\u00c1gua (ES)",
+   "stations": []
+  },
+  "pge:11632-lz": {
+   "alt": "31",
+   "lat": -20.3227,
+   "lon": -40.4639,
+   "name": "Cariacica - Rampa Secret - Roda D'\u00c1gua (ES) Landing",
+   "stations": []
+  },
+  "pge:11633": {
+   "alt": "259",
+   "lat": -20.2712,
+   "lon": -40.4654,
+   "name": "Cariacica - Rampa de Maricara (ES)",
+   "stations": []
+  },
+  "pge:11633-lz": {
+   "alt": "53",
+   "lat": -20.2659,
+   "lon": -40.4553,
+   "name": "Cariacica - Rampa de Maricara (ES) Landing",
+   "stations": []
+  },
+  "pge:11635": {
+   "alt": "699",
+   "lat": -19.9164,
+   "lon": -40.4718,
+   "name": "Goiapabacu",
+   "stations": []
+  },
+  "pge:11635-lz": {
+   "alt": "77",
+   "lat": -19.9207,
+   "lon": -40.452,
+   "name": "Goiapabacu Landing",
+   "stations": []
+  },
+  "pge:11636": {
+   "alt": "536",
+   "lat": -20.0376,
+   "lon": -40.4724,
+   "name": "Timbui - Fundao (ES)",
+   "stations": []
+  },
+  "pge:11636-lz": {
+   "alt": "84",
+   "lat": -20.0438,
+   "lon": -40.4508,
+   "name": "Timbui - Fundao (ES) Landing",
+   "stations": []
+  },
+  "pge:11637": {
+   "alt": "905",
+   "lat": -19.9083,
+   "lon": -40.654,
+   "name": "Santa Teresa / Santa Tereza",
+   "stations": []
+  },
+  "pge:11637-lz": {
+   "alt": "580",
+   "lat": -19.8971,
+   "lon": -40.6601,
+   "name": "Santa Teresa / Santa Tereza Landing",
+   "stations": []
+  },
+  "pge:11638": {
+   "alt": "645",
+   "lat": -19.8715,
+   "lon": -40.836,
+   "name": "Itarana",
+   "stations": []
+  },
+  "pge:11638-lz": {
+   "alt": "178",
+   "lat": -19.8613,
+   "lon": -40.8438,
+   "name": "Itarana Landing",
+   "stations": []
+  },
+  "pge:11639": {
+   "alt": "287",
+   "lat": -20.1572,
+   "lon": -40.3044,
+   "name": "Mestre Alvaro (ES)",
+   "stations": []
+  },
+  "pge:11639-lz": {
+   "alt": "11",
+   "lat": -20.153,
+   "lon": -40.296,
+   "name": "Mestre Alvaro (ES) Landing",
+   "stations": []
+  },
+  "pge:11644": {
+   "alt": "600",
+   "lat": -27.1924,
+   "lon": -49.5636,
+   "name": "Rio do Sul",
+   "stations": [
+    {
+     "distance_m": 1303,
+     "id": "IRIODO9",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:11644-lz": {
+   "alt": "320",
+   "lat": -27.176,
+   "lon": -49.573,
+   "name": "Rio do Sul Landing",
+   "stations": [
+    {
+     "distance_m": 1056,
+     "id": "IRIODO9",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:11658": {
+   "alt": "622",
+   "lat": -22.5928,
+   "lon": -42.6944,
+   "name": "Cachoeira de Macacu - Rampa de Papucaia (RJ)",
+   "stations": []
+  },
+  "pge:11658-lz": {
+   "alt": "19",
+   "lat": -22.5935,
+   "lon": -42.7234,
+   "name": "Cachoeira de Macacu - Rampa de Papucaia (RJ) Landing",
+   "stations": []
+  },
+  "pge:11666": {
+   "alt": "336",
+   "lat": -30.618,
+   "lon": -53.3881,
+   "name": "Cerro da Angelica (Cacapava) (RS)",
+   "stations": []
+  },
+  "pge:11666-lz": {
+   "alt": "132",
+   "lat": -30.6254,
+   "lon": -53.3826,
+   "name": "Cerro da Angelica (Cacapava) (RS) Landing",
+   "stations": []
+  },
+  "pge:11723": {
+   "alt": "315",
+   "lat": -29.8351,
+   "lon": -50.256,
+   "name": "Osorio(RS) -Morro da Borussia",
+   "stations": []
+  },
+  "pge:11723-lz": {
+   "alt": "1",
+   "lat": -29.8325,
+   "lon": -50.2408,
+   "name": "Osorio(RS) -Morro da Borussia Landing",
+   "stations": []
+  },
+  "pge:11732": {
+   "alt": "521",
+   "lat": -22.6243,
+   "lon": -43.6277,
+   "name": "Japeri - rampa do Pico da Coragem (RJ)",
+   "stations": []
+  },
+  "pge:11732-lz": {
+   "alt": "33",
+   "lat": -22.6502,
+   "lon": -43.6357,
+   "name": "Fazenda Americana",
+   "stations": []
+  },
+  "pge:11751": {
+   "alt": "515",
+   "lat": -12.1151,
+   "lon": -39.0498,
+   "name": "S\u00e3o Jos\u00e9 Hill",
+   "stations": []
+  },
+  "pge:11753": {
+   "alt": "1022",
+   "lat": -26.1139,
+   "lon": -49.2393,
+   "name": "Caca\u00b4s Launch (SC)",
+   "stations": []
+  },
+  "pge:11820": {
+   "alt": "4",
+   "lat": -10.6643,
+   "lon": -36.7483,
+   "name": "Lagoa Redonda - SE",
+   "stations": []
+  },
+  "pge:11830": {
+   "alt": "33",
+   "lat": -7.22927,
+   "lon": -34.8056,
+   "name": "Praia do Sol, Joao Pessoa (PA)",
+   "stations": []
+  },
+  "pge:11830-lz": {
+   "alt": "12",
+   "lat": -7.2296,
+   "lon": -34.805,
+   "name": "Praia do Sol, Joao Pessoa (PA) Landing",
+   "stations": []
+  },
+  "pge:11836": {
+   "alt": "348",
+   "lat": -27.1001,
+   "lon": -49.0177,
+   "name": "Guabiruba",
+   "stations": [
+    {
+     "distance_m": 1439,
+     "id": "IGUABI3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1805,
+     "id": "ISCGUABI2",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2941,
+     "id": "IGUABIRU6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11837": {
+   "alt": "728",
+   "lat": -26.7631,
+   "lon": -49.2044,
+   "name": "Morro Azul (Pomerode SC)",
+   "stations": [
+    {
+     "distance_m": 3454,
+     "id": "IPOMER7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11837-lz": {
+   "alt": "72",
+   "lat": -26.7757,
+   "lon": -49.1878,
+   "name": "Morro Azul (Pomerode SC) Landing",
+   "stations": [
+    {
+     "distance_m": 3371,
+     "id": "IPOMER7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11871": {
+   "alt": "238",
+   "lat": -28.5823,
+   "lon": -49.1221,
+   "name": "Treze de Maio",
+   "stations": []
+  },
+  "pge:11873": {
+   "alt": "650",
+   "lat": -16.2006,
+   "lon": -40.6756,
+   "name": "Almenara",
+   "stations": []
+  },
+  "pge:11874": {
+   "alt": "717",
+   "lat": -22.5415,
+   "lon": -47.5206,
+   "name": "Rampa Paraiso Iracemapolis (SP)",
+   "stations": []
+  },
+  "pge:11874-lz": {
+   "alt": "611",
+   "lat": -22.5462,
+   "lon": -47.5243,
+   "name": "Rampa Paraiso Iracemapolis (SP) Landing",
+   "stations": []
+  },
+  "pge:11939": {
+   "alt": "313",
+   "lat": -10.5692,
+   "lon": -37.3778,
+   "name": "Serra do Machado - Moita Bonita - SE",
+   "stations": []
+  },
+  "pge:11940": {
+   "alt": "301",
+   "lat": -28.326,
+   "lon": -48.9946,
+   "name": "Morro Seco",
+   "stations": []
+  },
+  "pge:11954": {
+   "alt": "879",
+   "lat": -20.193,
+   "lon": -44.022,
+   "name": "Moedinha",
+   "stations": [
+    {
+     "distance_m": 3251,
+     "id": "IBRUMA4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3448,
+     "id": "IBRUMA11",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11980": {
+   "alt": "1097",
+   "lat": -20.4506,
+   "lon": -45.2947,
+   "name": "Rampa do Meio",
+   "stations": []
+  },
+  "pge:12052": {
+   "alt": "1222",
+   "lat": -20.9914,
+   "lon": -46.1058,
+   "name": "Carmo Do Rio Claro - Morro das Tormentas",
+   "stations": []
+  },
+  "pge:12060": {
+   "alt": "116",
+   "lat": -28.0204,
+   "lon": -48.6354,
+   "name": "Garopaba - Morro do Ferraz",
+   "stations": [
+    {
+     "distance_m": 469,
+     "id": "IGAROP8",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:12073": {
+   "alt": "28",
+   "lat": -10.8868,
+   "lon": -37.055,
+   "name": "Aracaju -Morro do Urubu (SE)",
+   "stations": []
+  },
+  "pge:12105": {
+   "alt": "569",
+   "lat": -15.116,
+   "lon": -56.217,
+   "name": "Acorizal-MT - Rampa Sul",
+   "stations": []
+  },
+  "pge:12105-lz": {
+   "alt": "278",
+   "lat": -15.1333,
+   "lon": -56.2152,
+   "name": "Acorizal-MT - Rampa Sul Landing",
+   "stations": []
+  },
+  "pge:12347": {
+   "alt": "2129",
+   "lat": -22.3729,
+   "lon": -44.8177,
+   "name": "Itamonte - Casa Alpina (MG)",
+   "stations": [
+    {
+     "distance_m": 4750,
+     "id": "IITAMO6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12351": {
+   "alt": "443",
+   "lat": -19.31,
+   "lon": -41.9834,
+   "name": "morro pelado , Tarumirim",
+   "stations": []
+  },
+  "pge:12352": {
+   "alt": "529",
+   "lat": -19.274,
+   "lon": -42.0193,
+   "name": "Tarumirim",
+   "stations": []
+  },
+  "pge:12353": {
+   "alt": "532",
+   "lat": -19.1948,
+   "lon": -42.0181,
+   "name": "Engenheiro Caldas",
+   "stations": []
+  },
+  "pge:12365": {
+   "alt": "885",
+   "lat": -21.022,
+   "lon": -42.9933,
+   "name": "Uba/ Divinesia -Rampa do Gaucho",
+   "stations": []
+  },
+  "pge:12383": {
+   "alt": "972",
+   "lat": -19.7931,
+   "lon": -42.1245,
+   "name": "Caratinga - Pedra Ita\u00fana",
+   "stations": [
+    {
+     "distance_m": 1863,
+     "id": "ICARAT3",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:12405": {
+   "alt": "0",
+   "lat": -12.6225,
+   "lon": -38.0453,
+   "name": "Itacimirim - BA",
+   "stations": []
+  },
+  "pge:12409": {
+   "alt": "715",
+   "lat": -8.46112,
+   "lon": -35.7862,
+   "name": "S\u00e3o Joaquim do Monte",
+   "stations": []
+  },
+  "pge:12421": {
+   "alt": "0",
+   "lat": -12.4049,
+   "lon": -37.8907,
+   "name": "Porto de Sauipe - BA",
+   "stations": []
+  },
+  "pge:12422": {
+   "alt": "246",
+   "lat": -7.8758,
+   "lon": -35.5139,
+   "name": "Limoeiro - Dida",
+   "stations": []
+  },
+  "pge:12427": {
+   "alt": "19",
+   "lat": -12.555,
+   "lon": -38.0065,
+   "name": "Imbassai - BA",
+   "stations": [
+    {
+     "distance_m": 2545,
+     "id": "IMATAD18",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12430": {
+   "alt": "668",
+   "lat": -3.52543,
+   "lon": -39.5978,
+   "name": "Santa Rita de Itapipoca",
+   "stations": []
+  },
+  "pge:12455": {
+   "alt": "0",
+   "lat": -9.35992,
+   "lon": -35.4742,
+   "name": "Carro Quebrado - AL",
+   "stations": []
+  },
+  "pge:12471": {
+   "alt": "263",
+   "lat": -9.39635,
+   "lon": -38.0098,
+   "name": "Delmiro Gouveia - AL",
+   "stations": []
+  },
+  "pge:12540": {
+   "alt": "1337",
+   "lat": -18.3919,
+   "lon": -43.7287,
+   "name": "Kaka",
+   "stations": []
+  },
+  "pge:12607": {
+   "alt": "128",
+   "lat": -5.1243,
+   "lon": -38.036,
+   "name": "Limoeiro Do Norte",
+   "stations": []
+  },
+  "pge:12616": {
+   "alt": "866",
+   "lat": -20.2345,
+   "lon": -41.101,
+   "name": "Afonso Claudio - Guand\u00fa",
+   "stations": []
+  },
+  "pge:12617": {
+   "alt": "776",
+   "lat": -29.5912,
+   "lon": -50.5312,
+   "name": "Rolante (RS)",
+   "stations": [
+    {
+     "distance_m": 357,
+     "id": "IROLAN7",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2701,
+     "id": "IROLAN15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3138,
+     "id": "IROLAN14",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12745": {
+   "alt": "53",
+   "lat": -4.16272,
+   "lon": -38.1017,
+   "name": "Beberibe - Morro Branco",
+   "stations": [
+    {
+     "distance_m": 2291,
+     "id": "IBEBER2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12749": {
+   "alt": "44",
+   "lat": -27.2008,
+   "lon": -48.4956,
+   "name": "Morro do Macaco-Canto Grande",
+   "stations": []
+  },
+  "pge:12750": {
+   "alt": "31",
+   "lat": -3.79865,
+   "lon": -38.4237,
+   "name": "Sabiaguaba Ce",
+   "stations": []
+  },
+  "pge:12757": {
+   "alt": "709",
+   "lat": -20.9545,
+   "lon": -41.8455,
+   "name": "Varre Sai",
+   "stations": []
+  },
+  "pge:12793": {
+   "alt": "75",
+   "lat": -14.4747,
+   "lon": -39.0302,
+   "name": "Serra grande - BA",
+   "stations": []
+  },
+  "pge:12793-lz": {
+   "alt": "0",
+   "lat": -14.4787,
+   "lon": -39.0315,
+   "name": "Serra grande - BA Landing",
+   "stations": []
+  },
+  "pge:12878": {
+   "alt": "563",
+   "lat": -17.0636,
+   "lon": -50.1145,
+   "name": "rampa de jandaia",
+   "stations": []
+  },
+  "pge:12888": {
+   "alt": "837",
+   "lat": -10.5182,
+   "lon": -40.2472,
+   "name": "Miss\u00e3o - Senhor do Bonfim - Ba",
+   "stations": []
+  },
+  "pge:12902": {
+   "alt": "119",
+   "lat": 3.16613,
+   "lon": -60.7034,
+   "name": "SERRA DO MURUPU",
+   "stations": []
+  },
+  "pge:12947": {
+   "alt": "61",
+   "lat": -26.923,
+   "lon": -48.6382,
+   "name": "Itajai - PICO DO ATALAIA",
+   "stations": [
+    {
+     "distance_m": 2849,
+     "id": "IITAJA19",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4665,
+     "id": "IITAJA21",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12979": {
+   "alt": "210",
+   "lat": -4.21002,
+   "lon": -38.708,
+   "name": "Acarape",
+   "stations": []
+  },
+  "pge:12989": {
+   "alt": "24",
+   "lat": -5.8582,
+   "lon": -35.1813,
+   "name": "Natal",
+   "stations": []
+  },
+  "pge:13019": {
+   "alt": "928",
+   "lat": -20.4626,
+   "lon": -45.4071,
+   "name": "Morro de Santa Luzia",
+   "stations": []
+  },
+  "pge:13148": {
+   "alt": "26",
+   "lat": -6.61002,
+   "lon": -34.9651,
+   "name": "Cardosas, Baia da Traicao",
+   "stations": []
+  },
+  "pge:13148-lz": {
+   "alt": "25",
+   "lat": -6.60951,
+   "lon": -34.9646,
+   "name": "Cardosas, Baia da Traicao Landing",
+   "stations": []
+  },
+  "pge:13245": {
+   "alt": "499",
+   "lat": -6.02078,
+   "lon": -40.3069,
+   "name": "Tau\u00e1 - CE",
+   "stations": []
+  },
+  "pge:13248": {
+   "alt": "62",
+   "lat": -28.9387,
+   "lon": -49.3655,
+   "name": "Morro dos Conventos - Ararangu\u00e1",
+   "stations": []
+  },
+  "pge:13249": {
+   "alt": "781",
+   "lat": -20.2712,
+   "lon": -44.724,
+   "name": "Pedra do Calhau",
+   "stations": []
+  },
+  "pge:13250": {
+   "alt": "1391",
+   "lat": -28.3284,
+   "lon": -49.7037,
+   "name": "Bom Jardim da Serra",
+   "stations": [
+    {
+     "distance_m": 1932,
+     "id": "ISANTACA33",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4821,
+     "id": "IBOMJA16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:13254": {
+   "alt": "555",
+   "lat": -15.1136,
+   "lon": -56.2677,
+   "name": "Acorizal-MT",
+   "stations": []
+  },
+  "pge:13254-lz": {
+   "alt": "275",
+   "lat": -15.1016,
+   "lon": -56.2732,
+   "name": "Acorizal-MT Landing",
+   "stations": []
+  },
+  "pge:13262": {
+   "alt": "505",
+   "lat": -3.62025,
+   "lon": -39.5264,
+   "name": "Uruburetama",
+   "stations": []
+  },
+  "pge:13268": {
+   "alt": "837",
+   "lat": -26.9845,
+   "lon": -50.0443,
+   "name": "Salete",
+   "stations": []
+  },
+  "pge:13270": {
+   "alt": "153",
+   "lat": -3.79258,
+   "lon": -40.617,
+   "name": "Campo",
+   "stations": []
+  },
+  "pge:13271": {
+   "alt": "663",
+   "lat": -24.6901,
+   "lon": -48.9428,
+   "name": "Plumbum",
+   "stations": []
+  },
+  "pge:13406": {
+   "alt": "929",
+   "lat": -20.1519,
+   "lon": -44.3978,
+   "name": "Moedinha",
+   "stations": []
+  },
+  "pge:13461": {
+   "alt": "910",
+   "lat": -12.3102,
+   "lon": -40.4786,
+   "name": "Serra do Orob\u00f3 - Ruy Barbosa/Ba",
+   "stations": []
+  },
+  "pge:13499": {
+   "alt": "952",
+   "lat": -19.5761,
+   "lon": -43.4919,
+   "name": "Cachoeira Alta - Ipoema",
+   "stations": []
+  },
+  "pge:13596": {
+   "alt": "804",
+   "lat": -7.60905,
+   "lon": -39.2761,
+   "name": "Rampa Cruzeiro da M\u00e3e Baioca",
+   "stations": []
+  },
+  "pge:13616": {
+   "alt": "262",
+   "lat": -4.97105,
+   "lon": -47.5214,
+   "name": "Montain Scholl in A\u00e7ail\u00e2ndia - MA",
+   "stations": []
+  },
+  "pge:13618": {
+   "alt": "236",
+   "lat": -7.86725,
+   "lon": -35.4484,
+   "name": "Limoeiro",
+   "stations": []
+  },
+  "pge:13624": {
+   "alt": "268",
+   "lat": -4.11933,
+   "lon": -38.8173,
+   "name": "Palm\u00e1cia",
+   "stations": []
+  },
+  "pge:13625": {
+   "alt": "564",
+   "lat": -13.3264,
+   "lon": -39.5143,
+   "name": "Serra da Jiboia",
+   "stations": []
+  },
+  "pge:14038": {
+   "alt": "28",
+   "lat": -13.0109,
+   "lon": -38.5048,
+   "name": "Top of Ondina",
+   "stations": [
+    {
+     "distance_m": 3038,
+     "id": "ISALVA4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4669,
+     "id": "ISALVA53",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14056": {
+   "alt": "449",
+   "lat": -15.7682,
+   "lon": -56.0954,
+   "name": "Morro de Santo Antonio",
+   "stations": []
+  },
+  "pge:14056-lz": {
+   "alt": "209",
+   "lat": -15.7641,
+   "lon": -56.0862,
+   "name": "Morro de Santo Antonio Landing",
+   "stations": []
+  },
+  "pge:14057": {
+   "alt": "346",
+   "lat": -4.24505,
+   "lon": -38.6479,
+   "name": "Rampa do Tatu",
+   "stations": []
+  },
+  "pge:14065": {
+   "alt": "1253",
+   "lat": -15.2585,
+   "lon": -47.5059,
+   "name": "Vale do Paran\u00e3",
+   "stations": []
+  },
+  "pge:14147": {
+   "alt": "669",
+   "lat": -26.9118,
+   "lon": -49.7809,
+   "name": "Witmarsum",
+   "stations": []
+  },
+  "pge:14173": {
+   "alt": "377",
+   "lat": -13.3106,
+   "lon": -39.3293,
+   "name": "Serra do Abi\u00e1",
+   "stations": []
+  },
+  "pge:14185": {
+   "alt": "456",
+   "lat": -12.7111,
+   "lon": -39.545,
+   "name": "Santa Terezinha -Rampa do Boqueir\u00e3o (BA)",
+   "stations": []
+  },
+  "pge:14201": {
+   "alt": "621",
+   "lat": -27.0868,
+   "lon": -49.6283,
+   "name": "Decolagem NE/L/SE",
+   "stations": [
+    {
+     "distance_m": 2946,
+     "id": "IPRESI66",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14243": {
+   "alt": "0",
+   "lat": -12.5969,
+   "lon": -38.0311,
+   "name": "Foz do Pojuquinha",
+   "stations": []
+  },
+  "pge:14244": {
+   "alt": "0",
+   "lat": -12.9471,
+   "lon": -38.338,
+   "name": "Catussaba",
+   "stations": []
+  },
+  "pge:14250": {
+   "alt": "1484",
+   "lat": -20.2319,
+   "lon": -43.9736,
+   "name": "Belo Horizonte - Serra da Moeda",
+   "stations": [
+    {
+     "distance_m": 4105,
+     "id": "IBRUMA4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4939,
+     "id": "IMINASGE28",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14253": {
+   "alt": "82",
+   "lat": -27.8917,
+   "lon": -48.5801,
+   "name": "Guardo do Emba\u00fa Beach",
+   "stations": []
+  },
+  "pge:14258": {
+   "alt": "0",
+   "lat": -13.2881,
+   "lon": -38.9632,
+   "name": "Guaibim",
+   "stations": []
+  },
+  "pge:14259": {
+   "alt": "0",
+   "lat": -13.7245,
+   "lon": -38.9912,
+   "name": "Pratigi",
+   "stations": []
+  },
+  "pge:14260": {
+   "alt": "0",
+   "lat": -12.7111,
+   "lon": -38.1247,
+   "name": "Foz do Jacuipe",
+   "stations": []
+  },
+  "pge:14304": {
+   "alt": "172",
+   "lat": -29.117,
+   "lon": -49.6878,
+   "name": "Morro da Santa",
+   "stations": []
+  },
+  "pge:14546": {
+   "alt": "105",
+   "lat": -23.1373,
+   "lon": -44.1725,
+   "name": "Ilha Grande Rampa Mauricio Klabin",
+   "stations": []
+  },
+  "pge:14546-lz": {
+   "alt": "4",
+   "lat": -23.1399,
+   "lon": -44.1698,
+   "name": "Ilha Grande Rampa Mauricio Klabin Landing",
+   "stations": []
+  },
+  "pge:14548": {
+   "alt": "113",
+   "lat": -23.0416,
+   "lon": -44.1785,
+   "name": "Garatucaia",
+   "stations": []
+  },
+  "pge:14548-lz": {
+   "alt": "1",
+   "lat": -23.0358,
+   "lon": -44.1755,
+   "name": "Garatucaia Landing",
+   "stations": []
+  },
+  "pge:14549": {
+   "alt": "202",
+   "lat": -23.0015,
+   "lon": -44.3161,
+   "name": "Morro da Caixa d'Agua - Angra",
+   "stations": [
+    {
+     "distance_m": 2190,
+     "id": "IANGRA31",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14549-lz": {
+   "alt": "6",
+   "lat": -23.006,
+   "lon": -44.3092,
+   "name": "Morro da Caixa d'Agua - Angra Landing",
+   "stations": [
+    {
+     "distance_m": 1326,
+     "id": "IANGRA31",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:14639": {
+   "alt": "18",
+   "lat": -7.60848,
+   "lon": -34.8159,
+   "name": "Praia de Ponta de Pedras",
+   "stations": []
+  },
+  "pge:14674": {
+   "alt": "308",
+   "lat": -9.51,
+   "lon": -36.2405,
+   "name": "Pindoba - Alagoas",
+   "stations": []
+  },
+  "pge:14674-lz": {
+   "alt": "131",
+   "lat": -9.5132,
+   "lon": -36.2364,
+   "name": "Pindoba - Alagoas Landing",
+   "stations": []
+  },
+  "pge:14763": {
+   "alt": "687",
+   "lat": -22.8627,
+   "lon": -44.2449,
+   "name": "Rampa da Serra D'\u00c3\u00a1gua",
+   "stations": []
+  },
+  "pge:14763-lz": {
+   "alt": "17",
+   "lat": -22.8925,
+   "lon": -44.2797,
+   "name": "Rampa da Serra D'\u00c3\u00a1gua Landing",
+   "stations": []
+  },
+  "pge:14764": {
+   "alt": "499",
+   "lat": -23.0348,
+   "lon": -44.223,
+   "name": "Rampa da Momba\u00e7a.",
+   "stations": [
+    {
+     "distance_m": 4551,
+     "id": "IANGRA34",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14764-lz": {
+   "alt": "3",
+   "lat": -23.0128,
+   "lon": -44.2218,
+   "name": "Rampa da Momba\u00e7a. Landing",
+   "stations": [
+    {
+     "distance_m": 2841,
+     "id": "IANGRA34",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14839": {
+   "alt": "714",
+   "lat": -20.6432,
+   "lon": -41.088,
+   "name": "Castelo - Rampa Sao Camilo (ES)",
+   "stations": []
+  },
+  "pge:14839-lz": {
+   "alt": "104",
+   "lat": -20.6367,
+   "lon": -41.1169,
+   "name": "Castelo - Rampa Sao Camilo (ES) Landing",
+   "stations": []
+  },
+  "pge:14934": {
+   "alt": "426",
+   "lat": -9.16562,
+   "lon": -36.0713,
+   "name": "Rampa da Leberdade - Uni\u00e3o dos Palmares - Alagoas",
+   "stations": []
+  },
+  "pge:14942": {
+   "alt": "560",
+   "lat": -17.8202,
+   "lon": -41.0026,
+   "name": "Pedra da Baleia",
+   "stations": []
+  },
+  "pge:14959": {
+   "alt": "1168",
+   "lat": -28.8018,
+   "lon": -49.9501,
+   "name": "Timb\u00e9 do Sul",
+   "stations": []
+  },
+  "pge:14999": {
+   "alt": "393",
+   "lat": -8.1465,
+   "lon": -35.4402,
+   "name": "Abacaxi",
+   "stations": []
+  },
+  "pge:15259": {
+   "alt": "737",
+   "lat": -3.66474,
+   "lon": -40.96,
+   "name": "Tiangua (sitio do Bosco)",
+   "stations": []
+  },
+  "pge:15259-lz": {
+   "alt": "186",
+   "lat": -3.65648,
+   "lon": -40.9272,
+   "name": "Tiangua (sitio do Bosco) Landing",
+   "stations": []
+  },
+  "pge:15408": {
+   "alt": "246",
+   "lat": -30.1898,
+   "lon": -56.4985,
+   "name": "Cerro do Jarau - Quara\u00ed  (RS)",
+   "stations": []
+  },
+  "pge:15420": {
+   "alt": "1280",
+   "lat": -28.3956,
+   "lon": -49.8967,
+   "name": "Invernadinha - S\u00e3o Joaquim - SC",
+   "stations": [
+    {
+     "distance_m": 3952,
+     "id": "ISOJOA81",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3989,
+     "id": "ISOJOA77",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4318,
+     "id": "ISOJOA70",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4668,
+     "id": "ISOJOA49",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15596": {
+   "alt": "325",
+   "lat": -7.587,
+   "lon": -35.2671,
+   "name": "Alian\u00e7a",
+   "stations": []
+  },
+  "pge:15597": {
+   "alt": "280",
+   "lat": -8.2986,
+   "lon": -35.2588,
+   "name": "Cidad\u00e3o",
+   "stations": []
+  },
+  "pge:15828": {
+   "alt": "62",
+   "lat": -26.8013,
+   "lon": -48.5966,
+   "name": "Praia Vermelha (Penha SC, Itajai SC)",
+   "stations": []
+  },
+  "pge:15828-lz": {
+   "alt": "3",
+   "lat": -26.8034,
+   "lon": -48.5968,
+   "name": "Praia Vermelha (Penha SC, Itajai SC) Landing",
+   "stations": []
+  },
+  "pge:15888": {
+   "alt": "1126",
+   "lat": -22.4339,
+   "lon": -42.9584,
+   "name": "Teresopolis -Nova Rampa",
+   "stations": [
+    {
+     "distance_m": 2120,
+     "id": "ITERES48",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2263,
+     "id": "ITERES53",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15888-lz": {
+   "alt": "891",
+   "lat": -22.4265,
+   "lon": -42.9576,
+   "name": "Teresopolis -Nova Rampa Landing",
+   "stations": [
+    {
+     "distance_m": 2131,
+     "id": "ITERES48",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3071,
+     "id": "ITERES53",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15890": {
+   "alt": "264",
+   "lat": -26.9586,
+   "lon": -48.9114,
+   "name": "Morro Pelado (Gaspar SC)",
+   "stations": []
+  },
+  "pge:15890-lz": {
+   "alt": "14",
+   "lat": -26.9498,
+   "lon": -48.9126,
+   "name": "Morro Pelado (Gaspar SC) Landing",
+   "stations": []
+  },
+  "pge:16091": {
+   "alt": "669",
+   "lat": -7.35153,
+   "lon": -35.7902,
+   "name": "Pedra do Pastelao, Fagundes",
+   "stations": []
+  },
+  "pge:16091-lz": {
+   "alt": "501",
+   "lat": -7.35595,
+   "lon": -35.7863,
+   "name": "Pedra do Pastelao, Fagundes Landing",
+   "stations": []
+  },
+  "pge:16092": {
+   "alt": "1168",
+   "lat": -7.25277,
+   "lon": -37.3834,
+   "name": "Pico do Jabre, Matureia",
+   "stations": [
+    {
+     "distance_m": 65,
+     "id": "IMATURIA3",
+     "tier": "on-site"
+    },
+    {
+     "distance_m": 2121,
+     "id": "IMATUR2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16092-lz": {
+   "alt": "797",
+   "lat": -7.2686,
+   "lon": -37.3916,
+   "name": "Pico do Jabre, Matureia Landing",
+   "stations": [
+    {
+     "distance_m": 383,
+     "id": "IMATUR2",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2024,
+     "id": "IMATURIA3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16116": {
+   "alt": "1563",
+   "lat": -22.4095,
+   "lon": -44.9326,
+   "name": "Casa de Pedra (MG)",
+   "stations": []
+  },
+  "pge:16116-lz": {
+   "alt": "1202",
+   "lat": -22.4041,
+   "lon": -44.9436,
+   "name": "Casa de Pedra (MG) Landing",
+   "stations": []
+  },
+  "pge:16166": {
+   "alt": "919",
+   "lat": -19.9076,
+   "lon": -43.9855,
+   "name": "Aeroporto Carlos Prates",
+   "stations": [
+    {
+     "distance_m": 2968,
+     "id": "IBELOH53",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4449,
+     "id": "IBELOH30",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4676,
+     "id": "IBELOH49",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4785,
+     "id": "IBELOH31",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16171": {
+   "alt": "340",
+   "lat": -3.48398,
+   "lon": -39.5449,
+   "name": "Itapipoca",
+   "stations": []
+  },
+  "pge:16173": {
+   "alt": "1030",
+   "lat": -20.1002,
+   "lon": -43.8533,
+   "name": "Nova Lima",
+   "stations": []
+  },
+  "pge:16180": {
+   "alt": "851",
+   "lat": -20.372,
+   "lon": -44.4724,
+   "name": "Itaguara",
+   "stations": []
+  },
+  "pge:16196": {
+   "alt": "542",
+   "lat": -9.54123,
+   "lon": -36.4486,
+   "name": "Rampa de Tanque d'Arca",
+   "stations": []
+  },
+  "pge:16202": {
+   "alt": "752",
+   "lat": -29.3776,
+   "lon": -50.8583,
+   "name": "Gramado",
+   "stations": [
+    {
+     "distance_m": 835,
+     "id": "ICANEL43",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2707,
+     "id": "IRIOGRAN115",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3132,
+     "id": "ICANEL11",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4056,
+     "id": "IGRAMA21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4697,
+     "id": "IBRASIL94",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4861,
+     "id": "IGRAMA75",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16240": {
+   "alt": "1246",
+   "lat": -27.8857,
+   "lon": -49.7826,
+   "name": "Rampa do Alem\u00e3o",
+   "stations": []
+  },
+  "pge:16246": {
+   "alt": "874",
+   "lat": -12.8253,
+   "lon": -42.7474,
+   "name": "Boquira/BA-Serra das Torres",
+   "stations": []
+  },
+  "pge:16265": {
+   "alt": "8",
+   "lat": -16.5293,
+   "lon": -39.0809,
+   "name": "Porto Seguro",
+   "stations": []
+  },
+  "pge:16292": {
+   "alt": "172",
+   "lat": -29.5277,
+   "lon": -50.0372,
+   "name": "Tres Forquilhas",
+   "stations": []
+  },
+  "pge:16319": {
+   "alt": "394",
+   "lat": -28.2464,
+   "lon": -49.0527,
+   "name": "Rampa do Nardo",
+   "stations": []
+  },
+  "pge:16329": {
+   "alt": "0",
+   "lat": -12.6539,
+   "lon": -38.069,
+   "name": "Foz do Jacuipe",
+   "stations": []
+  },
+  "pge:16353": {
+   "alt": "173",
+   "lat": -28.5222,
+   "lon": -48.9842,
+   "name": "Congonha",
+   "stations": [
+    {
+     "distance_m": 3110,
+     "id": "ITUBAR14",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16414": {
+   "alt": "856",
+   "lat": -4.58147,
+   "lon": -40.8081,
+   "name": "Mirante Delta",
+   "stations": []
+  },
+  "pge:16635": {
+   "alt": "1297",
+   "lat": -20.4815,
+   "lon": -41.8581,
+   "name": "Alto Capara\u00f3",
+   "stations": []
+  },
+  "pge:16639": {
+   "alt": "596",
+   "lat": -19.1825,
+   "lon": -41.8424,
+   "name": "Pico das \u00c1guias",
+   "stations": []
+  },
+  "pge:16676": {
+   "alt": "332",
+   "lat": -28.4102,
+   "lon": -49.0721,
+   "name": "Caldeir\u00e3o",
+   "stations": []
+  },
+  "pge:16701": {
+   "alt": "826",
+   "lat": -20.9122,
+   "lon": -42.6533,
+   "name": "Rampa da Usina-Ervalia",
+   "stations": []
+  },
+  "pge:16701-lz": {
+   "alt": "388",
+   "lat": -20.9258,
+   "lon": -42.6661,
+   "name": "Rampa da Usina-Ervalia Landing",
+   "stations": []
+  },
+  "pge:16767": {
+   "alt": "829",
+   "lat": -29.1561,
+   "lon": -50.9299,
+   "name": "Vila Oliva",
+   "stations": []
+  },
+  "pge:16933": {
+   "alt": "1242",
+   "lat": -20.3501,
+   "lon": -43.5956,
+   "name": "moedao",
+   "stations": []
+  },
+  "pge:17030": {
+   "alt": "859",
+   "lat": -4.05588,
+   "lon": -40.8391,
+   "name": "S\u00e3o Benedito",
+   "stations": []
+  },
+  "pge:17046": {
+   "alt": "1258",
+   "lat": -20.5691,
+   "lon": -45.8751,
+   "name": "Pimenta -Serra do Chapadao",
+   "stations": []
+  },
+  "pge:17046-lz": {
+   "alt": "882",
+   "lat": -20.5558,
+   "lon": -45.8687,
+   "name": "Pimenta -Serra do Chapadao Landing",
+   "stations": []
+  },
+  "pge:17050": {
+   "alt": "620",
+   "lat": -27.7175,
+   "lon": -48.7798,
+   "name": "Morro de Queimado (Santo Amaro de Imperatriz)",
+   "stations": []
+  },
+  "pge:17050-lz": {
+   "alt": "15",
+   "lat": -27.6982,
+   "lon": -48.7515,
+   "name": "Morro de Queimado (Santo Amaro de Imperatriz) Landing",
+   "stations": []
+  },
+  "pge:17139": {
+   "alt": "980",
+   "lat": -8.6086,
+   "lon": -36.7775,
+   "name": "Tot\u00e9",
+   "stations": []
+  },
+  "pge:17139-lz": {
+   "alt": "619",
+   "lat": -8.6168,
+   "lon": -36.77,
+   "name": "Tot\u00e9 Landing",
+   "stations": []
+  },
+  "pge:17334": {
+   "alt": "1546",
+   "lat": -19.8214,
+   "lon": -43.6699,
+   "name": "Serra da Piedade",
+   "stations": []
+  },
+  "pge:17344": {
+   "alt": "526",
+   "lat": -26.7466,
+   "lon": -49.3024,
+   "name": "Sao Bernardo",
+   "stations": []
+  },
+  "pge:17351": {
+   "alt": "749",
+   "lat": -24.7947,
+   "lon": -48.4991,
+   "name": "Barra do Turvo",
+   "stations": []
+  },
+  "pge:17360": {
+   "alt": "997",
+   "lat": -13.7447,
+   "lon": -41.2472,
+   "name": "Rampa S\u00e3o Jos\u00e9",
+   "stations": []
+  },
+  "pge:17366": {
+   "alt": "828",
+   "lat": -19.3789,
+   "lon": -42.5801,
+   "name": "Serra da Viuva",
+   "stations": []
+  },
+  "pge:17369": {
+   "alt": "7",
+   "lat": -12.5346,
+   "lon": -37.98,
+   "name": "Guarajuba",
+   "stations": [
+    {
+     "distance_m": 1429,
+     "id": "IMATAD18",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:17370": {
+   "alt": "8",
+   "lat": -13.9453,
+   "lon": -38.9297,
+   "name": "Taipus de",
+   "stations": []
+  },
+  "pge:17371": {
+   "alt": "243",
+   "lat": -28.2518,
+   "lon": -48.6883,
+   "name": "Morro do Mirim",
+   "stations": [
+    {
+     "distance_m": 3141,
+     "id": "IIMBIT17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3231,
+     "id": "IIMBIT18",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17382": {
+   "alt": "1363",
+   "lat": -28.3892,
+   "lon": -49.5432,
+   "name": "Serra do Rio do Rastro",
+   "stations": [
+    {
+     "distance_m": 519,
+     "id": "IBOMJARD7",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1348,
+     "id": "IBOMJA23",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3602,
+     "id": "IBOMJA13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17383": {
+   "alt": "1028",
+   "lat": -27.8233,
+   "lon": -50.2836,
+   "name": "Morro de Lages - Oeste",
+   "stations": []
+  },
+  "pge:17424": {
+   "alt": "1669",
+   "lat": -27.9211,
+   "lon": -49.8538,
+   "name": "Morro das Antenas",
+   "stations": []
+  },
+  "pge:17473": {
+   "alt": "571",
+   "lat": -5.86185,
+   "lon": -38.3904,
+   "name": "Rampa dos Basti\u00f5es",
+   "stations": []
+  },
+  "pge:17473-lz": {
+   "alt": "156",
+   "lat": -5.85498,
+   "lon": -38.3739,
+   "name": "Rampa dos Basti\u00f5es Landing",
+   "stations": []
+  },
+  "pge:17616": {
+   "alt": "1216",
+   "lat": -21.2061,
+   "lon": -45.7437,
+   "name": "Serra do Cristo - Campos Gerais",
+   "stations": []
+  },
+  "pge:17622": {
+   "alt": "1022",
+   "lat": -17.7513,
+   "lon": -44.1875,
+   "name": "Serra do Cabral/Joaquim Fel\u00edcio-MG",
+   "stations": []
+  },
+  "pge:17625": {
+   "alt": "122",
+   "lat": -4.76953,
+   "lon": -42.6086,
+   "name": "A\u00e7ude do Bezerro",
+   "stations": []
+  },
+  "pge:17654": {
+   "alt": "998",
+   "lat": -27.8344,
+   "lon": -50.3285,
+   "name": "Morro da Cruz",
+   "stations": []
+  },
+  "pge:17654-lz": {
+   "alt": "879",
+   "lat": -27.836,
+   "lon": -50.3224,
+   "name": "Morro da Cruz Landing",
+   "stations": []
+  },
+  "pge:17681": {
+   "alt": "1202",
+   "lat": -19.9574,
+   "lon": -44.4229,
+   "name": "Mateus Leme - Serra do Elefante",
+   "stations": []
+  },
+  "pge:17961": {
+   "alt": "57",
+   "lat": -26.8445,
+   "lon": -49.0711,
+   "name": "Pelado",
+   "stations": [
+    {
+     "distance_m": 4717,
+     "id": "IBLUMENA15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4858,
+     "id": "IGASPA4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18083": {
+   "alt": "187",
+   "lat": -22.2027,
+   "lon": -42.0098,
+   "name": "Serra da Cruz",
+   "stations": [
+    {
+     "distance_m": 3374,
+     "id": "IMACA13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18084": {
+   "alt": "619",
+   "lat": -16.5341,
+   "lon": -41.5294,
+   "name": "SERRA DA CORUJA",
+   "stations": []
+  },
+  "pge:18086": {
+   "alt": "774",
+   "lat": -10.4296,
+   "lon": -39.338,
+   "name": "Monte Santo",
+   "stations": []
+  },
+  "pge:18162": {
+   "alt": "964",
+   "lat": -20.525,
+   "lon": -41.8972,
+   "name": "Rampa Portal da Lua",
+   "stations": []
+  },
+  "pge:18340": {
+   "alt": "689",
+   "lat": -22.4754,
+   "lon": -48.4306,
+   "name": "Rampa do Unhudo",
+   "stations": []
+  },
+  "pge:18340-lz": {
+   "alt": "507",
+   "lat": -22.4803,
+   "lon": -48.4234,
+   "name": "Rampa do Unhudo Landing",
+   "stations": []
+  },
+  "pge:18554": {
+   "alt": "407",
+   "lat": -28.2167,
+   "lon": -48.7764,
+   "name": "Morro do Toco",
+   "stations": []
+  },
+  "pge:18559": {
+   "alt": "0",
+   "lat": -12.8825,
+   "lon": -38.2809,
+   "name": "Buraquinhos",
+   "stations": []
+  },
+  "pge:18577": {
+   "alt": "1206",
+   "lat": -13.5953,
+   "lon": -41.8372,
+   "name": "Pico do gavi\u00e3o Rio de Contas",
+   "stations": []
+  },
+  "pge:18590": {
+   "alt": "801",
+   "lat": -19.7491,
+   "lon": -41.7348,
+   "name": "Rampa Ipanema Raul Fonseca",
+   "stations": []
+  },
+  "pge:18700": {
+   "alt": "59",
+   "lat": -9.6237,
+   "lon": -35.6987,
+   "name": "Parque Ecol\u00f3gico",
+   "stations": [
+    {
+     "distance_m": 4490,
+     "id": "IMACEI17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4751,
+     "id": "IMACEI19",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18700-lz": {
+   "alt": "53",
+   "lat": -9.6251,
+   "lon": -35.7001,
+   "name": "Parque Ecol\u00f3gico Landing",
+   "stations": [
+    {
+     "distance_m": 4302,
+     "id": "IMACEI17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4624,
+     "id": "IMACEI19",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18756": {
+   "alt": "695",
+   "lat": -13.9615,
+   "lon": -40.1842,
+   "name": "Rampa do Coruj\u00e3o",
+   "stations": []
+  },
+  "pge:18758": {
+   "alt": "39",
+   "lat": -4.95743,
+   "lon": -36.8793,
+   "name": "Praia Ponta do Mel",
+   "stations": []
+  },
+  "pge:18772": {
+   "alt": "266",
+   "lat": -7.04537,
+   "lon": -35.645,
+   "name": "Alagoa Grande (PB)",
+   "stations": []
+  },
+  "pge:18772-lz": {
+   "alt": "130",
+   "lat": -7.04961,
+   "lon": -35.6374,
+   "name": "Alagoa Grande (PB) Landing",
+   "stations": []
+  },
+  "pge:18775": {
+   "alt": "1082",
+   "lat": -22.8596,
+   "lon": -44.851,
+   "name": "Morrote dos Paim",
+   "stations": []
+  },
+  "pge:18775-lz": {
+   "alt": "927",
+   "lat": -22.8678,
+   "lon": -44.8538,
+   "name": "Morrote dos Paim Landing",
+   "stations": []
+  },
+  "pge:18783": {
+   "alt": "323",
+   "lat": -20.2358,
+   "lon": -40.4703,
+   "name": "Cariacica - Rampa Rancho Pedra Negra (ES)",
+   "stations": []
+  },
+  "pge:18783-lz": {
+   "alt": "77",
+   "lat": -20.2411,
+   "lon": -40.4572,
+   "name": "Cariacica - Rampa Rancho Pedra Negra (ES) Landing",
+   "stations": []
+  },
+  "pge:18816": {
+   "alt": "1150",
+   "lat": -25.3866,
+   "lon": -49.5525,
+   "name": "Morro do Cal",
+   "stations": []
+  },
+  "pge:18816-lz": {
+   "alt": "900",
+   "lat": -25.3799,
+   "lon": -49.5539,
+   "name": "Morro do Cal Landing",
+   "stations": []
+  },
+  "pge:19297": {
+   "alt": "1303",
+   "lat": -27.829,
+   "lon": -49.4738,
+   "name": "Bom Retiro (SC), Morro da Cruz",
+   "stations": []
+  },
+  "pge:19297-lz": {
+   "alt": "886",
+   "lat": -27.8064,
+   "lon": -49.4611,
+   "name": "Bom Retiro (SC), Morro da Cruz Landing",
+   "stations": []
+  },
+  "pge:19298": {
+   "alt": "1294",
+   "lat": -27.7286,
+   "lon": -49.4731,
+   "name": "Bom Retiro (SC), Costao do Frade",
+   "stations": []
+  },
+  "pge:19298-lz": {
+   "alt": "892",
+   "lat": -27.7129,
+   "lon": -49.4746,
+   "name": "Bom Retiro (SC), Costao do Frade Landing",
+   "stations": []
+  },
+  "pge:19299": {
+   "alt": "1169",
+   "lat": -27.8302,
+   "lon": -49.5097,
+   "name": "Bom Retiro (SC), Morro Do Claudio 2",
+   "stations": []
+  },
+  "pge:19299-lz": {
+   "alt": "893",
+   "lat": -27.8181,
+   "lon": -49.4999,
+   "name": "Bom Retiro (SC), Morro Do Claudio 2 Landing",
+   "stations": []
+  },
+  "pge:19350": {
+   "alt": "978",
+   "lat": -27.8117,
+   "lon": -49.472,
+   "name": "Bom Retiro (SC), Morro Do Opa",
+   "stations": []
+  },
+  "pge:19350-lz": {
+   "alt": "903",
+   "lat": -27.808,
+   "lon": -49.4684,
+   "name": "Bom Retiro (SC), Morro Do Opa Landing",
+   "stations": []
+  },
+  "pge:19370": {
+   "alt": "334",
+   "lat": -6.83152,
+   "lon": -35.4939,
+   "name": "Guarabira -Rampa Memorial Frei Damiao (PB)",
+   "stations": []
+  },
+  "pge:19370-lz": {
+   "alt": "140",
+   "lat": -6.83966,
+   "lon": -35.494,
+   "name": "Guarabira -Rampa Memorial Frei Damiao (PB) Landing",
+   "stations": []
+  },
+  "pge:19436": {
+   "alt": "49",
+   "lat": -19.3107,
+   "lon": -40.1244,
+   "name": "Fal\u00e9sia da Lagoa dos Len\u00e7ois",
+   "stations": []
+  },
+  "pge:19436-lz": {
+   "alt": "14",
+   "lat": -19.3092,
+   "lon": -40.1234,
+   "name": "Fal\u00e9sia da Lagoa dos Len\u00e7ois Landing",
+   "stations": []
+  },
+  "pge:19460": {
+   "alt": "767",
+   "lat": -22.5372,
+   "lon": -47.4648,
+   "name": "Limeira -Morro Azul (SP)",
+   "stations": []
+  },
+  "pge:19460-lz": {
+   "alt": "630",
+   "lat": -22.5423,
+   "lon": -47.4621,
+   "name": "Limeira -Morro Azul (SP) Landing",
+   "stations": []
+  },
+  "pge:19461": {
+   "alt": "59",
+   "lat": -19.225,
+   "lon": -40.2011,
+   "name": "Fal\u00e9sia da Lagoa Jesuina - RB",
+   "stations": []
+  },
+  "pge:19461-lz": {
+   "alt": "19",
+   "lat": -19.2215,
+   "lon": -40.2016,
+   "name": "Fal\u00e9sia da Lagoa Jesuina - RB Landing",
+   "stations": []
+  },
+  "pge:19470": {
+   "alt": "118",
+   "lat": -22.4154,
+   "lon": -41.969,
+   "name": "Pote (RJ)",
+   "stations": [
+    {
+     "distance_m": 3179,
+     "id": "IRIODA16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19470-lz": {
+   "alt": "31",
+   "lat": -22.4147,
+   "lon": -41.966,
+   "name": "Pote (RJ) Landing",
+   "stations": [
+    {
+     "distance_m": 3112,
+     "id": "IRIODA16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19473": {
+   "alt": "1243",
+   "lat": -21.3244,
+   "lon": -45.0097,
+   "name": "Rampa de Lavras",
+   "stations": []
+  },
+  "pge:19473-lz": {
+   "alt": "999",
+   "lat": -21.3182,
+   "lon": -45.0198,
+   "name": "Rampa de Lavras Landing",
+   "stations": []
+  },
+  "pge:19533": {
+   "alt": "439",
+   "lat": -19.8223,
+   "lon": -40.3339,
+   "name": "Aricanga",
+   "stations": []
+  },
+  "pge:19533-lz": {
+   "alt": "53",
+   "lat": -19.8298,
+   "lon": -40.327,
+   "name": "Aricanga Landing",
+   "stations": []
+  },
+  "pge:19602": {
+   "alt": "729",
+   "lat": -17.2636,
+   "lon": -52.7387,
+   "name": "Miltolandia",
+   "stations": []
+  },
+  "pge:19602-lz": {
+   "alt": "699",
+   "lat": -17.279,
+   "lon": -52.7218,
+   "name": "Miltolandia Landing",
+   "stations": []
+  },
+  "pge:19656": {
+   "alt": "926",
+   "lat": -22.5461,
+   "lon": -43.203,
+   "name": "Petropolis - Simeria",
+   "stations": [
+    {
+     "distance_m": 2366,
+     "id": "IPETRP25",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2688,
+     "id": "IPETRP17",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19657": {
+   "alt": "1372",
+   "lat": -21.6203,
+   "lon": -43.9235,
+   "name": "Santa Rita de Ibitipoca (MG)",
+   "stations": []
+  },
+  "pge:19680": {
+   "alt": "337",
+   "lat": -19.3269,
+   "lon": -40.2792,
+   "name": "Rampa do S\u00e3o Francisco - RB",
+   "stations": []
+  },
+  "pge:19680-lz": {
+   "alt": "103",
+   "lat": -19.3247,
+   "lon": -40.2673,
+   "name": "Rampa do S\u00e3o Francisco - RB Landing",
+   "stations": []
+  },
+  "pge:19685": {
+   "alt": "922",
+   "lat": -25.2739,
+   "lon": -49.9989,
+   "name": "Rampa Vila Velha",
+   "stations": []
+  },
+  "pge:19685-lz": {
+   "alt": "818",
+   "lat": -25.2679,
+   "lon": -49.9971,
+   "name": "Rampa Vila Velha Landing",
+   "stations": []
+  },
+  "pge:19689": {
+   "alt": "864",
+   "lat": -17.0972,
+   "lon": -44.022,
+   "name": "Sentinela",
+   "stations": []
+  },
+  "pge:19689-lz": {
+   "alt": "654",
+   "lat": -17.0999,
+   "lon": -44.0085,
+   "name": "Sentinela Landing",
+   "stations": []
+  },
+  "pge:19770": {
+   "alt": "338",
+   "lat": -19.4545,
+   "lon": -40.5542,
+   "name": "Sao Marcos",
+   "stations": []
+  },
+  "pge:19770-lz": {
+   "alt": "92",
+   "lat": -19.4507,
+   "lon": -40.5413,
+   "name": "Sao Marcos Landing",
+   "stations": []
+  },
+  "pge:19784": {
+   "alt": "547",
+   "lat": -18.9853,
+   "lon": -40.4369,
+   "name": "Rampa do Dourado - Vila Val\u00e9rio",
+   "stations": []
+  },
+  "pge:19784-lz": {
+   "alt": "211",
+   "lat": -18.9916,
+   "lon": -40.4261,
+   "name": "Rampa do Dourado - Vila Val\u00e9rio Landing",
+   "stations": []
+  },
+  "pge:19928": {
+   "alt": "652",
+   "lat": -18.7351,
+   "lon": -41.4595,
+   "name": "Rampa da Trindade",
+   "stations": []
+  },
+  "pge:19948": {
+   "alt": "564",
+   "lat": -22.3708,
+   "lon": -44.497,
+   "name": "Visconde de Mau\u00e1",
+   "stations": [
+    {
+     "distance_m": 1453,
+     "id": "IRESEN10",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:19951": {
+   "alt": "830",
+   "lat": -16.4427,
+   "lon": -49.0985,
+   "name": "Faz. Santa Branca",
+   "stations": []
+  },
+  "pge:19955": {
+   "alt": "445",
+   "lat": -16.0274,
+   "lon": -39.9213,
+   "name": "Salto da Divisa MG",
+   "stations": []
+  },
+  "pge:19967": {
+   "alt": "1020",
+   "lat": -20.2875,
+   "lon": -42.0696,
+   "name": "Ramoa Manhua\u00e7u",
+   "stations": []
+  },
+  "pge:19968": {
+   "alt": "387",
+   "lat": -22.4303,
+   "lon": -44.2887,
+   "name": "Porto Real - RJ",
+   "stations": []
+  },
+  "pge:19973": {
+   "alt": "1153",
+   "lat": -20.5123,
+   "lon": -44.7076,
+   "name": "lage",
+   "stations": []
+  },
+  "pge:19980": {
+   "alt": "306",
+   "lat": -24.425,
+   "lon": -53.166,
+   "name": "Nova Aurora - PR",
+   "stations": []
+  },
+  "pge:19981": {
+   "alt": "962",
+   "lat": -12.4579,
+   "lon": -41.4703,
+   "name": "Lencois - Pai Inacio",
+   "stations": []
+  },
+  "pge:19982": {
+   "alt": "849",
+   "lat": -26.256,
+   "lon": -53.411,
+   "name": "Rampa do Gobbi",
+   "stations": []
+  },
+  "pge:19994": {
+   "alt": "262",
+   "lat": -19.1712,
+   "lon": -40.7735,
+   "name": "Rampa de Lajinha do Pancas - ES",
+   "stations": []
+  },
+  "pge:19998": {
+   "alt": "892",
+   "lat": -25.6442,
+   "lon": -49.2671,
+   "name": "Sao Jose dos Pinhais",
+   "stations": []
+  },
+  "pge:20001": {
+   "alt": "339",
+   "lat": -23.6611,
+   "lon": -54.5694,
+   "name": "Sindicato Rural de Iguatemi MS",
+   "stations": [
+    {
+     "distance_m": 3479,
+     "id": "IIGUAT21",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:20028": {
+   "alt": "15",
+   "lat": -2.48858,
+   "lon": -44.2732,
+   "name": "Praia do \u00c3\u201dlho D\u00c2\u00b4agua - Acro",
+   "stations": []
+  },
+  "pge:20030": {
+   "alt": "1022",
+   "lat": -16.2705,
+   "lon": -48.9672,
+   "name": "Anapolis",
+   "stations": []
+  },
+  "pge:20032": {
+   "alt": "9",
+   "lat": -3.75153,
+   "lon": -38.4456,
+   "name": "Praia do Futuro",
+   "stations": [
+    {
+     "distance_m": 979,
+     "id": "IFORTA24",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:20036": {
+   "alt": "772",
+   "lat": -21.0732,
+   "lon": -45.554,
+   "name": "Little Church",
+   "stations": [
+    {
+     "distance_m": 2318,
+     "id": "IBOAES6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4901,
+     "id": "IBOAES7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:20059": {
+   "alt": "658",
+   "lat": -18.1205,
+   "lon": -50.6204,
+   "name": "Ouroana-GO",
+   "stations": []
+  },
+  "pge:20062": {
+   "alt": "3",
+   "lat": -2.88403,
+   "lon": -41.6348,
+   "name": "Praia do Atalaia - Luis Correia/PI",
+   "stations": []
+  },
+  "pge:20063": {
+   "alt": "1",
+   "lat": -2.47705,
+   "lon": -44.2226,
+   "name": "Praia do \ufffd?lho D\u00b4agua - Acro",
+   "stations": []
+  },
+  "pge:20072": {
+   "alt": "456",
+   "lat": -23.1829,
+   "lon": -52.4731,
+   "name": "Paranava\u00ed",
+   "stations": []
+  },
+  "pge:20084": {
+   "alt": "797",
+   "lat": -19.0254,
+   "lon": -41.0704,
+   "name": "Pico dos Abelheiros",
+   "stations": []
+  },
+  "pge:20089": {
+   "alt": "446",
+   "lat": -22.5288,
+   "lon": -44.0784,
+   "name": "Volta Redonda/Belvedere",
+   "stations": [
+    {
+     "distance_m": 2552,
+     "id": "IVOLTA18",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3037,
+     "id": "IVOLTA17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3707,
+     "id": "IVOLTA15",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:20091": {
+   "alt": "1009",
+   "lat": -23.3976,
+   "lon": -46.7068,
+   "name": "Morro do Pingo",
+   "stations": []
+  },
+  "pge:20096": {
+   "alt": "326",
+   "lat": -25.5216,
+   "lon": -53.3857,
+   "name": "Voo Lago Iguacu",
+   "stations": []
+  },
+  "pge:20097": {
+   "alt": "469",
+   "lat": -18.7353,
+   "lon": -41.3952,
+   "name": "Contestado",
+   "stations": []
+  },
+  "pge:20106": {
+   "alt": "862",
+   "lat": -25.1195,
+   "lon": -52.7922,
+   "name": "Paramotorsul",
+   "stations": []
+  },
+  "pge:20108": {
+   "alt": "857",
+   "lat": -25.9418,
+   "lon": -52.2268,
+   "name": "Voo Mangueirinha",
+   "stations": []
+  },
+  "pge:20109": {
+   "alt": "1",
+   "lat": -4.63612,
+   "lon": -37.5701,
+   "name": "retiriho",
+   "stations": []
+  },
+  "pge:20114": {
+   "alt": "1174",
+   "lat": -22.2304,
+   "lon": -46.5969,
+   "name": "Jacutinga-MG",
+   "stations": []
+  },
+  "pge:20116": {
+   "alt": "41",
+   "lat": -16.4406,
+   "lon": -39.0788,
+   "name": "porto",
+   "stations": []
+  },
+  "pge:20119": {
+   "alt": "848",
+   "lat": -20.7393,
+   "lon": -41.9537,
+   "name": "Caiana - Rampa Sul",
+   "stations": []
+  },
+  "pge:20126": {
+   "alt": "923",
+   "lat": -21.3006,
+   "lon": -47.0914,
+   "name": "Toca da On\u00e7a",
+   "stations": []
+  },
+  "pge:20331": {
+   "alt": "619",
+   "lat": -21.3357,
+   "lon": -48.4816,
+   "name": "decolagem em voou",
+   "stations": []
+  },
+  "pge:20355": {
+   "alt": "312",
+   "lat": -29.4458,
+   "lon": -51.1199,
+   "name": "Morro do Vento",
+   "stations": []
+  },
+  "pge:20375": {
+   "alt": "114",
+   "lat": -21.2032,
+   "lon": -41.8909,
+   "name": "Monte Verde",
+   "stations": []
+  },
+  "pge:20838": {
+   "alt": "203",
+   "lat": -23.1879,
+   "lon": -44.3176,
+   "name": "Big Island RJ - Aventureiro Beach",
+   "stations": []
+  },
+  "pge:21232": {
+   "alt": "929",
+   "lat": -22.5384,
+   "lon": -43.228,
+   "name": "Parque Sao Vicente PSV",
+   "stations": [
+    {
+     "distance_m": 1706,
+     "id": "IPETRP25",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2984,
+     "id": "IPETRP17",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21232-lz": {
+   "alt": "26",
+   "lat": -22.5769,
+   "lon": -43.275,
+   "name": "Parque Sao Vicente PSV Landing",
+   "stations": []
+  },
+  "pge:21235": {
+   "alt": "1200",
+   "lat": -20.2156,
+   "lon": -42.2207,
+   "name": "Rampa do Fi\u00e9",
+   "stations": []
+  },
+  "pge:21235-lz": {
+   "alt": "660",
+   "lat": -20.2166,
+   "lon": -42.2443,
+   "name": "Rampa do Fi\u00e9 Landing",
+   "stations": []
+  },
+  "pge:21257": {
+   "alt": "537",
+   "lat": -5.06974,
+   "lon": -39.0434,
+   "name": "Pedra dos Ventos",
+   "stations": []
+  },
+  "pge:21257-lz": {
+   "alt": "197",
+   "lat": -5.07752,
+   "lon": -39.0364,
+   "name": "Juatama",
+   "stations": []
+  },
+  "pge:21270": {
+   "alt": "183",
+   "lat": -6.43896,
+   "lon": -37.079,
+   "name": "Caico (RN)",
+   "stations": [
+    {
+     "distance_m": 3044,
+     "id": "ICAIC4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21279": {
+   "alt": "821",
+   "lat": -12.8537,
+   "lon": -39.4758,
+   "name": "Serra do Jiboia (BA)",
+   "stations": []
+  },
+  "pge:21280": {
+   "alt": "492",
+   "lat": -26.5231,
+   "lon": -49.1545,
+   "name": "Malwee (SC)",
+   "stations": []
+  },
+  "pge:21281": {
+   "alt": "353",
+   "lat": -26.7956,
+   "lon": -48.7712,
+   "name": "Navegantes -Escalvado (SC)",
+   "stations": []
+  },
+  "pge:21336": {
+   "alt": "825",
+   "lat": -22.2615,
+   "lon": -47.672,
+   "name": "Corumbatai (SP)",
+   "stations": [
+    {
+     "distance_m": 4905,
+     "id": "ICORUM27",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21371": {
+   "alt": "347",
+   "lat": -23.0278,
+   "lon": -44.1413,
+   "name": "Mangaritaba -Concei\u00e7\u00e3o de Jacare\u00ed (RJ)",
+   "stations": []
+  },
+  "pge:21387": {
+   "alt": "276",
+   "lat": -20.3659,
+   "lon": -40.4577,
+   "name": "Viana - Rampa do Urubu (ES)",
+   "stations": []
+  },
+  "pge:21387-lz": {
+   "alt": "33",
+   "lat": -20.3611,
+   "lon": -40.4523,
+   "name": "Viana - Rampa do Urubu (ES) Landing",
+   "stations": []
+  },
+  "pge:21558": {
+   "alt": "738",
+   "lat": -18.5307,
+   "lon": -41.399,
+   "name": "Rampa do S\u00e3o Jos\u00e9 do Divino",
+   "stations": []
+  },
+  "pge:21619": {
+   "alt": "952",
+   "lat": -19.6124,
+   "lon": -43.1462,
+   "name": "SERRA DOS 12 - ITABIRA",
+   "stations": []
+  },
+  "pge:21668": {
+   "alt": "563",
+   "lat": -20.3332,
+   "lon": -54.6874,
+   "name": "Morro do Ernesto",
+   "stations": []
+  },
+  "pge:21669": {
+   "alt": "732",
+   "lat": -19.2151,
+   "lon": -57.6705,
+   "name": "Tromba dos Macacos",
+   "stations": []
+  },
+  "pge:21670": {
+   "alt": "728",
+   "lat": -19.265,
+   "lon": -57.6156,
+   "name": "Geraldo",
+   "stations": []
+  },
+  "pge:21727": {
+   "alt": "327",
+   "lat": -20.3952,
+   "lon": -40.5161,
+   "name": "Viana - Rampa do Cruzeiro",
+   "stations": []
+  },
+  "pge:21727-lz": {
+   "alt": "7",
+   "lat": -20.3847,
+   "lon": -40.503,
+   "name": "Viana - Rampa do Cruzeiro Landing",
+   "stations": []
+  },
+  "pge:21844": {
+   "alt": "962",
+   "lat": -11.6659,
+   "lon": -40.8604,
+   "name": "mira serra ba",
+   "stations": []
+  },
+  "pge:21932": {
+   "alt": "67",
+   "lat": -26.932,
+   "lon": -48.631,
+   "name": "RAMPA ZIZO - Itaja\u00ed",
+   "stations": [
+    {
+     "distance_m": 3909,
+     "id": "IITAJA19",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21941": {
+   "alt": "1254",
+   "lat": -21.5752,
+   "lon": -46.0154,
+   "name": "Serra dos Alem\u00e3es - Serrania MG",
+   "stations": []
+  },
+  "pge:21941-lz": {
+   "alt": "1252",
+   "lat": -21.5751,
+   "lon": -46.0155,
+   "name": "Serra dos Alem\u00e3es - Serrania MG Landing",
+   "stations": []
+  },
+  "pge:21973": {
+   "alt": "690",
+   "lat": -23.2301,
+   "lon": -49.6776,
+   "name": "Pedra do \u00cdndio (Ribeir\u00e3o Claro)",
+   "stations": []
+  },
+  "pge:21979": {
+   "alt": "1422",
+   "lat": -21.9255,
+   "lon": -45.9579,
+   "name": "S\u00e3o Jo\u00e3o da Mata",
+   "stations": []
+  },
+  "pge:22038": {
+   "alt": "1193",
+   "lat": -21.1432,
+   "lon": -44.2967,
+   "name": "Rampa do Lenheiro - S\u00e3o Jo\u00e3o del-Rei",
+   "stations": []
+  },
+  "pge:22127": {
+   "alt": "839",
+   "lat": -22.929,
+   "lon": -48.3609,
+   "name": "Botucatu",
+   "stations": []
+  },
+  "pge:22205": {
+   "alt": "412",
+   "lat": -18.4286,
+   "lon": -40.8486,
+   "name": "Rampa Para\u00edso",
+   "stations": []
+  },
+  "pge:22271": {
+   "alt": "519",
+   "lat": -4.94799,
+   "lon": -39.2891,
+   "name": "Algod\u00f5es - Pedra do Rel\u00e2mpago",
+   "stations": []
+  },
+  "pge:22273": {
+   "alt": "641",
+   "lat": -20.7334,
+   "lon": -41.4611,
+   "name": "Rampa do Pombal",
+   "stations": []
+  },
+  "pge:22273-lz": {
+   "alt": "116",
+   "lat": -20.7562,
+   "lon": -41.4573,
+   "name": "Campo de Rive",
+   "stations": []
+  },
+  "pge:22282": {
+   "alt": "888",
+   "lat": -20.7755,
+   "lon": -41.7045,
+   "name": "Rampa Asas do Capara\u00f3",
+   "stations": []
+  },
+  "pge:22287": {
+   "alt": "817",
+   "lat": -20.6655,
+   "lon": -41.6587,
+   "name": "Vargem Grande",
+   "stations": []
+  },
+  "pge:22287-lz": {
+   "alt": "656",
+   "lat": -20.668,
+   "lon": -41.6542,
+   "name": "Vargem Grande Landing",
+   "stations": []
+  },
+  "pge:22336": {
+   "alt": "786",
+   "lat": -20.8095,
+   "lon": -41.5218,
+   "name": "Rampa Serra da Roseira",
+   "stations": []
+  },
+  "pge:22336-lz": {
+   "alt": "323",
+   "lat": -20.805,
+   "lon": -41.5416,
+   "name": "\u00c1gua Limpa",
+   "stations": []
+  },
+  "pge:22375": {
+   "alt": "524",
+   "lat": -29.6917,
+   "lon": -53.2138,
+   "name": "Cerro da Figueira",
+   "stations": []
+  },
+  "pge:22375-lz": {
+   "alt": "73",
+   "lat": -29.7176,
+   "lon": -53.2137,
+   "name": "Landing",
+   "stations": []
+  },
+  "pge:22421": {
+   "alt": "1359",
+   "lat": -20.39,
+   "lon": -41.4823,
+   "name": "Rampa Asas Do Vale",
+   "stations": []
+  },
+  "pge:22421-lz": {
+   "alt": "729",
+   "lat": -20.3832,
+   "lon": -41.51,
+   "name": "Rampa Asas Do Vale Landing",
+   "stations": []
+  },
+  "pge:22422": {
+   "alt": "1155",
+   "lat": -20.1957,
+   "lon": -41.6522,
+   "name": "Rampa Areado",
+   "stations": []
+  },
+  "pge:22422-lz": {
+   "alt": "560",
+   "lat": -20.1792,
+   "lon": -41.6494,
+   "name": "Rampa Areado Landing",
+   "stations": []
+  },
+  "pge:22441": {
+   "alt": "1514",
+   "lat": -22.5796,
+   "lon": -45.8061,
+   "name": "Parais\u00f3polis (MG) -Rampa do Machad\u00e3o",
+   "stations": []
+  },
+  "pge:22486": {
+   "alt": "884",
+   "lat": -25.4684,
+   "lon": -49.1218,
+   "name": "Paramotor-PR",
+   "stations": []
+  },
+  "pge:22514": {
+   "alt": "623",
+   "lat": -14.528,
+   "lon": -59.4664,
+   "name": "Conquista D'Oeste",
+   "stations": []
+  },
+  "pge:22523": {
+   "alt": "427",
+   "lat": -28.5303,
+   "lon": -49.2631,
+   "name": "Morro da Lagoa (MDL)",
+   "stations": []
+  },
+  "pge:22532": {
+   "alt": "50",
+   "lat": -28.594,
+   "lon": -48.8179,
+   "name": "Farol de Santa Marta",
+   "stations": [
+    {
+     "distance_m": 3293,
+     "id": "ILAGUN63",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22533": {
+   "alt": "42",
+   "lat": -28.2169,
+   "lon": -48.6683,
+   "name": "Divin\u00e9ia",
+   "stations": [
+    {
+     "distance_m": 2523,
+     "id": "IIMBIT17",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22534": {
+   "alt": "0",
+   "lat": -28.9415,
+   "lon": -49.3603,
+   "name": "Winch Take Off - Dia de Voo Parapente",
+   "stations": []
+  },
+  "pge:22535": {
+   "alt": "147",
+   "lat": -29.4573,
+   "lon": -49.9382,
+   "name": "Tr\u00eas Cachoeiras",
+   "stations": []
+  },
+  "pge:22536": {
+   "alt": "120",
+   "lat": -27.4066,
+   "lon": -48.4181,
+   "name": "Praia Brava - E, NE",
+   "stations": []
+  },
+  "pge:22537": {
+   "alt": "116",
+   "lat": -27.3895,
+   "lon": -48.4144,
+   "name": "Praia Brava - SE",
+   "stations": []
+  },
+  "pge:22538": {
+   "alt": "272",
+   "lat": -27.4771,
+   "lon": -48.4299,
+   "name": "Rio Vermelho",
+   "stations": []
+  },
+  "pge:22539": {
+   "alt": "41",
+   "lat": -27.4484,
+   "lon": -48.3687,
+   "name": "Santinho - S SE",
+   "stations": []
+  },
+  "pge:22540": {
+   "alt": "74",
+   "lat": -27.7558,
+   "lon": -48.5005,
+   "name": "Matadeiro",
+   "stations": [
+    {
+     "distance_m": 4157,
+     "id": "IFLORI67",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4440,
+     "id": "IFLORI66",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4455,
+     "id": "IFLORI165",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22541": {
+   "alt": "350",
+   "lat": -28.8362,
+   "lon": -49.7798,
+   "name": "Rampa do Bode",
+   "stations": [
+    {
+     "distance_m": 1677,
+     "id": "ITIMBD1",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:22546": {
+   "alt": "1070",
+   "lat": -22.1529,
+   "lon": -42.5466,
+   "name": "Rampa do Mois\u00e9s",
+   "stations": []
+  },
+  "pge:22547": {
+   "alt": "1095",
+   "lat": -22.1276,
+   "lon": -42.6691,
+   "name": "Caramandu",
+   "stations": []
+  },
+  "pge:22547-lz": {
+   "alt": "599",
+   "lat": -22.1127,
+   "lon": -42.6488,
+   "name": "Caramandu Landing",
+   "stations": []
+  },
+  "pge:22549": {
+   "alt": "227",
+   "lat": -27.4151,
+   "lon": -48.4166,
+   "name": "Cachoeira do Bom Jesus - W NW",
+   "stations": []
+  },
+  "pge:22549-lz": {
+   "alt": "",
+   "lat": -27.4165,
+   "lon": -48.4298,
+   "name": "Praia",
+   "stations": []
+  },
+  "pge:22553": {
+   "alt": "264",
+   "lat": -27.5914,
+   "lon": -48.4716,
+   "name": "Lagoa da Concei\u00e7\u00e3o - HG",
+   "stations": [
+    {
+     "distance_m": 3039,
+     "id": "IFLORI30",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3781,
+     "id": "IFLORI239",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4217,
+     "id": "IFLORI230",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4448,
+     "id": "IFLORI249",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22562": {
+   "alt": "1196",
+   "lat": -22.1333,
+   "lon": -42.6178,
+   "name": "Rampa da Fazenda Dona Mariana",
+   "stations": []
+  },
+  "pge:22588": {
+   "alt": "516",
+   "lat": -21.7182,
+   "lon": -42.215,
+   "name": "Itaocara",
+   "stations": []
+  },
+  "pge:22588-lz": {
+   "alt": "82",
+   "lat": -21.7041,
+   "lon": -42.23,
+   "name": "Itaocara Landing",
+   "stations": []
+  },
+  "pge:22589": {
+   "alt": "919",
+   "lat": -22.0532,
+   "lon": -42.6393,
+   "name": "Pamparr\u00e3o",
+   "stations": []
+  },
+  "pge:22589-lz": {
+   "alt": "294",
+   "lat": -22.0318,
+   "lon": -42.656,
+   "name": "Fazenda do Eires",
+   "stations": []
+  },
+  "pge:22590": {
+   "alt": "1130",
+   "lat": -22.2486,
+   "lon": -42.3338,
+   "name": "Z\u00e9 Guerreiro",
+   "stations": []
+  },
+  "pge:22590-lz": {
+   "alt": "680",
+   "lat": -22.2437,
+   "lon": -42.3218,
+   "name": "Z\u00e9 Guerreiro Landing",
+   "stations": []
+  },
+  "pge:22591": {
+   "alt": "1059",
+   "lat": -22.1993,
+   "lon": -42.1977,
+   "name": "Serra das Almas",
+   "stations": []
+  },
+  "pge:22591-lz": {
+   "alt": "649",
+   "lat": -22.1915,
+   "lon": -42.2072,
+   "name": "Serra das Almas Landing",
+   "stations": []
+  },
+  "pge:22592": {
+   "alt": "1127",
+   "lat": -22.2517,
+   "lon": -42.2704,
+   "name": "Jorge Tardin",
+   "stations": []
+  },
+  "pge:22592-lz": {
+   "alt": "650",
+   "lat": -22.2348,
+   "lon": -42.2865,
+   "name": "Jorge Tardin Landing",
+   "stations": []
+  },
+  "pge:22593": {
+   "alt": "1204",
+   "lat": -22.2481,
+   "lon": -42.6515,
+   "name": "Conquista",
+   "stations": []
+  },
+  "pge:22593-lz": {
+   "alt": "1022",
+   "lat": -22.2418,
+   "lon": -42.6501,
+   "name": "Conquista Landing",
+   "stations": []
+  },
+  "pge:22609": {
+   "alt": "1211",
+   "lat": -14.4567,
+   "lon": -42.9186,
+   "name": "Candiba",
+   "stations": []
+  },
+  "pge:22609-lz": {
+   "alt": "672",
+   "lat": -14.446,
+   "lon": -42.892,
+   "name": "Official landing Candiba spot",
+   "stations": []
+  },
+  "pge:22610": {
+   "alt": "990",
+   "lat": -21.6289,
+   "lon": -47.3932,
+   "name": "Espanhola",
+   "stations": []
+  },
+  "pge:22627": {
+   "alt": "837",
+   "lat": -22.0444,
+   "lon": -42.5225,
+   "name": "Duas Barras - Rampa Sul",
+   "stations": []
+  },
+  "pge:22627-lz": {
+   "alt": "557",
+   "lat": -22.0477,
+   "lon": -42.5155,
+   "name": "Duas Barras - Rampa Sul Landing",
+   "stations": []
+  },
+  "pge:22630": {
+   "alt": "178",
+   "lat": -22.4769,
+   "lon": -42.6416,
+   "name": "Cachoeiras de Macacu",
+   "stations": []
+  },
+  "pge:22630-lz": {
+   "alt": "38",
+   "lat": -22.4758,
+   "lon": -42.6502,
+   "name": "Cachoeiras de Macacu Landing",
+   "stations": []
+  },
+  "pge:22663": {
+   "alt": "544",
+   "lat": -19.2823,
+   "lon": -40.4103,
+   "name": "Rampa do Cleiton - Rio Bananal",
+   "stations": []
+  },
+  "pge:22669": {
+   "alt": "806",
+   "lat": -20.3178,
+   "lon": -41.6197,
+   "name": "Lago Kite Surf - Asas do Vale",
+   "stations": []
+  },
+  "pge:22678": {
+   "alt": "232",
+   "lat": -19.9211,
+   "lon": -41.5138,
+   "name": "Lago Kite Surf 2 - Asas do Vale",
+   "stations": []
+  },
+  "pge:22680": {
+   "alt": "356",
+   "lat": -29.655,
+   "lon": -53.8128,
+   "name": "Santa Maria - PNMM F\u00eamea",
+   "stations": [
+    {
+     "distance_m": 1585,
+     "id": "ISANTA870",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4337,
+     "id": "ISANTAMA1745",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22680-lz": {
+   "alt": "125",
+   "lat": -29.6627,
+   "lon": -53.8197,
+   "name": "Lar Metodista",
+   "stations": [
+    {
+     "distance_m": 1029,
+     "id": "ISANTA870",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3555,
+     "id": "ISANTAMA1745",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22685": {
+   "alt": "856",
+   "lat": -20.9245,
+   "lon": -42.7359,
+   "name": "Pico do Pont\u00e3o",
+   "stations": []
+  },
+  "pge:22719": {
+   "alt": "132",
+   "lat": -23.0295,
+   "lon": -43.4879,
+   "name": "Morro do Rangel",
+   "stations": [
+    {
+     "distance_m": 3253,
+     "id": "IRIODE165",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22720": {
+   "alt": "181",
+   "lat": -22.9396,
+   "lon": -43.6292,
+   "name": "Rio Rural",
+   "stations": []
+  },
+  "pge:22724": {
+   "alt": "479",
+   "lat": -29.5809,
+   "lon": -53.3983,
+   "name": "Faxinal - Cerro Comprido / S\u00e3o Pio S",
+   "stations": []
+  },
+  "pge:22724-lz": {
+   "alt": "56",
+   "lat": -29.5887,
+   "lon": -53.425,
+   "name": "Pouso S\u00e3o Pio",
+   "stations": [
+    {
+     "distance_m": 3577,
+     "id": "ISOJOO77",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22725": {
+   "alt": "396",
+   "lat": -29.5009,
+   "lon": -54.7274,
+   "name": "Jaguari - Chapad\u00e3o SE",
+   "stations": []
+  },
+  "pge:22726": {
+   "alt": "321",
+   "lat": -29.643,
+   "lon": -53.7925,
+   "name": "Itaara - Bernardino",
+   "stations": [
+    {
+     "distance_m": 3428,
+     "id": "IITAARA2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3482,
+     "id": "ISANTA870",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22727": {
+   "alt": "295",
+   "lat": -29.6223,
+   "lon": -53.8906,
+   "name": "Santa Maria - Morro do Jos\u00e9",
+   "stations": []
+  },
+  "pge:22729": {
+   "alt": "396",
+   "lat": -29.5014,
+   "lon": -54.7291,
+   "name": "Jaguari - Chapad\u00e3o SW",
+   "stations": []
+  },
+  "pge:22748": {
+   "alt": "1125",
+   "lat": -20.4296,
+   "lon": -45.1275,
+   "name": "Serra de Itapecerica (MG)",
+   "stations": []
+  },
+  "pge:22756": {
+   "alt": "833",
+   "lat": -23.2308,
+   "lon": -49.9037,
+   "name": "Rampa do Banana",
+   "stations": []
+  },
+  "pge:22757": {
+   "alt": "799",
+   "lat": -23.2611,
+   "lon": -49.7947,
+   "name": "Rampa da Ruvina (AVOARC)",
+   "stations": []
+  },
+  "pge:22759": {
+   "alt": "253",
+   "lat": -30.5012,
+   "lon": -53.3333,
+   "name": "Ca\u00e7apava - Oscarino E",
+   "stations": []
+  },
+  "pge:22760": {
+   "alt": "237",
+   "lat": -30.4994,
+   "lon": -53.3334,
+   "name": "Ca\u00e7apava - Oscarino NE",
+   "stations": []
+  },
+  "pge:22761": {
+   "alt": "324",
+   "lat": -29.4569,
+   "lon": -53.4785,
+   "name": "Nova Palma - Mazzardo S",
+   "stations": [
+    {
+     "distance_m": 4643,
+     "id": "INOVAP5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22767": {
+   "alt": "774",
+   "lat": -11.3917,
+   "lon": -42.1094,
+   "name": "Uiba\u00ed",
+   "stations": []
+  },
+  "pge:22772": {
+   "alt": "1200",
+   "lat": -18.9126,
+   "lon": -47.0037,
+   "name": "Patroc\u00ednio Christ Paragliding Ramp",
+   "stations": []
+  },
+  "pge:22772-lz": {
+   "alt": "971",
+   "lat": -18.9058,
+   "lon": -46.997,
+   "name": "Larger Left side landing field",
+   "stations": []
+  },
+  "pge:22773": {
+   "alt": "937",
+   "lat": -18.2594,
+   "lon": -47.0954,
+   "name": "Coromandel Cruzeiro Paragliding Ramp",
+   "stations": []
+  },
+  "pge:22773-lz": {
+   "alt": "800",
+   "lat": -18.2724,
+   "lon": -47.0868,
+   "name": "Landing",
+   "stations": []
+  },
+  "pge:22774": {
+   "alt": "1055",
+   "lat": -18.6185,
+   "lon": -46.3954,
+   "name": "Patos de Minas Paragliding Hill E/NE/SE 50m",
+   "stations": []
+  },
+  "pge:22774-lz": {
+   "alt": "1027",
+   "lat": -18.619,
+   "lon": -46.3939,
+   "name": "Landing before power line.",
+   "stations": []
+  },
+  "pge:22788": {
+   "alt": "148",
+   "lat": -27.3111,
+   "lon": -48.5426,
+   "name": "Praia de Palmas",
+   "stations": []
+  },
+  "pge:22789": {
+   "alt": "484",
+   "lat": -20.7673,
+   "lon": -40.7991,
+   "name": "Iconha - Rampa de Solid\u00e3o",
+   "stations": []
+  },
+  "pge:22789-lz": {
+   "alt": "41",
+   "lat": -20.7746,
+   "lon": -40.79,
+   "name": "Iconha - Rampa de Solid\u00e3o Landing",
+   "stations": []
+  },
+  "pge:22790": {
+   "alt": "381",
+   "lat": -22.5145,
+   "lon": -42.9856,
+   "name": "Guapimirim - Barreirinha",
+   "stations": []
+  },
+  "pge:22790-lz": {
+   "alt": "47",
+   "lat": -22.5175,
+   "lon": -42.9699,
+   "name": "Guapimirim - Barreirinha Landing",
+   "stations": []
+  },
+  "pge:22791": {
+   "alt": "706",
+   "lat": -21.9552,
+   "lon": -42.5574,
+   "name": "Carmo - Saibreira",
+   "stations": []
+  },
+  "pge:22791-lz": {
+   "alt": "369",
+   "lat": -21.9491,
+   "lon": -42.5699,
+   "name": "Carmo - Saibreira Landing",
+   "stations": []
+  },
+  "pge:22792": {
+   "alt": "408",
+   "lat": -22.8133,
+   "lon": -42.5439,
+   "name": "Rio Bonito - Rampa Sul",
+   "stations": []
+  },
+  "pge:22874": {
+   "alt": "28",
+   "lat": -21.1518,
+   "lon": -40.8905,
+   "name": "Fal\u00e9sias de Marata\u00edzes",
+   "stations": []
+  },
+  "pge:22884": {
+   "alt": "29",
+   "lat": -20.4249,
+   "lon": -40.321,
+   "name": "Morro da Concha",
+   "stations": []
+  },
+  "pge:22930": {
+   "alt": "847",
+   "lat": -21.3384,
+   "lon": -42.2231,
+   "name": "Rampa da Serra da Ventania-Miracema-RJ",
+   "stations": []
+  },
+  "pge:22945": {
+   "alt": "1139",
+   "lat": -22.3696,
+   "lon": -42.9854,
+   "name": "Pedra da Tartaruga",
+   "stations": []
+  },
+  "pge:22945-lz": {
+   "alt": "970",
+   "lat": -22.3676,
+   "lon": -42.9795,
+   "name": "Pedra da Tartaruga Landing",
+   "stations": []
+  },
+  "pge:22947": {
+   "alt": "658",
+   "lat": -21.6366,
+   "lon": -42.2375,
+   "name": "RAMPA DE VOO LIVRE ANT\u00d4NIO MACHADO BRUM SERRA DA PRATA",
+   "stations": []
+  },
+  "pge:22966": {
+   "alt": "773",
+   "lat": -21.674,
+   "lon": -43.1378,
+   "name": "Rampa de Machados",
+   "stations": []
+  },
+  "pge:22984": {
+   "alt": "229",
+   "lat": -23.7791,
+   "lon": -45.6372,
+   "name": "Boi\u00e7ucanga",
+   "stations": [
+    {
+     "distance_m": 3687,
+     "id": "ISOSEB21",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23022": {
+   "alt": "1372",
+   "lat": -14.204,
+   "lon": -47.5849,
+   "name": "Rampa do Vale Verde",
+   "stations": []
+  },
+  "pge:23023": {
+   "alt": "1259",
+   "lat": -14.0852,
+   "lon": -47.4926,
+   "name": "Rampa da \u00c1gua Fria",
+   "stations": []
+  },
+  "pge:23024": {
+   "alt": "1313",
+   "lat": -14.1377,
+   "lon": -47.6697,
+   "name": "Rampa do Burac\u00e3o",
+   "stations": []
+  },
+  "pge:23025": {
+   "alt": "1368",
+   "lat": -14.1216,
+   "lon": -47.6473,
+   "name": "Rampa da Baleia",
+   "stations": []
+  },
+  "pge:23026": {
+   "alt": "1092",
+   "lat": -14.2721,
+   "lon": -47.5297,
+   "name": "Morrote da Veredas",
+   "stations": []
+  },
+  "pge:23027": {
+   "alt": "1013",
+   "lat": -15.512,
+   "lon": -47.2928,
+   "name": "Rampa de Formosa",
+   "stations": [
+    {
+     "distance_m": 4051,
+     "id": "IFORMO31",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23037": {
+   "alt": "416",
+   "lat": -10.7793,
+   "lon": -37.352,
+   "name": "Serra Comprida",
+   "stations": []
+  },
+  "pge:23039": {
+   "alt": "28",
+   "lat": -10.0201,
+   "lon": -36.0138,
+   "name": "Jequi\u00e1 da Praia",
+   "stations": []
+  },
+  "pge:23040": {
+   "alt": "1020",
+   "lat": -15.8375,
+   "lon": -47.8657,
+   "name": "Morro da Asa Delta",
+   "stations": [
+    {
+     "distance_m": 3600,
+     "id": "IBRASL104",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23041": {
+   "alt": "916",
+   "lat": -14.4276,
+   "lon": -46.5108,
+   "name": "Rampa de Voo Livre C\u00e9u do Cerrado",
+   "stations": []
+  },
+  "pge:23124": {
+   "alt": "1041",
+   "lat": -20.7235,
+   "lon": -47.0192,
+   "name": "GOIANASES - NE L",
+   "stations": []
+  },
+  "pge:23125": {
+   "alt": "1224",
+   "lat": -20.5262,
+   "lon": -46.9941,
+   "name": "Rampa do Caf\u00e9 - L SE",
+   "stations": []
+  },
+  "pge:23163": {
+   "alt": "555",
+   "lat": -14.8429,
+   "lon": -56.5751,
+   "name": "Rampa Evandro Bussolaro - Ros\u00e1rio Oeste",
+   "stations": []
+  },
+  "pge:23164": {
+   "alt": "418",
+   "lat": -15.0227,
+   "lon": -55.6991,
+   "name": "Rampa do Marc\u00e3o - Pisca - Lago do Manso",
+   "stations": []
+  },
+  "pge:23165": {
+   "alt": "376",
+   "lat": -15.0257,
+   "lon": -55.7043,
+   "name": "Rampa do Japa - Pisca - Lago do Manso",
+   "stations": []
+  },
+  "pge:23180": {
+   "alt": "620",
+   "lat": -9.23274,
+   "lon": -40.69,
+   "name": "Petrolina-PE",
+   "stations": []
+  },
+  "pge:23180-lz": {
+   "alt": "475",
+   "lat": -9.22717,
+   "lon": -40.6824,
+   "name": "Petrolina-PE Landing",
+   "stations": []
+  },
+  "pge:23182": {
+   "alt": "552",
+   "lat": -9.40474,
+   "lon": -40.8116,
+   "name": "Rampa Sobradinho",
+   "stations": []
+  },
+  "pge:23367": {
+   "alt": "1055",
+   "lat": -21.3986,
+   "lon": -42.9663,
+   "name": "Pedra do Rel\u00f3gio",
+   "stations": []
+  },
+  "pge:23555": {
+   "alt": "1001",
+   "lat": -23.5782,
+   "lon": -45.8893,
+   "name": "Sales\u00f3polis - Rampa do Pinheirinho",
+   "stations": []
+  },
+  "pge:23606": {
+   "alt": "1444",
+   "lat": -20.1463,
+   "lon": -42.1576,
+   "name": "Vila de fatima",
+   "stations": []
+  },
+  "pge:23618": {
+   "alt": "1052",
+   "lat": -22.9559,
+   "lon": -46.2845,
+   "name": "Rampa de Joan\u00f3polis",
+   "stations": [
+    {
+     "distance_m": 2021,
+     "id": "IJOANP2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23619": {
+   "alt": "1430",
+   "lat": -22.8169,
+   "lon": -46.249,
+   "name": "Extrema - Pico do Lobo Guar\u00e1 face Sul",
+   "stations": []
+  },
+  "pge:23636": {
+   "alt": "1290",
+   "lat": -22.62,
+   "lon": -46.6776,
+   "name": "Serra Negra - Alto da Serra",
+   "stations": []
+  },
+  "pge:23637": {
+   "alt": "820",
+   "lat": -22.52,
+   "lon": -47.9297,
+   "name": "S\u00e3o Pedro - Rampa do Cristo",
+   "stations": []
+  },
+  "pge:23638": {
+   "alt": "1459",
+   "lat": -22.5693,
+   "lon": -45.2255,
+   "name": "Rampa de Piquete",
+   "stations": []
+  },
+  "pge:23639": {
+   "alt": "2531",
+   "lat": -22.381,
+   "lon": -44.7032,
+   "name": "Parque Nacional do Itatiaia",
+   "stations": [
+    {
+     "distance_m": 457,
+     "id": "IRESEN17",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:23647": {
+   "alt": "1950",
+   "lat": -22.8812,
+   "lon": -46.0019,
+   "name": "Pico Pedra da On\u00e7a - SFX",
+   "stations": []
+  },
+  "pge:23658": {
+   "alt": "2363",
+   "lat": -22.5019,
+   "lon": -45.1211,
+   "name": "Pico dos Marins",
+   "stations": []
+  },
+  "pge:23659": {
+   "alt": "1426",
+   "lat": -22.61,
+   "lon": -45.6158,
+   "name": "Luminosa - MG",
+   "stations": []
+  },
+  "pge:23661": {
+   "alt": "1506",
+   "lat": -22.5609,
+   "lon": -45.4803,
+   "name": "Rampa de Pirangu\u00e7u",
+   "stations": []
+  },
+  "pge:23663": {
+   "alt": "208",
+   "lat": -23.6253,
+   "lon": -45.3694,
+   "name": "Caraguatatuba - Martin de S\u00e1",
+   "stations": []
+  },
+  "pge:23707": {
+   "alt": "476",
+   "lat": -22.6106,
+   "lon": -43.2595,
+   "name": "Ja\u00fa",
+   "stations": []
+  },
+  "pge:23725": {
+   "alt": "1628",
+   "lat": -22.901,
+   "lon": -46.3404,
+   "name": "Pedra das Flores - face Sul",
+   "stations": [
+    {
+     "distance_m": 3788,
+     "id": "IJOANP4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23726": {
+   "alt": "1609",
+   "lat": -22.8984,
+   "lon": -46.3407,
+   "name": "Pedra das Flores - face Norte",
+   "stations": [
+    {
+     "distance_m": 3881,
+     "id": "IJOANP4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23727": {
+   "alt": "1812",
+   "lat": -22.7525,
+   "lon": -45.504,
+   "name": "Deck KTR Itapeva",
+   "stations": []
+  },
+  "pge:23728": {
+   "alt": "1224",
+   "lat": -23.1613,
+   "lon": -46.5306,
+   "name": "Pedra Grande Alterenativo - Rampa do Cabelo",
+   "stations": []
+  },
+  "pge:23729": {
+   "alt": "1100",
+   "lat": -23.1551,
+   "lon": -46.5297,
+   "name": "Pedra Grande arternativo - trilha curta",
+   "stations": []
+  },
+  "pge:23730": {
+   "alt": "1435",
+   "lat": -22.8161,
+   "lon": -46.2488,
+   "name": "Extrema - Pico do Lobo Guara face Norte",
+   "stations": []
+  },
+  "pge:23731": {
+   "alt": "1472",
+   "lat": -22.1241,
+   "lon": -46.488,
+   "name": "Pedra do Elefante",
+   "stations": []
+  },
+  "pge:23732": {
+   "alt": "2792",
+   "lat": -22.4281,
+   "lon": -44.8431,
+   "name": "Pedra da Mina",
+   "stations": []
+  },
+  "pge:23733": {
+   "alt": "1482",
+   "lat": -22.656,
+   "lon": -45.9792,
+   "name": "C\u00f3rrego do Bom Jesus - Rampa Pico da Raposa",
+   "stations": [
+    {
+     "distance_m": 458,
+     "id": "ICRREG3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2881,
+     "id": "ICRREG4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3496,
+     "id": "ICRREG5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23734": {
+   "alt": "1370",
+   "lat": -22.5893,
+   "lon": -45.9881,
+   "name": "C\u00f3rrego do Bom Jesus - Rampa do Neguinho",
+   "stations": []
+  },
+  "pge:23735": {
+   "alt": "2031",
+   "lat": -22.0423,
+   "lon": -44.6445,
+   "name": "Aiuruoca - Pedra Pico do Papagaio",
+   "stations": [
+    {
+     "distance_m": 4380,
+     "id": "IAIURUOC2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23736": {
+   "alt": "1926",
+   "lat": -22.7546,
+   "lon": -44.7778,
+   "name": "Silveiras - Alto da boa Vista",
+   "stations": []
+  },
+  "pge:23737": {
+   "alt": "1038",
+   "lat": -19.8043,
+   "lon": -40.9923,
+   "name": "Laranja da Terra - Cinco Pont\u00f5es Capixaba",
+   "stations": []
+  },
+  "pge:23738": {
+   "alt": "",
+   "lat": -25.2525,
+   "lon": -48.809,
+   "name": "Antonina - Pico Paran\u00e1",
+   "stations": []
+  },
+  "pge:23739": {
+   "alt": "1994",
+   "lat": -22.1137,
+   "lon": -44.7835,
+   "name": "Baependi -  Pico da Careta",
+   "stations": []
+  },
+  "pge:23740": {
+   "alt": "2290",
+   "lat": -22.2006,
+   "lon": -44.7603,
+   "name": "Alagoa - Pico de Santo Agostinho",
+   "stations": [
+    {
+     "distance_m": 3750,
+     "id": "IBAEPE5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23743": {
+   "alt": "1245",
+   "lat": -22.5428,
+   "lon": -43.1614,
+   "name": "Petr\u00f3polis - Castelinho",
+   "stations": []
+  },
+  "pge:23744": {
+   "alt": "1644",
+   "lat": -22.5262,
+   "lon": -43.1395,
+   "name": "Petr\u00f3polis - Cobi\u00e7ado",
+   "stations": []
+  },
+  "pge:23801": {
+   "alt": "1635",
+   "lat": -22.3588,
+   "lon": -44.8444,
+   "name": "Itamonte - Rampa do Cip\u00f3",
+   "stations": []
+  },
+  "pge:23804": {
+   "alt": "414",
+   "lat": -7.1996,
+   "lon": -47.8287,
+   "name": "Baba\u00e7ul\u00e2ndia",
+   "stations": []
+  },
+  "pge:23828": {
+   "alt": "1164",
+   "lat": -23.1124,
+   "lon": -45.4165,
+   "name": "Taubat\u00e9 - Morro do Cruzeiro",
+   "stations": []
+  },
+  "pge:23834": {
+   "alt": "1102",
+   "lat": -22.8993,
+   "lon": -45.9305,
+   "name": "S\u00e3o Francisco Xavier - Rampa UHF",
+   "stations": []
+  },
+  "pge:23835": {
+   "alt": "585",
+   "lat": -26.3685,
+   "lon": -49.0035,
+   "name": "Joinville - Duas mamas",
+   "stations": []
+  },
+  "pge:23864": {
+   "alt": "1264",
+   "lat": -22.6435,
+   "lon": -46.482,
+   "name": "Socorro - Pico da Cascavel",
+   "stations": []
+  },
+  "pge:23890": {
+   "alt": "682",
+   "lat": -22.2477,
+   "lon": -48.3517,
+   "name": "Rampa Mirante de Brotas",
+   "stations": []
+  },
+  "pge:23911": {
+   "alt": "967",
+   "lat": -20.0761,
+   "lon": -43.426,
+   "name": "rampa boa vista Catas Altas",
+   "stations": []
+  },
+  "pge:23914": {
+   "alt": "1510",
+   "lat": -22.5392,
+   "lon": -43.1498,
+   "name": "Petr\u00f3polis \u2013 Alto Morin",
+   "stations": []
+  },
+  "pge:23914-lz": {
+   "alt": "21",
+   "lat": -22.5841,
+   "lon": -43.1854,
+   "name": "Petr\u00f3polis \u2013 Fragoso",
+   "stations": []
+  },
+  "pge:23924": {
+   "alt": "1097",
+   "lat": -19.8387,
+   "lon": -43.1596,
+   "name": "Jo\u00e3o Monlevade",
+   "stations": [
+    {
+     "distance_m": 3762,
+     "id": "IJOOMO25",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23925": {
+   "alt": "1134",
+   "lat": -19.8562,
+   "lon": -43.1793,
+   "name": "serrs do seara",
+   "stations": []
+  },
+  "pge:23926": {
+   "alt": "2132",
+   "lat": -22.4073,
+   "lon": -44.9142,
+   "name": "Passa Quatro - Campo do Muro",
+   "stations": []
+  },
+  "pge:23927": {
+   "alt": "1376",
+   "lat": -22.1941,
+   "lon": -45.725,
+   "name": "Pico do Lobo",
+   "stations": [
+    {
+     "distance_m": 3906,
+     "id": "ISANTA1288",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23938": {
+   "alt": "1410",
+   "lat": -22.7343,
+   "lon": -45.7878,
+   "name": "Rampa Quinta dos Cogumelos",
+   "stations": [
+    {
+     "distance_m": 1637,
+     "id": "ISAPUC12",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1842,
+     "id": "ISOBEN2",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3938,
+     "id": "ISAPUC1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4952,
+     "id": "IGONAL1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23939": {
+   "alt": "1960",
+   "lat": -22.1381,
+   "lon": -44.654,
+   "name": "Alagoa - Pico do Gavi\u00e3o",
+   "stations": []
+  },
+  "pge:23960": {
+   "alt": "490",
+   "lat": -19.5451,
+   "lon": -42.5975,
+   "name": "Tim\u00f3teo",
+   "stations": [
+    {
+     "distance_m": 3756,
+     "id": "ICORON116",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23965": {
+   "alt": "1063",
+   "lat": -26.3321,
+   "lon": -50.9301,
+   "name": "Porto Uni\u00e3o",
+   "stations": []
+  },
+  "pge:6617": {
+   "alt": "1070",
+   "lat": -18.8866,
+   "lon": -41.915,
+   "name": "Governador Valadares - Pico do Ibituruna",
+   "stations": [
+    {
+     "distance_m": 285,
+     "id": "IGOVER6",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:6617-lz": {
+   "alt": "165",
+   "lat": -18.8583,
+   "lon": -41.9414,
+   "name": "Governador Valadares - Pico do Ibituruna Landing",
+   "stations": [
+    {
+     "distance_m": 3999,
+     "id": "IGOVER6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6683": {
+   "alt": "1634",
+   "lat": -22.0156,
+   "lon": -46.6265,
+   "name": "Andradas - Pico do Gaviao",
+   "stations": [
+    {
+     "distance_m": 728,
+     "id": "IANDRA28",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4413,
+     "id": "IANDRA35",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6683-lz": {
+   "alt": "942",
+   "lat": -22.0454,
+   "lon": -46.6259,
+   "name": "Andradas - Pico do Gaviao Landing",
+   "stations": [
+    {
+     "distance_m": 2790,
+     "id": "IANDRA35",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3668,
+     "id": "IANDRA28",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6753": {
+   "alt": "994",
+   "lat": -15.7961,
+   "lon": -49.3333,
+   "name": "Jaragua",
+   "stations": []
+  },
+  "pge:6753-lz": {
+   "alt": "689",
+   "lat": -15.7905,
+   "lon": -49.3211,
+   "name": "Jaragua Landing",
+   "stations": [
+    {
+     "distance_m": 4758,
+     "id": "IJARAG22",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6768": {
+   "alt": "819",
+   "lat": -16.4269,
+   "lon": -51.0397,
+   "name": "Ipora",
+   "stations": []
+  },
+  "pge:6801": {
+   "alt": "470",
+   "lat": -5.0359,
+   "lon": -39.008,
+   "name": "Quixada - Morro do Urucum",
+   "stations": []
+  },
+  "pge:6801-lz": {
+   "alt": "200",
+   "lat": -5.07806,
+   "lon": -39.0363,
+   "name": "Quixada - Morro do Urucum Landing",
+   "stations": []
+  },
+  "pge:6848": {
+   "alt": "451",
+   "lat": -22.0435,
+   "lon": -42.6815,
+   "name": "Sumidouro",
+   "stations": []
+  },
+  "pge:6848-lz": {
+   "alt": "310",
+   "lat": -22.0326,
+   "lon": -42.6804,
+   "name": "Sumidouro Landing",
+   "stations": []
+  },
+  "pge:6849": {
+   "alt": "1372",
+   "lat": -22.1959,
+   "lon": -45.7426,
+   "name": "S\u00e3o Sebasti\u00e3o da Bela Vista - CSMVL",
+   "stations": []
+  },
+  "pge:6849-lz": {
+   "alt": "832",
+   "lat": -22.2296,
+   "lon": -45.7116,
+   "name": "S\u00e3o Sebasti\u00e3o da Bela Vista - CSMVL Landing",
+   "stations": [
+    {
+     "distance_m": 2367,
+     "id": "ISANTA1288",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6850": {
+   "alt": "2225",
+   "lat": -22.3545,
+   "lon": -42.5851,
+   "name": "Nova Friburgo - Pico do Caledonia (RJ)",
+   "stations": []
+  },
+  "pge:6851": {
+   "alt": "731",
+   "lat": -22.8466,
+   "lon": -42.6341,
+   "name": "Sampaio Correia (RJ)",
+   "stations": []
+  },
+  "pge:6856": {
+   "alt": "809",
+   "lat": -22.0067,
+   "lon": -42.3576,
+   "name": "Morro do Radio - Cantagalo",
+   "stations": []
+  },
+  "pge:6857": {
+   "alt": "793",
+   "lat": -21.0139,
+   "lon": -42.077,
+   "name": "Porciuncula -Morro das Antennas (RJ)",
+   "stations": []
+  },
+  "pge:6858": {
+   "alt": "681",
+   "lat": -21.3221,
+   "lon": -42.888,
+   "name": "Astolfo Dutra",
+   "stations": []
+  },
+  "pge:6916": {
+   "alt": "835",
+   "lat": -20.5677,
+   "lon": -41.082,
+   "name": "Castelo - Rampa de Patrimonio do Ouro (ES)",
+   "stations": []
+  },
+  "pge:6916-lz": {
+   "alt": "111",
+   "lat": -20.5911,
+   "lon": -41.1124,
+   "name": "Castelo - Rampa de Patrimonio do Ouro (ES) Landing",
+   "stations": []
+  },
+  "pge:6949": {
+   "alt": "492",
+   "lat": -29.6163,
+   "lon": -53.2492,
+   "name": "Agudo-Morro da Aleluia",
+   "stations": []
+  },
+  "pge:6950": {
+   "alt": "438",
+   "lat": -29.2703,
+   "lon": -51.893,
+   "name": "Encantado (RS)",
+   "stations": []
+  },
+  "pge:6950-lz": {
+   "alt": "44",
+   "lat": -29.2854,
+   "lon": -51.8908,
+   "name": "Encantado (RS) Landing",
+   "stations": []
+  },
+  "pge:6951": {
+   "alt": "704",
+   "lat": -29.5281,
+   "lon": -50.8423,
+   "name": "Igrejinha (RS) -Morro Alto da Pedra",
+   "stations": []
+  },
+  "pge:6951-lz": {
+   "alt": "132",
+   "lat": -29.546,
+   "lon": -50.8522,
+   "name": "Igrejinha (RS) -Morro Alto da Pedra Landing",
+   "stations": []
+  },
+  "pge:6954": {
+   "alt": "440",
+   "lat": -29.6545,
+   "lon": -53.8342,
+   "name": "Santa Maria - Morro das Antenas",
+   "stations": [
+    {
+     "distance_m": 2687,
+     "id": "ISANTA870",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4609,
+     "id": "ISANTA950",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4880,
+     "id": "ISANTAMA1745",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6954-lz": {
+   "alt": "149",
+   "lat": -29.6627,
+   "lon": -53.8409,
+   "name": "Santa Maria - Morro das Antenas Landing",
+   "stations": [
+    {
+     "distance_m": 2871,
+     "id": "ISANTA870",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3527,
+     "id": "ISANTA950",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4450,
+     "id": "ISANTAMA1745",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6955": {
+   "alt": "643",
+   "lat": -29.3402,
+   "lon": -51.3835,
+   "name": "Morro do Diabo (Sao Vendelino)",
+   "stations": []
+  },
+  "pge:6955-lz": {
+   "alt": "187",
+   "lat": -29.3534,
+   "lon": -51.3821,
+   "name": "Morro do Diabo (Sao Vendelino) Landing",
+   "stations": []
+  },
+  "pge:6956": {
+   "alt": "562",
+   "lat": -29.6053,
+   "lon": -50.9702,
+   "name": "Morro do Ferrabraz (RS) (Sapiranga)",
+   "stations": []
+  },
+  "pge:6956-lz": {
+   "alt": "56",
+   "lat": -29.6182,
+   "lon": -50.9797,
+   "name": "Morro do Ferrabraz (RS) (Sapiranga) Landing",
+   "stations": []
+  },
+  "pge:6957": {
+   "alt": "9",
+   "lat": -29.35,
+   "lon": -49.7333,
+   "name": "Torres - Morro do Farol",
+   "stations": [
+    {
+     "distance_m": 1747,
+     "id": "ITORRE237",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:6960": {
+   "alt": "76",
+   "lat": -26.95,
+   "lon": -49.3667,
+   "name": "Ascurra - Serra Leoa",
+   "stations": [
+    {
+     "distance_m": 4494,
+     "id": "ISANTACA28",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6961": {
+   "alt": "106",
+   "lat": -26.9667,
+   "lon": -48.6333,
+   "name": "Camburiu - Rampa do Careca",
+   "stations": [
+    {
+     "distance_m": 2023,
+     "id": "IBALNE6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6962": {
+   "alt": "438",
+   "lat": -27.3267,
+   "lon": -48.805,
+   "name": "Canelinha - Morro do Rolador",
+   "stations": []
+  },
+  "pge:6963": {
+   "alt": "669",
+   "lat": -27.0578,
+   "lon": -49.0619,
+   "name": "Chapeco - Indios",
+   "stations": [
+    {
+     "distance_m": 4879,
+     "id": "ISCGUABI2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6967": {
+   "alt": "233",
+   "lat": -27.05,
+   "lon": -49.5,
+   "name": "Ibirama  Presidente Getulio - Serra do Mirador",
+   "stations": [
+    {
+     "distance_m": 2069,
+     "id": "IIBIRA2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4231,
+     "id": "IIBIRA8",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6969": {
+   "alt": "832",
+   "lat": -26.5158,
+   "lon": -49.0529,
+   "name": "Jaragua do Sul - Morro das Antenas (SC)",
+   "stations": [
+    {
+     "distance_m": 4701,
+     "id": "IJARAGUD7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6969-lz": {
+   "alt": "18",
+   "lat": -26.488,
+   "lon": -49.0617,
+   "name": "Jaragua do Sul - Morro das Antenas (SC) Landing",
+   "stations": [
+    {
+     "distance_m": 3107,
+     "id": "IJARAGUD7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6973": {
+   "alt": "1090",
+   "lat": -27.134,
+   "lon": -51.2337,
+   "name": "Tangara",
+   "stations": []
+  },
+  "pge:6975": {
+   "alt": "381",
+   "lat": -26.9189,
+   "lon": -49.6336,
+   "name": "Timbo - Arapongas",
+   "stations": []
+  },
+  "pge:6976": {
+   "alt": "920",
+   "lat": -28.015,
+   "lon": -49.5917,
+   "name": "Urubici - Morro do Oderdeng",
+   "stations": [
+    {
+     "distance_m": 4252,
+     "id": "IURUBI26",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4302,
+     "id": "IURUBI29",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4354,
+     "id": "IURUBI28",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6980": {
+   "alt": "387",
+   "lat": -29.882,
+   "lon": -50.2874,
+   "name": "Osorio - rampa do Morro das antenas",
+   "stations": [
+    {
+     "distance_m": 2844,
+     "id": "IOSRIO1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3511,
+     "id": "IOSRIO5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6983": {
+   "alt": "56",
+   "lat": -25.8481,
+   "lon": -48.5362,
+   "name": "Caioba - Morro do Boi",
+   "stations": [
+    {
+     "distance_m": 4207,
+     "id": "IMATIN7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6984": {
+   "alt": "1362",
+   "lat": -25.3874,
+   "lon": -49.0046,
+   "name": "Curitiba - Anhangava",
+   "stations": [
+    {
+     "distance_m": 3566,
+     "id": "IQUATR19",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6984-lz": {
+   "alt": "966",
+   "lat": -25.3811,
+   "lon": -49.0173,
+   "name": "Curitiba - Anhangava Landing",
+   "stations": [
+    {
+     "distance_m": 3292,
+     "id": "IQUATR19",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6985": {
+   "alt": "615",
+   "lat": -22.7825,
+   "lon": -52.6503,
+   "name": "Terra Rica - Tres Morrinhos",
+   "stations": []
+  },
+  "pge:6987": {
+   "alt": "628",
+   "lat": -23.2883,
+   "lon": -50.0694,
+   "name": "Morro do Bin - Santo Antonio da Platina",
+   "stations": []
+  },
+  "pge:6988": {
+   "alt": "768",
+   "lat": -26.2167,
+   "lon": -52.8167,
+   "name": "Vitorino",
+   "stations": []
+  },
+  "pge:6989": {
+   "alt": "660",
+   "lat": -25.2389,
+   "lon": -53.3722,
+   "name": "Cascavel - Vale do Caldeirao",
+   "stations": []
+  },
+  "pge:6990": {
+   "alt": "1062",
+   "lat": -25.2992,
+   "lon": -49.4775,
+   "name": "Curitiba - Morro da Palha",
+   "stations": []
+  },
+  "pge:7021": {
+   "alt": "806",
+   "lat": -22.8975,
+   "lon": -48.3936,
+   "name": "Botucatu - Indiana (base da nuvem)",
+   "stations": []
+  },
+  "pge:7022": {
+   "alt": "1333",
+   "lat": -23.1672,
+   "lon": -46.529,
+   "name": "Atibaia - Pedra Grande",
+   "stations": []
+  },
+  "pge:7022-lz": {
+   "alt": "770",
+   "lat": -23.1486,
+   "lon": -46.5442,
+   "name": "Atibaia",
+   "stations": [
+    {
+     "distance_m": 3884,
+     "id": "IATIBA3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7023": {
+   "alt": "322",
+   "lat": -23.6098,
+   "lon": -45.4012,
+   "name": "Caraguatabuba - Morro Santo Ant\u00f4nio",
+   "stations": []
+  },
+  "pge:7023-lz": {
+   "alt": "2",
+   "lat": -23.623,
+   "lon": -45.4059,
+   "name": "Caraguatabuba - Morro Santo Ant\u00f4nio Landing",
+   "stations": []
+  },
+  "pge:7024": {
+   "alt": "1804",
+   "lat": -22.6802,
+   "lon": -45.6506,
+   "name": "Sao Bento do Sapucai - Pedra do Bau (SP)",
+   "stations": [
+    {
+     "distance_m": 1188,
+     "id": "ISOBEN13",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:7025": {
+   "alt": "1637",
+   "lat": -22.8635,
+   "lon": -45.6513,
+   "name": "Santo Ant\u00f4nio do Pinhal - Pico Agudo",
+   "stations": []
+  },
+  "pge:7025-lz": {
+   "alt": "629",
+   "lat": -22.863,
+   "lon": -45.5994,
+   "name": "Pouso Oficial",
+   "stations": []
+  },
+  "pge:7026": {
+   "alt": "1117",
+   "lat": -21.1437,
+   "lon": -47.1571,
+   "name": "Ilha do Ar  - Sto. Ant\u00f4nio da Alegria - Serra da Laginha",
+   "stations": []
+  },
+  "pge:7026-lz": {
+   "alt": "844",
+   "lat": -21.1,
+   "lon": -47.15,
+   "name": "Ilha do Ar  - Sto. Ant\u00f4nio da Alegria - Serra da Laginha Landing",
+   "stations": []
+  },
+  "pge:7027": {
+   "alt": "942",
+   "lat": -22.5092,
+   "lon": -47.8991,
+   "name": "Sao Pedro - Rampa Leste/Sul",
+   "stations": []
+  },
+  "pge:7028": {
+   "alt": "181",
+   "lat": -23.9648,
+   "lon": -46.3628,
+   "name": "Sao Vicente-Santos - Morro do Itarare",
+   "stations": [
+    {
+     "distance_m": 3518,
+     "id": "ISANTO362",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3818,
+     "id": "ISANTO569",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7028-lz": {
+   "alt": "8",
+   "lat": -23.9698,
+   "lon": -46.362,
+   "name": "Sao Vicente-Santos - Morro do Itarare Landing",
+   "stations": [
+    {
+     "distance_m": 3499,
+     "id": "ISANTO362",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4146,
+     "id": "ISANTO569",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7029": {
+   "alt": "535",
+   "lat": -22.6167,
+   "lon": -44.5667,
+   "name": "Serra da Bocaina",
+   "stations": []
+  },
+  "pge:7030": {
+   "alt": "823",
+   "lat": -22.5833,
+   "lon": -46.5167,
+   "name": "Socorro",
+   "stations": []
+  },
+  "pge:7032": {
+   "alt": "1662",
+   "lat": -22.7045,
+   "lon": -44.637,
+   "name": "Sao Jose do Barreiro - Estacao Bocaina",
+   "stations": [
+    {
+     "distance_m": 926,
+     "id": "ISOPAULO82",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:7033": {
+   "alt": "40",
+   "lat": -23.9944,
+   "lon": -46.2482,
+   "name": "Guaruja - Praia da Enseada",
+   "stations": [
+    {
+     "distance_m": 2436,
+     "id": "ISOPAULO100",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7033-lz": {
+   "alt": "7",
+   "lat": -23.9903,
+   "lon": -46.2418,
+   "name": "Guaruja - Praia da Enseada Landing",
+   "stations": [
+    {
+     "distance_m": 1660,
+     "id": "ISOPAULO100",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:7034": {
+   "alt": "777",
+   "lat": -22.5134,
+   "lon": -48.2222,
+   "name": "Torrinha",
+   "stations": []
+  },
+  "pge:7034-lz": {
+   "alt": "560",
+   "lat": -22.5111,
+   "lon": -48.233,
+   "name": "Torrinha Landing",
+   "stations": []
+  },
+  "pge:7035": {
+   "alt": "1154",
+   "lat": -23.4854,
+   "lon": -46.206,
+   "name": "Mogi das Cruzes - Pico do Urubu",
+   "stations": []
+  },
+  "pge:7035-lz": {
+   "alt": "810",
+   "lat": -23.4736,
+   "lon": -46.2227,
+   "name": "Mogi das Cruzes - Pico do Urubu Landing",
+   "stations": [
+    {
+     "distance_m": 4957,
+     "id": "IMOGIDAS3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7039": {
+   "alt": "895",
+   "lat": -21.2667,
+   "lon": -47.1667,
+   "name": "Cassia dos Coqueiros - Anteninha e Mirante",
+   "stations": []
+  },
+  "pge:7040": {
+   "alt": "867",
+   "lat": -21.6833,
+   "lon": -47.45,
+   "name": "Santa Rita do Passa Quatro - Ciroca",
+   "stations": []
+  },
+  "pge:7041": {
+   "alt": "537",
+   "lat": -21.4,
+   "lon": -48.5,
+   "name": "Taquaritinga - Serra do Jacboticabal",
+   "stations": [
+    {
+     "distance_m": 1396,
+     "id": "ITAQUA32",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3813,
+     "id": "ITAQUA39",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7043": {
+   "alt": "1055",
+   "lat": -22.4667,
+   "lon": -46.65,
+   "name": "Aguas de Lindoia",
+   "stations": []
+  },
+  "pge:7044": {
+   "alt": "1895",
+   "lat": -22.1954,
+   "lon": -44.575,
+   "name": "Alagoa - Rampa do Condado",
+   "stations": []
+  },
+  "pge:7045": {
+   "alt": "1353",
+   "lat": -19.7085,
+   "lon": -46.8488,
+   "name": "Araxa - Horizonte Perdido",
+   "stations": []
+  },
+  "pge:7045-lz": {
+   "alt": "1128",
+   "lat": -19.7,
+   "lon": -46.8385,
+   "name": "Araxa - Horizonte Perdido Landing",
+   "stations": []
+  },
+  "pge:7046": {
+   "alt": "957",
+   "lat": -22.5428,
+   "lon": -45.7272,
+   "name": "Brasopolis - Mirante Vo Cotinha",
+   "stations": []
+  },
+  "pge:7047": {
+   "alt": "1779",
+   "lat": -22.1706,
+   "lon": -45.3994,
+   "name": "Cambuquira - Piri-Pau",
+   "stations": []
+  },
+  "pge:7051": {
+   "alt": "1402",
+   "lat": -22.1214,
+   "lon": -46.0325,
+   "name": "Congonhal",
+   "stations": []
+  },
+  "pge:7052": {
+   "alt": "600",
+   "lat": -17.75,
+   "lon": -47.0833,
+   "name": "Rampa Guarda Mor",
+   "stations": []
+  },
+  "pge:7053": {
+   "alt": "1260",
+   "lat": -21.7329,
+   "lon": -43.9196,
+   "name": "Conceicao de Ibitipoca (MG)",
+   "stations": [
+    {
+     "distance_m": 3242,
+     "id": "ILIMAD2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7055": {
+   "alt": "1052",
+   "lat": -21.6533,
+   "lon": -43.3421,
+   "name": "Juiz de Fora - Rampa do Microondas",
+   "stations": []
+  },
+  "pge:7056": {
+   "alt": "586",
+   "lat": -21.5583,
+   "lon": -42.6503,
+   "name": "Leopoldina",
+   "stations": []
+  },
+  "pge:7057": {
+   "alt": "894",
+   "lat": -21.0916,
+   "lon": -42.5014,
+   "name": "Muriae -Rampa do Distrito de Pirapanema (MG)",
+   "stations": []
+  },
+  "pge:7058": {
+   "alt": "1578",
+   "lat": -21.7712,
+   "lon": -46.575,
+   "name": "Pocos de Caldas",
+   "stations": [
+    {
+     "distance_m": 2211,
+     "id": "IPOOSD2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7059": {
+   "alt": "690",
+   "lat": -20.0739,
+   "lon": -42.3917,
+   "name": "Raul Soares - Boach\u00e1",
+   "stations": []
+  },
+  "pge:7060": {
+   "alt": "134",
+   "lat": -16.0,
+   "lon": -39.9333,
+   "name": "Salto da Divisa - Serra do Bodoco",
+   "stations": []
+  },
+  "pge:7061": {
+   "alt": "1482",
+   "lat": -20.1955,
+   "lon": -43.979,
+   "name": "Belo Horizonte - Serra da Moeda",
+   "stations": [
+    {
+     "distance_m": 1365,
+     "id": "IBRUMA4",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4250,
+     "id": "INOVAL71",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4851,
+     "id": "INOVAL70",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7061-lz": {
+   "alt": "925",
+   "lat": -20.2102,
+   "lon": -43.9962,
+   "name": "Pouso do Gen\u00e9sio",
+   "stations": [
+    {
+     "distance_m": 1334,
+     "id": "IBRUMA4",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:7062": {
+   "alt": "779",
+   "lat": -19.45,
+   "lon": -44.2333,
+   "name": "Sete Lagoas - Serra de Santa Helena",
+   "stations": [
+    {
+     "distance_m": 930,
+     "id": "ISETEL6",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:7064": {
+   "alt": "277",
+   "lat": -16.6178,
+   "lon": -41.8103,
+   "name": "Itinga - Rampa do Cabure",
+   "stations": []
+  },
+  "pge:7066": {
+   "alt": "808",
+   "lat": -19.9889,
+   "lon": -44.4275,
+   "name": "Mateus Leme - Serra do Elefante",
+   "stations": []
+  },
+  "pge:7067": {
+   "alt": "641",
+   "lat": -21.4333,
+   "lon": -42.95,
+   "name": "Descoberto",
+   "stations": []
+  },
+  "pge:7068": {
+   "alt": "1176",
+   "lat": -22.0959,
+   "lon": -45.0717,
+   "name": "Sao Lourenco - Fazenda Santa Helena",
+   "stations": [
+    {
+     "distance_m": 1583,
+     "id": "ISOLOU3",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:7070": {
+   "alt": "705",
+   "lat": -19.85,
+   "lon": -42.95,
+   "name": "Sao Domingos do Prata - Pedra da Baleia",
+   "stations": []
+  },
+  "pge:7072": {
+   "alt": "869",
+   "lat": -15.9025,
+   "lon": -42.0294,
+   "name": "Berizal - Serra do Anastacio",
+   "stations": []
+  },
+  "pge:7073": {
+   "alt": "703",
+   "lat": -16.1569,
+   "lon": -42.2653,
+   "name": "Salinas - Morro das Torres - Rampa do Ralador",
+   "stations": [
+    {
+     "distance_m": 4860,
+     "id": "ISALIN50",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7073-lz": {
+   "alt": "494",
+   "lat": -16.1458,
+   "lon": -42.2684,
+   "name": "Salinas - Morro das Torres - Rampa do Ralador Landing",
+   "stations": [
+    {
+     "distance_m": 4730,
+     "id": "ISALIN50",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7112": {
+   "alt": "331",
+   "lat": -22.8887,
+   "lon": -42.8633,
+   "name": "Marica (RJ)",
+   "stations": []
+  },
+  "pge:7112-lz": {
+   "alt": "25",
+   "lat": -22.8924,
+   "lon": -42.8509,
+   "name": "Marica (RJ) Landing",
+   "stations": []
+  },
+  "pge:7113": {
+   "alt": "171",
+   "lat": -22.806,
+   "lon": -41.9378,
+   "name": "Buzios -rampa da Serra das Emerencias (RJ)",
+   "stations": [
+    {
+     "distance_m": 3993,
+     "id": "IARMAO3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7113-lz": {
+   "alt": "0",
+   "lat": -22.8051,
+   "lon": -41.9308,
+   "name": "Praia do Tucuns",
+   "stations": [
+    {
+     "distance_m": 3781,
+     "id": "IARMAO3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7114": {
+   "alt": "715",
+   "lat": -21.5274,
+   "lon": -41.8874,
+   "name": "Cambuci",
+   "stations": []
+  },
+  "pge:7115": {
+   "alt": "96",
+   "lat": -22.9008,
+   "lon": -43.6322,
+   "name": "Campo Grande -Rampa do Aladim 8RJ)",
+   "stations": []
+  },
+  "pge:7115-lz": {
+   "alt": "24",
+   "lat": -22.8945,
+   "lon": -43.6333,
+   "name": "Campo Grande -Rampa do Aladim 8RJ) Landing",
+   "stations": []
+  },
+  "pge:7117": {
+   "alt": "419",
+   "lat": -21.5342,
+   "lon": -41.89,
+   "name": "Paulo de Frontin",
+   "stations": []
+  },
+  "pge:7118": {
+   "alt": "1500",
+   "lat": -22.295,
+   "lon": -42.5593,
+   "name": "Nova Friburgo - Pedra da Catarina (RJ)",
+   "stations": [
+    {
+     "distance_m": 2604,
+     "id": "INOVAF28",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4362,
+     "id": "INOVAF42",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7120": {
+   "alt": "982",
+   "lat": -22.4741,
+   "lon": -43.4631,
+   "name": "Miguel Pereira (RJ)",
+   "stations": []
+  },
+  "pge:7122": {
+   "alt": "178",
+   "lat": -22.7668,
+   "lon": -43.4759,
+   "name": "Nova Iguacu -Serra do Vulcano (RJ)",
+   "stations": [
+    {
+     "distance_m": 2239,
+     "id": "INOVAI19",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7123": {
+   "alt": "268",
+   "lat": -22.93,
+   "lon": -43.0881,
+   "name": "Niteroi -Rampa do Parque da Cidade (RJ)",
+   "stations": [
+    {
+     "distance_m": 3214,
+     "id": "INITER12",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7123-lz": {
+   "alt": "3",
+   "lat": -22.9287,
+   "lon": -43.0968,
+   "name": "Niteroi -Rampa do Parque da Cidade (RJ) Landing",
+   "stations": [
+    {
+     "distance_m": 2524,
+     "id": "INITER12",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7125": {
+   "alt": "617",
+   "lat": -22.6876,
+   "lon": -42.6359,
+   "name": "Rio Bonito (RJ)",
+   "stations": [
+    {
+     "distance_m": 2552,
+     "id": "IRIOBO1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7126": {
+   "alt": "983",
+   "lat": -22.2627,
+   "lon": -43.6937,
+   "name": "Valenca",
+   "stations": []
+  },
+  "pge:7128": {
+   "alt": "435",
+   "lat": -22.7749,
+   "lon": -43.815,
+   "name": "Itaguai -Serra do Matoso (RJ)",
+   "stations": []
+  },
+  "pge:7130": {
+   "alt": "291",
+   "lat": -22.8047,
+   "lon": -42.5244,
+   "name": "Rio Bonito - Via Lagos (RJ)",
+   "stations": []
+  },
+  "pge:7131": {
+   "alt": "1179",
+   "lat": -22.0167,
+   "lon": -44.35,
+   "name": "Cordeiro",
+   "stations": []
+  },
+  "pge:7134": {
+   "alt": "240",
+   "lat": -23.0207,
+   "lon": -44.2955,
+   "name": "Rampa da Torre - Angra dos Reis",
+   "stations": [
+    {
+     "distance_m": 1001,
+     "id": "IANGRA31",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:7134-lz": {
+   "alt": "7",
+   "lat": -23.0182,
+   "lon": -44.2891,
+   "name": "Rampa da Torre - Angra dos Reis Landing",
+   "stations": [
+    {
+     "distance_m": 1142,
+     "id": "IANGRA31",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4924,
+     "id": "IANGRA34",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7136": {
+   "alt": "507",
+   "lat": -22.9882,
+   "lon": -43.2788,
+   "name": "Rio de Janeiro - Rampa da Pedra Bonita (RJ)",
+   "stations": [
+    {
+     "distance_m": 16,
+     "id": "IRJRIODE13",
+     "tier": "on-site"
+    },
+    {
+     "distance_m": 1569,
+     "id": "IRIODE83",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3048,
+     "id": "IRIODE96",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4552,
+     "id": "IRIODEJA139",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4776,
+     "id": "IRIODE159",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7136-lz": {
+   "alt": "18",
+   "lat": -23.0012,
+   "lon": -43.2734,
+   "name": "Rio de Janeiro - Rampa da Pedra Bonita (RJ) Landing",
+   "stations": [
+    {
+     "distance_m": 143,
+     "id": "IRIODE83",
+     "tier": "on-site"
+    },
+    {
+     "distance_m": 1546,
+     "id": "IRJRIODE13",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4069,
+     "id": "IRIODE96",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4529,
+     "id": "IRIODEJA139",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4769,
+     "id": "IRIODE159",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7149": {
+   "alt": "469",
+   "lat": -20.6716,
+   "lon": -40.7808,
+   "name": "Alfredo Chaves - Rampa de Cachoeira Alta (ES)",
+   "stations": [
+    {
+     "distance_m": 107,
+     "id": "IALFRE71",
+     "tier": "on-site"
+    }
+   ]
+  },
+  "pge:7149-lz": {
+   "alt": "15",
+   "lat": -20.679,
+   "lon": -40.7717,
+   "name": "Alfredo Chaves - Rampa de Cachoeira Alta (ES) Landing",
+   "stations": [
+    {
+     "distance_m": 1240,
+     "id": "IALFRE71",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:7150": {
+   "alt": "848",
+   "lat": -19.6307,
+   "lon": -40.9692,
+   "name": "Baixo Guandu - Monjolo (ES)",
+   "stations": []
+  },
+  "pge:7150-lz": {
+   "alt": "155",
+   "lat": -19.6044,
+   "lon": -40.9538,
+   "name": "Baixo Guandu - Monjolo (ES) Landing",
+   "stations": []
+  },
+  "pge:7151": {
+   "alt": "917",
+   "lat": -20.6038,
+   "lon": -41.086,
+   "name": "Castelo - Rampa de Uba (ES)",
+   "stations": []
+  },
+  "pge:7151-lz": {
+   "alt": "110",
+   "lat": -20.5886,
+   "lon": -41.1125,
+   "name": "Castelo - Rampa de Uba (ES) Landing",
+   "stations": []
+  },
+  "pge:7152": {
+   "alt": "703",
+   "lat": -19.2288,
+   "lon": -40.8661,
+   "name": "Pancas -Clementino Izoton (ES)",
+   "stations": [
+    {
+     "distance_m": 1540,
+     "id": "IPANCA1",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:7152-lz": {
+   "alt": "134",
+   "lat": -19.2246,
+   "lon": -40.8422,
+   "name": "Pancas -Clementino Izoton (ES) Landing",
+   "stations": [
+    {
+     "distance_m": 1030,
+     "id": "IPANCA1",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:7153": {
+   "alt": "1108",
+   "lat": -20.3497,
+   "lon": -41.113,
+   "name": "Venda Nova do Imigrante",
+   "stations": [
+    {
+     "distance_m": 1205,
+     "id": "IVENDA20",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3360,
+     "id": "IVENDANO2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7153-lz": {
+   "alt": "736",
+   "lat": -20.3392,
+   "lon": -41.1158,
+   "name": "Venda Nova do Imigrante Landing",
+   "stations": [
+    {
+     "distance_m": 1074,
+     "id": "IVENDA20",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2429,
+     "id": "IVENDANO2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7154": {
+   "alt": "416",
+   "lat": -18.8985,
+   "lon": -40.298,
+   "name": "Rampa do Veinho - Vila Val\u00e9rio",
+   "stations": []
+  },
+  "pge:7154-lz": {
+   "alt": "165",
+   "lat": -18.8945,
+   "lon": -40.2863,
+   "name": "Rampa do Veinho - Vila Val\u00e9rio Landing",
+   "stations": []
+  },
+  "pge:7155": {
+   "alt": "162",
+   "lat": -20.3259,
+   "lon": -40.277,
+   "name": "Morro do Moreno",
+   "stations": []
+  },
+  "pge:7155-lz": {
+   "alt": "11",
+   "lat": -20.3329,
+   "lon": -40.2772,
+   "name": "Morro do Moreno Landing",
+   "stations": []
+  },
+  "pge:7156": {
+   "alt": "553",
+   "lat": -20.7406,
+   "lon": -41.0599,
+   "name": "Vargem Alta - Rampa do Mirante (ES)",
+   "stations": []
+  },
+  "pge:7156-lz": {
+   "alt": "100",
+   "lat": -20.7523,
+   "lon": -41.0681,
+   "name": "Vargem Alta - Rampa do Mirante (ES) Landing",
+   "stations": []
+  },
+  "pge:7157": {
+   "alt": "19",
+   "lat": -20.0684,
+   "lon": -40.1805,
+   "name": "Serra - Falesia de Nova Almeida",
+   "stations": []
+  },
+  "pge:7157-lz": {
+   "alt": "0",
+   "lat": -20.0667,
+   "lon": -40.1811,
+   "name": "Serra - Falesia de Nova Almeida Landing",
+   "stations": []
+  },
+  "pge:7158": {
+   "alt": "1052",
+   "lat": -20.0746,
+   "lon": -41.0302,
+   "name": "Afonso claudio - tres Pontoes",
+   "stations": [
+    {
+     "distance_m": 4433,
+     "id": "IAFONS2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7158-lz": {
+   "alt": "374",
+   "lat": -20.0456,
+   "lon": -41.036,
+   "name": "Afonso claudio - tres Pontoes Landing",
+   "stations": []
+  },
+  "pge:7159": {
+   "alt": "620",
+   "lat": -20.5918,
+   "lon": -41.1725,
+   "name": "Castelo - Rampa de Apeninos (ES)",
+   "stations": []
+  },
+  "pge:7159-lz": {
+   "alt": "98",
+   "lat": -20.6113,
+   "lon": -41.1539,
+   "name": "Castelo - Rampa de Apeninos (ES) Landing",
+   "stations": []
+  },
+  "pge:7161": {
+   "alt": "389",
+   "lat": -12.4903,
+   "lon": -39.0131,
+   "name": "Conceicao de Feira (BA)",
+   "stations": []
+  },
+  "pge:7162": {
+   "alt": "404",
+   "lat": -12.5631,
+   "lon": -41.39,
+   "name": "Lencois - Pai Inacio",
+   "stations": []
+  },
+  "pge:7163": {
+   "alt": "585",
+   "lat": -11.2022,
+   "lon": -40.4725,
+   "name": "Jacobina",
+   "stations": []
+  },
+  "pge:7164": {
+   "alt": "11",
+   "lat": -17.3411,
+   "lon": -39.2208,
+   "name": "Prado - Praia da Paixao",
+   "stations": []
+  },
+  "pge:7165": {
+   "alt": "223",
+   "lat": -12.7747,
+   "lon": -39.525,
+   "name": "Santa Teresinha / Terezinha -Rampa da Serra da Jiboia (BA)",
+   "stations": []
+  },
+  "pge:7169": {
+   "alt": "823",
+   "lat": -8.1544,
+   "lon": -35.9161,
+   "name": "Riacho das Almas (PE)",
+   "stations": []
+  },
+  "pge:7169-lz": {
+   "alt": "533",
+   "lat": -8.1529,
+   "lon": -35.904,
+   "name": "Riacho das Almas (PE) Landing",
+   "stations": []
+  },
+  "pge:7170": {
+   "alt": "152",
+   "lat": -7.6611,
+   "lon": -35.3306,
+   "name": "Vicencia",
+   "stations": []
+  },
+  "pge:7170-lz": {
+   "alt": "114",
+   "lat": -7.6628,
+   "lon": -35.3287,
+   "name": "Vicencia Landing",
+   "stations": []
+  },
+  "pge:7171": {
+   "alt": "339",
+   "lat": -6.50027,
+   "lon": -35.661,
+   "name": "Tacima (PB)",
+   "stations": []
+  },
+  "pge:7171-lz": {
+   "alt": "188",
+   "lat": -6.50812,
+   "lon": -35.6549,
+   "name": "Tacima (PB) Landing",
+   "stations": []
+  },
+  "pge:7172": {
+   "alt": "41",
+   "lat": -6.2071,
+   "lon": -35.0811,
+   "name": "Pipa - Praia da Pipa (RN)",
+   "stations": []
+  },
+  "pge:7173": {
+   "alt": "552",
+   "lat": -6.15,
+   "lon": -37.627,
+   "name": "Patu (PB)",
+   "stations": []
+  },
+  "pge:7173-lz": {
+   "alt": "230",
+   "lat": -6.16161,
+   "lon": -37.6234,
+   "name": "Patu (PB) Landing",
+   "stations": []
+  },
+  "pge:7175": {
+   "alt": "32",
+   "lat": -4.5336,
+   "lon": -37.6919,
+   "name": "Canoa Quebrada (CE)",
+   "stations": []
+  },
+  "pge:7175-lz": {
+   "alt": "0",
+   "lat": -4.5336,
+   "lon": -37.681,
+   "name": "Canoa Quebrada (CE) Landing",
+   "stations": []
+  },
+  "pge:7176": {
+   "alt": "475",
+   "lat": -4.0053,
+   "lon": -38.6428,
+   "name": "Itacima",
+   "stations": []
+  },
+  "pge:7176-lz": {
+   "alt": "78",
+   "lat": -4.0222,
+   "lon": -38.6272,
+   "name": "Itacima Landing",
+   "stations": []
+  },
+  "pge:7177": {
+   "alt": "920",
+   "lat": -3.8934,
+   "lon": -38.7193,
+   "name": "Maranguape",
+   "stations": []
+  },
+  "pge:7177-lz": {
+   "alt": "76",
+   "lat": -3.906,
+   "lon": -38.6808,
+   "name": "Maranguape Landing",
+   "stations": []
+  },
+  "pge:7178": {
+   "alt": "58",
+   "lat": -3.68333,
+   "lon": -40.3333,
+   "name": "Sobral",
+   "stations": [
+    {
+     "distance_m": 2498,
+     "id": "ISOBRA28",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4039,
+     "id": "ISOBRA32",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7179": {
+   "alt": "0",
+   "lat": -4.25,
+   "lon": -37.7,
+   "name": "Guaramiranga - Aratuba",
+   "stations": []
+  },
+  "pge:7181": {
+   "alt": "156",
+   "lat": -11.2833,
+   "lon": -61.9167,
+   "name": "Presidente Medici",
+   "stations": []
+  },
+  "pge:7182": {
+   "alt": "432",
+   "lat": -10.7331,
+   "lon": -62.222,
+   "name": "Ouro Preto do Oeste - Morro Chico Mendes",
+   "stations": []
+  },
+  "pge:7200": {
+   "alt": "794",
+   "lat": -15.4801,
+   "lon": -55.6881,
+   "name": "Chapada dos Guimaraes",
+   "stations": []
+  },
+  "pge:7200-lz": {
+   "alt": "794",
+   "lat": -15.48,
+   "lon": -55.688,
+   "name": "Chapada dos Guimaraes Landing",
+   "stations": []
+  },
+  "pge:7202": {
+   "alt": "505",
+   "lat": -14.9085,
+   "lon": -55.7193,
+   "name": "Cuiaba",
+   "stations": []
+  },
+  "pge:7203": {
+   "alt": "686",
+   "lat": -16.3405,
+   "lon": -57.5172,
+   "name": "Caceres -Pico Dourado",
+   "stations": []
+  },
+  "pge:7204": {
+   "alt": "358",
+   "lat": -14.7121,
+   "lon": -56.3139,
+   "name": "Nobres",
+   "stations": []
+  },
+  "pge:7204-lz": {
+   "alt": "229",
+   "lat": -14.7168,
+   "lon": -56.3112,
+   "name": "Nobres Landing",
+   "stations": []
+  },
+  "pge:7208": {
+   "alt": "134",
+   "lat": -19.0,
+   "lon": -57.6333,
+   "name": "Corumba",
+   "stations": []
+  },
+  "pge:7209": {
+   "alt": "526",
+   "lat": -20.9653,
+   "lon": -55.1681,
+   "name": "Sidrolandia",
+   "stations": []
+  },
+  "pge:7210": {
+   "alt": "606",
+   "lat": -10.2275,
+   "lon": -48.245,
+   "name": "Palmas",
+   "stations": []
+  },
+  "pge:7211": {
+   "alt": "463",
+   "lat": -5.6325,
+   "lon": -47.788,
+   "name": "Axixa do Tocantins",
+   "stations": []
+  },
+  "pge:7352": {
+   "alt": "601",
+   "lat": -18.96,
+   "lon": -41.07,
+   "name": "Cuparaque",
+   "stations": []
+  },
+  "pge:7377": {
+   "alt": "1105",
+   "lat": -25.1141,
+   "lon": -49.1761,
+   "name": "Cordilheira do Santana",
+   "stations": []
+  },
+  "pge:7377-lz": {
+   "alt": "1017",
+   "lat": -25.1114,
+   "lon": -49.1775,
+   "name": "Cordilheira do Santana Landing",
+   "stations": []
+  },
+  "pge:7403": {
+   "alt": "102",
+   "lat": -3.9347,
+   "lon": -38.612,
+   "name": "Pacatuba",
+   "stations": []
+  },
+  "pge:7409": {
+   "alt": "526",
+   "lat": -29.3258,
+   "lon": -51.8581,
+   "name": "Roca Sales (RS)",
+   "stations": []
+  },
+  "pge:7409-lz": {
+   "alt": "194",
+   "lat": -29.3165,
+   "lon": -51.8532,
+   "name": "Roca Sales (RS) Landing",
+   "stations": []
+  },
+  "pge:7424": {
+   "alt": "138",
+   "lat": -29.6939,
+   "lon": -51.5253,
+   "name": "Crisois - Montenegro",
+   "stations": [
+    {
+     "distance_m": 4106,
+     "id": "IMONTE860",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7559": {
+   "alt": "106",
+   "lat": -27.5963,
+   "lon": -48.4326,
+   "name": "Praia Mole - SE",
+   "stations": [
+    {
+     "distance_m": 1315,
+     "id": "IFLORI239",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2073,
+     "id": "IFLORI30",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7559-lz": {
+   "alt": "5",
+   "lat": -27.603,
+   "lon": -48.433,
+   "name": "Praia Mole - SE Landing",
+   "stations": [
+    {
+     "distance_m": 658,
+     "id": "IFLORI239",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1622,
+     "id": "IFLORI30",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:8270": {
+   "alt": "845",
+   "lat": -22.9718,
+   "lon": -46.4268,
+   "name": "Piracaia - SIV",
+   "stations": [
+    {
+     "distance_m": 3824,
+     "id": "IPIRAC30",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4633,
+     "id": "ISAOPAUL13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9754": {
+   "alt": "336",
+   "lat": -29.4817,
+   "lon": -51.3982,
+   "name": "Tupandi - Morro da Manteiga",
+   "stations": []
+  },
+  "pge:9754-lz": {
+   "alt": "93",
+   "lat": -29.4908,
+   "lon": -51.397,
+   "name": "Tupandi - Morro da Manteiga Landing",
+   "stations": []
+  },
+  "pge:9923": {
+   "alt": "455",
+   "lat": -29.3392,
+   "lon": -49.9651,
+   "name": "Morrinhos do Sul",
+   "stations": []
+  },
+  "pge:9923-lz": {
+   "alt": "12",
+   "lat": -29.3381,
+   "lon": -49.9417,
+   "name": "Morrinhos do Sul Landing",
+   "stations": []
+  },
+  "pge:9930": {
+   "alt": "343",
+   "lat": -29.4804,
+   "lon": -51.3935,
+   "name": "Tupandi NE",
+   "stations": [
+    {
+     "distance_m": 4776,
+     "id": "IBOMPR1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9999": {
+   "alt": "477",
+   "lat": -29.6233,
+   "lon": -53.4788,
+   "name": "Silveira Martins Leste",
+   "stations": [
+    {
+     "distance_m": 3394,
+     "id": "ISOJOO77",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9999-lz": {
+   "alt": "95",
+   "lat": -29.6213,
+   "lon": -53.4605,
+   "name": "Silveira Martins Leste Landing",
+   "stations": [
+    {
+     "distance_m": 1638,
+     "id": "ISOJOO77",
+     "tier": "nearby"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "IAFONS2": {
+   "last_obs_epoch": 1797874560,
+   "lat": -20.10779,
+   "lon": -41.00668,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAFONS2"
+  },
+  "IAIURUOC2": {
+   "last_obs_epoch": 1797883904,
+   "lat": -22.01117,
+   "lon": -44.61847,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAIURUOC2"
+  },
+  "IALFRE71": {
+   "last_obs_epoch": 1797867392,
+   "lat": -20.671,
+   "lon": -40.78,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IALFRE71"
+  },
+  "IANDRA28": {
+   "last_obs_epoch": 1797819520,
+   "lat": -22.01308,
+   "lon": -46.63302,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IANDRA28"
+  },
+  "IANDRA35": {
+   "last_obs_epoch": 1797891456,
+   "lat": -22.04589,
+   "lon": -46.59883,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IANDRA35"
+  },
+  "IANGRA31": {
+   "last_obs_epoch": 1797899008,
+   "lat": -23.012,
+   "lon": -44.298,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IANGRA31"
+  },
+  "IANGRA34": {
+   "last_obs_epoch": 1797886976,
+   "lat": -22.99949,
+   "lon": -44.24549,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IANGRA34"
+  },
+  "IARMAO3": {
+   "last_obs_epoch": 1797887872,
+   "lat": -22.77118,
+   "lon": -41.92827,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IARMAO3"
+  },
+  "IATIBA3": {
+   "last_obs_epoch": 1797883392,
+   "lat": -23.12884,
+   "lon": -46.57552,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IATIBA3"
+  },
+  "IBAEPE5": {
+   "last_obs_epoch": 1797866368,
+   "lat": -22.18008,
+   "lon": -44.73139,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBAEPE5"
+  },
+  "IBALNE6": {
+   "last_obs_epoch": 1797897728,
+   "lat": -26.97671,
+   "lon": -48.65035,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBALNE6"
+  },
+  "IBEBER2": {
+   "last_obs_epoch": 1797860864,
+   "lat": -4.1491,
+   "lon": -38.1172,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBEBER2"
+  },
+  "IBELOH30": {
+   "last_obs_epoch": 1797875200,
+   "lat": -19.93549,
+   "lon": -43.95499,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBELOH30"
+  },
+  "IBELOH31": {
+   "last_obs_epoch": 1797869440,
+   "lat": -19.942,
+   "lon": -43.958,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IBELOH31"
+  },
+  "IBELOH49": {
+   "last_obs_epoch": 1781120000,
+   "lat": -19.929,
+   "lon": -43.947,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBELOH49"
+  },
+  "IBELOH53": {
+   "last_obs_epoch": 1797820160,
+   "lat": -19.932,
+   "lon": -43.974,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBELOH53"
+  },
+  "IBLUMENA15": {
+   "last_obs_epoch": 1797817344,
+   "lat": -26.80653,
+   "lon": -49.0923,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBLUMENA15"
+  },
+  "IBOAES6": {
+   "last_obs_epoch": 1797864960,
+   "lat": -21.08694,
+   "lon": -45.5708,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBOAES6"
+  },
+  "IBOAES7": {
+   "last_obs_epoch": 1797862144,
+   "lat": -21.04026,
+   "lon": -45.58538,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBOAES7"
+  },
+  "IBOMJA13": {
+   "last_obs_epoch": 1797749120,
+   "lat": -28.3904,
+   "lon": -49.58,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBOMJA13"
+  },
+  "IBOMJA16": {
+   "last_obs_epoch": 1797818240,
+   "lat": -28.33515,
+   "lon": -49.65504,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBOMJA16"
+  },
+  "IBOMJA23": {
+   "last_obs_epoch": 1797883136,
+   "lat": -28.39406,
+   "lon": -49.55582,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBOMJA23"
+  },
+  "IBOMJARD7": {
+   "last_obs_epoch": 1797840000,
+   "lat": -28.38912,
+   "lon": -49.5485,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBOMJARD7"
+  },
+  "IBOMPR1": {
+   "last_obs_epoch": 1797825792,
+   "lat": -29.44933,
+   "lon": -51.35944,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBOMPR1"
+  },
+  "IBRASIL94": {
+   "last_obs_epoch": 1797840896,
+   "lat": -29.33593,
+   "lon": -50.85033,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBRASIL94"
+  },
+  "IBRASL104": {
+   "last_obs_epoch": 1797862784,
+   "lat": -15.84576,
+   "lon": -47.89824,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBRASL104"
+  },
+  "IBRUMA11": {
+   "last_obs_epoch": 1797863552,
+   "lat": -20.206,
+   "lon": -44.052,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IBRUMA11"
+  },
+  "IBRUMA4": {
+   "last_obs_epoch": 1797822208,
+   "lat": -20.19904,
+   "lon": -43.99152,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBRUMA4"
+  },
+  "ICAIC4": {
+   "last_obs_epoch": 1797867904,
+   "lat": -6.45723,
+   "lon": -37.09952,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAIC4"
+  },
+  "ICANEL11": {
+   "last_obs_epoch": 1797877888,
+   "lat": -29.36864,
+   "lon": -50.82766,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICANEL11"
+  },
+  "ICANEL43": {
+   "last_obs_epoch": 1797885184,
+   "lat": -29.38215,
+   "lon": -50.85144,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICANEL43"
+  },
+  "ICARAT3": {
+   "last_obs_epoch": 1797901568,
+   "lat": -19.79,
+   "lon": -42.142,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICARAT3"
+  },
+  "ICORON116": {
+   "last_obs_epoch": 1797856128,
+   "lat": -19.51582,
+   "lon": -42.61538,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICORON116"
+  },
+  "ICORUM27": {
+   "last_obs_epoch": 1797892864,
+   "lat": -22.30164,
+   "lon": -47.69178,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICORUM27"
+  },
+  "ICRREG3": {
+   "last_obs_epoch": 1797866240,
+   "lat": -22.65987,
+   "lon": -45.97767,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICRREG3"
+  },
+  "ICRREG4": {
+   "last_obs_epoch": 1797824384,
+   "lat": -22.66781,
+   "lon": -46.00419,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICRREG4"
+  },
+  "ICRREG5": {
+   "last_obs_epoch": 1797864832,
+   "lat": -22.67293,
+   "lon": -45.95049,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/ICRREG5"
+  },
+  "IFLORI165": {
+   "last_obs_epoch": 1797832960,
+   "lat": -27.75163,
+   "lon": -48.54553,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFLORI165"
+  },
+  "IFLORI230": {
+   "last_obs_epoch": 1797890432,
+   "lat": -27.60305,
+   "lon": -48.51232,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFLORI230"
+  },
+  "IFLORI239": {
+   "last_obs_epoch": 1797864064,
+   "lat": -27.60725,
+   "lon": -48.43765,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFLORI239"
+  },
+  "IFLORI249": {
+   "last_obs_epoch": 1797888128,
+   "lat": -27.55683,
+   "lon": -48.4943,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFLORI249"
+  },
+  "IFLORI30": {
+   "last_obs_epoch": 1797846656,
+   "lat": -27.609,
+   "lon": -48.448,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFLORI30"
+  },
+  "IFLORI66": {
+   "last_obs_epoch": 1797882112,
+   "lat": -27.75142,
+   "lon": -48.54535,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFLORI66"
+  },
+  "IFLORI67": {
+   "last_obs_epoch": 1797832704,
+   "lat": -27.78488,
+   "lon": -48.52705,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFLORI67"
+  },
+  "IFORMO31": {
+   "last_obs_epoch": 1797878912,
+   "lat": -15.54497,
+   "lon": -47.27671,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFORMO31"
+  },
+  "IFORTA24": {
+   "last_obs_epoch": 1797882112,
+   "lat": -3.75258,
+   "lon": -38.45436,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFORTA24"
+  },
+  "IGAROP8": {
+   "last_obs_epoch": 1797868160,
+   "lat": -28.02071,
+   "lon": -48.63064,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGAROP8"
+  },
+  "IGASPA4": {
+   "last_obs_epoch": 1797804288,
+   "lat": -26.87382,
+   "lon": -49.03479,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGASPA4"
+  },
+  "IGONAL1": {
+   "last_obs_epoch": 1797873536,
+   "lat": -22.70617,
+   "lon": -45.82523,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IGONAL1"
+  },
+  "IGOVER6": {
+   "last_obs_epoch": 1797883776,
+   "lat": -18.88642,
+   "lon": -41.9177,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGOVER6"
+  },
+  "IGRAMA21": {
+   "last_obs_epoch": 1797868800,
+   "lat": -29.40133,
+   "lon": -50.89009,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGRAMA21"
+  },
+  "IGRAMA75": {
+   "last_obs_epoch": 1797860992,
+   "lat": -29.33868,
+   "lon": -50.88114,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGRAMA75"
+  },
+  "IGUABI3": {
+   "last_obs_epoch": 1797880192,
+   "lat": -27.0897,
+   "lon": -49.00905,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGUABI3"
+  },
+  "IGUABIRU6": {
+   "last_obs_epoch": 1797858560,
+   "lat": -27.11152,
+   "lon": -49.0445,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGUABIRU6"
+  },
+  "IIBIRA2": {
+   "last_obs_epoch": 1797878272,
+   "lat": -27.06028,
+   "lon": -49.51741,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IIBIRA2"
+  },
+  "IIBIRA8": {
+   "last_obs_epoch": 1797833344,
+   "lat": -27.057,
+   "lon": -49.542,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IIBIRA8"
+  },
+  "IIGUAT21": {
+   "last_obs_epoch": 1797814528,
+   "lat": -23.63055,
+   "lon": -54.57676,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IIGUAT21"
+  },
+  "IIMBIT17": {
+   "last_obs_epoch": 1797832960,
+   "lat": -28.2384,
+   "lon": -48.66007,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IIMBIT17"
+  },
+  "IIMBIT18": {
+   "last_obs_epoch": 1797894784,
+   "lat": -28.2789,
+   "lon": -48.70019,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IIMBIT18"
+  },
+  "IITAARA2": {
+   "last_obs_epoch": 1797859328,
+   "lat": -29.62211,
+   "lon": -53.76642,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IITAARA2"
+  },
+  "IITAJA19": {
+   "last_obs_epoch": 1797896448,
+   "lat": -26.91491,
+   "lon": -48.66546,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IITAJA19"
+  },
+  "IITAJA21": {
+   "last_obs_epoch": 1797776256,
+   "lat": -26.90063,
+   "lon": -48.678,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IITAJA21"
+  },
+  "IITAMO6": {
+   "last_obs_epoch": 1797866368,
+   "lat": -22.35334,
+   "lon": -44.77664,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IITAMO6"
+  },
+  "IJARAG22": {
+   "last_obs_epoch": 1797860096,
+   "lat": -15.74889,
+   "lon": -49.33146,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJARAG22"
+  },
+  "IJARAGUD7": {
+   "last_obs_epoch": 1797878528,
+   "lat": -26.49271,
+   "lon": -49.09247,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJARAGUD7"
+  },
+  "IJOANP2": {
+   "last_obs_epoch": 1797836160,
+   "lat": -22.93853,
+   "lon": -46.2787,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJOANP2"
+  },
+  "IJOANP4": {
+   "last_obs_epoch": 1797866880,
+   "lat": -22.90718,
+   "lon": -46.30403,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJOANP4"
+  },
+  "IJOOMO25": {
+   "last_obs_epoch": 1797893504,
+   "lat": -19.81052,
+   "lon": -43.17951,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJOOMO25"
+  },
+  "ILAGUN63": {
+   "last_obs_epoch": 1797841664,
+   "lat": -28.59996,
+   "lon": -48.85094,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILAGUN63"
+  },
+  "ILIMAD2": {
+   "last_obs_epoch": 1797861760,
+   "lat": -21.71134,
+   "lon": -43.89847,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILIMAD2"
+  },
+  "IMACA13": {
+   "last_obs_epoch": 1797832192,
+   "lat": -22.23221,
+   "lon": -42.01744,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMACA13"
+  },
+  "IMACEI17": {
+   "last_obs_epoch": 1797863168,
+   "lat": -9.66274,
+   "lon": -35.70916,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMACEI17"
+  },
+  "IMACEI19": {
+   "last_obs_epoch": 1797842304,
+   "lat": -9.66595,
+   "lon": -35.69222,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMACEI19"
+  },
+  "IMATAD18": {
+   "last_obs_epoch": 1782566528,
+   "lat": -12.54661,
+   "lon": -37.98468,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMATAD18"
+  },
+  "IMATIN7": {
+   "last_obs_epoch": 1797821312,
+   "lat": -25.81397,
+   "lon": -48.55434,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMATIN7"
+  },
+  "IMATUR2": {
+   "last_obs_epoch": 1797873152,
+   "lat": -7.27099,
+   "lon": -37.3891,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMATUR2"
+  },
+  "IMATURIA3": {
+   "last_obs_epoch": 1797819264,
+   "lat": -7.25222,
+   "lon": -37.3836,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMATURIA3"
+  },
+  "IMINASGE28": {
+   "last_obs_epoch": 1797819008,
+   "lat": -20.26768,
+   "lon": -43.94554,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMINASGE28"
+  },
+  "IMOGIDAS3": {
+   "last_obs_epoch": 1797888384,
+   "lat": -23.46384,
+   "lon": -46.27012,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMOGIDAS3"
+  },
+  "IMONTE1197": {
+   "last_obs_epoch": 1797880064,
+   "lat": -16.71,
+   "lon": -43.87011,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMONTE1197"
+  },
+  "IMONTE128": {
+   "last_obs_epoch": 1797823104,
+   "lat": -16.72788,
+   "lon": -43.88604,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMONTE128"
+  },
+  "IMONTE860": {
+   "last_obs_epoch": 1797895424,
+   "lat": -29.69363,
+   "lon": -51.48279,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMONTE860"
+  },
+  "INITER12": {
+   "last_obs_epoch": 1797862784,
+   "lat": -22.90999,
+   "lon": -43.11075,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/INITER12"
+  },
+  "INOVAF28": {
+   "last_obs_epoch": 1797848064,
+   "lat": -22.31564,
+   "lon": -42.54735,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOVAF28"
+  },
+  "INOVAF42": {
+   "last_obs_epoch": 1797821312,
+   "lat": -22.30672,
+   "lon": -42.59976,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOVAF42"
+  },
+  "INOVAI19": {
+   "last_obs_epoch": 1797867008,
+   "lat": -22.753,
+   "lon": -43.46,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOVAI19"
+  },
+  "INOVAL70": {
+   "last_obs_epoch": 1797822080,
+   "lat": -20.163,
+   "lon": -43.948,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOVAL70"
+  },
+  "INOVAL71": {
+   "last_obs_epoch": 1797890304,
+   "lat": -20.16126,
+   "lon": -43.96091,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOVAL71"
+  },
+  "INOVAP5": {
+   "last_obs_epoch": 1797894912,
+   "lat": -29.42124,
+   "lon": -53.45355,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOVAP5"
+  },
+  "IOSRIO1": {
+   "last_obs_epoch": 1797893376,
+   "lat": -29.90074,
+   "lon": -50.26732,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IOSRIO1"
+  },
+  "IOSRIO5": {
+   "last_obs_epoch": 1797871616,
+   "lat": -29.898,
+   "lon": -50.256,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IOSRIO5"
+  },
+  "IPANCA1": {
+   "last_obs_epoch": 1797863552,
+   "lat": -19.225,
+   "lon": -40.852,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPANCA1"
+  },
+  "IPETRP17": {
+   "last_obs_epoch": 1797893120,
+   "lat": -22.522,
+   "lon": -43.205,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPETRP17"
+  },
+  "IPETRP25": {
+   "last_obs_epoch": 1797890560,
+   "lat": -22.52825,
+   "lon": -43.21554,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPETRP25"
+  },
+  "IPIRAC30": {
+   "last_obs_epoch": 1797874560,
+   "lat": -22.97967,
+   "lon": -46.39044,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPIRAC30"
+  },
+  "IPOMER7": {
+   "last_obs_epoch": 1797816448,
+   "lat": -26.748,
+   "lon": -49.174,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPOMER7"
+  },
+  "IPOOSD2": {
+   "last_obs_epoch": 1797894912,
+   "lat": -21.791,
+   "lon": -46.573,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPOOSD2"
+  },
+  "IPRESI66": {
+   "last_obs_epoch": 1797885056,
+   "lat": -27.06861,
+   "lon": -49.60667,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPRESI66"
+  },
+  "IQUATR19": {
+   "last_obs_epoch": 1797817472,
+   "lat": -25.4074,
+   "lon": -49.03235,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IQUATR19"
+  },
+  "IRESEN10": {
+   "last_obs_epoch": 1797833984,
+   "lat": -22.35883,
+   "lon": -44.50266,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRESEN10"
+  },
+  "IRESEN17": {
+   "last_obs_epoch": 1797816704,
+   "lat": -22.37692,
+   "lon": -44.7027,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IRESEN17"
+  },
+  "IRESEN20": {
+   "last_obs_epoch": 1797854848,
+   "lat": -22.32921,
+   "lon": -44.52773,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRESEN20"
+  },
+  "IRIOBO1": {
+   "last_obs_epoch": 1797818880,
+   "lat": -22.70884,
+   "lon": -42.62648,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRIOBO1"
+  },
+  "IRIODA16": {
+   "last_obs_epoch": 1797851904,
+   "lat": -22.44036,
+   "lon": -41.95391,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRIODA16"
+  },
+  "IRIODE159": {
+   "last_obs_epoch": 1783097472,
+   "lat": -23.01,
+   "lon": -43.319,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRIODE159"
+  },
+  "IRIODE165": {
+   "last_obs_epoch": 1797870208,
+   "lat": -23.01586,
+   "lon": -43.45978,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRIODE165"
+  },
+  "IRIODE83": {
+   "last_obs_epoch": 1797858944,
+   "lat": -23.00087,
+   "lon": -43.27205,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRIODE83"
+  },
+  "IRIODE96": {
+   "last_obs_epoch": 1797883264,
+   "lat": -22.98336,
+   "lon": -43.30811,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRIODE96"
+  },
+  "IRIODEJA139": {
+   "last_obs_epoch": 1797873920,
+   "lat": -22.98089,
+   "lon": -43.23505,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IRIODEJA139"
+  },
+  "IRIODO9": {
+   "last_obs_epoch": 1797871872,
+   "lat": -27.18544,
+   "lon": -49.5742,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRIODO9"
+  },
+  "IRIOGRAN115": {
+   "last_obs_epoch": 1797875456,
+   "lat": -29.38059,
+   "lon": -50.88603,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRIOGRAN115"
+  },
+  "IRJRIODE13": {
+   "last_obs_epoch": 1797874176,
+   "lat": -22.98827,
+   "lon": -43.27894,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRJRIODE13"
+  },
+  "IROLAN14": {
+   "last_obs_epoch": 1797883264,
+   "lat": -29.56706,
+   "lon": -50.54801,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IROLAN14"
+  },
+  "IROLAN15": {
+   "last_obs_epoch": 1797874816,
+   "lat": -29.58048,
+   "lon": -50.55627,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IROLAN15"
+  },
+  "IROLAN7": {
+   "last_obs_epoch": 1797838208,
+   "lat": -29.58801,
+   "lon": -50.53081,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IROLAN7"
+  },
+  "ISALIN50": {
+   "last_obs_epoch": 1797776896,
+   "lat": -16.1581,
+   "lon": -42.31079,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISALIN50"
+  },
+  "ISALVA4": {
+   "last_obs_epoch": 1797867648,
+   "lat": -13.00321,
+   "lon": -38.53171,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISALVA4"
+  },
+  "ISALVA53": {
+   "last_obs_epoch": 1797878912,
+   "lat": -13.00356,
+   "lon": -38.46237,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISALVA53"
+  },
+  "ISANTA1288": {
+   "last_obs_epoch": 1797883904,
+   "lat": -22.2152,
+   "lon": -45.69466,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISANTA1288"
+  },
+  "ISANTA870": {
+   "last_obs_epoch": 1797885696,
+   "lat": -29.66924,
+   "lon": -53.81216,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISANTA870"
+  },
+  "ISANTA950": {
+   "last_obs_epoch": 1797871232,
+   "lat": -29.68217,
+   "lon": -53.86972,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISANTA950"
+  },
+  "ISANTACA28": {
+   "last_obs_epoch": 1797861632,
+   "lat": -26.90961,
+   "lon": -49.36515,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISANTACA28"
+  },
+  "ISANTACA33": {
+   "last_obs_epoch": 1797858944,
+   "lat": -28.31355,
+   "lon": -49.69346,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISANTACA33"
+  },
+  "ISANTAMA1745": {
+   "last_obs_epoch": 1797853824,
+   "lat": -29.694,
+   "lon": -53.81219,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISANTAMA1745"
+  },
+  "ISANTO362": {
+   "last_obs_epoch": 1797890944,
+   "lat": -23.96376,
+   "lon": -46.3282,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISANTO362"
+  },
+  "ISANTO569": {
+   "last_obs_epoch": 1797859072,
+   "lat": -23.94243,
+   "lon": -46.3343,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISANTO569"
+  },
+  "ISAOPAUL13": {
+   "last_obs_epoch": 1797877248,
+   "lat": -23.01335,
+   "lon": -46.42345,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAOPAUL13"
+  },
+  "ISAPUC1": {
+   "last_obs_epoch": 1797865856,
+   "lat": -22.72252,
+   "lon": -45.75159,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAPUC1"
+  },
+  "ISAPUC12": {
+   "last_obs_epoch": 1797885568,
+   "lat": -22.74901,
+   "lon": -45.78709,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAPUC12"
+  },
+  "ISCGUABI2": {
+   "last_obs_epoch": 1797864832,
+   "lat": -27.08452,
+   "lon": -49.02282,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISCGUABI2"
+  },
+  "ISETEL6": {
+   "last_obs_epoch": 1797849600,
+   "lat": -19.45507,
+   "lon": -44.24035,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISETEL6"
+  },
+  "ISOBEN13": {
+   "last_obs_epoch": 1797885312,
+   "lat": -22.67257,
+   "lon": -45.65871,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOBEN13"
+  },
+  "ISOBEN2": {
+   "last_obs_epoch": 1797881088,
+   "lat": -22.71843,
+   "lon": -45.79294,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOBEN2"
+  },
+  "ISOBRA28": {
+   "last_obs_epoch": 1797886976,
+   "lat": -3.70043,
+   "lon": -40.3187,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOBRA28"
+  },
+  "ISOBRA32": {
+   "last_obs_epoch": 1797892992,
+   "lat": -3.69874,
+   "lon": -40.36626,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOBRA32"
+  },
+  "ISOJOA49": {
+   "last_obs_epoch": 1797850240,
+   "lat": -28.37845,
+   "lon": -49.94025,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOJOA49"
+  },
+  "ISOJOA70": {
+   "last_obs_epoch": 1797887232,
+   "lat": -28.40963,
+   "lon": -49.93786,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOJOA70"
+  },
+  "ISOJOA77": {
+   "last_obs_epoch": 1797858816,
+   "lat": -28.3931,
+   "lon": -49.93738,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOJOA77"
+  },
+  "ISOJOA81": {
+   "last_obs_epoch": 1797840896,
+   "lat": -28.3604,
+   "lon": -49.89109,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOJOA81"
+  },
+  "ISOJOO77": {
+   "last_obs_epoch": 1797888256,
+   "lat": -29.61591,
+   "lon": -53.44473,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOJOO77"
+  },
+  "ISOLOU3": {
+   "last_obs_epoch": 1797876096,
+   "lat": -22.10788,
+   "lon": -45.0634,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOLOU3"
+  },
+  "ISOPAULO100": {
+   "last_obs_epoch": 1797895808,
+   "lat": -23.98511,
+   "lon": -46.22648,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOPAULO100"
+  },
+  "ISOPAULO82": {
+   "last_obs_epoch": 1797892096,
+   "lat": -22.70542,
+   "lon": -44.62803,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOPAULO82"
+  },
+  "ISOSEB21": {
+   "last_obs_epoch": 1797868032,
+   "lat": -23.774,
+   "lon": -45.673,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOSEB21"
+  },
+  "ITAQUA32": {
+   "last_obs_epoch": 1797862016,
+   "lat": -21.40258,
+   "lon": -48.5132,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITAQUA32"
+  },
+  "ITAQUA39": {
+   "last_obs_epoch": 1797860224,
+   "lat": -21.43094,
+   "lon": -48.51588,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/ITAQUA39"
+  },
+  "ITERES48": {
+   "last_obs_epoch": 1797881344,
+   "lat": -22.42858,
+   "lon": -42.97821,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITERES48"
+  },
+  "ITERES53": {
+   "last_obs_epoch": 1797833856,
+   "lat": -22.453,
+   "lon": -42.966,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITERES53"
+  },
+  "ITIMBD1": {
+   "last_obs_epoch": 1797873280,
+   "lat": -28.82592,
+   "lon": -49.76721,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITIMBD1"
+  },
+  "ITORRE237": {
+   "last_obs_epoch": 1797831936,
+   "lat": -29.33512,
+   "lon": -49.7275,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITORRE237"
+  },
+  "ITUBAR14": {
+   "last_obs_epoch": 1797878272,
+   "lat": -28.50664,
+   "lon": -49.01065,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITUBAR14"
+  },
+  "IURUBI26": {
+   "last_obs_epoch": 1797871488,
+   "lat": -28.05027,
+   "lon": -49.60843,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IURUBI26"
+  },
+  "IURUBI28": {
+   "last_obs_epoch": 1797889536,
+   "lat": -28.05119,
+   "lon": -49.60863,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IURUBI28"
+  },
+  "IURUBI29": {
+   "last_obs_epoch": 1797880832,
+   "lat": -27.99973,
+   "lon": -49.63196,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IURUBI29"
+  },
+  "IVENDA20": {
+   "last_obs_epoch": 1797893120,
+   "lat": -20.34547,
+   "lon": -41.12364,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVENDA20"
+  },
+  "IVENDANO2": {
+   "last_obs_epoch": 1797857536,
+   "lat": -20.32881,
+   "lon": -41.13629,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVENDANO2"
+  },
+  "IVOLTA15": {
+   "last_obs_epoch": 1797884544,
+   "lat": -22.49598,
+   "lon": -44.07209,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVOLTA15"
+  },
+  "IVOLTA17": {
+   "last_obs_epoch": 1797868672,
+   "lat": -22.52281,
+   "lon": -44.10725,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVOLTA17"
+  },
+  "IVOLTA18": {
+   "last_obs_epoch": 1797860096,
+   "lat": -22.52793,
+   "lon": -44.10323,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVOLTA18"
+  }
+ },
+ "stats": {
+  "matched": 146,
+  "sites": 715,
+  "stations": 159,
+  "truncated": 0,
+  "unmatched": 569
+ }
+}

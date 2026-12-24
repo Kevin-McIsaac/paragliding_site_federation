@@ -1,0 +1,3774 @@
+{
+ "bbox": {
+  "max_lat": 41.3588,
+  "max_lon": 37.8361,
+  "min_lat": 36.1182,
+  "min_lon": 27.3891
+ },
+ "country": "tr",
+ "generated_utc": "2026-12-23T00:30:51Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10102": {
+   "alt": "1115",
+   "lat": 40.3855,
+   "lon": 29.3208,
+   "name": "Gurle",
+   "stations": []
+  },
+  "pge:10102-lz": {
+   "alt": "172",
+   "lat": 40.412,
+   "lon": 29.2992,
+   "name": "Gurle Landing",
+   "stations": []
+  },
+  "pge:10120": {
+   "alt": "1061",
+   "lat": 40.0,
+   "lon": 35.0,
+   "name": "cengiz arsu kalk\u00fds pisti",
+   "stations": []
+  },
+  "pge:10419": {
+   "alt": "1633",
+   "lat": 40.9316,
+   "lon": 33.2755,
+   "name": "Bayramoren south",
+   "stations": []
+  },
+  "pge:10419-lz": {
+   "alt": "962",
+   "lat": 40.9504,
+   "lon": 33.2448,
+   "name": "Bayramoren south Landing",
+   "stations": []
+  },
+  "pge:10514": {
+   "alt": "432",
+   "lat": 36.7078,
+   "lon": 29.1521,
+   "name": "Karagedik",
+   "stations": []
+  },
+  "pge:10559": {
+   "alt": "2344",
+   "lat": 36.5368,
+   "lon": 30.442,
+   "name": "Olympos-Tahtali",
+   "stations": []
+  },
+  "pge:10559-lz": {
+   "alt": "40",
+   "lat": 36.4915,
+   "lon": 30.5274,
+   "name": "Olympos-Tahtali Landing",
+   "stations": []
+  },
+  "pge:10560": {
+   "alt": "35",
+   "lat": 36.8841,
+   "lon": 30.6803,
+   "name": "Falez",
+   "stations": [
+    {
+     "distance_m": 3449,
+     "id": "IANTAL4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4238,
+     "id": "IKONYA16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10560-lz": {
+   "alt": "1",
+   "lat": 36.8836,
+   "lon": 30.678,
+   "name": "Falez Landing",
+   "stations": [
+    {
+     "distance_m": 3645,
+     "id": "IANTAL4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4036,
+     "id": "IKONYA16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10561": {
+   "alt": "1900",
+   "lat": 36.8955,
+   "lon": 30.0826,
+   "name": "Begis",
+   "stations": []
+  },
+  "pge:10561-lz": {
+   "alt": "1292",
+   "lat": 36.9332,
+   "lon": 30.0977,
+   "name": "Begis Landing",
+   "stations": []
+  },
+  "pge:10562": {
+   "alt": "386",
+   "lat": 36.5673,
+   "lon": 31.9783,
+   "name": "Alanya",
+   "stations": []
+  },
+  "pge:10562-lz": {
+   "alt": "5",
+   "lat": 36.5557,
+   "lon": 31.9686,
+   "name": "Alanya Landing",
+   "stations": []
+  },
+  "pge:10563": {
+   "alt": "546",
+   "lat": 36.8225,
+   "lon": 30.5819,
+   "name": "Tunek tepe",
+   "stations": [
+    {
+     "distance_m": 4547,
+     "id": "IANTAL2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10563-lz": {
+   "alt": "24",
+   "lat": 36.8106,
+   "lon": 30.586,
+   "name": "Tunek tepe Landing",
+   "stations": []
+  },
+  "pge:10564": {
+   "alt": "964",
+   "lat": 36.2812,
+   "lon": 30.4349,
+   "name": "Adrasan",
+   "stations": []
+  },
+  "pge:10564-lz": {
+   "alt": "5",
+   "lat": 36.3004,
+   "lon": 30.4671,
+   "name": "Adrasan Landing",
+   "stations": []
+  },
+  "pge:10590": {
+   "alt": "1518",
+   "lat": 40.1393,
+   "lon": 29.1145,
+   "name": "Catlakkaya",
+   "stations": [
+    {
+     "distance_m": 4505,
+     "id": "IOSMAN6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10590-lz": {
+   "alt": "155",
+   "lat": 40.1928,
+   "lon": 29.0484,
+   "name": "Catlakkaya Landing",
+   "stations": []
+  },
+  "pge:10822": {
+   "alt": "1052",
+   "lat": 39.811,
+   "lon": 30.1141,
+   "name": "INONU ESKISEHIR",
+   "stations": []
+  },
+  "pge:10822-lz": {
+   "alt": "832",
+   "lat": 39.8162,
+   "lon": 30.1181,
+   "name": "INONU ESKISEHIR Landing",
+   "stations": []
+  },
+  "pge:10848": {
+   "alt": "1509",
+   "lat": 37.769,
+   "lon": 28.9515,
+   "name": "Goveclik",
+   "stations": [
+    {
+     "distance_m": 2767,
+     "id": "IDENIZ10",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10885": {
+   "alt": "1662",
+   "lat": 40.6657,
+   "lon": 30.8986,
+   "name": "Dikmen",
+   "stations": []
+  },
+  "pge:11046": {
+   "alt": "871",
+   "lat": 37.2219,
+   "lon": 30.4736,
+   "name": "Badem Agaci",
+   "stations": [
+    {
+     "distance_m": 2122,
+     "id": "IDEMEA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11046-lz": {
+   "alt": "780",
+   "lat": 37.2234,
+   "lon": 30.4776,
+   "name": "Badem Agaci Landing",
+   "stations": [
+    {
+     "distance_m": 2202,
+     "id": "IDEMEA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11085": {
+   "alt": "273",
+   "lat": 38.6021,
+   "lon": 27.4608,
+   "name": "Kirtik 300",
+   "stations": [
+    {
+     "distance_m": 4548,
+     "id": "IYUNUS1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11087": {
+   "alt": "373",
+   "lat": 38.881,
+   "lon": 27.8134,
+   "name": "Karahuyuk Dagi-Akhisar",
+   "stations": [
+    {
+     "distance_m": 4211,
+     "id": "IAKHIS1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11087-lz": {
+   "alt": "92",
+   "lat": 38.8859,
+   "lon": 27.8254,
+   "name": "Karahuyuk Dagi-Akhisar Landing",
+   "stations": [
+    {
+     "distance_m": 3349,
+     "id": "IAKHIS1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11088": {
+   "alt": "224",
+   "lat": 38.9224,
+   "lon": 27.6738,
+   "name": "Kale-Derekoy",
+   "stations": []
+  },
+  "pge:11088-lz": {
+   "alt": "179",
+   "lat": 38.9245,
+   "lon": 27.6733,
+   "name": "Kale-Derekoy Landing",
+   "stations": []
+  },
+  "pge:11236": {
+   "alt": "625",
+   "lat": 36.5765,
+   "lon": 31.9706,
+   "name": "Alanya Sunway air sports",
+   "stations": []
+  },
+  "pge:11236-lz": {
+   "alt": "0",
+   "lat": 36.5549,
+   "lon": 31.9699,
+   "name": "Alanya Sunway air sports Landing",
+   "stations": []
+  },
+  "pge:11324": {
+   "alt": "60",
+   "lat": 41.3413,
+   "lon": 28.6735,
+   "name": "Karaburun",
+   "stations": [
+    {
+     "distance_m": 1439,
+     "id": "IARNAVUT2",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4795,
+     "id": "IARNAV16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11402": {
+   "alt": "1134",
+   "lat": 40.0311,
+   "lon": 32.3288,
+   "name": "Ayas",
+   "stations": []
+  },
+  "pge:11402-lz": {
+   "alt": "817",
+   "lat": 40.0318,
+   "lon": 32.313,
+   "name": "Landing",
+   "stations": []
+  },
+  "pge:11662": {
+   "alt": "1260",
+   "lat": 36.5645,
+   "lon": 36.2391,
+   "name": "Iskenderun",
+   "stations": []
+  },
+  "pge:11662-lz": {
+   "alt": "0",
+   "lat": 36.5918,
+   "lon": 36.1723,
+   "name": "Iskenderun Landing",
+   "stations": []
+  },
+  "pge:11694": {
+   "alt": "1679",
+   "lat": 37.627,
+   "lon": 36.8712,
+   "name": "Ahir Mountain",
+   "stations": []
+  },
+  "pge:11718": {
+   "alt": "252",
+   "lat": 37.079,
+   "lon": 35.2143,
+   "name": "Adana Kabasakal - Ruzgarli Tepe",
+   "stations": []
+  },
+  "pge:11718-lz": {
+   "alt": "66",
+   "lat": 37.0782,
+   "lon": 35.2272,
+   "name": "Adana Kabasakal - Ruzgarli Tepe Landing",
+   "stations": []
+  },
+  "pge:11737": {
+   "alt": "1666",
+   "lat": 40.8901,
+   "lon": 31.7819,
+   "name": "Merkesler Hill",
+   "stations": []
+  },
+  "pge:11750": {
+   "alt": "1824",
+   "lat": 40.86,
+   "lon": 31.7033,
+   "name": "Cele Tepe",
+   "stations": []
+  },
+  "pge:11754": {
+   "alt": "1558",
+   "lat": 39.7516,
+   "lon": 32.9402,
+   "name": "Tohumlar",
+   "stations": []
+  },
+  "pge:11754-lz": {
+   "alt": "1312",
+   "lat": 39.7475,
+   "lon": 32.9478,
+   "name": "Tohumlar Landing",
+   "stations": []
+  },
+  "pge:11860": {
+   "alt": "1419",
+   "lat": 39.7787,
+   "lon": 32.9972,
+   "name": "Elmadag Peak-East",
+   "stations": []
+  },
+  "pge:11977": {
+   "alt": "1039",
+   "lat": 39.9788,
+   "lon": 32.4849,
+   "name": "Gokheg, Ankara",
+   "stations": [
+    {
+     "distance_m": 4550,
+     "id": "IANKAR65",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11990": {
+   "alt": "121",
+   "lat": 41.061,
+   "lon": 28.5156,
+   "name": "\u00c3\u2021atalca - Tepekent",
+   "stations": []
+  },
+  "pge:12054": {
+   "alt": "42",
+   "lat": 41.4549,
+   "lon": 31.7613,
+   "name": "Karaelmas Universitesi",
+   "stations": []
+  },
+  "pge:12086": {
+   "alt": "85",
+   "lat": 36.9732,
+   "lon": 34.8969,
+   "name": "Dadalli Hill, Tarsus",
+   "stations": []
+  },
+  "pge:12101": {
+   "alt": "1364",
+   "lat": 40.8615,
+   "lon": 32.6742,
+   "name": "Eskipazar",
+   "stations": []
+  },
+  "pge:12108": {
+   "alt": "1629",
+   "lat": 37.6138,
+   "lon": 31.6921,
+   "name": "Beysehir",
+   "stations": []
+  },
+  "pge:12108-lz": {
+   "alt": "1203",
+   "lat": 37.6343,
+   "lon": 31.6999,
+   "name": "Beysehir Landing",
+   "stations": []
+  },
+  "pge:12110": {
+   "alt": "2150",
+   "lat": 37.3888,
+   "lon": 33.1383,
+   "name": "Karadag, Karaman",
+   "stations": []
+  },
+  "pge:12114": {
+   "alt": "1219",
+   "lat": 39.5239,
+   "lon": 30.8463,
+   "name": "kirkkiz",
+   "stations": []
+  },
+  "pge:12213": {
+   "alt": "1110",
+   "lat": 39.6073,
+   "lon": 32.807,
+   "name": "Recai Tepe",
+   "stations": []
+  },
+  "pge:12218": {
+   "alt": "1018",
+   "lat": 39.885,
+   "lon": 32.5447,
+   "name": "pecenek",
+   "stations": []
+  },
+  "pge:12258": {
+   "alt": "1862",
+   "lat": 40.6023,
+   "lon": 40.2999,
+   "name": "Uzung\u00f6l (Trabzon)",
+   "stations": []
+  },
+  "pge:12319": {
+   "alt": "913",
+   "lat": 39.9188,
+   "lon": 32.6211,
+   "name": "ELVANK\u00c3\u2013Y - ET\u00c4\u00b0MESGUT",
+   "stations": [
+    {
+     "distance_m": 3612,
+     "id": "IANKAR53",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12372": {
+   "alt": "1270",
+   "lat": 38.2316,
+   "lon": 34.149,
+   "name": "Mahmatli, Aksaray",
+   "stations": []
+  },
+  "pge:12377": {
+   "alt": "876",
+   "lat": 40.2784,
+   "lon": 35.8974,
+   "name": "H\u00fcseyin Gazi (Zile)",
+   "stations": []
+  },
+  "pge:12435": {
+   "alt": "1685",
+   "lat": 37.3585,
+   "lon": 29.1674,
+   "name": "Nikfer Bozdag",
+   "stations": []
+  },
+  "pge:12588": {
+   "alt": "1528",
+   "lat": 37.4382,
+   "lon": 33.1883,
+   "name": "Kackarag",
+   "stations": []
+  },
+  "pge:12668": {
+   "alt": "1271",
+   "lat": 40.9712,
+   "lon": 33.209,
+   "name": "Bayramoren north",
+   "stations": []
+  },
+  "pge:12668-lz": {
+   "alt": "749",
+   "lat": 40.9562,
+   "lon": 33.2262,
+   "name": "Bayramoren north Landing",
+   "stations": []
+  },
+  "pge:12674": {
+   "alt": "203",
+   "lat": 37.0436,
+   "lon": 35.0034,
+   "name": "Muratli Kafas\u00fd Kesik Horoz Tepesi",
+   "stations": []
+  },
+  "pge:12677": {
+   "alt": "946",
+   "lat": 40.2239,
+   "lon": 35.8789,
+   "name": "Ityelmez, Zile, Tokat",
+   "stations": []
+  },
+  "pge:12678": {
+   "alt": "1819",
+   "lat": 40.3075,
+   "lon": 38.4008,
+   "name": "Oksuruktepe, Sebinkarahisar",
+   "stations": []
+  },
+  "pge:12823": {
+   "alt": "279",
+   "lat": 40.5476,
+   "lon": 29.3026,
+   "name": "Supugelik",
+   "stations": []
+  },
+  "pge:12836": {
+   "alt": "44",
+   "lat": 41.4526,
+   "lon": 28.3778,
+   "name": "Yalikoy",
+   "stations": []
+  },
+  "pge:12854": {
+   "alt": "460",
+   "lat": 40.1544,
+   "lon": 28.9372,
+   "name": "Dagyenice, Bursa",
+   "stations": []
+  },
+  "pge:12875": {
+   "alt": "691",
+   "lat": 40.1669,
+   "lon": 29.1086,
+   "name": "Zeyniler",
+   "stations": []
+  },
+  "pge:12884": {
+   "alt": "377",
+   "lat": 40.5238,
+   "lon": 29.4449,
+   "name": "Cakirli Beldesi- Orhangazi",
+   "stations": []
+  },
+  "pge:12926": {
+   "alt": "1513",
+   "lat": 40.591,
+   "lon": 31.249,
+   "name": "Abant Kuzey Yayla, Bolu",
+   "stations": []
+  },
+  "pge:12935": {
+   "alt": "626",
+   "lat": 36.2406,
+   "lon": 33.6558,
+   "name": "Isikli",
+   "stations": []
+  },
+  "pge:13092": {
+   "alt": "1092",
+   "lat": 37.8408,
+   "lon": 30.5237,
+   "name": "Sobu Tepesi, Isparta",
+   "stations": []
+  },
+  "pge:13094": {
+   "alt": "1442",
+   "lat": 40.8457,
+   "lon": 32.6222,
+   "name": "Dikmen Hill, Bolu",
+   "stations": []
+  },
+  "pge:13101": {
+   "alt": "603",
+   "lat": 40.0643,
+   "lon": 29.4288,
+   "name": "Yenice, Inegol",
+   "stations": []
+  },
+  "pge:13103": {
+   "alt": "385",
+   "lat": 41.3403,
+   "lon": 41.3353,
+   "name": "ARHAV\u0130 (isina )Takeoff",
+   "stations": []
+  },
+  "pge:13104": {
+   "alt": "800",
+   "lat": 36.1164,
+   "lon": 32.9007,
+   "name": "AZI TEPES\u0130",
+   "stations": []
+  },
+  "pge:13116": {
+   "alt": "1192",
+   "lat": 39.3041,
+   "lon": 31.689,
+   "name": "Karacaoren Sivrihisar",
+   "stations": []
+  },
+  "pge:13118": {
+   "alt": "1427",
+   "lat": 39.6007,
+   "lon": 31.5187,
+   "name": "Dumrek - Sivrihisar",
+   "stations": []
+  },
+  "pge:13130": {
+   "alt": "131",
+   "lat": 41.5022,
+   "lon": 31.8606,
+   "name": "Catalagzi",
+   "stations": []
+  },
+  "pge:13133": {
+   "alt": "1048",
+   "lat": 40.1522,
+   "lon": 30.4001,
+   "name": "Harmanrock, Bilecik",
+   "stations": []
+  },
+  "pge:13138": {
+   "alt": "2038",
+   "lat": 36.8544,
+   "lon": 34.0247,
+   "name": "goktepe",
+   "stations": []
+  },
+  "pge:13154": {
+   "alt": "1638",
+   "lat": 40.9372,
+   "lon": 35.4169,
+   "name": "Radar (Tavsan dagi) Merzifon",
+   "stations": []
+  },
+  "pge:13160": {
+   "alt": "1366",
+   "lat": 39.943,
+   "lon": 32.3777,
+   "name": "G\u00f6kp\u0131nar",
+   "stations": []
+  },
+  "pge:13183": {
+   "alt": "285",
+   "lat": 40.0221,
+   "lon": 28.4839,
+   "name": "MustafaKemalPa\u015fa",
+   "stations": []
+  },
+  "pge:13191": {
+   "alt": "716",
+   "lat": 40.5379,
+   "lon": 30.1302,
+   "name": "Pamuktepe",
+   "stations": []
+  },
+  "pge:13191-lz": {
+   "alt": "301",
+   "lat": 40.5255,
+   "lon": 30.1337,
+   "name": "Pamuktepe Landing",
+   "stations": [
+    {
+     "distance_m": 4474,
+     "id": "IPAMUK1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:13193": {
+   "alt": "1538",
+   "lat": 38.6442,
+   "lon": 34.9734,
+   "name": "\u00c3\u0153rg\u00c3\u00bcp",
+   "stations": []
+  },
+  "pge:13196": {
+   "alt": "1597",
+   "lat": 37.957,
+   "lon": 31.6464,
+   "name": "Mutlu",
+   "stations": []
+  },
+  "pge:13281": {
+   "alt": "736",
+   "lat": 36.7391,
+   "lon": 34.2707,
+   "name": "Karahamzali",
+   "stations": []
+  },
+  "pge:13387": {
+   "alt": "395",
+   "lat": 41.229,
+   "lon": 36.2829,
+   "name": "Gultepe, Samsun",
+   "stations": []
+  },
+  "pge:13452": {
+   "alt": "555",
+   "lat": 40.5636,
+   "lon": 29.3384,
+   "name": "Sugoren Hoyuk Hill, Yalova",
+   "stations": []
+  },
+  "pge:13453": {
+   "alt": "0",
+   "lat": 40.9186,
+   "lon": 38.38,
+   "name": "Giresun",
+   "stations": []
+  },
+  "pge:13456": {
+   "alt": "135",
+   "lat": 40.6313,
+   "lon": 29.1982,
+   "name": "Akkoy South, Yalova",
+   "stations": []
+  },
+  "pge:13545": {
+   "alt": "839",
+   "lat": 40.6387,
+   "lon": 35.7887,
+   "name": "Yaniktepe / Amasya",
+   "stations": []
+  },
+  "pge:13575": {
+   "alt": "0",
+   "lat": 41.5039,
+   "lon": 36.1191,
+   "name": "Engiz Havaalan\u0131",
+   "stations": []
+  },
+  "pge:13576": {
+   "alt": "758",
+   "lat": 40.5361,
+   "lon": 34.9114,
+   "name": "Toptancilar Arkasi, Corum",
+   "stations": []
+  },
+  "pge:13577": {
+   "alt": "1164",
+   "lat": 40.8204,
+   "lon": 35.1985,
+   "name": "G\u00fcm\u00fc\u015ftepe",
+   "stations": []
+  },
+  "pge:13601": {
+   "alt": "406",
+   "lat": 40.2333,
+   "lon": 29.6617,
+   "name": "Yenisehir North, Bursa",
+   "stations": []
+  },
+  "pge:13603": {
+   "alt": "1",
+   "lat": 41.274,
+   "lon": 28.8883,
+   "name": "AGACLI",
+   "stations": []
+  },
+  "pge:13637": {
+   "alt": "335",
+   "lat": 40.6002,
+   "lon": 29.3128,
+   "name": "Elmalik Istihkam, Yalova",
+   "stations": []
+  },
+  "pge:13958": {
+   "alt": "2346",
+   "lat": 37.3453,
+   "lon": 34.6784,
+   "name": "Karbogazi Medetsiz, Mersin",
+   "stations": []
+  },
+  "pge:13959": {
+   "alt": "399",
+   "lat": 40.6788,
+   "lon": 29.9963,
+   "name": "Yuvacik, Kocaeli",
+   "stations": []
+  },
+  "pge:13960": {
+   "alt": "550",
+   "lat": 40.7138,
+   "lon": 35.6773,
+   "name": "Saygili, Amasya",
+   "stations": []
+  },
+  "pge:13972": {
+   "alt": "216",
+   "lat": 40.6161,
+   "lon": 29.423,
+   "name": "dumanl\u0131 tepe",
+   "stations": []
+  },
+  "pge:13992": {
+   "alt": "939",
+   "lat": 39.8118,
+   "lon": 30.1621,
+   "name": "Yellibay\u0131r, \u0130n\u00f6n\u00fc",
+   "stations": []
+  },
+  "pge:14031": {
+   "alt": "1146",
+   "lat": 40.1851,
+   "lon": 30.305,
+   "name": "Hasan Mountain",
+   "stations": []
+  },
+  "pge:14031-lz": {
+   "alt": "636",
+   "lat": 40.2048,
+   "lon": 30.299,
+   "name": "Hasan Mountain Landing",
+   "stations": []
+  },
+  "pge:14100": {
+   "alt": "174",
+   "lat": 40.6034,
+   "lon": 29.252,
+   "name": "Laztepe, Yalova",
+   "stations": []
+  },
+  "pge:14126": {
+   "alt": "327",
+   "lat": 36.1501,
+   "lon": 33.3154,
+   "name": "Ta\u00c5\u0178 Masa",
+   "stations": [
+    {
+     "distance_m": 4541,
+     "id": "IAYDIN4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14134": {
+   "alt": "1835",
+   "lat": 40.1342,
+   "lon": 29.1744,
+   "name": "Uludag 2000, Bursa",
+   "stations": [
+    {
+     "distance_m": 3416,
+     "id": "IOSMAN6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14146": {
+   "alt": "1931",
+   "lat": 40.0711,
+   "lon": 29.3309,
+   "name": "ULUDAG KIRANTEPE EAST 2100",
+   "stations": []
+  },
+  "pge:14164": {
+   "alt": "357",
+   "lat": 41.5834,
+   "lon": 27.7828,
+   "name": "Vize",
+   "stations": []
+  },
+  "pge:14212": {
+   "alt": "2012",
+   "lat": 39.0375,
+   "lon": 29.2839,
+   "name": "Saphane Mnt.",
+   "stations": []
+  },
+  "pge:14263": {
+   "alt": "206",
+   "lat": 40.9453,
+   "lon": 38.1503,
+   "name": "Bo\u015ftepe",
+   "stations": []
+  },
+  "pge:14263-lz": {
+   "alt": "4",
+   "lat": 40.9516,
+   "lon": 38.1511,
+   "name": "Bo\u015ftepe Landing",
+   "stations": []
+  },
+  "pge:14275": {
+   "alt": "1956",
+   "lat": 40.6658,
+   "lon": 32.7642,
+   "name": "Isik Mnt, Kizilcahamam, Ankara",
+   "stations": []
+  },
+  "pge:14309": {
+   "alt": "1256",
+   "lat": 38.2568,
+   "lon": 39.4701,
+   "name": "Yukariseyhler",
+   "stations": []
+  },
+  "pge:14329": {
+   "alt": "90",
+   "lat": 36.516,
+   "lon": 30.5413,
+   "name": "sundance kingfishers",
+   "stations": []
+  },
+  "pge:14329-lz": {
+   "alt": "4",
+   "lat": 36.5201,
+   "lon": 30.5391,
+   "name": "sundance kingfishers Landing",
+   "stations": []
+  },
+  "pge:14458": {
+   "alt": "1189",
+   "lat": 40.3801,
+   "lon": 32.4452,
+   "name": "Camlidere otoban",
+   "stations": []
+  },
+  "pge:14573": {
+   "alt": "1309",
+   "lat": 40.2886,
+   "lon": 32.2601,
+   "name": "Yelli",
+   "stations": []
+  },
+  "pge:14637": {
+   "alt": "1255",
+   "lat": 38.2257,
+   "lon": 39.2769,
+   "name": "Cungus,  Diyarbakir",
+   "stations": []
+  },
+  "pge:14641": {
+   "alt": "880",
+   "lat": 38.1438,
+   "lon": 39.4631,
+   "name": "Cermik, Diyarbakir",
+   "stations": []
+  },
+  "pge:14650": {
+   "alt": "1218",
+   "lat": 40.1705,
+   "lon": 32.216,
+   "name": "G\u00fcd\u00fcl Sivrisi",
+   "stations": []
+  },
+  "pge:14663": {
+   "alt": "863",
+   "lat": 37.8191,
+   "lon": 38.2827,
+   "name": "Gebeli Koyu, Adiyaman",
+   "stations": []
+  },
+  "pge:14664": {
+   "alt": "1397",
+   "lat": 37.2775,
+   "lon": 36.5214,
+   "name": "D\u00fczici",
+   "stations": []
+  },
+  "pge:14672": {
+   "alt": "445",
+   "lat": 36.9536,
+   "lon": 34.6695,
+   "name": "hoc tepesi",
+   "stations": []
+  },
+  "pge:14813": {
+   "alt": "600",
+   "lat": 37.0388,
+   "lon": 27.9876,
+   "name": "Kocatepe / Keramos \ufffd?ren/Bodrum/Mu\ufffd?la",
+   "stations": []
+  },
+  "pge:14813-lz": {
+   "alt": "1",
+   "lat": 37.0257,
+   "lon": 27.9724,
+   "name": "Kocatepe / Keramos \ufffd?ren/Bodrum/Mu\ufffd?la Landing",
+   "stations": []
+  },
+  "pge:14884": {
+   "alt": "181",
+   "lat": 42.0343,
+   "lon": 35.1664,
+   "name": "Ucan_Sef Sinop Adaburnu Takeoff",
+   "stations": []
+  },
+  "pge:14925": {
+   "alt": "1716",
+   "lat": 36.7217,
+   "lon": 33.5298,
+   "name": "Mut Guney",
+   "stations": []
+  },
+  "pge:15009": {
+   "alt": "825",
+   "lat": 40.193,
+   "lon": 31.3307,
+   "name": "murat sobac\u0131 nall\u0131han.rasim",
+   "stations": []
+  },
+  "pge:15036": {
+   "alt": "1954",
+   "lat": 38.1607,
+   "lon": 34.1601,
+   "name": "Hasan Mount",
+   "stations": []
+  },
+  "pge:15049": {
+   "alt": "2002",
+   "lat": 40.7986,
+   "lon": 39.404,
+   "name": "Hacka Yaylasi",
+   "stations": []
+  },
+  "pge:15050": {
+   "alt": "1235",
+   "lat": 40.8611,
+   "lon": 39.434,
+   "name": "Duzkoy",
+   "stations": []
+  },
+  "pge:15064": {
+   "alt": "1387",
+   "lat": 38.0938,
+   "lon": 30.562,
+   "name": "Ard\u0131\u00e7-Senirkent Isparta",
+   "stations": []
+  },
+  "pge:15074": {
+   "alt": "3851",
+   "lat": 38.9184,
+   "lon": 42.8224,
+   "name": "Suphan",
+   "stations": []
+  },
+  "pge:15136": {
+   "alt": "185",
+   "lat": 40.1325,
+   "lon": 28.6865,
+   "name": "ULUABAT-Ayvak\u00f6y",
+   "stations": []
+  },
+  "pge:15137": {
+   "alt": "245",
+   "lat": 40.1449,
+   "lon": 28.7237,
+   "name": "Nil\u00fcfer Belediyesi Havac\u0131l\u0131k Tesisleri",
+   "stations": []
+  },
+  "pge:15137-lz": {
+   "alt": "12",
+   "lat": 40.1532,
+   "lon": 28.7178,
+   "name": "Nil\u00fcfer Belediyesi Havac\u0131l\u0131k Tesisleri Landing",
+   "stations": []
+  },
+  "pge:15139": {
+   "alt": "403",
+   "lat": 41.6922,
+   "lon": 35.3331,
+   "name": "sinop gerze",
+   "stations": []
+  },
+  "pge:15140": {
+   "alt": "1021",
+   "lat": 39.8467,
+   "lon": 29.2429,
+   "name": "KIRANI\u00c3\u017eIKLAR K\u00c3\u2013Y\u00c3\u0153",
+   "stations": []
+  },
+  "pge:15251": {
+   "alt": "155",
+   "lat": 37.0718,
+   "lon": 35.3461,
+   "name": "Menekse Zirve",
+   "stations": []
+  },
+  "pge:15251-lz": {
+   "alt": "175",
+   "lat": 37.0721,
+   "lon": 35.3463,
+   "name": "Menekse Zirve Landing",
+   "stations": []
+  },
+  "pge:15274": {
+   "alt": "1625",
+   "lat": 40.3214,
+   "lon": 38.7484,
+   "name": "\u00e7amtepesi",
+   "stations": []
+  },
+  "pge:15300": {
+   "alt": "1020",
+   "lat": 38.8044,
+   "lon": 40.5745,
+   "name": "Bing\u00f6l",
+   "stations": []
+  },
+  "pge:15336": {
+   "alt": "1656",
+   "lat": 40.3357,
+   "lon": 38.798,
+   "name": "alucra",
+   "stations": []
+  },
+  "pge:15348": {
+   "alt": "1752",
+   "lat": 38.0261,
+   "lon": 31.3689,
+   "name": "kizildag",
+   "stations": []
+  },
+  "pge:15399": {
+   "alt": "920",
+   "lat": 37.8849,
+   "lon": 41.8995,
+   "name": "BOTANTEPE",
+   "stations": []
+  },
+  "pge:15431": {
+   "alt": "320",
+   "lat": 37.0365,
+   "lon": 30.552,
+   "name": "ALSANCAK TEPE",
+   "stations": []
+  },
+  "pge:15432": {
+   "alt": "1012",
+   "lat": 37.9861,
+   "lon": 41.9058,
+   "name": "F\u00ddSK\u00ddN BATI-S\u00dd\u00ddRT",
+   "stations": []
+  },
+  "pge:15433": {
+   "alt": "1405",
+   "lat": 37.5526,
+   "lon": 32.5243,
+   "name": "Se\u00e7me",
+   "stations": []
+  },
+  "pge:15433-lz": {
+   "alt": "1147",
+   "lat": 37.5551,
+   "lon": 32.5374,
+   "name": "\u00c7e\u015fme",
+   "stations": []
+  },
+  "pge:15472": {
+   "alt": "1518",
+   "lat": 37.9013,
+   "lon": 32.3899,
+   "name": "Takkeli",
+   "stations": []
+  },
+  "pge:15472-lz": {
+   "alt": "1305",
+   "lat": 37.8917,
+   "lon": 32.3905,
+   "name": "ASK",
+   "stations": []
+  },
+  "pge:15518": {
+   "alt": "1802",
+   "lat": 39.8478,
+   "lon": 36.5773,
+   "name": "Y\u00c4\u00b1ld\u00c4\u00b1zeli \u00c3\u2021al Tepesi",
+   "stations": []
+  },
+  "pge:15518-lz": {
+   "alt": "1376",
+   "lat": 39.8624,
+   "lon": 36.5737,
+   "name": "Y\u00c4\u00b1ld\u00c4\u00b1zeli \u00c3\u2021al Tepesi Landing",
+   "stations": []
+  },
+  "pge:15519": {
+   "alt": "1523",
+   "lat": 39.7142,
+   "lon": 37.0892,
+   "name": "Tatl\u0131su yama\u00e7",
+   "stations": []
+  },
+  "pge:15519-lz": {
+   "alt": "1334",
+   "lat": 39.7239,
+   "lon": 37.0861,
+   "name": "Tatl\u0131su yama\u00e7 Landing",
+   "stations": []
+  },
+  "pge:15538": {
+   "alt": "1139",
+   "lat": 37.328,
+   "lon": 37.1805,
+   "name": "Narli/Kardelen Tepesi",
+   "stations": []
+  },
+  "pge:15538-lz": {
+   "alt": "1139",
+   "lat": 37.328,
+   "lon": 37.1805,
+   "name": "Narli/Kardelen Tepesi Landing",
+   "stations": []
+  },
+  "pge:15620": {
+   "alt": "415",
+   "lat": 40.5975,
+   "lon": 27.5664,
+   "name": "nato tepesi",
+   "stations": []
+  },
+  "pge:15620-lz": {
+   "alt": "3",
+   "lat": 40.5853,
+   "lon": 27.558,
+   "name": "nato tepesi Landing",
+   "stations": []
+  },
+  "pge:15621": {
+   "alt": "289",
+   "lat": 40.028,
+   "lon": 26.3569,
+   "name": "intepe soar",
+   "stations": []
+  },
+  "pge:15621-lz": {
+   "alt": "249",
+   "lat": 40.0295,
+   "lon": 26.3572,
+   "name": "intepe soar Landing",
+   "stations": []
+  },
+  "pge:15629": {
+   "alt": "519",
+   "lat": 39.4418,
+   "lon": 27.9636,
+   "name": "Turkmen Akcakoy",
+   "stations": []
+  },
+  "pge:15629-lz": {
+   "alt": "187",
+   "lat": 39.4543,
+   "lon": 27.9618,
+   "name": "Turkmen Akcakoy Landing",
+   "stations": []
+  },
+  "pge:15684": {
+   "alt": "1567",
+   "lat": 40.2123,
+   "lon": 32.8778,
+   "name": "Mire Dagi, Ankara",
+   "stations": []
+  },
+  "pge:15844": {
+   "alt": "308",
+   "lat": 37.1,
+   "lon": 30.648,
+   "name": "\u00c3\u2021\u00c4\u00b1\u00c4\u0178l\u00c4\u00b1k / Katran Mountain",
+   "stations": []
+  },
+  "pge:15844-lz": {
+   "alt": "309",
+   "lat": 37.0998,
+   "lon": 30.6448,
+   "name": "\u00c3\u2021\u00c4\u00b1\u00c4\u0178l\u00c4\u00b1k / Katran Mountain Landing",
+   "stations": []
+  },
+  "pge:16040": {
+   "alt": "1460",
+   "lat": 37.0812,
+   "lon": 30.5298,
+   "name": "Karain",
+   "stations": []
+  },
+  "pge:16040-lz": {
+   "alt": "309",
+   "lat": 37.0998,
+   "lon": 30.6449,
+   "name": "Karain Landing",
+   "stations": []
+  },
+  "pge:16212": {
+   "alt": "969",
+   "lat": 40.4343,
+   "lon": 36.0512,
+   "name": "geyran tepe",
+   "stations": []
+  },
+  "pge:16250": {
+   "alt": "589",
+   "lat": 39.3644,
+   "lon": 28.2,
+   "name": "Tashlik tepe",
+   "stations": []
+  },
+  "pge:16252": {
+   "alt": "832",
+   "lat": 40.328,
+   "lon": 36.5948,
+   "name": "uzunburun",
+   "stations": [
+    {
+     "distance_m": 3303,
+     "id": "ITOKAT7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16266": {
+   "alt": "846",
+   "lat": 40.3133,
+   "lon": 36.4528,
+   "name": "Tokat -- kamp\u00fcs",
+   "stations": []
+  },
+  "pge:16380": {
+   "alt": "506",
+   "lat": 40.9599,
+   "lon": 39.6777,
+   "name": "KARLIK TEPESi",
+   "stations": []
+  },
+  "pge:16396": {
+   "alt": "703",
+   "lat": 40.5344,
+   "lon": 36.8696,
+   "name": "Niksar-D\u00f6nekse",
+   "stations": []
+  },
+  "pge:16407": {
+   "alt": "1483",
+   "lat": 37.9604,
+   "lon": 30.6792,
+   "name": "Kap\u00c4\u00b1cak, Atabey, Isparta",
+   "stations": []
+  },
+  "pge:16409": {
+   "alt": "1399",
+   "lat": 39.9809,
+   "lon": 29.1672,
+   "name": "Termiksi",
+   "stations": []
+  },
+  "pge:16420": {
+   "alt": "1186",
+   "lat": 40.2784,
+   "lon": 36.4976,
+   "name": "Tokat - Dereyaka tepesi",
+   "stations": []
+  },
+  "pge:16434": {
+   "alt": "1232",
+   "lat": 36.6233,
+   "lon": 36.2838,
+   "name": "\u00c4\u00b0skenderun Biti\u00c5\u0178ik Yaylas\u00c4\u00b1",
+   "stations": []
+  },
+  "pge:16445": {
+   "alt": "193",
+   "lat": 41.0951,
+   "lon": 39.4352,
+   "name": "Yoroz",
+   "stations": []
+  },
+  "pge:16457": {
+   "alt": "1019",
+   "lat": 40.7683,
+   "lon": 34.7115,
+   "name": "Oguzlar",
+   "stations": []
+  },
+  "pge:16463": {
+   "alt": "34",
+   "lat": 40.3586,
+   "lon": 27.9454,
+   "name": "Band\u0131rma",
+   "stations": []
+  },
+  "pge:16493": {
+   "alt": "1220",
+   "lat": 39.6995,
+   "lon": 30.8794,
+   "name": "k\u0131l\u0131\u00e7 tepe",
+   "stations": []
+  },
+  "pge:16526": {
+   "alt": "1706",
+   "lat": 37.7664,
+   "lon": 33.7595,
+   "name": "Karaca Da\u00c4\u0178",
+   "stations": []
+  },
+  "pge:16549": {
+   "alt": "1075",
+   "lat": 40.661,
+   "lon": 30.0826,
+   "name": "Kartepe",
+   "stations": []
+  },
+  "pge:16554": {
+   "alt": "21",
+   "lat": 42.0237,
+   "lon": 35.129,
+   "name": "Ucan_Sef Sinop Kumkap\u0131 Takeoff",
+   "stations": []
+  },
+  "pge:16562": {
+   "alt": "1374",
+   "lat": 40.4991,
+   "lon": 37.307,
+   "name": "\u00c3\u2021al",
+   "stations": []
+  },
+  "pge:16618": {
+   "alt": "1835",
+   "lat": 40.957,
+   "lon": 33.3865,
+   "name": "Paradise Hill, Cankiri",
+   "stations": []
+  },
+  "pge:16769": {
+   "alt": "656",
+   "lat": 37.4851,
+   "lon": 36.8672,
+   "name": "\u00dcmit Tepesi",
+   "stations": []
+  },
+  "pge:16782": {
+   "alt": "17",
+   "lat": 41.1765,
+   "lon": 29.5463,
+   "name": "Sile kumbaba",
+   "stations": []
+  },
+  "pge:16782-lz": {
+   "alt": "3",
+   "lat": 41.1776,
+   "lon": 29.543,
+   "name": "Sile kumbaba Landing",
+   "stations": []
+  },
+  "pge:16832": {
+   "alt": "1954",
+   "lat": 36.983,
+   "lon": 29.3163,
+   "name": "Denizli \ufffd?ameli Yaylacik Mountain",
+   "stations": []
+  },
+  "pge:16832-lz": {
+   "alt": "1257",
+   "lat": 37.0065,
+   "lon": 29.2937,
+   "name": "Denizli \ufffd?ameli Yaylacik Mountain Landing",
+   "stations": []
+  },
+  "pge:16839": {
+   "alt": "292",
+   "lat": 39.3573,
+   "lon": 28.1007,
+   "name": "Balatli",
+   "stations": []
+  },
+  "pge:16850": {
+   "alt": "1256",
+   "lat": 40.3458,
+   "lon": 32.3857,
+   "name": "Kurumcu Dagi, Camlidere Ankara",
+   "stations": []
+  },
+  "pge:16907": {
+   "alt": "333",
+   "lat": 37.1292,
+   "lon": 36.3618,
+   "name": "Iss\u0131zca",
+   "stations": []
+  },
+  "pge:16907-lz": {
+   "alt": "180",
+   "lat": 37.1272,
+   "lon": 36.3564,
+   "name": "Iss\u0131zca Landing",
+   "stations": []
+  },
+  "pge:16912": {
+   "alt": "2917",
+   "lat": 39.5872,
+   "lon": 39.4977,
+   "name": "ergan da\u00c4\u0178\u00c4\u00b1 zirve",
+   "stations": []
+  },
+  "pge:16975": {
+   "alt": "38",
+   "lat": 41.1183,
+   "lon": 30.2288,
+   "name": "Kerpe",
+   "stations": []
+  },
+  "pge:17017": {
+   "alt": "73",
+   "lat": 41.5414,
+   "lon": 31.9704,
+   "name": "G\u00c3\u00b6b\u00c3\u00bc Do\u00c4\u0178u",
+   "stations": []
+  },
+  "pge:17018": {
+   "alt": "282",
+   "lat": 41.3443,
+   "lon": 32.0662,
+   "name": "\u00c3\u2021aycuma Kayaba\u00c5\u0178i",
+   "stations": []
+  },
+  "pge:17020": {
+   "alt": "856",
+   "lat": 40.0722,
+   "lon": 32.5244,
+   "name": "AKINCI \u00c3\u0153SS\u00c3\u0153 YANI",
+   "stations": []
+  },
+  "pge:17025": {
+   "alt": "255",
+   "lat": 41.4593,
+   "lon": 32.0685,
+   "name": "\u00e7aycuma balat mounth",
+   "stations": []
+  },
+  "pge:17029": {
+   "alt": "1569",
+   "lat": 40.2542,
+   "lon": 31.8256,
+   "name": "Keltepe Beypazar\u0131 Ankara",
+   "stations": []
+  },
+  "pge:17036": {
+   "alt": "573",
+   "lat": 40.1752,
+   "lon": 29.0053,
+   "name": "SuRuCu",
+   "stations": []
+  },
+  "pge:17120": {
+   "alt": "459",
+   "lat": 36.961,
+   "lon": 34.7996,
+   "name": "Eshab-i Kehf",
+   "stations": []
+  },
+  "pge:17120-lz": {
+   "alt": "271",
+   "lat": 36.9543,
+   "lon": 34.7944,
+   "name": "Eshab-i Kehf Landing",
+   "stations": []
+  },
+  "pge:17171": {
+   "alt": "751",
+   "lat": 39.4314,
+   "lon": 27.3522,
+   "name": "Buyukyenice Asar",
+   "stations": []
+  },
+  "pge:17171-lz": {
+   "alt": "335",
+   "lat": 39.4349,
+   "lon": 27.3771,
+   "name": "Buyukyenice Asar Landing",
+   "stations": []
+  },
+  "pge:17191": {
+   "alt": "68",
+   "lat": 40.3748,
+   "lon": 28.7117,
+   "name": "Ak\u00e7alar",
+   "stations": []
+  },
+  "pge:17198": {
+   "alt": "1145",
+   "lat": 40.0383,
+   "lon": 32.8378,
+   "name": "Baglum Ke\u00e7i\u00f6ren",
+   "stations": []
+  },
+  "pge:17226": {
+   "alt": "1582",
+   "lat": 40.8118,
+   "lon": 32.1989,
+   "name": "Ke\u00e7i Kalesi",
+   "stations": []
+  },
+  "pge:17239": {
+   "alt": "295",
+   "lat": 40.2034,
+   "lon": 29.2652,
+   "name": "Kestel ugurlu takeoff",
+   "stations": []
+  },
+  "pge:17256": {
+   "alt": "129",
+   "lat": 41.1302,
+   "lon": 28.706,
+   "name": "Sazl\u0131dere",
+   "stations": [
+    {
+     "distance_m": 4361,
+     "id": "IBAAKE12",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17271": {
+   "alt": "5",
+   "lat": 41.1399,
+   "lon": 30.1448,
+   "name": "Sarisu",
+   "stations": []
+  },
+  "pge:17293": {
+   "alt": "1238",
+   "lat": 38.3123,
+   "lon": 34.0989,
+   "name": "AKSARAY-AKH\u00c4\u00b0SAR K\u00c3\u2013Y\u00c3\u0153",
+   "stations": []
+  },
+  "pge:17300": {
+   "alt": "1421",
+   "lat": 40.3924,
+   "lon": 36.5206,
+   "name": "Yayladal\u0131",
+   "stations": []
+  },
+  "pge:17336": {
+   "alt": "47",
+   "lat": 40.9994,
+   "lon": 28.7276,
+   "name": "Avcilar Kampus",
+   "stations": [
+    {
+     "distance_m": 1237,
+     "id": "IISTANBU114",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4356,
+     "id": "IKKEKM2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17414": {
+   "alt": "490",
+   "lat": 37.0239,
+   "lon": 36.2364,
+   "name": "Fakiusagi",
+   "stations": []
+  },
+  "pge:17455": {
+   "alt": "1454",
+   "lat": 36.7641,
+   "lon": 36.2884,
+   "name": "Payas",
+   "stations": []
+  },
+  "pge:17455-lz": {
+   "alt": "8",
+   "lat": 36.7541,
+   "lon": 36.1944,
+   "name": "Payas Landing",
+   "stations": []
+  },
+  "pge:17456": {
+   "alt": "17",
+   "lat": 40.4124,
+   "lon": 27.9283,
+   "name": "Kap\u0131dag",
+   "stations": []
+  },
+  "pge:17469": {
+   "alt": "1430",
+   "lat": 37.2787,
+   "lon": 36.5225,
+   "name": "D\u00fczi\u00e7i",
+   "stations": []
+  },
+  "pge:17469-lz": {
+   "alt": "380",
+   "lat": 37.261,
+   "lon": 36.4614,
+   "name": "D\u00fczi\u00e7i Landing",
+   "stations": []
+  },
+  "pge:17477": {
+   "alt": "1815",
+   "lat": 37.6282,
+   "lon": 37.0186,
+   "name": "Yedi Kuyular",
+   "stations": []
+  },
+  "pge:17524": {
+   "alt": "14",
+   "lat": 36.7607,
+   "lon": 36.2025,
+   "name": "PA\u00c5\u017eA YAYLASI",
+   "stations": []
+  },
+  "pge:17525": {
+   "alt": "11",
+   "lat": 36.5898,
+   "lon": 36.1703,
+   "name": "UM\u00c4\u00b0T TEPE",
+   "stations": []
+  },
+  "pge:17536": {
+   "alt": "476",
+   "lat": 39.3966,
+   "lon": 28.158,
+   "name": "K\u0131z\u0131lf\u0131rla Hill",
+   "stations": []
+  },
+  "pge:17539": {
+   "alt": "318",
+   "lat": 41.0241,
+   "lon": 40.5608,
+   "name": "rize tea takeoff",
+   "stations": []
+  },
+  "pge:17540": {
+   "alt": "1808",
+   "lat": 39.7988,
+   "lon": 39.5088,
+   "name": "atat\u00fcrk tepe takeoff",
+   "stations": []
+  },
+  "pge:17557": {
+   "alt": "4",
+   "lat": 40.9696,
+   "lon": 28.8447,
+   "name": "Turkish a",
+   "stations": []
+  },
+  "pge:17587": {
+   "alt": "240",
+   "lat": 41.7341,
+   "lon": 32.4006,
+   "name": "Amasra",
+   "stations": []
+  },
+  "pge:17589": {
+   "alt": "2002",
+   "lat": 40.1009,
+   "lon": 29.2467,
+   "name": "Uludag Orhaniye Peak",
+   "stations": []
+  },
+  "pge:17590": {
+   "alt": "1917",
+   "lat": 41.0422,
+   "lon": 33.7047,
+   "name": "Ilgaz Mountain Tower, Cankiri",
+   "stations": []
+  },
+  "pge:17591": {
+   "alt": "1671",
+   "lat": 37.8415,
+   "lon": 31.0523,
+   "name": "Aksu Isparta",
+   "stations": []
+  },
+  "pge:17592": {
+   "alt": "2393",
+   "lat": 38.256,
+   "lon": 43.2113,
+   "name": "abal\u0131",
+   "stations": []
+  },
+  "pge:17594": {
+   "alt": "1972",
+   "lat": 39.7264,
+   "lon": 39.7065,
+   "name": "\u00c3\u0153\u00c3\u2021 H\u00c4\u00b0LAL",
+   "stations": []
+  },
+  "pge:17670": {
+   "alt": "874",
+   "lat": 39.932,
+   "lon": 32.5882,
+   "name": "\u00c5\u0178im\u00c5\u0178it k\u00c3\u00b6y\u00c3\u00bc",
+   "stations": []
+  },
+  "pge:17675": {
+   "alt": "1163",
+   "lat": 38.1562,
+   "lon": 35.4014,
+   "name": "Yahyali",
+   "stations": []
+  },
+  "pge:17732": {
+   "alt": "838",
+   "lat": 38.9159,
+   "lon": 28.1625,
+   "name": "Kartepe Kayac\u0131k Manisa",
+   "stations": []
+  },
+  "pge:17733": {
+   "alt": "806",
+   "lat": 38.8969,
+   "lon": 28.1171,
+   "name": "Sahinkaya Kayacik Manisa",
+   "stations": []
+  },
+  "pge:17735": {
+   "alt": "6",
+   "lat": 41.3229,
+   "lon": 36.3253,
+   "name": "Bat\u0131 Park",
+   "stations": []
+  },
+  "pge:17736": {
+   "alt": "1056",
+   "lat": 38.199,
+   "lon": 39.6753,
+   "name": "Yama\u00e7lar Takeoff",
+   "stations": []
+  },
+  "pge:17737": {
+   "alt": "1720",
+   "lat": 40.2743,
+   "lon": 38.511,
+   "name": "The monastery of Virgin Mary",
+   "stations": []
+  },
+  "pge:17739": {
+   "alt": "1828",
+   "lat": 38.4786,
+   "lon": 42.2953,
+   "name": "Kodobay",
+   "stations": []
+  },
+  "pge:17740": {
+   "alt": "2436",
+   "lat": 38.594,
+   "lon": 42.279,
+   "name": "Nemrut Mt, Bitlis",
+   "stations": []
+  },
+  "pge:17742": {
+   "alt": "1094",
+   "lat": 40.0179,
+   "lon": 32.364,
+   "name": "Kumludoruk",
+   "stations": []
+  },
+  "pge:17743": {
+   "alt": "1030",
+   "lat": 39.6131,
+   "lon": 32.0637,
+   "name": "Dua Tepe",
+   "stations": []
+  },
+  "pge:17744": {
+   "alt": "1767",
+   "lat": 38.4205,
+   "lon": 39.3148,
+   "name": "Hazarbaba",
+   "stations": []
+  },
+  "pge:17755": {
+   "alt": "176",
+   "lat": 36.9907,
+   "lon": 30.9907,
+   "name": "Silyon",
+   "stations": [
+    {
+     "distance_m": 179,
+     "id": "ISERIK17",
+     "tier": "on-site"
+    }
+   ]
+  },
+  "pge:17756": {
+   "alt": "110",
+   "lat": 36.9816,
+   "lon": 31.1212,
+   "name": "Deniztepesi",
+   "stations": []
+  },
+  "pge:17772": {
+   "alt": "1341",
+   "lat": 37.741,
+   "lon": 30.5826,
+   "name": "Ayazmana",
+   "stations": []
+  },
+  "pge:17791": {
+   "alt": "1680",
+   "lat": 37.8162,
+   "lon": 37.9128,
+   "name": "Tut, Adiyaman",
+   "stations": []
+  },
+  "pge:17793": {
+   "alt": "773",
+   "lat": 36.9486,
+   "lon": 34.5603,
+   "name": "Kepirli",
+   "stations": []
+  },
+  "pge:17799": {
+   "alt": "1804",
+   "lat": 36.5857,
+   "lon": 32.5919,
+   "name": "Dedeboynu \u00c3\u2021ukurba\u00c4\u0178",
+   "stations": []
+  },
+  "pge:17910": {
+   "alt": "797",
+   "lat": 41.766,
+   "lon": 27.6306,
+   "name": "Mahya Da\u00c4\u0178 Kel Tepe",
+   "stations": []
+  },
+  "pge:17915": {
+   "alt": "870",
+   "lat": 37.3341,
+   "lon": 38.6917,
+   "name": "\u00c5\u017eanl\u00c4\u00b1urfa Karababa",
+   "stations": []
+  },
+  "pge:18044": {
+   "alt": "1086",
+   "lat": 38.2468,
+   "lon": 34.0622,
+   "name": "Bagli Village Red Hill, Aksaray",
+   "stations": []
+  },
+  "pge:18046": {
+   "alt": "1486",
+   "lat": 37.0459,
+   "lon": 36.358,
+   "name": "kengerli",
+   "stations": []
+  },
+  "pge:18066": {
+   "alt": "0",
+   "lat": 41.2458,
+   "lon": 29.0128,
+   "name": "Kilyos",
+   "stations": [
+    {
+     "distance_m": 3122,
+     "id": "ISARIY13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3731,
+     "id": "ISARIY12",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4517,
+     "id": "ISARIY8",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18067": {
+   "alt": "2028",
+   "lat": 40.0872,
+   "lon": 29.133,
+   "name": "uluda\u00c4\u0178 g\u00c3\u00bcneye kalk\u00c4\u00b1\u00c5\u0178 2030m",
+   "stations": [
+    {
+     "distance_m": 2894,
+     "id": "IOSMAN6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4434,
+     "id": "IBURSA15",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18068": {
+   "alt": "1638",
+   "lat": 39.3754,
+   "lon": 29.9661,
+   "name": "ser-dal mountain 2",
+   "stations": []
+  },
+  "pge:18095": {
+   "alt": "249",
+   "lat": 40.8108,
+   "lon": 27.3926,
+   "name": "U\u00e7makdere 250",
+   "stations": []
+  },
+  "pge:18095-lz": {
+   "alt": "1",
+   "lat": 40.805,
+   "lon": 27.3913,
+   "name": "U\u00e7makdere 250 Landing",
+   "stations": []
+  },
+  "pge:18096": {
+   "alt": "546",
+   "lat": 40.8145,
+   "lon": 27.3833,
+   "name": "U\u00e7makdere 550",
+   "stations": []
+  },
+  "pge:18096-lz": {
+   "alt": "4",
+   "lat": 40.8041,
+   "lon": 27.391,
+   "name": "U\u00e7makdere 550 Landing",
+   "stations": []
+  },
+  "pge:18131": {
+   "alt": "1222",
+   "lat": 39.6485,
+   "lon": 39.5219,
+   "name": "Boztepe, Erzincan",
+   "stations": []
+  },
+  "pge:18143": {
+   "alt": "3",
+   "lat": 40.9554,
+   "lon": 29.0816,
+   "name": "Suadiye Istanbul paramotor take off",
+   "stations": [
+    {
+     "distance_m": 913,
+     "id": "ISTANBUL189",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1693,
+     "id": "IKADIK8",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2699,
+     "id": "IATAEH6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4913,
+     "id": "IKADIK11",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18265": {
+   "alt": "385",
+   "lat": 37.2511,
+   "lon": 35.0457,
+   "name": "Karaisali, Adana",
+   "stations": []
+  },
+  "pge:18268": {
+   "alt": "973",
+   "lat": 39.3944,
+   "lon": 30.1087,
+   "name": "alayunt",
+   "stations": []
+  },
+  "pge:18270": {
+   "alt": "434",
+   "lat": 39.7604,
+   "lon": 27.9129,
+   "name": "Fethiye",
+   "stations": []
+  },
+  "pge:18275": {
+   "alt": "1100",
+   "lat": 37.188,
+   "lon": 30.53,
+   "name": "Dagbeli North, Antalya",
+   "stations": [
+    {
+     "distance_m": 4667,
+     "id": "IDEMEA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18276": {
+   "alt": "39",
+   "lat": 41.0067,
+   "lon": 28.512,
+   "name": "G\u00fczelce",
+   "stations": [
+    {
+     "distance_m": 2118,
+     "id": "IBYKEK11",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2121,
+     "id": "IBYKEK14",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2130,
+     "id": "IBYKEK6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2481,
+     "id": "IBYKEK13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3485,
+     "id": "IBYKEK10",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3913,
+     "id": "IBYKEK4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18283": {
+   "alt": "440",
+   "lat": 41.515,
+   "lon": 32.0485,
+   "name": "Gali Tepesi, \u00c3\u2021aycuma",
+   "stations": []
+  },
+  "pge:18287": {
+   "alt": "30",
+   "lat": 40.3662,
+   "lon": 28.609,
+   "name": "E\u00c4\u0178erce S\u00c3\u00bcr\u00c3\u00bcc\u00c3\u00bc Tepe",
+   "stations": []
+  },
+  "pge:18383": {
+   "alt": "1142",
+   "lat": 40.4876,
+   "lon": 30.4362,
+   "name": "KILI\u00c3\u2021KAYA",
+   "stations": []
+  },
+  "pge:18383-lz": {
+   "alt": "1142",
+   "lat": 40.4876,
+   "lon": 30.4361,
+   "name": "KILI\u00c3\u2021KAYA Landing",
+   "stations": []
+  },
+  "pge:18415": {
+   "alt": "1888",
+   "lat": 37.7738,
+   "lon": 30.753,
+   "name": "Davraz",
+   "stations": []
+  },
+  "pge:18511": {
+   "alt": "2",
+   "lat": 41.5973,
+   "lon": 32.1267,
+   "name": "Kizilkum",
+   "stations": []
+  },
+  "pge:18512": {
+   "alt": "0",
+   "lat": 40.9237,
+   "lon": 29.1218,
+   "name": "Suadiye Istanbul paramotor take off",
+   "stations": []
+  },
+  "pge:18517": {
+   "alt": "754",
+   "lat": 41.1885,
+   "lon": 32.8863,
+   "name": "Kadibuku",
+   "stations": []
+  },
+  "pge:18626": {
+   "alt": "842",
+   "lat": 37.3016,
+   "lon": 37.1689,
+   "name": "Meyrik",
+   "stations": []
+  },
+  "pge:18636": {
+   "alt": "2219",
+   "lat": 40.5537,
+   "lon": 38.1441,
+   "name": "Giresun Karagol",
+   "stations": []
+  },
+  "pge:18642": {
+   "alt": "163",
+   "lat": 41.1217,
+   "lon": 27.7397,
+   "name": "Karatepe",
+   "stations": []
+  },
+  "pge:18645": {
+   "alt": "1270",
+   "lat": 40.1775,
+   "lon": 32.9211,
+   "name": "Keltepe",
+   "stations": []
+  },
+  "pge:18662": {
+   "alt": "1342",
+   "lat": 40.0858,
+   "lon": 32.3459,
+   "name": "Gokcebag, Ayas, Ankara",
+   "stations": []
+  },
+  "pge:18666": {
+   "alt": "34",
+   "lat": 41.0681,
+   "lon": 28.2511,
+   "name": "Silivri Falezler",
+   "stations": [
+    {
+     "distance_m": 4871,
+     "id": "ISILIV12",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18666-lz": {
+   "alt": "51",
+   "lat": 41.0684,
+   "lon": 28.2513,
+   "name": "Silivri Falezler Landing",
+   "stations": [
+    {
+     "distance_m": 4879,
+     "id": "ISILIV12",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18708": {
+   "alt": "105",
+   "lat": 41.1546,
+   "lon": 28.4412,
+   "name": "\u00c3\u2021atalca-Elbasan",
+   "stations": [
+    {
+     "distance_m": 4263,
+     "id": "IISTANBU108",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18718": {
+   "alt": "1778",
+   "lat": 40.6599,
+   "lon": 37.9327,
+   "name": "Turnal\u0131k Yaylas\u0131",
+   "stations": []
+  },
+  "pge:18719": {
+   "alt": "1015",
+   "lat": 40.1283,
+   "lon": 35.2621,
+   "name": "Bilal hill",
+   "stations": []
+  },
+  "pge:18721": {
+   "alt": "1294",
+   "lat": 39.4057,
+   "lon": 38.124,
+   "name": "Oyuktepe",
+   "stations": []
+  },
+  "pge:18725": {
+   "alt": "1493",
+   "lat": 40.4981,
+   "lon": 30.473,
+   "name": "K\u0131l\u0131\u00e7kaya, Yang\u0131n Kulesi",
+   "stations": []
+  },
+  "pge:19044": {
+   "alt": "3642",
+   "lat": 37.8054,
+   "lon": 35.1494,
+   "name": "Emler zirve - Alada\u00c4\u0178lar - Ni\u00c4\u0178de",
+   "stations": []
+  },
+  "pge:19210": {
+   "alt": "959",
+   "lat": 37.4186,
+   "lon": 37.2218,
+   "name": "Edeler",
+   "stations": []
+  },
+  "pge:19245": {
+   "alt": "900",
+   "lat": 40.4808,
+   "lon": 30.4053,
+   "name": "S\u00fcdalan",
+   "stations": []
+  },
+  "pge:19245-lz": {
+   "alt": "752",
+   "lat": 40.4778,
+   "lon": 30.4061,
+   "name": "S\u00fcdalan Landing",
+   "stations": []
+  },
+  "pge:19356": {
+   "alt": "32",
+   "lat": 41.0641,
+   "lon": 28.2806,
+   "name": "Silivri Dogu Kumsali",
+   "stations": []
+  },
+  "pge:19356-lz": {
+   "alt": "32",
+   "lat": 41.0638,
+   "lon": 28.2809,
+   "name": "Silivri Dogu Kumsali Landing",
+   "stations": []
+  },
+  "pge:19383": {
+   "alt": "473",
+   "lat": 40.9442,
+   "lon": 29.2502,
+   "name": "Aydos Tepe",
+   "stations": [
+    {
+     "distance_m": 594,
+     "id": "IISTAN68",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:19383-lz": {
+   "alt": "261",
+   "lat": 40.9426,
+   "lon": 29.2393,
+   "name": "Aydos Tepe Landing",
+   "stations": [
+    {
+     "distance_m": 1156,
+     "id": "IISTAN68",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4448,
+     "id": "IKARTA22",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19528": {
+   "alt": "81",
+   "lat": 37.5584,
+   "lon": 27.3819,
+   "name": "Matts Bowl",
+   "stations": []
+  },
+  "pge:19528-lz": {
+   "alt": "4",
+   "lat": 37.557,
+   "lon": 27.3753,
+   "name": "Matts Bowl Landing",
+   "stations": []
+  },
+  "pge:19682": {
+   "alt": "694",
+   "lat": 37.9421,
+   "lon": 29.1357,
+   "name": "Dinamit Tepe - Pamukkale - Denizli",
+   "stations": []
+  },
+  "pge:19682-lz": {
+   "alt": "248",
+   "lat": 37.9217,
+   "lon": 29.1154,
+   "name": "Dinamit Tepe - Pamukkale - Denizli Landing",
+   "stations": []
+  },
+  "pge:19979": {
+   "alt": "1125",
+   "lat": 37.1466,
+   "lon": 33.2525,
+   "name": "Karaman Toki",
+   "stations": []
+  },
+  "pge:20094": {
+   "alt": "935",
+   "lat": 39.4504,
+   "lon": 30.0369,
+   "name": "Perli Village, Kutahya",
+   "stations": []
+  },
+  "pge:20107": {
+   "alt": "1423",
+   "lat": 40.4963,
+   "lon": 37.1234,
+   "name": "ba\u00c5\u0178\u00c3\u00a7iftlik",
+   "stations": []
+  },
+  "pge:20118": {
+   "alt": "1275",
+   "lat": 40.6376,
+   "lon": 36.3507,
+   "name": "Say\u0131r \u00c7\u0131kmaz\u0131",
+   "stations": []
+  },
+  "pge:20120": {
+   "alt": "765",
+   "lat": 40.6967,
+   "lon": 31.6675,
+   "name": "Narven",
+   "stations": []
+  },
+  "pge:21121": {
+   "alt": "2495",
+   "lat": 36.8007,
+   "lon": 30.3771,
+   "name": "Tunc Mountain",
+   "stations": []
+  },
+  "pge:21565": {
+   "alt": "951",
+   "lat": 37.6862,
+   "lon": 27.2842,
+   "name": "Deliba\u015f Ku\u015fadas\u0131",
+   "stations": []
+  },
+  "pge:21665": {
+   "alt": "902",
+   "lat": 40.7848,
+   "lon": 27.2969,
+   "name": "Bekirdede Tepe",
+   "stations": []
+  },
+  "pge:21955": {
+   "alt": "269",
+   "lat": 39.6327,
+   "lon": 27.6048,
+   "name": "So\u011fanb\u00fck\u00fc",
+   "stations": []
+  },
+  "pge:21956": {
+   "alt": "353",
+   "lat": 39.6235,
+   "lon": 27.6195,
+   "name": "Kirazk\u00f6y",
+   "stations": []
+  },
+  "pge:21984": {
+   "alt": "771",
+   "lat": 39.906,
+   "lon": 27.2727,
+   "name": "Namazgah",
+   "stations": []
+  },
+  "pge:21985": {
+   "alt": "266",
+   "lat": 39.9291,
+   "lon": 27.2691,
+   "name": "Seyvan",
+   "stations": []
+  },
+  "pge:22086": {
+   "alt": "411",
+   "lat": 39.6824,
+   "lon": 27.635,
+   "name": "Yaren",
+   "stations": []
+  },
+  "pge:22088": {
+   "alt": "269",
+   "lat": 38.6735,
+   "lon": 27.6817,
+   "name": "\u00c7\u0131naroba",
+   "stations": []
+  },
+  "pge:22089": {
+   "alt": "553",
+   "lat": 39.2183,
+   "lon": 28.1677,
+   "name": "Yaylac\u0131k",
+   "stations": []
+  },
+  "pge:22090": {
+   "alt": "460",
+   "lat": 39.464,
+   "lon": 28.0461,
+   "name": "Mecidiye Karyagdi",
+   "stations": []
+  },
+  "pge:22091": {
+   "alt": "295",
+   "lat": 40.1024,
+   "lon": 28.5854,
+   "name": "Dorak",
+   "stations": []
+  },
+  "pge:22145": {
+   "alt": "212",
+   "lat": 41.122,
+   "lon": 27.6611,
+   "name": "Dereg\u00fcnd\u00fczl\u00fc",
+   "stations": []
+  },
+  "pge:22295": {
+   "alt": "1390",
+   "lat": 41.1376,
+   "lon": 34.8369,
+   "name": "Zeytin Baraj\u0131",
+   "stations": []
+  },
+  "pge:22299": {
+   "alt": "1746",
+   "lat": 41.1877,
+   "lon": 34.5177,
+   "name": "Karg\u0131 Yaylas\u0131",
+   "stations": []
+  },
+  "pge:22325": {
+   "alt": "61",
+   "lat": 41.0,
+   "lon": 39.6344,
+   "name": "Trabzon Havac\u0131l\u0131k Akyaz\u0131 Takeoff",
+   "stations": []
+  },
+  "pge:22565": {
+   "alt": "1469",
+   "lat": 40.7216,
+   "lon": 34.6783,
+   "name": "Oguzlar Obruk Baraj\u0131",
+   "stations": []
+  },
+  "pge:22566": {
+   "alt": "1356",
+   "lat": 40.786,
+   "lon": 34.6681,
+   "name": "A\u011fa\u00e7\u00e7am\u0131",
+   "stations": []
+  },
+  "pge:22567": {
+   "alt": "1484",
+   "lat": 40.7742,
+   "lon": 34.665,
+   "name": "A\u011fa\u00e7\u00e7am\u0131 (G\u00fcney)",
+   "stations": []
+  },
+  "pge:22568": {
+   "alt": "1859",
+   "lat": 40.9148,
+   "lon": 35.0596,
+   "name": "Baspinar Yaylasi",
+   "stations": []
+  },
+  "pge:22608": {
+   "alt": "1221",
+   "lat": 40.6165,
+   "lon": 34.2462,
+   "name": "Asmatepe Bayat",
+   "stations": []
+  },
+  "pge:22631": {
+   "alt": "500",
+   "lat": 37.7501,
+   "lon": 27.6667,
+   "name": "Dedek\u00f6y",
+   "stations": [
+    {
+     "distance_m": 4476,
+     "id": "IKOARL1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22781": {
+   "alt": "1537",
+   "lat": 41.0802,
+   "lon": 34.8498,
+   "name": "Cal Dagi Yaylasi",
+   "stations": []
+  },
+  "pge:22994": {
+   "alt": "721",
+   "lat": 39.5987,
+   "lon": 26.7209,
+   "name": "Kup tepe 720",
+   "stations": []
+  },
+  "pge:22995": {
+   "alt": "28",
+   "lat": 39.5685,
+   "lon": 26.712,
+   "name": "Doyran stat",
+   "stations": []
+  },
+  "pge:23007": {
+   "alt": "495",
+   "lat": 39.4288,
+   "lon": 27.045,
+   "name": "Yaylac\u0131k Burhaniye",
+   "stations": []
+  },
+  "pge:23008": {
+   "alt": "105",
+   "lat": 39.4459,
+   "lon": 27.0198,
+   "name": "Bahadinli Landing",
+   "stations": []
+  },
+  "pge:23143": {
+   "alt": "892",
+   "lat": 40.4656,
+   "lon": 29.9297,
+   "name": "Hisarcik Kule",
+   "stations": []
+  },
+  "pge:23300": {
+   "alt": "683",
+   "lat": 41.3874,
+   "lon": 35.0153,
+   "name": "Ucan_Sef Dura\u011fan Olukba\u015f\u0131 Takeoff",
+   "stations": []
+  },
+  "pge:23301": {
+   "alt": "944",
+   "lat": 41.4919,
+   "lon": 35.13,
+   "name": "Dura\u011fan Buzluk Umuttepe Takeoff",
+   "stations": []
+  },
+  "pge:23316": {
+   "alt": "256",
+   "lat": 39.4608,
+   "lon": 26.9224,
+   "name": "Burhaniye Taylieli",
+   "stations": []
+  },
+  "pge:23317": {
+   "alt": "220",
+   "lat": 39.4617,
+   "lon": 26.9264,
+   "name": "Taylieli Burhaniye",
+   "stations": []
+  },
+  "pge:23432": {
+   "alt": "58",
+   "lat": 41.2438,
+   "lon": 28.9685,
+   "name": "Paramotorturkey Take off",
+   "stations": []
+  },
+  "pge:23433": {
+   "alt": "3",
+   "lat": 40.8759,
+   "lon": 29.222,
+   "name": "Paramotorturkey Take off",
+   "stations": [
+    {
+     "distance_m": 4711,
+     "id": "IKARTA23",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4754,
+     "id": "IKARTA22",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23434": {
+   "alt": "1731",
+   "lat": 37.5284,
+   "lon": 42.4917,
+   "name": "\u015e\u0131rnak Namaz Dagi",
+   "stations": []
+  },
+  "pge:23438": {
+   "alt": "615",
+   "lat": 39.4116,
+   "lon": 27.041,
+   "name": "Avunduk Burhaniye",
+   "stations": []
+  },
+  "pge:23456": {
+   "alt": "649",
+   "lat": 38.9831,
+   "lon": 26.8567,
+   "name": "Dikili karadag",
+   "stations": []
+  },
+  "pge:23458": {
+   "alt": "244",
+   "lat": 38.9412,
+   "lon": 26.851,
+   "name": "Dikili bimeyko",
+   "stations": []
+  },
+  "pge:23464": {
+   "alt": "638",
+   "lat": 40.4859,
+   "lon": 27.7253,
+   "name": "Erdek",
+   "stations": []
+  },
+  "pge:23475": {
+   "alt": "1519",
+   "lat": 40.8771,
+   "lon": 35.91,
+   "name": "Ladik Akda\u011f",
+   "stations": []
+  },
+  "pge:23476": {
+   "alt": "520",
+   "lat": 41.3655,
+   "lon": 35.78,
+   "name": "Bafra Kap\u0131kaya",
+   "stations": []
+  },
+  "pge:23477": {
+   "alt": "720",
+   "lat": 37.9419,
+   "lon": 29.1364,
+   "name": "Hezarfen",
+   "stations": []
+  },
+  "pge:23491": {
+   "alt": "714",
+   "lat": 38.4281,
+   "lon": 28.5999,
+   "name": "Cintepe Takeoff",
+   "stations": []
+  },
+  "pge:23494": {
+   "alt": "259",
+   "lat": 41.5057,
+   "lon": 41.5606,
+   "name": "\u00fc\u00e7karde\u015fler takeoff",
+   "stations": []
+  },
+  "pge:23495": {
+   "alt": "545",
+   "lat": 41.4716,
+   "lon": 41.5754,
+   "name": "Cefuka Takeoof",
+   "stations": []
+  },
+  "pge:23551": {
+   "alt": "1110",
+   "lat": 38.1639,
+   "lon": 29.783,
+   "name": "Tok\u00e7a",
+   "stations": []
+  },
+  "pge:23620": {
+   "alt": "695",
+   "lat": 40.2151,
+   "lon": 30.089,
+   "name": "Meryem Dagi",
+   "stations": []
+  },
+  "pge:23620-lz": {
+   "alt": "163",
+   "lat": 40.2371,
+   "lon": 30.0981,
+   "name": "Meryem Dagi Landing",
+   "stations": []
+  },
+  "pge:23621": {
+   "alt": "356",
+   "lat": 40.9695,
+   "lon": 29.173,
+   "name": "Kayis Dagi",
+   "stations": [
+    {
+     "distance_m": 1787,
+     "id": "IATAEH5",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4777,
+     "id": "IMRANI6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4910,
+     "id": "IMRANI1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4949,
+     "id": "IMRANI7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23621-lz": {
+   "alt": "224",
+   "lat": 40.975,
+   "lon": 29.176,
+   "name": "Kayis Dagi Landing",
+   "stations": [
+    {
+     "distance_m": 1813,
+     "id": "IATAEH5",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4160,
+     "id": "IMRANI6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4276,
+     "id": "IMRANI1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4324,
+     "id": "IMRANI7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23633": {
+   "alt": "1111",
+   "lat": 37.8122,
+   "lon": 37.6463,
+   "name": "G\u00f6lba\u015f\u0131 Takeoff",
+   "stations": []
+  },
+  "pge:23634": {
+   "alt": "1017",
+   "lat": 37.1915,
+   "lon": 36.9726,
+   "name": "Sakcagozu Takeoff",
+   "stations": []
+  },
+  "pge:23654": {
+   "alt": "1133",
+   "lat": 38.0403,
+   "lon": 28.2359,
+   "name": "Beyda\u011f",
+   "stations": []
+  },
+  "pge:23655": {
+   "alt": "1944",
+   "lat": 36.8506,
+   "lon": 30.4263,
+   "name": "Karadag Zirvesi 1950",
+   "stations": []
+  },
+  "pge:23674": {
+   "alt": "120",
+   "lat": 41.1255,
+   "lon": 29.8629,
+   "name": "A\u011fva",
+   "stations": []
+  },
+  "pge:23674-lz": {
+   "alt": "2",
+   "lat": 41.1208,
+   "lon": 29.8612,
+   "name": "A\u011fva Landing",
+   "stations": []
+  },
+  "pge:23675": {
+   "alt": "382",
+   "lat": 41.0382,
+   "lon": 29.2963,
+   "name": "ATAY TEPE",
+   "stations": []
+  },
+  "pge:23675-lz": {
+   "alt": "174",
+   "lat": 41.0308,
+   "lon": 29.2844,
+   "name": "ATAY TEPE Landing",
+   "stations": [
+    {
+     "distance_m": 4131,
+     "id": "IISTAN54",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23691": {
+   "alt": "79",
+   "lat": 41.2126,
+   "lon": 29.2312,
+   "name": "R\u0130VA",
+   "stations": [
+    {
+     "distance_m": 1431,
+     "id": "IISTAN7",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:23961": {
+   "alt": "70",
+   "lat": 36.5439,
+   "lon": 35.3391,
+   "name": "KARATA\u015e HARB\u0130\u015e TAKE OFF",
+   "stations": []
+  },
+  "pge:23968": {
+   "alt": "20",
+   "lat": 36.5451,
+   "lon": 35.3539,
+   "name": "MAGARSUS TAKEOFF",
+   "stations": []
+  },
+  "pge:6691": {
+   "alt": "1487",
+   "lat": 38.3293,
+   "lon": 31.4219,
+   "name": "Aksehir",
+   "stations": []
+  },
+  "pge:6693": {
+   "alt": "1646",
+   "lat": 37.9641,
+   "lon": 29.2549,
+   "name": "Cokelez",
+   "stations": []
+  },
+  "pge:6693-lz": {
+   "alt": "1180",
+   "lat": 37.9485,
+   "lon": 29.2511,
+   "name": "Cokelez Landing",
+   "stations": []
+  },
+  "pge:6699": {
+   "alt": "1741",
+   "lat": 38.668,
+   "lon": 35.5462,
+   "name": "Ali Dag - Kayseri",
+   "stations": []
+  },
+  "pge:6699-lz": {
+   "alt": "1154",
+   "lat": 38.685,
+   "lon": 35.5415,
+   "name": "Ali Dag - Kayseri Landing",
+   "stations": []
+  },
+  "pge:6792": {
+   "alt": "1739",
+   "lat": 39.7613,
+   "lon": 39.6034,
+   "name": "Erzincan",
+   "stations": []
+  },
+  "pge:6795": {
+   "alt": "38",
+   "lat": 41.4076,
+   "lon": 28.4894,
+   "name": "Ormanli",
+   "stations": []
+  },
+  "pge:6795-lz": {
+   "alt": "38",
+   "lat": 41.4076,
+   "lon": 28.4894,
+   "name": "Ormanli Landing",
+   "stations": []
+  },
+  "pge:6835": {
+   "alt": "1719",
+   "lat": 40.6008,
+   "lon": 31.3191,
+   "name": "Abant",
+   "stations": []
+  },
+  "pge:6837": {
+   "alt": "2090",
+   "lat": 38.325,
+   "lon": 28.101,
+   "name": "Bozdag (Summit)",
+   "stations": []
+  },
+  "pge:6838": {
+   "alt": "1939",
+   "lat": 36.8628,
+   "lon": 30.254,
+   "name": "Imecik",
+   "stations": []
+  },
+  "pge:6911": {
+   "alt": "1257",
+   "lat": 36.7558,
+   "lon": 29.2586,
+   "name": "Uzumlu",
+   "stations": [
+    {
+     "distance_m": 2520,
+     "id": "IFETHI5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6911-lz": {
+   "alt": "482",
+   "lat": 36.7399,
+   "lon": 29.2384,
+   "name": "Uzumlu Landing",
+   "stations": [
+    {
+     "distance_m": 3686,
+     "id": "IFETHI5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6912": {
+   "alt": "594",
+   "lat": 36.219,
+   "lon": 29.627,
+   "name": "Kas",
+   "stations": []
+  },
+  "pge:6912-lz": {
+   "alt": "1",
+   "lat": 36.1972,
+   "lon": 29.641,
+   "name": "Kas Landing",
+   "stations": []
+  },
+  "pge:6913": {
+   "alt": "1516",
+   "lat": 37.8971,
+   "lon": 30.7885,
+   "name": "Egirdir",
+   "stations": []
+  },
+  "pge:6913-lz": {
+   "alt": "926",
+   "lat": 37.915,
+   "lon": 30.7916,
+   "name": "Egirdir Landing",
+   "stations": []
+  },
+  "pge:6914": {
+   "alt": "1250",
+   "lat": 39.6478,
+   "lon": 32.8493,
+   "name": "Golbasi",
+   "stations": []
+  },
+  "pge:7216": {
+   "alt": "1726",
+   "lat": 36.539,
+   "lon": 29.1696,
+   "name": "Babadag (Oludeniz)",
+   "stations": [
+    {
+     "distance_m": 4426,
+     "id": "IFETHI4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7216-lz": {
+   "alt": "5",
+   "lat": 36.5462,
+   "lon": 29.1228,
+   "name": "Babadag (Oludeniz) Landing",
+   "stations": [
+    {
+     "distance_m": 3721,
+     "id": "IFETHI4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7581": {
+   "alt": "710",
+   "lat": 40.268,
+   "lon": 29.2332,
+   "name": "Gursu",
+   "stations": []
+  },
+  "pge:7581-lz": {
+   "alt": "94",
+   "lat": 40.2466,
+   "lon": 29.2191,
+   "name": "Gursu Landing",
+   "stations": [
+    {
+     "distance_m": 4928,
+     "id": "IGRSU13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9843": {
+   "alt": "1412",
+   "lat": 38.5667,
+   "lon": 27.4126,
+   "name": "Spil Karlik",
+   "stations": [
+    {
+     "distance_m": 4647,
+     "id": "IYUNUS1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9843-lz": {
+   "alt": "69",
+   "lat": 38.6092,
+   "lon": 27.463,
+   "name": "Spil Karlik Landing",
+   "stations": [
+    {
+     "distance_m": 4685,
+     "id": "IYUNUS1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9924": {
+   "alt": "20",
+   "lat": 41.5791,
+   "lon": 28.1516,
+   "name": "Castro",
+   "stations": []
+  },
+  "pge:9924-lz": {
+   "alt": "0",
+   "lat": 41.5791,
+   "lon": 28.1516,
+   "name": "Castro Landing",
+   "stations": []
+  },
+  "pge:9925": {
+   "alt": "40",
+   "lat": 41.6375,
+   "lon": 28.096,
+   "name": "Kiyikoy",
+   "stations": []
+  },
+  "pge:9925-lz": {
+   "alt": "40",
+   "lat": 41.6375,
+   "lon": 28.096,
+   "name": "Kiyikoy Landing",
+   "stations": []
+  },
+  "pge:9926": {
+   "alt": "35",
+   "lat": 41.1694,
+   "lon": 29.6375,
+   "name": "Sile",
+   "stations": [
+    {
+     "distance_m": 3056,
+     "id": "IISTAN74",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9926-lz": {
+   "alt": "1",
+   "lat": 41.1699,
+   "lon": 29.6379,
+   "name": "Sile Landing",
+   "stations": [
+    {
+     "distance_m": 3099,
+     "id": "IISTAN74",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9927": {
+   "alt": "593",
+   "lat": 40.8128,
+   "lon": 27.3719,
+   "name": "U\u00e7makdere",
+   "stations": []
+  },
+  "pge:9927-lz": {
+   "alt": "5",
+   "lat": 40.8047,
+   "lon": 27.3908,
+   "name": "U\u00e7makdere Landing",
+   "stations": []
+  },
+  "pge:9928": {
+   "alt": "60",
+   "lat": 40.777,
+   "lon": 29.5103,
+   "name": "Gebze",
+   "stations": []
+  },
+  "pge:9928-lz": {
+   "alt": "4",
+   "lat": 40.7759,
+   "lon": 29.5079,
+   "name": "Gebze Landing",
+   "stations": []
+  },
+  "pge:9929": {
+   "alt": "1241",
+   "lat": 38.303,
+   "lon": 28.0448,
+   "name": "Bozdag",
+   "stations": []
+  },
+  "pge:9929-lz": {
+   "alt": "338",
+   "lat": 38.2504,
+   "lon": 28.0641,
+   "name": "Bozdag Landing",
+   "stations": []
+  },
+  "pge:9931": {
+   "alt": "294",
+   "lat": 38.1707,
+   "lon": 28.141,
+   "name": "Esenli",
+   "stations": []
+  },
+  "pge:9931-lz": {
+   "alt": "194",
+   "lat": 38.1719,
+   "lon": 28.1368,
+   "name": "Esenli Landing",
+   "stations": []
+  },
+  "pge:9986": {
+   "alt": "230",
+   "lat": 40.7734,
+   "lon": 30.3331,
+   "name": "Serdivan Kirantepe",
+   "stations": []
+  },
+  "pge:9986-lz": {
+   "alt": "27",
+   "lat": 40.7791,
+   "lon": 30.3362,
+   "name": "Serdivan Kirantepe Landing",
+   "stations": []
+  },
+  "pge:9987": {
+   "alt": "497",
+   "lat": 40.9919,
+   "lon": 37.8596,
+   "name": "Boztepe (Ordu)",
+   "stations": [
+    {
+     "distance_m": 4041,
+     "id": "IPERSE1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9988": {
+   "alt": "971",
+   "lat": 40.3489,
+   "lon": 36.1657,
+   "name": "Senyurt Mercimek Tepesi",
+   "stations": []
+  },
+  "pge:9988-lz": {
+   "alt": "542",
+   "lat": 40.3219,
+   "lon": 36.1737,
+   "name": "Senyurt Mercimek Tepesi Landing",
+   "stations": []
+  },
+  "pge:9990": {
+   "alt": "430",
+   "lat": 36.8279,
+   "lon": 34.5157,
+   "name": "Gelincik Tepesi",
+   "stations": []
+  },
+  "pge:9990-lz": {
+   "alt": "152",
+   "lat": 36.8136,
+   "lon": 34.5213,
+   "name": "Gelincik Tepesi Landing",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IAKHIS1": {
+   "last_obs_epoch": 1797923968,
+   "lat": 38.91523,
+   "lon": 27.83421,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAKHIS1"
+  },
+  "IANKAR53": {
+   "last_obs_epoch": 1797932672,
+   "lat": 39.94081,
+   "lon": 32.65225,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IANKAR53"
+  },
+  "IANKAR65": {
+   "last_obs_epoch": 1345601664,
+   "lat": 39.99724,
+   "lon": 32.53257,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IANKAR65"
+  },
+  "IANTAL2": {
+   "last_obs_epoch": 1797961856,
+   "lat": 36.85665,
+   "lon": 30.61,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IANTAL2"
+  },
+  "IANTAL4": {
+   "last_obs_epoch": 1797975040,
+   "lat": 36.87992,
+   "lon": 30.71872,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IANTAL4"
+  },
+  "IARNAV16": {
+   "last_obs_epoch": 1797938816,
+   "lat": 41.31877,
+   "lon": 28.72246,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IARNAV16"
+  },
+  "IARNAVUT2": {
+   "last_obs_epoch": 1782998144,
+   "lat": 41.33881,
+   "lon": 28.69042,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IARNAVUT2"
+  },
+  "IATAEH5": {
+   "last_obs_epoch": 1797937792,
+   "lat": 40.9777,
+   "lon": 29.1547,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IATAEH5"
+  },
+  "IATAEH6": {
+   "last_obs_epoch": 1797964288,
+   "lat": 40.97456,
+   "lon": 29.10133,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IATAEH6"
+  },
+  "IAYDIN4": {
+   "last_obs_epoch": 1797944960,
+   "lat": 36.1382,
+   "lon": 33.26702,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAYDIN4"
+  },
+  "IBAAKE12": {
+   "last_obs_epoch": 1797938944,
+   "lat": 41.1021,
+   "lon": 28.66968,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBAAKE12"
+  },
+  "IBURSA15": {
+   "last_obs_epoch": 1797944064,
+   "lat": 40.06612,
+   "lon": 29.08876,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBURSA15"
+  },
+  "IBYKEK10": {
+   "last_obs_epoch": 1795130752,
+   "lat": 40.98461,
+   "lon": 28.54145,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBYKEK10"
+  },
+  "IBYKEK11": {
+   "last_obs_epoch": 1797970432,
+   "lat": 41.01769,
+   "lon": 28.49138,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBYKEK11"
+  },
+  "IBYKEK13": {
+   "last_obs_epoch": 1797937280,
+   "lat": 40.991,
+   "lon": 28.533,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBYKEK13"
+  },
+  "IBYKEK14": {
+   "last_obs_epoch": 1797955840,
+   "lat": 41.01069,
+   "lon": 28.53672,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBYKEK14"
+  },
+  "IBYKEK4": {
+   "last_obs_epoch": 1797958784,
+   "lat": 41.02327,
+   "lon": 28.47085,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBYKEK4"
+  },
+  "IBYKEK6": {
+   "last_obs_epoch": 1797954816,
+   "lat": 41.01586,
+   "lon": 28.53429,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBYKEK6"
+  },
+  "IDEMEA1": {
+   "last_obs_epoch": 1797944064,
+   "lat": 37.2038,
+   "lon": 30.48119,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDEMEA1"
+  },
+  "IDENIZ10": {
+   "last_obs_epoch": 1797948800,
+   "lat": 37.79093,
+   "lon": 28.96639,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDENIZ10"
+  },
+  "IFETHI4": {
+   "last_obs_epoch": 1797961856,
+   "lat": 36.574,
+   "lon": 29.146,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFETHI4"
+  },
+  "IFETHI5": {
+   "last_obs_epoch": 1797966208,
+   "lat": 36.77302,
+   "lon": 29.2402,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFETHI5"
+  },
+  "IGRSU13": {
+   "last_obs_epoch": 1797925120,
+   "lat": 40.20666,
+   "lon": 29.19394,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGRSU13"
+  },
+  "IISTAN54": {
+   "last_obs_epoch": 1797914368,
+   "lat": 41.01068,
+   "lon": 29.243,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IISTAN54"
+  },
+  "IISTAN68": {
+   "last_obs_epoch": 1797937024,
+   "lat": 40.93909,
+   "lon": 29.25225,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IISTAN68"
+  },
+  "IISTAN7": {
+   "last_obs_epoch": 1797867136,
+   "lat": 41.22542,
+   "lon": 29.22966,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IISTAN7"
+  },
+  "IISTAN74": {
+   "last_obs_epoch": 1797966464,
+   "lat": 41.14318,
+   "lon": 29.64842,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IISTAN74"
+  },
+  "IISTANBU108": {
+   "last_obs_epoch": 1797965824,
+   "lat": 41.11678,
+   "lon": 28.44953,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IISTANBU108"
+  },
+  "IISTANBU114": {
+   "last_obs_epoch": 1797950720,
+   "lat": 40.98835,
+   "lon": 28.7259,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IISTANBU114"
+  },
+  "IKADIK11": {
+   "last_obs_epoch": 1797932928,
+   "lat": 40.984,
+   "lon": 29.037,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKADIK11"
+  },
+  "IKADIK8": {
+   "last_obs_epoch": 1797937024,
+   "lat": 40.96657,
+   "lon": 29.0953,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKADIK8"
+  },
+  "IKARTA22": {
+   "last_obs_epoch": 1797950208,
+   "lat": 40.91543,
+   "lon": 29.20044,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKARTA22"
+  },
+  "IKARTA23": {
+   "last_obs_epoch": 1797972352,
+   "lat": 40.90994,
+   "lon": 29.18863,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKARTA23"
+  },
+  "IKKEKM2": {
+   "last_obs_epoch": 1797969408,
+   "lat": 41.00557,
+   "lon": 28.77886,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKKEKM2"
+  },
+  "IKOARL1": {
+   "last_obs_epoch": 1797922944,
+   "lat": 37.7668,
+   "lon": 27.71303,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKOARL1"
+  },
+  "IKONYA16": {
+   "last_obs_epoch": 1797965312,
+   "lat": 36.88566,
+   "lon": 30.63269,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKONYA16"
+  },
+  "IMRANI1": {
+   "last_obs_epoch": 1797968512,
+   "lat": 41.01334,
+   "lon": 29.17998,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMRANI1"
+  },
+  "IMRANI6": {
+   "last_obs_epoch": 1792906200,
+   "lat": 41.01241,
+   "lon": 29.17583,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMRANI6"
+  },
+  "IMRANI7": {
+   "last_obs_epoch": 1797962112,
+   "lat": 41.01386,
+   "lon": 29.1778,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMRANI7"
+  },
+  "IOSMAN6": {
+   "last_obs_epoch": 1797954304,
+   "lat": 40.10954,
+   "lon": 29.15045,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IOSMAN6"
+  },
+  "IPAMUK1": {
+   "last_obs_epoch": 1792827520,
+   "lat": 40.506,
+   "lon": 30.18,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPAMUK1"
+  },
+  "IPERSE1": {
+   "last_obs_epoch": 1797932800,
+   "lat": 41.00746,
+   "lon": 37.81609,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPERSE1"
+  },
+  "ISARIY12": {
+   "last_obs_epoch": 1797937280,
+   "lat": 41.23294,
+   "lon": 29.05402,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISARIY12"
+  },
+  "ISARIY13": {
+   "last_obs_epoch": 1797953792,
+   "lat": 41.218,
+   "lon": 29.018,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISARIY13"
+  },
+  "ISARIY8": {
+   "last_obs_epoch": 1797982080,
+   "lat": 41.23576,
+   "lon": 29.06515,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISARIY8"
+  },
+  "ISERIK17": {
+   "last_obs_epoch": 1797970304,
+   "lat": 36.9911,
+   "lon": 30.98875,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISERIK17"
+  },
+  "ISILIV12": {
+   "last_obs_epoch": 1797952128,
+   "lat": 41.07899,
+   "lon": 28.19482,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISILIV12"
+  },
+  "ISTANBUL189": {
+   "last_obs_epoch": 1797984000,
+   "lat": 40.96256,
+   "lon": 29.07628,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISTANBUL189"
+  },
+  "ITOKAT7": {
+   "last_obs_epoch": 1797957248,
+   "lat": 40.3382,
+   "lon": 36.5582,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITOKAT7"
+  },
+  "IYUNUS1": {
+   "last_obs_epoch": 1797945472,
+   "lat": 38.6084,
+   "lon": 27.40909,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IYUNUS1"
+  }
+ },
+ "stats": {
+  "matched": 46,
+  "sites": 423,
+  "stations": 50,
+  "truncated": 0,
+  "unmatched": 377
+ }
+}

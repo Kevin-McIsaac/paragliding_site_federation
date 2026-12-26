@@ -1,0 +1,1572 @@
+{
+ "bbox": {
+  "max_lat": 51.096,
+  "max_lon": 36.3187,
+  "min_lat": 44.5875,
+  "min_lon": 24.235
+ },
+ "country": "ua",
+ "generated_utc": "2026-12-25T00:32:51Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10408": {
+   "alt": "245",
+   "lat": 45.0182,
+   "lon": 35.2368,
+   "name": "Shelenkov school",
+   "stations": []
+  },
+  "pge:10408-lz": {
+   "alt": "245",
+   "lat": 45.0171,
+   "lon": 35.2399,
+   "name": "Shelenkov school Landing",
+   "stations": []
+  },
+  "pge:10432": {
+   "alt": "55",
+   "lat": 47.3624,
+   "lon": 32.2027,
+   "name": "Kashpero-Nikolaevka",
+   "stations": []
+  },
+  "pge:10432-lz": {
+   "alt": "9",
+   "lat": 47.3623,
+   "lon": 32.206,
+   "name": "Kashpero-Nikolaevka Landing",
+   "stations": []
+  },
+  "pge:10433": {
+   "alt": "26",
+   "lat": 46.8001,
+   "lon": 31.8757,
+   "name": "Kozirka",
+   "stations": []
+  },
+  "pge:10433-lz": {
+   "alt": "18",
+   "lat": 46.798,
+   "lon": 31.8759,
+   "name": "Kozirka Landing",
+   "stations": []
+  },
+  "pge:10434": {
+   "alt": "30",
+   "lat": 46.6443,
+   "lon": 31.596,
+   "name": "Ochakov",
+   "stations": []
+  },
+  "pge:10434-lz": {
+   "alt": "38",
+   "lat": 46.6433,
+   "lon": 31.5919,
+   "name": "Ochakov Landing",
+   "stations": []
+  },
+  "pge:10435": {
+   "alt": "8",
+   "lat": 46.6306,
+   "lon": 32.0231,
+   "name": "Luparevo",
+   "stations": []
+  },
+  "pge:10435-lz": {
+   "alt": "20",
+   "lat": 46.6358,
+   "lon": 32.0121,
+   "name": "Luparevo Landing",
+   "stations": []
+  },
+  "pge:10436": {
+   "alt": "11",
+   "lat": 46.6111,
+   "lon": 31.2626,
+   "name": "Morskoe",
+   "stations": []
+  },
+  "pge:10436-lz": {
+   "alt": "20",
+   "lat": 46.6103,
+   "lon": 31.2567,
+   "name": "Morskoe Landing",
+   "stations": []
+  },
+  "pge:10437": {
+   "alt": "21",
+   "lat": 46.61,
+   "lon": 31.3053,
+   "name": "Ribakovka",
+   "stations": []
+  },
+  "pge:10437-lz": {
+   "alt": "21",
+   "lat": 46.6109,
+   "lon": 31.3,
+   "name": "Ribakovka Landing",
+   "stations": []
+  },
+  "pge:10438": {
+   "alt": "55",
+   "lat": 47.5291,
+   "lon": 31.1859,
+   "name": "Voznesensk",
+   "stations": []
+  },
+  "pge:10438-lz": {
+   "alt": "50",
+   "lat": 47.5297,
+   "lon": 31.1898,
+   "name": "Voznesensk Landing",
+   "stations": []
+  },
+  "pge:10439": {
+   "alt": "35",
+   "lat": 46.6296,
+   "lon": 31.2273,
+   "name": "Koblevo",
+   "stations": []
+  },
+  "pge:10439-lz": {
+   "alt": "36",
+   "lat": 46.6285,
+   "lon": 31.2282,
+   "name": "Koblevo Landing",
+   "stations": []
+  },
+  "pge:10440": {
+   "alt": "28",
+   "lat": 47.1139,
+   "lon": 32.032,
+   "name": "Kapustino",
+   "stations": []
+  },
+  "pge:10440-lz": {
+   "alt": "18",
+   "lat": 47.1134,
+   "lon": 32.0339,
+   "name": "Kapustino Landing",
+   "stations": []
+  },
+  "pge:10441": {
+   "alt": "9",
+   "lat": 46.6273,
+   "lon": 31.4634,
+   "name": "Chernomorka",
+   "stations": []
+  },
+  "pge:10441-lz": {
+   "alt": "9",
+   "lat": 46.6274,
+   "lon": 31.4632,
+   "name": "Chernomorka Landing",
+   "stations": []
+  },
+  "pge:10442": {
+   "alt": "38",
+   "lat": 46.6348,
+   "lon": 31.8769,
+   "name": "Dneprovskoe",
+   "stations": []
+  },
+  "pge:10442-lz": {
+   "alt": "30",
+   "lat": 46.6349,
+   "lon": 31.8771,
+   "name": "Dneprovskoe Landing",
+   "stations": []
+  },
+  "pge:10443": {
+   "alt": "43",
+   "lat": 46.7799,
+   "lon": 31.871,
+   "name": "Katalino",
+   "stations": []
+  },
+  "pge:10443-lz": {
+   "alt": "27",
+   "lat": 46.7787,
+   "lon": 31.8716,
+   "name": "Katalino Landing",
+   "stations": []
+  },
+  "pge:10610": {
+   "alt": "15",
+   "lat": 46.6452,
+   "lon": 31.6783,
+   "name": "Ivanovka",
+   "stations": []
+  },
+  "pge:10610-lz": {
+   "alt": "12",
+   "lat": 46.6454,
+   "lon": 31.6775,
+   "name": "Ivanovka Landing",
+   "stations": []
+  },
+  "pge:10611": {
+   "alt": "28",
+   "lat": 46.5722,
+   "lon": 32.1315,
+   "name": "Stanislav",
+   "stations": []
+  },
+  "pge:10611-lz": {
+   "alt": "28",
+   "lat": 46.5726,
+   "lon": 32.1314,
+   "name": "Stanislav Landing",
+   "stations": []
+  },
+  "pge:10612": {
+   "alt": "33",
+   "lat": 47.0956,
+   "lon": 31.9131,
+   "name": "Konstantinovka",
+   "stations": []
+  },
+  "pge:10612-lz": {
+   "alt": "2",
+   "lat": 47.0946,
+   "lon": 31.912,
+   "name": "Konstantinovka Landing",
+   "stations": []
+  },
+  "pge:10613": {
+   "alt": "9",
+   "lat": 47.0081,
+   "lon": 31.9882,
+   "name": "Solyanie",
+   "stations": []
+  },
+  "pge:10613-lz": {
+   "alt": "9",
+   "lat": 47.0083,
+   "lon": 31.9883,
+   "name": "Solyanie Landing",
+   "stations": []
+  },
+  "pge:10614": {
+   "alt": "",
+   "lat": 46.9291,
+   "lon": 32.0242,
+   "name": "Neftebaza",
+   "stations": []
+  },
+  "pge:10614-lz": {
+   "alt": "",
+   "lat": 46.929,
+   "lon": 32.0244,
+   "name": "Neftebaza Landing",
+   "stations": []
+  },
+  "pge:10633": {
+   "alt": "234",
+   "lat": 44.695,
+   "lon": 33.7368,
+   "name": "Verkhnesadovoe",
+   "stations": []
+  },
+  "pge:10633-lz": {
+   "alt": "127",
+   "lat": 44.6911,
+   "lon": 33.7376,
+   "name": "Verkhnesadovoe Landing",
+   "stations": []
+  },
+  "pge:10639": {
+   "alt": "399",
+   "lat": 44.9529,
+   "lon": 34.1927,
+   "name": "Strogonovka",
+   "stations": [
+    {
+     "distance_m": 2151,
+     "id": "ISIMFE10",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10639-lz": {
+   "alt": "399",
+   "lat": 44.9529,
+   "lon": 34.1927,
+   "name": "Strogonovka Landing",
+   "stations": [
+    {
+     "distance_m": 2151,
+     "id": "ISIMFE10",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10771": {
+   "alt": "695",
+   "lat": 45.0404,
+   "lon": 35.056,
+   "name": "Agarmysh",
+   "stations": []
+  },
+  "pge:10771-lz": {
+   "alt": "264",
+   "lat": 45.0635,
+   "lon": 35.0733,
+   "name": "Agarmysh Landing",
+   "stations": []
+  },
+  "pge:11399": {
+   "alt": "326",
+   "lat": 44.8245,
+   "lon": 33.8987,
+   "name": "Aromatnoe",
+   "stations": []
+  },
+  "pge:11399-lz": {
+   "alt": "324",
+   "lat": 44.8246,
+   "lon": 33.897,
+   "name": "Aromatnoe Landing",
+   "stations": []
+  },
+  "pge:11427": {
+   "alt": "190",
+   "lat": 50.1125,
+   "lon": 36.2467,
+   "name": "Cherkasskaya Lozovaya",
+   "stations": []
+  },
+  "pge:11463": {
+   "alt": "383",
+   "lat": 45.0086,
+   "lon": 34.6431,
+   "name": "Halich-Buruk",
+   "stations": []
+  },
+  "pge:11463-lz": {
+   "alt": "299",
+   "lat": 45.0111,
+   "lon": 34.6477,
+   "name": "Halich-Buruk Landing",
+   "stations": []
+  },
+  "pge:11787": {
+   "alt": "281",
+   "lat": 45.0942,
+   "lon": 34.6838,
+   "name": "Aylyanma-Kai",
+   "stations": []
+  },
+  "pge:11887": {
+   "alt": "227",
+   "lat": 50.6487,
+   "lon": 26.6782,
+   "name": "Towing Voskodavy",
+   "stations": []
+  },
+  "pge:12329": {
+   "alt": "199",
+   "lat": 50.1965,
+   "lon": 35.8765,
+   "name": "Dovjik",
+   "stations": []
+  },
+  "pge:12369": {
+   "alt": "177",
+   "lat": 50.1253,
+   "lon": 36.0557,
+   "name": "Stonehenge",
+   "stations": []
+  },
+  "pge:12718": {
+   "alt": "1802",
+   "lat": 48.2165,
+   "lon": 24.2342,
+   "name": "Bliznica",
+   "stations": []
+  },
+  "pge:12719": {
+   "alt": "769",
+   "lat": 48.7426,
+   "lon": 24.239,
+   "name": "Lukvycja",
+   "stations": [
+    {
+     "distance_m": 1268,
+     "id": "ISTARU19",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:12720": {
+   "alt": "1494",
+   "lat": 48.1804,
+   "lon": 23.9961,
+   "name": "Apetska mount",
+   "stations": []
+  },
+  "pge:12721": {
+   "alt": "209",
+   "lat": 50.5568,
+   "lon": 26.3222,
+   "name": "Kornin",
+   "stations": []
+  },
+  "pge:12722": {
+   "alt": "200",
+   "lat": 50.158,
+   "lon": 30.2118,
+   "name": "Turn to Motovilovksa",
+   "stations": [
+    {
+     "distance_m": 2971,
+     "id": "I90583544",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12723": {
+   "alt": "178",
+   "lat": 48.8528,
+   "lon": 36.3786,
+   "name": "Lozovay",
+   "stations": []
+  },
+  "pge:12879": {
+   "alt": "110",
+   "lat": 50.1533,
+   "lon": 32.5247,
+   "name": "Velyka Krucha",
+   "stations": []
+  },
+  "pge:13134": {
+   "alt": "1425",
+   "lat": 48.6351,
+   "lon": 23.2683,
+   "name": "Gimba mnt.",
+   "stations": []
+  },
+  "pge:13135": {
+   "alt": "197",
+   "lat": 48.5893,
+   "lon": 27.1696,
+   "name": "Pyzhivka",
+   "stations": []
+  },
+  "pge:13136": {
+   "alt": "191",
+   "lat": 48.8099,
+   "lon": 27.1091,
+   "name": "Otrokiv",
+   "stations": []
+  },
+  "pge:13234": {
+   "alt": "306",
+   "lat": 49.4831,
+   "lon": 27.1401,
+   "name": "Stufchyntsi",
+   "stations": []
+  },
+  "pge:13517": {
+   "alt": "184",
+   "lat": 50.3607,
+   "lon": 29.7248,
+   "name": "Fasova",
+   "stations": []
+  },
+  "pge:13612": {
+   "alt": "195",
+   "lat": 50.3506,
+   "lon": 29.7743,
+   "name": "Fasova (NE)",
+   "stations": []
+  },
+  "pge:13993": {
+   "alt": "117",
+   "lat": 48.8241,
+   "lon": 37.5196,
+   "name": "Karachun",
+   "stations": []
+  },
+  "pge:14079": {
+   "alt": "1162",
+   "lat": 48.8556,
+   "lon": 23.393,
+   "name": "Trostyan mnt.",
+   "stations": []
+  },
+  "pge:14103": {
+   "alt": "172",
+   "lat": 50.052,
+   "lon": 36.2722,
+   "name": "Karachun",
+   "stations": [
+    {
+     "distance_m": 2047,
+     "id": "IKHARK45",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14104": {
+   "alt": "140",
+   "lat": 50.2557,
+   "lon": 36.3865,
+   "name": "Travyanskoe",
+   "stations": []
+  },
+  "pge:14738": {
+   "alt": "177",
+   "lat": 50.243,
+   "lon": 29.8594,
+   "name": "Byshev",
+   "stations": []
+  },
+  "pge:14755": {
+   "alt": "318",
+   "lat": 45.0162,
+   "lon": 34.6281,
+   "name": "Halich-Buruk2",
+   "stations": []
+  },
+  "pge:14755-lz": {
+   "alt": "266",
+   "lat": 45.0165,
+   "lon": 34.6314,
+   "name": "Halich-Buruk2 Landing",
+   "stations": []
+  },
+  "pge:14846": {
+   "alt": "136",
+   "lat": 50.2613,
+   "lon": 30.5294,
+   "name": "Hodosiyevka mountain",
+   "stations": [
+    {
+     "distance_m": 4153,
+     "id": "IKYIV464",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14892": {
+   "alt": "162",
+   "lat": 50.1773,
+   "lon": 35.8423,
+   "name": "Dovjik",
+   "stations": []
+  },
+  "pge:15155": {
+   "alt": "216",
+   "lat": 50.8518,
+   "lon": 35.1845,
+   "name": "Osoevka",
+   "stations": []
+  },
+  "pge:15156": {
+   "alt": "266",
+   "lat": 49.8803,
+   "lon": 28.4962,
+   "name": "Berdichev",
+   "stations": []
+  },
+  "pge:15157": {
+   "alt": "166",
+   "lat": 50.1962,
+   "lon": 36.0872,
+   "name": "Bezruki",
+   "stations": []
+  },
+  "pge:15160": {
+   "alt": "222",
+   "lat": 50.7439,
+   "lon": 35.2069,
+   "name": "Krasnopolie",
+   "stations": []
+  },
+  "pge:15162": {
+   "alt": "186",
+   "lat": 45.0963,
+   "lon": 34.9199,
+   "name": "Borkaya",
+   "stations": []
+  },
+  "pge:15231": {
+   "alt": "1313",
+   "lat": 48.6019,
+   "lon": 23.3037,
+   "name": "Gimba mnt.",
+   "stations": []
+  },
+  "pge:15305": {
+   "alt": "42",
+   "lat": 46.5829,
+   "lon": 30.7162,
+   "name": "Kuyalnik",
+   "stations": []
+  },
+  "pge:15306": {
+   "alt": "365",
+   "lat": 49.4917,
+   "lon": 26.9863,
+   "name": "Lisovi Grinivtsy",
+   "stations": []
+  },
+  "pge:15441": {
+   "alt": "1640",
+   "lat": 48.2491,
+   "lon": 24.2243,
+   "name": "Stig - Dragobrat",
+   "stations": []
+  },
+  "pge:15442": {
+   "alt": "1307",
+   "lat": 44.5378,
+   "lon": 34.099,
+   "name": "nord takeOFF",
+   "stations": []
+  },
+  "pge:15515": {
+   "alt": "188",
+   "lat": 50.3054,
+   "lon": 29.8213,
+   "name": "Vetrovka (Fasova)",
+   "stations": []
+  },
+  "pge:16027": {
+   "alt": "331",
+   "lat": 44.8062,
+   "lon": 35.0739,
+   "name": "cape Meganom",
+   "stations": []
+  },
+  "pge:16083": {
+   "alt": "273",
+   "lat": 49.8125,
+   "lon": 24.917,
+   "name": "Zolochiv",
+   "stations": []
+  },
+  "pge:16083-lz": {
+   "alt": "273",
+   "lat": 49.8125,
+   "lon": 24.917,
+   "name": "Zolochiv Landing",
+   "stations": []
+  },
+  "pge:16098": {
+   "alt": "20",
+   "lat": 46.8364,
+   "lon": 36.9394,
+   "name": "PG brizz",
+   "stations": []
+  },
+  "pge:16098-lz": {
+   "alt": "20",
+   "lat": 46.8364,
+   "lon": 36.9394,
+   "name": "PG brizz Landing",
+   "stations": []
+  },
+  "pge:16707": {
+   "alt": "69",
+   "lat": 47.8961,
+   "lon": 38.5222,
+   "name": "Blahodatnoe",
+   "stations": []
+  },
+  "pge:16709": {
+   "alt": "184",
+   "lat": 47.7896,
+   "lon": 37.4139,
+   "name": "Sladkoe",
+   "stations": []
+  },
+  "pge:16710": {
+   "alt": "195",
+   "lat": 47.9068,
+   "lon": 38.0539,
+   "name": "Mospine",
+   "stations": []
+  },
+  "pge:16994": {
+   "alt": "1226",
+   "lat": 48.8742,
+   "lon": 22.9691,
+   "name": "Pikuj",
+   "stations": []
+  },
+  "pge:17118": {
+   "alt": "105",
+   "lat": 48.6553,
+   "lon": 35.0209,
+   "name": "Spasskoe",
+   "stations": []
+  },
+  "pge:17118-lz": {
+   "alt": "66",
+   "lat": 48.6564,
+   "lon": 35.021,
+   "name": "Spasskoe Landing",
+   "stations": []
+  },
+  "pge:17471": {
+   "alt": "157",
+   "lat": 50.3762,
+   "lon": 37.2952,
+   "name": "Malaya Volcha",
+   "stations": []
+  },
+  "pge:17471-lz": {
+   "alt": "116",
+   "lat": 50.3728,
+   "lon": 37.2979,
+   "name": "Malaya Volcha Landing",
+   "stations": []
+  },
+  "pge:18101": {
+   "alt": "204",
+   "lat": 48.4779,
+   "lon": 27.6035,
+   "name": "Kreminne",
+   "stations": []
+  },
+  "pge:18101-lz": {
+   "alt": "64",
+   "lat": 48.4882,
+   "lon": 27.6053,
+   "name": "Kreminne Landing",
+   "stations": []
+  },
+  "pge:18111": {
+   "alt": "182",
+   "lat": 48.4972,
+   "lon": 27.5136,
+   "name": "Kozliv",
+   "stations": []
+  },
+  "pge:18111-lz": {
+   "alt": "75",
+   "lat": 48.495,
+   "lon": 27.5084,
+   "name": "Kozliv Landing",
+   "stations": []
+  },
+  "pge:18169": {
+   "alt": "156",
+   "lat": 50.2595,
+   "lon": 36.1526,
+   "name": "Tsupivka",
+   "stations": []
+  },
+  "pge:18169-lz": {
+   "alt": "141",
+   "lat": 50.2569,
+   "lon": 36.1524,
+   "name": "Tsupivka Landing",
+   "stations": []
+  },
+  "pge:18780": {
+   "alt": "24",
+   "lat": 47.0012,
+   "lon": 31.8593,
+   "name": "Nadbugskoe",
+   "stations": []
+  },
+  "pge:18780-lz": {
+   "alt": "4",
+   "lat": 47.0026,
+   "lon": 31.8593,
+   "name": "Nadbugskoe Landing",
+   "stations": []
+  },
+  "pge:18873": {
+   "alt": "472",
+   "lat": 48.5987,
+   "lon": 22.4965,
+   "name": "Hudlevo",
+   "stations": []
+  },
+  "pge:18873-lz": {
+   "alt": "263",
+   "lat": 48.5908,
+   "lon": 22.4934,
+   "name": "Hudlevo Landing",
+   "stations": []
+  },
+  "pge:18875": {
+   "alt": "345",
+   "lat": 49.7397,
+   "lon": 24.5203,
+   "name": "Shopki",
+   "stations": []
+  },
+  "pge:18875-lz": {
+   "alt": "358",
+   "lat": 49.7397,
+   "lon": 24.5206,
+   "name": "Shopki Landing",
+   "stations": []
+  },
+  "pge:18876": {
+   "alt": "341",
+   "lat": 49.7246,
+   "lon": 24.4978,
+   "name": "Lagodiv",
+   "stations": []
+  },
+  "pge:18876-lz": {
+   "alt": "343",
+   "lat": 49.7247,
+   "lon": 24.4986,
+   "name": "Lagodiv Landing",
+   "stations": []
+  },
+  "pge:19467": {
+   "alt": "23",
+   "lat": 47.0629,
+   "lon": 31.8982,
+   "name": "Balovnoe",
+   "stations": []
+  },
+  "pge:19467-lz": {
+   "alt": "2",
+   "lat": 47.0633,
+   "lon": 31.8972,
+   "name": "Balovnoe Landing",
+   "stations": []
+  },
+  "pge:19468": {
+   "alt": "20",
+   "lat": 47.1074,
+   "lon": 31.9023,
+   "name": "Konstantinovka 2",
+   "stations": []
+  },
+  "pge:19468-lz": {
+   "alt": "1",
+   "lat": 47.107,
+   "lon": 31.9015,
+   "name": "Konstantinovka 2 Landing",
+   "stations": []
+  },
+  "pge:19534": {
+   "alt": "151",
+   "lat": 50.2562,
+   "lon": 32.7953,
+   "name": "Luhoviki (uncle Tolya's North)",
+   "stations": []
+  },
+  "pge:19589": {
+   "alt": "364",
+   "lat": 50.0619,
+   "lon": 25.6362,
+   "name": "Kremenets (Sokolyna Gora)",
+   "stations": []
+  },
+  "pge:19589-lz": {
+   "alt": "309",
+   "lat": 50.0596,
+   "lon": 25.6339,
+   "name": "Kremenets (Sokolyna Gora) Landing",
+   "stations": []
+  },
+  "pge:19592": {
+   "alt": "38",
+   "lat": 46.159,
+   "lon": 30.4821,
+   "name": "Roksolany",
+   "stations": []
+  },
+  "pge:19592-lz": {
+   "alt": "9",
+   "lat": 46.1565,
+   "lon": 30.4823,
+   "name": "Roksolany Landing",
+   "stations": []
+  },
+  "pge:19629": {
+   "alt": "87",
+   "lat": 48.269,
+   "lon": 34.6998,
+   "name": "Sursko-Mikhailovka",
+   "stations": []
+  },
+  "pge:19630": {
+   "alt": "55",
+   "lat": 48.8705,
+   "lon": 33.6446,
+   "name": "Mlinok",
+   "stations": []
+  },
+  "pge:19630-lz": {
+   "alt": "91",
+   "lat": 48.8704,
+   "lon": 33.6437,
+   "name": "Mlinok Landing",
+   "stations": []
+  },
+  "pge:19687": {
+   "alt": "49",
+   "lat": 47.5324,
+   "lon": 34.2131,
+   "name": "Kapulovka",
+   "stations": []
+  },
+  "pge:19687-lz": {
+   "alt": "25",
+   "lat": 47.542,
+   "lon": 34.178,
+   "name": "Kapulovka Landing",
+   "stations": []
+  },
+  "pge:19720": {
+   "alt": "475",
+   "lat": 44.8499,
+   "lon": 34.0535,
+   "name": "Zmeinka",
+   "stations": []
+  },
+  "pge:19721": {
+   "alt": "296",
+   "lat": 44.4286,
+   "lon": 33.7109,
+   "name": "Laspi",
+   "stations": []
+  },
+  "pge:19722": {
+   "alt": "140",
+   "lat": 44.5056,
+   "lon": 33.4964,
+   "name": "Fiolent SE-SEE",
+   "stations": []
+  },
+  "pge:19723": {
+   "alt": "172",
+   "lat": 44.5064,
+   "lon": 33.5029,
+   "name": "Fiolent SSW-S-SSE - English please!!",
+   "stations": []
+  },
+  "pge:19724": {
+   "alt": "195",
+   "lat": 44.9227,
+   "lon": 33.8708,
+   "name": "Pozharskoe",
+   "stations": []
+  },
+  "pge:19727": {
+   "alt": "733",
+   "lat": 44.5341,
+   "lon": 33.8863,
+   "name": "Irita-Kaya",
+   "stations": []
+  },
+  "pge:19733": {
+   "alt": "555",
+   "lat": 44.5907,
+   "lon": 33.8056,
+   "name": "Mangup",
+   "stations": []
+  },
+  "pge:19733-lz": {
+   "alt": "357",
+   "lat": 44.5857,
+   "lon": 33.8059,
+   "name": "Mangup Landing",
+   "stations": []
+  },
+  "pge:21441": {
+   "alt": "231",
+   "lat": 45.0125,
+   "lon": 35.2448,
+   "name": "Klemuha",
+   "stations": []
+  },
+  "pge:21441-lz": {
+   "alt": "100",
+   "lat": 45.0079,
+   "lon": 35.2463,
+   "name": "Klemuha Landing",
+   "stations": []
+  },
+  "pge:21442": {
+   "alt": "36",
+   "lat": 44.6372,
+   "lon": 33.5242,
+   "name": "Nord Side",
+   "stations": [
+    {
+     "distance_m": 3539,
+     "id": "ISEVAS22",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21751": {
+   "alt": "30",
+   "lat": 44.9698,
+   "lon": 35.2757,
+   "name": "Bukhta Koktebel\u2019 Pograntsy",
+   "stations": []
+  },
+  "pge:21916": {
+   "alt": "719",
+   "lat": 44.8305,
+   "lon": 34.2817,
+   "name": "Tas-Tao (Mramornoe)",
+   "stations": []
+  },
+  "pge:21917": {
+   "alt": "711",
+   "lat": 44.4389,
+   "lon": 33.8308,
+   "name": "Kalendy-Bair (Podgornoe)",
+   "stations": []
+  },
+  "pge:22327": {
+   "alt": "315",
+   "lat": 48.1383,
+   "lon": 23.0767,
+   "name": "Vinogradovo Chorna Gora",
+   "stations": []
+  },
+  "pge:22327-lz": {
+   "alt": "137",
+   "lat": 48.131,
+   "lon": 23.0681,
+   "name": "Landing here or any place around",
+   "stations": []
+  },
+  "pge:22721": {
+   "alt": "230",
+   "lat": 50.5471,
+   "lon": 27.6231,
+   "name": "novograd",
+   "stations": []
+  },
+  "pge:22797": {
+   "alt": "380",
+   "lat": 44.6497,
+   "lon": 33.8583,
+   "name": "Kuybishevo (Kullu-Kaja)",
+   "stations": []
+  },
+  "pge:7307": {
+   "alt": "140",
+   "lat": 50.2611,
+   "lon": 30.529,
+   "name": "Kiev paragliding club",
+   "stations": [
+    {
+     "distance_m": 4143,
+     "id": "IKYIV464",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7307-lz": {
+   "alt": "92",
+   "lat": 50.2597,
+   "lon": 30.535,
+   "name": "Kiev paragliding club Landing",
+   "stations": [
+    {
+     "distance_m": 3850,
+     "id": "IKYIV464",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7399": {
+   "alt": "586",
+   "lat": 44.4073,
+   "lon": 33.802,
+   "name": "Foros",
+   "stations": []
+  },
+  "pge:8273": {
+   "alt": "1453",
+   "lat": 48.8005,
+   "lon": 22.8121,
+   "name": "Polonina Rivna",
+   "stations": []
+  },
+  "pge:8273-lz": {
+   "alt": "628",
+   "lat": 48.7757,
+   "lon": 22.7441,
+   "name": "Polonina Rivna Landing",
+   "stations": []
+  },
+  "pge:8274": {
+   "alt": "1589",
+   "lat": 48.6472,
+   "lon": 23.2299,
+   "name": "Polonina Borzhava",
+   "stations": []
+  },
+  "pge:8274-lz": {
+   "alt": "675",
+   "lat": 48.6606,
+   "lon": 23.2883,
+   "name": "Polonina Borzhava Landing",
+   "stations": []
+  },
+  "pge:9940": {
+   "alt": "129",
+   "lat": 50.2613,
+   "lon": 30.53,
+   "name": "Khodoseevka",
+   "stations": [
+    {
+     "distance_m": 4137,
+     "id": "IKYIV464",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9940-lz": {
+   "alt": "99",
+   "lat": 50.2603,
+   "lon": 30.5327,
+   "name": "Khodoseevka Landing",
+   "stations": [
+    {
+     "distance_m": 3965,
+     "id": "IKYIV464",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9941": {
+   "alt": "196",
+   "lat": 50.2221,
+   "lon": 29.482,
+   "name": "Fasovaya",
+   "stations": []
+  },
+  "pge:9941-lz": {
+   "alt": "196",
+   "lat": 50.2221,
+   "lon": 29.482,
+   "name": "Fasovaya Landing",
+   "stations": []
+  },
+  "pge:9945": {
+   "alt": "15",
+   "lat": 44.9179,
+   "lon": 33.6139,
+   "name": "Beregovoe",
+   "stations": []
+  },
+  "pge:9946": {
+   "alt": "7",
+   "lat": 45.9182,
+   "lon": 34.3117,
+   "name": "Druzhnoe",
+   "stations": []
+  },
+  "pge:9947": {
+   "alt": "23",
+   "lat": 44.7636,
+   "lon": 33.5422,
+   "name": "Kacha",
+   "stations": []
+  },
+  "pge:9948": {
+   "alt": "404",
+   "lat": 44.5052,
+   "lon": 33.648,
+   "name": "Oboronnoe",
+   "stations": []
+  },
+  "pge:9952": {
+   "alt": "191",
+   "lat": 48.6084,
+   "lon": 26.9564,
+   "name": "Bakota",
+   "stations": []
+  },
+  "pge:9952-lz": {
+   "alt": "191",
+   "lat": 48.6084,
+   "lon": 26.9564,
+   "name": "Bakota Landing",
+   "stations": []
+  },
+  "pge:9953": {
+   "alt": "299",
+   "lat": 48.7153,
+   "lon": 25.6519,
+   "name": "Ivane Zolote",
+   "stations": []
+  },
+  "pge:9953-lz": {
+   "alt": "299",
+   "lat": 48.7153,
+   "lon": 25.6519,
+   "name": "Ivane Zolote Landing",
+   "stations": []
+  },
+  "pge:9954": {
+   "alt": "237",
+   "lat": 48.6792,
+   "lon": 25.771,
+   "name": "Zalischyky Klimuha",
+   "stations": [
+    {
+     "distance_m": 4834,
+     "id": "ICHERN48",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9954-lz": {
+   "alt": "156",
+   "lat": 48.6776,
+   "lon": 25.7738,
+   "name": "Zalischyky Klimuha Landing",
+   "stations": [
+    {
+     "distance_m": 4602,
+     "id": "ICHERN48",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9955": {
+   "alt": "11",
+   "lat": 44.8223,
+   "lon": 34.8694,
+   "name": "Veseloe",
+   "stations": []
+  },
+  "pge:9955-lz": {
+   "alt": "11",
+   "lat": 44.8223,
+   "lon": 34.8694,
+   "name": "Veseloe Landing",
+   "stations": []
+  },
+  "pge:9956": {
+   "alt": "90",
+   "lat": 48.4923,
+   "lon": 27.6035,
+   "name": "Nagoriani",
+   "stations": []
+  },
+  "pge:9957": {
+   "alt": "131",
+   "lat": 51.4347,
+   "lon": 33.3375,
+   "name": "Leninskoe",
+   "stations": []
+  },
+  "pge:9958": {
+   "alt": "41",
+   "lat": 47.4083,
+   "lon": 30.45,
+   "name": "Chervonyi Kut",
+   "stations": []
+  },
+  "pge:9959": {
+   "alt": "43",
+   "lat": 46.8959,
+   "lon": 31.0062,
+   "name": "Kalinovka",
+   "stations": []
+  },
+  "pge:9959-lz": {
+   "alt": "53",
+   "lat": 46.8963,
+   "lon": 31.0089,
+   "name": "Kalinovka Landing",
+   "stations": []
+  },
+  "pge:9961": {
+   "alt": "520",
+   "lat": 44.857,
+   "lon": 34.0797,
+   "name": "Tash-Djorgan",
+   "stations": []
+  },
+  "pge:9962": {
+   "alt": "356",
+   "lat": 44.6,
+   "lon": 33.7208,
+   "name": "Ternovka",
+   "stations": []
+  },
+  "pge:9963": {
+   "alt": "312",
+   "lat": 48.9102,
+   "lon": 25.2071,
+   "name": "Deleva",
+   "stations": []
+  },
+  "pge:9964": {
+   "alt": "290",
+   "lat": 48.6478,
+   "lon": 26.802,
+   "name": "Demshin",
+   "stations": []
+  },
+  "pge:9965": {
+   "alt": "253",
+   "lat": 48.6798,
+   "lon": 25.6172,
+   "name": "Khresty",
+   "stations": []
+  },
+  "pge:9966": {
+   "alt": "280",
+   "lat": 48.6309,
+   "lon": 25.7312,
+   "name": "Kostryjivka",
+   "stations": [
+    {
+     "distance_m": 4537,
+     "id": "ICHERN48",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9967": {
+   "alt": "118",
+   "lat": 51.0642,
+   "lon": 31.9247,
+   "name": "Nejin",
+   "stations": [
+    {
+     "distance_m": 3444,
+     "id": "INIZHY1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9968": {
+   "alt": "282",
+   "lat": 48.8607,
+   "lon": 25.1587,
+   "name": "Odayiv",
+   "stations": []
+  },
+  "pge:9969": {
+   "alt": "45",
+   "lat": 46.47,
+   "lon": 30.7,
+   "name": "Odessa",
+   "stations": [
+    {
+     "distance_m": 1387,
+     "id": "IODESS37",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3151,
+     "id": "IODESA138",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3397,
+     "id": "IODESA139",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4584,
+     "id": "IODESS41",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9972": {
+   "alt": "1486",
+   "lat": 48.6333,
+   "lon": 23.2167,
+   "name": "VelikiyVerh",
+   "stations": []
+  },
+  "pge:9973": {
+   "alt": "457",
+   "lat": 45.0526,
+   "lon": 35.0781,
+   "name": "Agarmish",
+   "stations": []
+  },
+  "pge:9973-lz": {
+   "alt": "221",
+   "lat": 45.0656,
+   "lon": 35.0912,
+   "name": "Agarmish Landing",
+   "stations": []
+  },
+  "pge:9974": {
+   "alt": "350",
+   "lat": 45.0542,
+   "lon": 34.9467,
+   "name": "Borkaya",
+   "stations": []
+  },
+  "pge:9974-lz": {
+   "alt": "200",
+   "lat": 45.0488,
+   "lon": 34.954,
+   "name": "Borkaya Landing",
+   "stations": []
+  },
+  "pge:9976": {
+   "alt": "1160",
+   "lat": 44.7496,
+   "lon": 34.4135,
+   "name": "Demerdzhi",
+   "stations": [
+    {
+     "distance_m": 1471,
+     "id": "I90583609",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:9976-lz": {
+   "alt": "605",
+   "lat": 44.752,
+   "lon": 34.3934,
+   "name": "Demerdzhi Landing",
+   "stations": [
+    {
+     "distance_m": 184,
+     "id": "I90583609",
+     "tier": "on-site"
+    }
+   ]
+  },
+  "pge:9977": {
+   "alt": "18",
+   "lat": 44.9708,
+   "lon": 35.3084,
+   "name": "Tihaya buhta",
+   "stations": []
+  },
+  "pge:9978": {
+   "alt": "58",
+   "lat": 44.774,
+   "lon": 34.6064,
+   "name": "Rybachye",
+   "stations": []
+  }
+ },
+ "stations": {
+  "I90583544": {
+   "last_obs_epoch": 1798099968,
+   "lat": 50.16777,
+   "lon": 30.25062,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/I90583544"
+  },
+  "I90583609": {
+   "last_obs_epoch": 1798145280,
+   "lat": 44.75076,
+   "lon": 34.39495,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/I90583609"
+  },
+  "ICHERN48": {
+   "last_obs_epoch": 1798139648,
+   "lat": 48.638,
+   "lon": 25.792,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICHERN48"
+  },
+  "IKHARK45": {
+   "last_obs_epoch": 1798142976,
+   "lat": 50.05904,
+   "lon": 36.29869,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKHARK45"
+  },
+  "IKYIV464": {
+   "last_obs_epoch": 1798129280,
+   "lat": 50.22673,
+   "lon": 30.55151,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKYIV464"
+  },
+  "INIZHY1": {
+   "last_obs_epoch": 1798091008,
+   "lat": 51.07603,
+   "lon": 31.87914,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INIZHY1"
+  },
+  "IODESA138": {
+   "last_obs_epoch": 1798157056,
+   "lat": 46.49093,
+   "lon": 30.72774,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IODESA138"
+  },
+  "IODESA139": {
+   "last_obs_epoch": 1798088448,
+   "lat": 46.45843,
+   "lon": 30.74105,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IODESA139"
+  },
+  "IODESS37": {
+   "last_obs_epoch": 1798157184,
+   "lat": 46.47729,
+   "lon": 30.6853,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IODESS37"
+  },
+  "IODESS41": {
+   "last_obs_epoch": 1798147456,
+   "lat": 46.43635,
+   "lon": 30.73457,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IODESS41"
+  },
+  "ISEVAS22": {
+   "last_obs_epoch": 1798103808,
+   "lat": 44.60749,
+   "lon": 33.50816,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISEVAS22"
+  },
+  "ISIMFE10": {
+   "last_obs_epoch": 1798126592,
+   "lat": 44.97102,
+   "lon": 34.18313,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISIMFE10"
+  },
+  "ISTARU19": {
+   "last_obs_epoch": 1798152704,
+   "lat": 48.74692,
+   "lon": 24.255,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISTARU19"
+  }
+ },
+ "stats": {
+  "matched": 18,
+  "sites": 189,
+  "stations": 13,
+  "truncated": 0,
+  "unmatched": 171
+ }
+}

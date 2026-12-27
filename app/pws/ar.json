@@ -1,0 +1,1945 @@
+{
+ "bbox": {
+  "max_lat": -24.709,
+  "max_lon": -57.511,
+  "min_lat": -45.938,
+  "min_lon": -71.5546
+ },
+ "country": "ar",
+ "generated_utc": "2026-12-27T00:31:44Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10867": {
+   "alt": "5",
+   "lat": -38.1198,
+   "lon": -57.5944,
+   "name": "Mar del Plata acantilados",
+   "stations": []
+  },
+  "pge:10867-lz": {
+   "alt": "5",
+   "lat": -38.1196,
+   "lon": -57.5942,
+   "name": "Mar del Plata acantilados Landing",
+   "stations": []
+  },
+  "pge:10868": {
+   "alt": "23",
+   "lat": -38.0147,
+   "lon": -57.5316,
+   "name": "Playa Varesse",
+   "stations": [
+    {
+     "distance_m": 509,
+     "id": "IMARDE78",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 679,
+     "id": "IMARDE37",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1299,
+     "id": "IMARDE46",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1927,
+     "id": "IMARDE7",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2339,
+     "id": "IGENERAL21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2648,
+     "id": "IMARDE17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3350,
+     "id": "IMARDE56",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3415,
+     "id": "IMARDE77",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3495,
+     "id": "IGENERAL20",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3706,
+     "id": "IMARDE21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4115,
+     "id": "IMARDELP19",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:10868-lz": {
+   "alt": "23",
+   "lat": -38.0148,
+   "lon": -57.5316,
+   "name": "Playa Varesse Landing",
+   "stations": [
+    {
+     "distance_m": 514,
+     "id": "IMARDE78",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 672,
+     "id": "IMARDE37",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1305,
+     "id": "IMARDE46",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1916,
+     "id": "IMARDE7",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2328,
+     "id": "IGENERAL21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2638,
+     "id": "IMARDE17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3360,
+     "id": "IMARDE56",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3425,
+     "id": "IMARDE77",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3484,
+     "id": "IGENERAL20",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3708,
+     "id": "IMARDE21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4110,
+     "id": "IMARDELP19",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:10958": {
+   "alt": "13",
+   "lat": -34.17,
+   "lon": -59.02,
+   "name": "LA SIERRA",
+   "stations": []
+  },
+  "pge:10958-lz": {
+   "alt": "13",
+   "lat": -34.17,
+   "lon": -59.02,
+   "name": "LA SIERRA Landing",
+   "stations": []
+  },
+  "pge:10959": {
+   "alt": "47",
+   "lat": -34.1814,
+   "lon": -59.5014,
+   "name": "ARECO FLY",
+   "stations": []
+  },
+  "pge:10959-lz": {
+   "alt": "46",
+   "lat": -34.1815,
+   "lon": -59.5012,
+   "name": "Arecofly",
+   "stations": []
+  },
+  "pge:10962": {
+   "alt": "369",
+   "lat": -27.34,
+   "lon": -65.59,
+   "name": "Concepcion",
+   "stations": [
+    {
+     "distance_m": 965,
+     "id": "ICONCE101",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:10963": {
+   "alt": "499",
+   "lat": -38.08,
+   "lon": -61.97,
+   "name": "Sierra de la Ventana",
+   "stations": []
+  },
+  "pge:10964": {
+   "alt": "166",
+   "lat": -36.71,
+   "lon": -64.43,
+   "name": "Toay",
+   "stations": [
+    {
+     "distance_m": 4998,
+     "id": "ITOAY16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10965": {
+   "alt": "125",
+   "lat": -27.61,
+   "lon": -55.91,
+   "name": "Parada Leis",
+   "stations": []
+  },
+  "pge:10966": {
+   "alt": "1900",
+   "lat": -26.85,
+   "lon": -65.67,
+   "name": "Tafi del Valle",
+   "stations": []
+  },
+  "pge:11216": {
+   "alt": "54",
+   "lat": -54.8026,
+   "lon": -68.2221,
+   "name": "Playa Larga",
+   "stations": []
+  },
+  "pge:11216-lz": {
+   "alt": "6",
+   "lat": -54.8051,
+   "lon": -68.2213,
+   "name": "Playa Larga Landing",
+   "stations": []
+  },
+  "pge:11354": {
+   "alt": "1213",
+   "lat": -31.2382,
+   "lon": -64.4203,
+   "name": "Pan de Azucar",
+   "stations": [
+    {
+     "distance_m": 1708,
+     "id": "IPUNIL11",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4685,
+     "id": "IUNQUI2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11401": {
+   "alt": "1270",
+   "lat": -33.1957,
+   "lon": -66.2691,
+   "name": "Leon Colgado",
+   "stations": []
+  },
+  "pge:11805": {
+   "alt": "1540",
+   "lat": -31.7389,
+   "lon": -64.9206,
+   "name": "Nina Paula",
+   "stations": []
+  },
+  "pge:11805-lz": {
+   "alt": "1201",
+   "lat": -31.7459,
+   "lon": -64.9305,
+   "name": "Nina Paula Landing",
+   "stations": []
+  },
+  "pge:11884": {
+   "alt": "28",
+   "lat": -34.2117,
+   "lon": -59.1808,
+   "name": "Ruta 193 Km 20",
+   "stations": []
+  },
+  "pge:12184": {
+   "alt": "1188",
+   "lat": -29.4215,
+   "lon": -66.935,
+   "name": "Cerro de la cruz",
+   "stations": []
+  },
+  "pge:12184-lz": {
+   "alt": "617",
+   "lat": -29.4164,
+   "lon": -66.9143,
+   "name": "Cerro de la cruz Landing",
+   "stations": []
+  },
+  "pge:14812": {
+   "alt": "1611",
+   "lat": -32.8397,
+   "lon": -68.9334,
+   "name": "SkyTour.com.ar",
+   "stations": [
+    {
+     "distance_m": 4559,
+     "id": "ILASHE8",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14812-lz": {
+   "alt": "1053",
+   "lat": -32.8623,
+   "lon": -68.9222,
+   "name": "SkyTour.com.ar Landing",
+   "stations": [
+    {
+     "distance_m": 3856,
+     "id": "ILASHE8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4379,
+     "id": "IMENDO23",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14815": {
+   "alt": "633",
+   "lat": -31.3188,
+   "lon": -64.3511,
+   "name": "San Jorge",
+   "stations": [
+    {
+     "distance_m": 1445,
+     "id": "IDUMES3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4210,
+     "id": "ICRDOB146",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4991,
+     "id": "IVILLA1507",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4991,
+     "id": "ICOLND37",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14815-lz": {
+   "alt": "543",
+   "lat": -31.3184,
+   "lon": -64.3473,
+   "name": "San Jorge Landing",
+   "stations": [
+    {
+     "distance_m": 1100,
+     "id": "IDUMES3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3876,
+     "id": "ICRDOB146",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4649,
+     "id": "IVILLA1507",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4998,
+     "id": "ICOLND18",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15762": {
+   "alt": "1393",
+   "lat": -41.1442,
+   "lon": -71.3763,
+   "name": "Cerro Otto",
+   "stations": [
+    {
+     "distance_m": 50,
+     "id": "IDEPAR138",
+     "tier": "on-site"
+    },
+    {
+     "distance_m": 1395,
+     "id": "IBARIL63",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1413,
+     "id": "IBARIL75",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1451,
+     "id": "IBARIL3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2022,
+     "id": "IBARIL41",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2277,
+     "id": "IBARIL73",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2835,
+     "id": "IDEPAR37",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3699,
+     "id": "IBARIL71",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4204,
+     "id": "IBARIL65",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4579,
+     "id": "IBARIL74",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:15762-lz": {
+   "alt": "827",
+   "lat": -41.1285,
+   "lon": -71.3686,
+   "name": "Cerro Otto Landing",
+   "stations": [
+    {
+     "distance_m": 412,
+     "id": "IBARIL3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 773,
+     "id": "IBARIL63",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1109,
+     "id": "IBARIL75",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1146,
+     "id": "IBARIL41",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1890,
+     "id": "IDEPAR138",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3495,
+     "id": "IBARIL65",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3749,
+     "id": "IBARIL71",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4123,
+     "id": "IBARIL73",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4445,
+     "id": "IBARIL74",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4537,
+     "id": "IDEPAR37",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4705,
+     "id": "IRONEGRO16",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:15770": {
+   "alt": "1621",
+   "lat": -30.8782,
+   "lon": -64.491,
+   "name": "Gemelas",
+   "stations": [
+    {
+     "distance_m": 2631,
+     "id": "IPUNILLA7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3054,
+     "id": "ICAPIL7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3489,
+     "id": "ICAPIL13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3723,
+     "id": "ICAPIL3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3883,
+     "id": "IPUNIL17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4125,
+     "id": "ICAPIL17",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15772": {
+   "alt": "1466",
+   "lat": -32.3686,
+   "lon": -64.9475,
+   "name": "Despegue SAT",
+   "stations": [
+    {
+     "distance_m": 4711,
+     "id": "IJUNND3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17285": {
+   "alt": "1227",
+   "lat": -49.3548,
+   "lon": -72.9608,
+   "name": "Pliegue Tumbado",
+   "stations": []
+  },
+  "pge:17546": {
+   "alt": "1220",
+   "lat": -50.5659,
+   "lon": -72.7814,
+   "name": "Cerro de los Cristales",
+   "stations": []
+  },
+  "pge:19307": {
+   "alt": "1319",
+   "lat": -26.8156,
+   "lon": -65.3642,
+   "name": "Los Pinos",
+   "stations": []
+  },
+  "pge:19307-lz": {
+   "alt": "566",
+   "lat": -26.8116,
+   "lon": -65.3299,
+   "name": "Los Pinos Landing",
+   "stations": [
+    {
+     "distance_m": 4273,
+     "id": "IYERBA5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19567": {
+   "alt": "16",
+   "lat": -43.414,
+   "lon": -65.0703,
+   "name": "Playa Santa Isabel",
+   "stations": []
+  },
+  "pge:19567-lz": {
+   "alt": "6",
+   "lat": -43.4162,
+   "lon": -65.072,
+   "name": "Playa Santa Isabel Landing",
+   "stations": []
+  },
+  "pge:19579": {
+   "alt": "148",
+   "lat": -45.946,
+   "lon": -67.5591,
+   "name": "Rada Tilly",
+   "stations": [
+    {
+     "distance_m": 3206,
+     "id": "IRADAT4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3319,
+     "id": "ICTRADAT2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3564,
+     "id": "IRADAT5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19579-lz": {
+   "alt": "1",
+   "lat": -45.9383,
+   "lon": -67.5568,
+   "name": "Rada Tilly Landing",
+   "stations": [
+    {
+     "distance_m": 2447,
+     "id": "IRADAT4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2559,
+     "id": "ICTRADAT2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2697,
+     "id": "IRADAT5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19671": {
+   "alt": "42",
+   "lat": -42.793,
+   "lon": -64.9499,
+   "name": "Playa Paran\u00e1",
+   "stations": []
+  },
+  "pge:19671-lz": {
+   "alt": "10",
+   "lat": -42.7941,
+   "lon": -64.948,
+   "name": "Playa Paran\u00e1 Landing",
+   "stations": []
+  },
+  "pge:19716": {
+   "alt": "21",
+   "lat": -35.0956,
+   "lon": -58.0844,
+   "name": "Pampa Fly",
+   "stations": []
+  },
+  "pge:19716-lz": {
+   "alt": "21",
+   "lat": -35.0956,
+   "lon": -58.0844,
+   "name": "Pampa Fly Landing",
+   "stations": []
+  },
+  "pge:19758": {
+   "alt": "133",
+   "lat": -46.0137,
+   "lon": -67.5993,
+   "name": "Punta Peligro",
+   "stations": []
+  },
+  "pge:19758-lz": {
+   "alt": "8",
+   "lat": -46.0098,
+   "lon": -67.5933,
+   "name": "Punta Peligro Landing",
+   "stations": []
+  },
+  "pge:19759": {
+   "alt": "55",
+   "lat": -46.0229,
+   "lon": -67.5913,
+   "name": "Punta Peligro Sur",
+   "stations": []
+  },
+  "pge:19759-lz": {
+   "alt": "8",
+   "lat": -46.0239,
+   "lon": -67.5949,
+   "name": "Punta Peligro Sur Landing",
+   "stations": []
+  },
+  "pge:19760": {
+   "alt": "51",
+   "lat": -46.694,
+   "lon": -67.178,
+   "name": "La Grulla",
+   "stations": []
+  },
+  "pge:19760-lz": {
+   "alt": "23",
+   "lat": -46.6939,
+   "lon": -67.1822,
+   "name": "La Grulla Landing",
+   "stations": []
+  },
+  "pge:19856": {
+   "alt": "66",
+   "lat": -26.3544,
+   "lon": -58.4235,
+   "name": "Laishi",
+   "stations": []
+  },
+  "pge:19856-lz": {
+   "alt": "65",
+   "lat": -26.3542,
+   "lon": -58.4238,
+   "name": "Laishi Landing",
+   "stations": []
+  },
+  "pge:19857": {
+   "alt": "65",
+   "lat": -27.4068,
+   "lon": -58.5523,
+   "name": "Luciano Gauchito",
+   "stations": []
+  },
+  "pge:19857-lz": {
+   "alt": "65",
+   "lat": -27.4047,
+   "lon": -58.5525,
+   "name": "Luciano Gauchito Landing",
+   "stations": []
+  },
+  "pge:19858": {
+   "alt": "63",
+   "lat": -27.5636,
+   "lon": -58.504,
+   "name": "San Luis del Palmar",
+   "stations": []
+  },
+  "pge:19858-lz": {
+   "alt": "63",
+   "lat": -27.5646,
+   "lon": -58.5027,
+   "name": "San Luis del Palmar Landing",
+   "stations": []
+  },
+  "pge:19963": {
+   "alt": "1828",
+   "lat": -41.1766,
+   "lon": -71.8159,
+   "name": "Meiling",
+   "stations": []
+  },
+  "pge:19972": {
+   "alt": "236",
+   "lat": -37.6012,
+   "lon": -59.4963,
+   "name": "Camino Negro",
+   "stations": []
+  },
+  "pge:19975": {
+   "alt": "1603",
+   "lat": -40.5983,
+   "lon": -71.1312,
+   "name": "Paso del Cordoba",
+   "stations": []
+  },
+  "pge:20054": {
+   "alt": "542",
+   "lat": -38.0314,
+   "lon": -62.0872,
+   "name": "Cerro Montura",
+   "stations": []
+  },
+  "pge:20132": {
+   "alt": "1672",
+   "lat": -33.0448,
+   "lon": -66.1563,
+   "name": "Nogoli-San Luis",
+   "stations": []
+  },
+  "pge:21521": {
+   "alt": "435",
+   "lat": -39.1349,
+   "lon": -67.5951,
+   "name": "Paso C\u00f3rdova",
+   "stations": [
+    {
+     "distance_m": 3471,
+     "id": "IAGUAD92",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3497,
+     "id": "IGENER202",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21522": {
+   "alt": "898",
+   "lat": -38.5279,
+   "lon": -69.4929,
+   "name": "Mangrullo",
+   "stations": []
+  },
+  "pge:21523": {
+   "alt": "17",
+   "lat": -41.0678,
+   "lon": -62.8601,
+   "name": "Balneario El C\u00f3ndor",
+   "stations": [
+    {
+     "distance_m": 4586,
+     "id": "IBALNE32",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21524": {
+   "alt": "34",
+   "lat": -41.0832,
+   "lon": -63.9348,
+   "name": "Bah\u00eda Creek",
+   "stations": []
+  },
+  "pge:21525": {
+   "alt": "1933",
+   "lat": -37.9005,
+   "lon": -70.9691,
+   "name": "Caviahue",
+   "stations": []
+  },
+  "pge:21568": {
+   "alt": "61",
+   "lat": -33.113,
+   "lon": -61.0054,
+   "name": "Despegue Arnold",
+   "stations": [
+    {
+     "distance_m": 3843,
+     "id": "ICORON120",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4027,
+     "id": "ICORON115",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21715": {
+   "alt": "443",
+   "lat": -38.2107,
+   "lon": -61.5334,
+   "name": "Cordon del tigre",
+   "stations": []
+  },
+  "pge:21819": {
+   "alt": "1403",
+   "lat": -40.1613,
+   "lon": -71.2753,
+   "name": "Cerro Chapelco Chico",
+   "stations": [
+    {
+     "distance_m": 8,
+     "id": "IVILLA1805",
+     "tier": "on-site"
+    },
+    {
+     "distance_m": 1014,
+     "id": "ILCARD11",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1108,
+     "id": "IVILLA1435",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4870,
+     "id": "ILCARD13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21847": {
+   "alt": "1047",
+   "lat": -31.4812,
+   "lon": -68.6562,
+   "name": "Tres Mar\u00edas (Ullum Dam)",
+   "stations": []
+  },
+  "pge:21847-lz": {
+   "alt": "724",
+   "lat": -31.4883,
+   "lon": -68.6484,
+   "name": "Aterrizaje oficial",
+   "stations": []
+  },
+  "pge:22358": {
+   "alt": "1874",
+   "lat": -38.8141,
+   "lon": -71.1979,
+   "name": "Villa Pehuenia",
+   "stations": []
+  },
+  "pge:22384": {
+   "alt": "1904",
+   "lat": -24.7282,
+   "lon": -65.5139,
+   "name": "Cerro Elefante",
+   "stations": [
+    {
+     "distance_m": 2516,
+     "id": "IVILLA1560",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3130,
+     "id": "IVILLA2405",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3395,
+     "id": "IVILLA1417",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3690,
+     "id": "IVILLA2163",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22654": {
+   "alt": "496",
+   "lat": -38.3509,
+   "lon": -68.8663,
+   "name": "A\u00f1elo",
+   "stations": []
+  },
+  "pge:23004": {
+   "alt": "33",
+   "lat": -34.6431,
+   "lon": -59.4565,
+   "name": "Club Argentino de Aladelta /Flyranch Bs As",
+   "stations": [
+    {
+     "distance_m": 1771,
+     "id": "IMERCE10",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3480,
+     "id": "IMERCE29",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3967,
+     "id": "IMERCE12",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4621,
+     "id": "IMERCE22",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4733,
+     "id": "IMERCE30",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23011": {
+   "alt": "1644",
+   "lat": -32.7163,
+   "lon": -66.1591,
+   "name": "SFMO",
+   "stations": []
+  },
+  "pge:23053": {
+   "alt": "35",
+   "lat": -33.9366,
+   "lon": -59.5661,
+   "name": "4CamimosBaradero",
+   "stations": []
+  },
+  "pge:23054": {
+   "alt": "29",
+   "lat": -33.921,
+   "lon": -59.5862,
+   "name": "4Caminos Oeste",
+   "stations": []
+  },
+  "pge:23055": {
+   "alt": "30",
+   "lat": -33.9165,
+   "lon": -59.5552,
+   "name": "4Caminos Norte",
+   "stations": []
+  },
+  "pge:23056": {
+   "alt": "31",
+   "lat": -33.9413,
+   "lon": -59.5599,
+   "name": "4Caminos Este",
+   "stations": []
+  },
+  "pge:23145": {
+   "alt": "343",
+   "lat": -50.3075,
+   "lon": -71.7785,
+   "name": "Cacchiporra",
+   "stations": []
+  },
+  "pge:23146": {
+   "alt": "1323",
+   "lat": -50.4484,
+   "lon": -72.3912,
+   "name": "Cerro Moyano",
+   "stations": []
+  },
+  "pge:23147": {
+   "alt": "816",
+   "lat": -49.5275,
+   "lon": -72.3443,
+   "name": "Los Alamos",
+   "stations": []
+  },
+  "pge:23148": {
+   "alt": "1095",
+   "lat": -49.2548,
+   "lon": -72.9274,
+   "name": "Cerro Polo",
+   "stations": []
+  },
+  "pge:23199": {
+   "alt": "75",
+   "lat": -34.6556,
+   "lon": -61.0423,
+   "name": "Club Asociacion Parapentes Junin",
+   "stations": [
+    {
+     "distance_m": 256,
+     "id": "IJUNN8",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:23201": {
+   "alt": "79",
+   "lat": -34.6554,
+   "lon": -61.0432,
+   "name": "Parapentes Junin",
+   "stations": [
+    {
+     "distance_m": 211,
+     "id": "IJUNN8",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:23250": {
+   "alt": "21",
+   "lat": -35.0482,
+   "lon": -58.1524,
+   "name": "Airlider Paramotor",
+   "stations": []
+  },
+  "pge:23279": {
+   "alt": "135",
+   "lat": -31.8898,
+   "lon": -62.707,
+   "name": "Aeroclub Las Varillas",
+   "stations": [
+    {
+     "distance_m": 2277,
+     "id": "ILASVA5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23913": {
+   "alt": "292",
+   "lat": -36.9156,
+   "lon": -60.153,
+   "name": "Cerro Largo",
+   "stations": [
+    {
+     "distance_m": 2188,
+     "id": "ISIERR29",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23966": {
+   "alt": "2",
+   "lat": -34.7604,
+   "lon": -58.176,
+   "name": "Berazategui",
+   "stations": [
+    {
+     "distance_m": 2467,
+     "id": "IBERAZ6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3409,
+     "id": "IRANEL5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3613,
+     "id": "IHUDSO10",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6180": {
+   "alt": "1362",
+   "lat": -26.8226,
+   "lon": -65.3691,
+   "name": "Loma Bola",
+   "stations": []
+  },
+  "pge:6180-lz": {
+   "alt": "552",
+   "lat": -26.8181,
+   "lon": -65.3274,
+   "name": "Loma Bola Landing",
+   "stations": [
+    {
+     "distance_m": 4219,
+     "id": "IYERBA5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6588": {
+   "alt": "2102",
+   "lat": -32.4051,
+   "lon": -64.9335,
+   "name": "El mirador de los condores",
+   "stations": [
+    {
+     "distance_m": 3760,
+     "id": "IJUNND2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6811": {
+   "alt": "1110",
+   "lat": -30.9671,
+   "lon": -64.5847,
+   "name": "Cuchi Corral",
+   "stations": []
+  },
+  "pge:6811-lz": {
+   "alt": "723",
+   "lat": -30.9635,
+   "lon": -64.5972,
+   "name": "Cuchi Corral Landing",
+   "stations": []
+  },
+  "pge:6830": {
+   "alt": "1640",
+   "lat": -32.8397,
+   "lon": -68.9336,
+   "name": "Cerro Arco (Mendoza)",
+   "stations": [
+    {
+     "distance_m": 4578,
+     "id": "ILASHE8",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6830-lz": {
+   "alt": "1000",
+   "lat": -32.8626,
+   "lon": -68.9263,
+   "name": "Cerro Arco (Mendoza) Landing",
+   "stations": [
+    {
+     "distance_m": 4215,
+     "id": "ILASHE8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4720,
+     "id": "IMENDO23",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6840": {
+   "alt": "1704",
+   "lat": -41.1553,
+   "lon": -71.4676,
+   "name": "Piedra del Condor",
+   "stations": [
+    {
+     "distance_m": 1341,
+     "id": "IBARIL12",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2622,
+     "id": "IBARIL29",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4997,
+     "id": "IBARIL18",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7228": {
+   "alt": "1173",
+   "lat": -41.973,
+   "lon": -71.479,
+   "name": "El Bolson",
+   "stations": [
+    {
+     "distance_m": 3148,
+     "id": "IELBOL22",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4598,
+     "id": "IELBOL27",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4830,
+     "id": "IELBOL25",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4967,
+     "id": "ILAGOP9",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7228-lz": {
+   "alt": "377",
+   "lat": -41.9731,
+   "lon": -71.5156,
+   "name": "El Bolson Landing",
+   "stations": [
+    {
+     "distance_m": 1575,
+     "id": "IELBOL27",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3112,
+     "id": "IELBOL25",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3394,
+     "id": "ILAGOP1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4332,
+     "id": "ILAGOP9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4865,
+     "id": "IELBOL22",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7557": {
+   "alt": "2102",
+   "lat": -32.4053,
+   "lon": -64.9337,
+   "name": "Merlo",
+   "stations": [
+    {
+     "distance_m": 3739,
+     "id": "IJUNND2",
+     "tier": "extended"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "IAGUAD92": {
+   "last_obs_epoch": 1798304384,
+   "lat": -39.11432,
+   "lon": -67.62536,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAGUAD92"
+  },
+  "IBALNE32": {
+   "last_obs_epoch": 1798312064,
+   "lat": -41.03812,
+   "lon": -62.82213,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBALNE32"
+  },
+  "IBARIL12": {
+   "last_obs_epoch": 1798290560,
+   "lat": -41.16106,
+   "lon": -71.48167,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBARIL12"
+  },
+  "IBARIL18": {
+   "last_obs_epoch": 1798258560,
+   "lat": -41.11247,
+   "lon": -71.44955,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBARIL18"
+  },
+  "IBARIL29": {
+   "last_obs_epoch": 1798323584,
+   "lat": -41.16665,
+   "lon": -71.44015,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBARIL29"
+  },
+  "IBARIL3": {
+   "last_obs_epoch": 1798237952,
+   "lat": -41.13208,
+   "lon": -71.36987,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBARIL3"
+  },
+  "IBARIL41": {
+   "last_obs_epoch": 1798170624,
+   "lat": -41.13358,
+   "lon": -71.3567,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBARIL41"
+  },
+  "IBARIL63": {
+   "last_obs_epoch": 1798162304,
+   "lat": -41.13493,
+   "lon": -71.36508,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBARIL63"
+  },
+  "IBARIL65": {
+   "last_obs_epoch": 1798170368,
+   "lat": -41.13472,
+   "lon": -71.3277,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBARIL65"
+  },
+  "IBARIL71": {
+   "last_obs_epoch": 1783033216,
+   "lat": -41.12596,
+   "lon": -71.41323,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IBARIL71"
+  },
+  "IBARIL73": {
+   "last_obs_epoch": 1798319616,
+   "lat": -41.16435,
+   "lon": -71.38116,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBARIL73"
+  },
+  "IBARIL74": {
+   "last_obs_epoch": 1798168192,
+   "lat": -41.14731,
+   "lon": -71.32177,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBARIL74"
+  },
+  "IBARIL75": {
+   "last_obs_epoch": 1798161920,
+   "lat": -41.132,
+   "lon": -71.381,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBARIL75"
+  },
+  "IBERAZ6": {
+   "last_obs_epoch": 1798212096,
+   "lat": -34.76092,
+   "lon": -58.203,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBERAZ6"
+  },
+  "ICAPIL13": {
+   "last_obs_epoch": 1798298112,
+   "lat": -30.86045,
+   "lon": -64.52115,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAPIL13"
+  },
+  "ICAPIL17": {
+   "last_obs_epoch": 1798332032,
+   "lat": -30.85678,
+   "lon": -64.52629,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAPIL17"
+  },
+  "ICAPIL3": {
+   "last_obs_epoch": 1798324864,
+   "lat": -30.8606,
+   "lon": -64.52418,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAPIL3"
+  },
+  "ICAPIL7": {
+   "last_obs_epoch": 1798251008,
+   "lat": -30.878,
+   "lon": -64.523,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAPIL7"
+  },
+  "ICOLND18": {
+   "last_obs_epoch": 1798159616,
+   "lat": -31.36253,
+   "lon": -64.3373,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICOLND18"
+  },
+  "ICOLND37": {
+   "last_obs_epoch": 1798229120,
+   "lat": -31.35944,
+   "lon": -64.37341,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICOLND37"
+  },
+  "ICONCE101": {
+   "last_obs_epoch": 1798178048,
+   "lat": -27.34767,
+   "lon": -65.58543,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICONCE101"
+  },
+  "ICORON115": {
+   "last_obs_epoch": 1798253440,
+   "lat": -33.10278,
+   "lon": -60.96392,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICORON115"
+  },
+  "ICORON120": {
+   "last_obs_epoch": 1798314112,
+   "lat": -33.1013,
+   "lon": -60.96658,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICORON120"
+  },
+  "ICRDOB146": {
+   "last_obs_epoch": 1798230912,
+   "lat": -31.32878,
+   "lon": -64.30835,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICRDOB146"
+  },
+  "ICTRADAT2": {
+   "last_obs_epoch": 1798282752,
+   "lat": -45.91703,
+   "lon": -67.56942,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICTRADAT2"
+  },
+  "IDEPAR138": {
+   "last_obs_epoch": 1798233088,
+   "lat": -41.14457,
+   "lon": -71.37596,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDEPAR138"
+  },
+  "IDEPAR37": {
+   "last_obs_epoch": 1798228864,
+   "lat": -41.16928,
+   "lon": -71.37024,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDEPAR37"
+  },
+  "IDUMES3": {
+   "last_obs_epoch": 1798244864,
+   "lat": -31.32084,
+   "lon": -64.33608,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDUMES3"
+  },
+  "IELBOL22": {
+   "last_obs_epoch": 1798322304,
+   "lat": -41.9455,
+   "lon": -71.46994,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IELBOL22"
+  },
+  "IELBOL25": {
+   "last_obs_epoch": 1798319872,
+   "lat": -41.94594,
+   "lon": -71.52469,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IELBOL25"
+  },
+  "IELBOL27": {
+   "last_obs_epoch": 1798316800,
+   "lat": -41.97212,
+   "lon": -71.53461,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IELBOL27"
+  },
+  "IGENER202": {
+   "last_obs_epoch": 1798317440,
+   "lat": -39.10357,
+   "lon": -67.59155,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGENER202"
+  },
+  "IGENERAL20": {
+   "last_obs_epoch": 1798168576,
+   "lat": -38.04601,
+   "lon": -57.53514,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGENERAL20"
+  },
+  "IGENERAL21": {
+   "last_obs_epoch": 1798209408,
+   "lat": -38.03573,
+   "lon": -57.53104,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGENERAL21"
+  },
+  "IHUDSO10": {
+   "last_obs_epoch": 1798331264,
+   "lat": -34.77052,
+   "lon": -58.13842,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHUDSO10"
+  },
+  "IJUNN8": {
+   "last_obs_epoch": 1798297856,
+   "lat": -34.65689,
+   "lon": -61.04462,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IJUNN8"
+  },
+  "IJUNND2": {
+   "last_obs_epoch": 1798299520,
+   "lat": -32.40856,
+   "lon": -64.97334,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJUNND2"
+  },
+  "IJUNND3": {
+   "last_obs_epoch": 1798267904,
+   "lat": -32.34725,
+   "lon": -64.99082,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJUNND3"
+  },
+  "ILAGOP1": {
+   "last_obs_epoch": 1798305024,
+   "lat": -42.00262,
+   "lon": -71.52603,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILAGOP1"
+  },
+  "ILAGOP9": {
+   "last_obs_epoch": 1798254464,
+   "lat": -42.01174,
+   "lon": -71.50893,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILAGOP9"
+  },
+  "ILASHE8": {
+   "last_obs_epoch": 1798320896,
+   "lat": -32.84673,
+   "lon": -68.88532,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/ILASHE8"
+  },
+  "ILASVA5": {
+   "last_obs_epoch": 1798278144,
+   "lat": -31.88494,
+   "lon": -62.73043,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILASVA5"
+  },
+  "ILCARD11": {
+   "last_obs_epoch": 1798297728,
+   "lat": -40.16985,
+   "lon": -71.27945,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILCARD11"
+  },
+  "ILCARD13": {
+   "last_obs_epoch": 1798254976,
+   "lat": -40.13238,
+   "lon": -71.31833,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILCARD13"
+  },
+  "IMARDE17": {
+   "last_obs_epoch": 1798161024,
+   "lat": -38.03662,
+   "lon": -57.54341,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMARDE17"
+  },
+  "IMARDE21": {
+   "last_obs_epoch": 1798174976,
+   "lat": -38.00928,
+   "lon": -57.57334,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMARDE21"
+  },
+  "IMARDE37": {
+   "last_obs_epoch": 1798172800,
+   "lat": -38.01895,
+   "lon": -57.53717,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMARDE37"
+  },
+  "IMARDE46": {
+   "last_obs_epoch": 1798213376,
+   "lat": -38.00817,
+   "lon": -57.54389,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMARDE46"
+  },
+  "IMARDE56": {
+   "last_obs_epoch": 1798232192,
+   "lat": -37.98748,
+   "lon": -57.54799,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMARDE56"
+  },
+  "IMARDE7": {
+   "last_obs_epoch": 1798217088,
+   "lat": -38.03203,
+   "lon": -57.53149,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMARDE7"
+  },
+  "IMARDE77": {
+   "last_obs_epoch": 1798243968,
+   "lat": -37.98863,
+   "lon": -57.55221,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMARDE77"
+  },
+  "IMARDE78": {
+   "last_obs_epoch": 1798238592,
+   "lat": -38.013,
+   "lon": -57.537,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMARDE78"
+  },
+  "IMARDELP19": {
+   "last_obs_epoch": 1798159872,
+   "lat": -38.03309,
+   "lon": -57.57237,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IMARDELP19"
+  },
+  "IMENDO23": {
+   "last_obs_epoch": 1798317056,
+   "lat": -32.87826,
+   "lon": -68.87933,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMENDO23"
+  },
+  "IMERCE10": {
+   "last_obs_epoch": 1798299776,
+   "lat": -34.64969,
+   "lon": -59.43887,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMERCE10"
+  },
+  "IMERCE12": {
+   "last_obs_epoch": 1798303232,
+   "lat": -34.67188,
+   "lon": -59.43087,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMERCE12"
+  },
+  "IMERCE22": {
+   "last_obs_epoch": 1798282624,
+   "lat": -34.6311,
+   "lon": -59.40814,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMERCE22"
+  },
+  "IMERCE29": {
+   "last_obs_epoch": 1798330240,
+   "lat": -34.67438,
+   "lon": -59.45762,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMERCE29"
+  },
+  "IMERCE30": {
+   "last_obs_epoch": 1798315392,
+   "lat": -34.64739,
+   "lon": -59.40503,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMERCE30"
+  },
+  "IPUNIL11": {
+   "last_obs_epoch": 1798179584,
+   "lat": -31.2286,
+   "lon": -64.43432,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPUNIL11"
+  },
+  "IPUNIL17": {
+   "last_obs_epoch": 1798316928,
+   "lat": -30.86246,
+   "lon": -64.52732,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPUNIL17"
+  },
+  "IPUNILLA7": {
+   "last_obs_epoch": 1798326016,
+   "lat": -30.85921,
+   "lon": -64.50744,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPUNILLA7"
+  },
+  "IRADAT4": {
+   "last_obs_epoch": 1798293120,
+   "lat": -45.918,
+   "lon": -67.569,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRADAT4"
+  },
+  "IRADAT5": {
+   "last_obs_epoch": 1798314496,
+   "lat": -45.9156,
+   "lon": -67.54451,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRADAT5"
+  },
+  "IRANEL5": {
+   "last_obs_epoch": 1798289152,
+   "lat": -34.78777,
+   "lon": -58.19282,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRANEL5"
+  },
+  "IRONEGRO16": {
+   "last_obs_epoch": 1798254208,
+   "lat": -41.11161,
+   "lon": -71.4201,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IRONEGRO16"
+  },
+  "ISIERR29": {
+   "last_obs_epoch": 1798262272,
+   "lat": -36.93308,
+   "lon": -60.1643,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISIERR29"
+  },
+  "ITOAY16": {
+   "last_obs_epoch": 1798206080,
+   "lat": -36.68533,
+   "lon": -64.38314,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITOAY16"
+  },
+  "IUNQUI2": {
+   "last_obs_epoch": 1798223488,
+   "lat": -31.24036,
+   "lon": -64.37109,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IUNQUI2"
+  },
+  "IVILLA1417": {
+   "last_obs_epoch": 1798297088,
+   "lat": -24.74398,
+   "lon": -65.48512,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVILLA1417"
+  },
+  "IVILLA1435": {
+   "last_obs_epoch": 1798323584,
+   "lat": -40.167,
+   "lon": -71.286,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVILLA1435"
+  },
+  "IVILLA1507": {
+   "last_obs_epoch": 1783073024,
+   "lat": -31.29887,
+   "lon": -64.30403,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVILLA1507"
+  },
+  "IVILLA1560": {
+   "last_obs_epoch": 1798321536,
+   "lat": -24.729,
+   "lon": -65.489,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVILLA1560"
+  },
+  "IVILLA1805": {
+   "last_obs_epoch": 1798326272,
+   "lat": -40.16136,
+   "lon": -71.27525,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVILLA1805"
+  },
+  "IVILLA2163": {
+   "last_obs_epoch": 1798327680,
+   "lat": -24.75643,
+   "lon": -65.4947,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVILLA2163"
+  },
+  "IVILLA2405": {
+   "last_obs_epoch": 1798317440,
+   "lat": -24.74619,
+   "lon": -65.49006,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVILLA2405"
+  },
+  "IYERBA5": {
+   "last_obs_epoch": 1798267136,
+   "lat": -26.80504,
+   "lon": -65.28748,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IYERBA5"
+  }
+ },
+ "stats": {
+  "matched": 35,
+  "sites": 99,
+  "stations": 77,
+  "truncated": 4,
+  "unmatched": 64
+ }
+}

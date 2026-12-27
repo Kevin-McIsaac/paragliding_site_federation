@@ -1,0 +1,760 @@
+{
+ "bbox": {
+  "max_lat": 0.3727,
+  "max_lon": -78.0971,
+  "min_lat": -4.0364,
+  "min_lon": -80.5637
+ },
+ "country": "ec",
+ "generated_utc": "2026-12-27T00:31:44Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10255": {
+   "alt": "91",
+   "lat": -0.884,
+   "lon": -80.5452,
+   "name": "Crucita",
+   "stations": [
+    {
+     "distance_m": 1953,
+     "id": "IPORTO307",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:10255-lz": {
+   "alt": "11",
+   "lat": -0.883599,
+   "lon": -80.547,
+   "name": "Beach",
+   "stations": [
+    {
+     "distance_m": 1936,
+     "id": "IPORTO307",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:10886": {
+   "alt": "2716",
+   "lat": 0.377648,
+   "lon": -78.0812,
+   "name": "Aloburo",
+   "stations": [
+    {
+     "distance_m": 4865,
+     "id": "IIBARR3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10886-lz": {
+   "alt": "2197",
+   "lat": 0.372729,
+   "lon": -78.0903,
+   "name": "Aloburo Landing",
+   "stations": [
+    {
+     "distance_m": 3724,
+     "id": "IIBARR3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11311": {
+   "alt": "2553",
+   "lat": 0.545633,
+   "lon": -78.0235,
+   "name": "Mira",
+   "stations": []
+  },
+  "pge:11311-lz": {
+   "alt": "1748",
+   "lat": 0.51665,
+   "lon": -78.0442,
+   "name": "Mira Landing",
+   "stations": []
+  },
+  "pge:11331": {
+   "alt": "2433",
+   "lat": -1.38528,
+   "lon": -78.4333,
+   "name": "Ojos del Volcan",
+   "stations": [
+    {
+     "distance_m": 1259,
+     "id": "IBAOSD5",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4761,
+     "id": "IBAOSDEA3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11338": {
+   "alt": "2993",
+   "lat": -1.28639,
+   "lon": -78.544,
+   "name": "Niton",
+   "stations": []
+  },
+  "pge:11339": {
+   "alt": "2865",
+   "lat": -1.30017,
+   "lon": -78.4921,
+   "name": "Mundug",
+   "stations": [
+    {
+     "distance_m": 4222,
+     "id": "IPATATE2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11340": {
+   "alt": "2460",
+   "lat": -1.35083,
+   "lon": -78.7103,
+   "name": "El Tablon",
+   "stations": []
+  },
+  "pge:11341": {
+   "alt": "3955",
+   "lat": -1.39767,
+   "lon": -78.6787,
+   "name": "Pu\u00f1alica",
+   "stations": []
+  },
+  "pge:11368": {
+   "alt": "2681",
+   "lat": 0.3483,
+   "lon": -78.0919,
+   "name": "Ibarra",
+   "stations": [
+    {
+     "distance_m": 2845,
+     "id": "IIBARR3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11368-lz": {
+   "alt": "2193",
+   "lat": 0.3659,
+   "lon": -78.0985,
+   "name": "Ibarra Landing",
+   "stations": [
+    {
+     "distance_m": 2540,
+     "id": "IIBARR3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11558": {
+   "alt": "464",
+   "lat": -1.2536,
+   "lon": -80.4352,
+   "name": "La Silla (The Chair)",
+   "stations": []
+  },
+  "pge:11558-lz": {
+   "alt": "109",
+   "lat": -1.25575,
+   "lon": -80.4216,
+   "name": "La Silla (The Chair) Landing",
+   "stations": []
+  },
+  "pge:11852": {
+   "alt": "312",
+   "lat": -2.1761,
+   "lon": -80.0071,
+   "name": "Bototillo",
+   "stations": []
+  },
+  "pge:12431": {
+   "alt": "335",
+   "lat": -1.7131,
+   "lon": -80.3796,
+   "name": "Guanabano - La Cadena",
+   "stations": []
+  },
+  "pge:13825": {
+   "alt": "43",
+   "lat": -0.4729,
+   "lon": -80.4521,
+   "name": "Canoa - Loma chica",
+   "stations": [
+    {
+     "distance_m": 169,
+     "id": "ISANVI206",
+     "tier": "on-site"
+    }
+   ]
+  },
+  "pge:14665": {
+   "alt": "64",
+   "lat": -1.89872,
+   "lon": -80.7304,
+   "name": "San Pedro II",
+   "stations": []
+  },
+  "pge:14666": {
+   "alt": "38",
+   "lat": -1.95975,
+   "lon": -80.7316,
+   "name": "San Pedro I",
+   "stations": []
+  },
+  "pge:14893": {
+   "alt": "2939",
+   "lat": -0.214694,
+   "lon": -78.4694,
+   "name": "Lumbis\u00ed",
+   "stations": [
+    {
+     "distance_m": 1640,
+     "id": "IQUITO101",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2013,
+     "id": "IQUITO32",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4738,
+     "id": "IQUITO27",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14893-lz": {
+   "alt": "2408",
+   "lat": -0.221915,
+   "lon": -78.4461,
+   "name": "Aterrizadero de Lumbisi",
+   "stations": [
+    {
+     "distance_m": 2040,
+     "id": "IQUITO27",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4350,
+     "id": "IQUITO101",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4498,
+     "id": "IQUITO91",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4722,
+     "id": "IQUITO32",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16425": {
+   "alt": "3329",
+   "lat": -0.965017,
+   "lon": -78.7256,
+   "name": "Pujili",
+   "stations": [
+    {
+     "distance_m": 3061,
+     "id": "IPUJIL3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16702": {
+   "alt": "2582",
+   "lat": -4.0022,
+   "lon": -79.257,
+   "name": "Villonaco",
+   "stations": [
+    {
+     "distance_m": 1954,
+     "id": "ILOJAC5",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4895,
+     "id": "ILOJAC11",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16702-lz": {
+   "alt": "2255",
+   "lat": -4.0021,
+   "lon": -79.2416,
+   "name": "Villonaco Landing",
+   "stations": [
+    {
+     "distance_m": 1379,
+     "id": "ILOJAC5",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3328,
+     "id": "ILOJAC11",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16703": {
+   "alt": "1455",
+   "lat": -4.3382,
+   "lon": -79.9079,
+   "name": "Macar\u00e1",
+   "stations": []
+  },
+  "pge:16703-lz": {
+   "alt": "453",
+   "lat": -4.3794,
+   "lon": -79.9413,
+   "name": "Macar\u00e1 Landing",
+   "stations": []
+  },
+  "pge:16705": {
+   "alt": "823",
+   "lat": -4.1046,
+   "lon": -80.1018,
+   "name": "Pindal",
+   "stations": []
+  },
+  "pge:16705-lz": {
+   "alt": "741",
+   "lat": -4.1134,
+   "lon": -80.1096,
+   "name": "Pindal Landing",
+   "stations": []
+  },
+  "pge:16742": {
+   "alt": "1767",
+   "lat": -3.97889,
+   "lon": -79.4124,
+   "name": "Catamayo 1",
+   "stations": []
+  },
+  "pge:17067": {
+   "alt": "3521",
+   "lat": -2.8387,
+   "lon": -79.0553,
+   "name": "Cabogana",
+   "stations": []
+  },
+  "pge:17067-lz": {
+   "alt": "2932",
+   "lat": -2.8594,
+   "lon": -79.0655,
+   "name": "Cabogana Landing",
+   "stations": []
+  },
+  "pge:17130": {
+   "alt": "3209",
+   "lat": -2.8522,
+   "lon": -79.076,
+   "name": "La Paz",
+   "stations": []
+  },
+  "pge:17130-lz": {
+   "alt": "2932",
+   "lat": -2.8592,
+   "lon": -79.0662,
+   "name": "La Paz Landing",
+   "stations": []
+  },
+  "pge:17160": {
+   "alt": "1984",
+   "lat": -3.98986,
+   "lon": -79.318,
+   "name": "Catamayo 2",
+   "stations": []
+  },
+  "pge:17160-lz": {
+   "alt": "1341",
+   "lat": -3.99799,
+   "lon": -79.3468,
+   "name": "Catamayo 2 Landing",
+   "stations": []
+  },
+  "pge:18698": {
+   "alt": "3355",
+   "lat": 0.26825,
+   "lon": -78.1534,
+   "name": "Imbabura volcano",
+   "stations": []
+  },
+  "pge:18698-lz": {
+   "alt": "2208",
+   "lat": 0.3421,
+   "lon": -78.1285,
+   "name": "Imbabura volcano Landing",
+   "stations": [
+    {
+     "distance_m": 1727,
+     "id": "IIBARR3",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:21373": {
+   "alt": "3584",
+   "lat": -0.038667,
+   "lon": -78.5111,
+   "name": "Radio Faro",
+   "stations": []
+  },
+  "pge:21373-lz": {
+   "alt": "2861",
+   "lat": -0.018282,
+   "lon": -78.4863,
+   "name": "2do Valle",
+   "stations": []
+  },
+  "pge:21480": {
+   "alt": "3288",
+   "lat": -0.021544,
+   "lon": -78.475,
+   "name": "San Luis",
+   "stations": []
+  },
+  "pge:21480-lz": {
+   "alt": "2393",
+   "lat": -0.019741,
+   "lon": -78.4515,
+   "name": "Landing",
+   "stations": []
+  },
+  "pge:22190": {
+   "alt": "2762",
+   "lat": -2.75732,
+   "lon": -78.7519,
+   "name": "Papa George",
+   "stations": []
+  },
+  "pge:22190-lz": {
+   "alt": "2168",
+   "lat": -2.77768,
+   "lon": -78.7557,
+   "name": "Papa George Landing",
+   "stations": []
+  },
+  "pge:22228": {
+   "alt": "2441",
+   "lat": -2.09041,
+   "lon": -79.1353,
+   "name": "Torre Loma",
+   "stations": []
+  },
+  "pge:22228-lz": {
+   "alt": "111",
+   "lat": -2.11257,
+   "lon": -79.2361,
+   "name": "Matilde Esther",
+   "stations": []
+  },
+  "pge:22417": {
+   "alt": "268",
+   "lat": -1.54643,
+   "lon": -80.7948,
+   "name": "Puerto L\u00f3pez",
+   "stations": []
+  },
+  "pge:22417-lz": {
+   "alt": "5",
+   "lat": -1.54142,
+   "lon": -80.809,
+   "name": "Puerto L\u00f3pez Landing",
+   "stations": []
+  },
+  "pge:22909": {
+   "alt": "383",
+   "lat": -0.691007,
+   "lon": -80.0375,
+   "name": "Despegue La Fortuna Chone",
+   "stations": [
+    {
+     "distance_m": 2869,
+     "id": "ICHONE5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23815": {
+   "alt": "3529",
+   "lat": -2.90319,
+   "lon": -79.0954,
+   "name": "Barab\u00f3n",
+   "stations": []
+  },
+  "pge:23816": {
+   "alt": "3367",
+   "lat": -3.1693,
+   "lon": -79.276,
+   "name": "Busa",
+   "stations": []
+  },
+  "pge:23817": {
+   "alt": "1006",
+   "lat": -3.34756,
+   "lon": -79.3193,
+   "name": "Jubones",
+   "stations": []
+  },
+  "pge:23818": {
+   "alt": "2760",
+   "lat": -3.39498,
+   "lon": -79.188,
+   "name": "Susudel",
+   "stations": []
+  },
+  "pge:23819": {
+   "alt": "2765",
+   "lat": -2.75505,
+   "lon": -78.7518,
+   "name": "Don Miguelito Paute",
+   "stations": []
+  },
+  "pge:23820": {
+   "alt": "3785",
+   "lat": -2.83742,
+   "lon": -79.1007,
+   "name": "Minas",
+   "stations": []
+  },
+  "pge:23822": {
+   "alt": "3612",
+   "lat": -2.83017,
+   "lon": -79.0519,
+   "name": "Racar",
+   "stations": []
+  },
+  "pge:23824": {
+   "alt": "3527",
+   "lat": -2.81996,
+   "lon": -79.0493,
+   "name": "Cruzloma",
+   "stations": []
+  },
+  "pge:23851": {
+   "alt": "2965",
+   "lat": -2.80126,
+   "lon": -78.7978,
+   "name": "AYAHUMA",
+   "stations": []
+  },
+  "pge:23941": {
+   "alt": "2478",
+   "lat": -0.226888,
+   "lon": -78.4558,
+   "name": "Cumbaya",
+   "stations": [
+    {
+     "distance_m": 3111,
+     "id": "IQUITO27",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3558,
+     "id": "IQUITO101",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3912,
+     "id": "IQUITO32",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23942": {
+   "alt": "946",
+   "lat": -1.80279,
+   "lon": -79.2406,
+   "name": "Despegue Palmavega",
+   "stations": []
+  },
+  "pge:7111": {
+   "alt": "121",
+   "lat": -0.504363,
+   "lon": -80.4442,
+   "name": "Canoa - El Nido",
+   "stations": [
+    {
+     "distance_m": 3765,
+     "id": "ISANVI206",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7388": {
+   "alt": "3840",
+   "lat": -0.166,
+   "lon": -78.5253,
+   "name": "Pichincha",
+   "stations": []
+  },
+  "pge:7388-lz": {
+   "alt": "",
+   "lat": -0.141537,
+   "lon": -78.4887,
+   "name": "Parque Bicentenario",
+   "stations": [
+    {
+     "distance_m": 2273,
+     "id": "IQUITO126",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3679,
+     "id": "IQUITO125",
+     "tier": "extended"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "IBAOSD5": {
+   "last_obs_epoch": 1798274048,
+   "lat": -1.3958,
+   "lon": -78.42912,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBAOSD5"
+  },
+  "IBAOSDEA3": {
+   "last_obs_epoch": 1798287488,
+   "lat": -1.39406,
+   "lon": -78.39138,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBAOSDEA3"
+  },
+  "ICHONE5": {
+   "last_obs_epoch": 1798316544,
+   "lat": -0.66521,
+   "lon": -80.03781,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICHONE5"
+  },
+  "IIBARR3": {
+   "last_obs_epoch": 1798323328,
+   "lat": 0.35266,
+   "lon": -78.11711,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IIBARR3"
+  },
+  "ILOJAC11": {
+   "last_obs_epoch": 1798319744,
+   "lat": -4.01636,
+   "lon": -79.21522,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILOJAC11"
+  },
+  "ILOJAC5": {
+   "last_obs_epoch": 1798298112,
+   "lat": -3.99,
+   "lon": -79.24432,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILOJAC5"
+  },
+  "IPATATE2": {
+   "last_obs_epoch": 1798298112,
+   "lat": -1.33615,
+   "lon": -78.50422,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IPATATE2"
+  },
+  "IPORTO307": {
+   "last_obs_epoch": 1798321664,
+   "lat": -0.8665,
+   "lon": -80.54374,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPORTO307"
+  },
+  "IPUJIL3": {
+   "last_obs_epoch": 1783034368,
+   "lat": -0.96103,
+   "lon": -78.69836,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPUJIL3"
+  },
+  "IQUITO101": {
+   "last_obs_epoch": 1798327552,
+   "lat": -0.21132,
+   "lon": -78.48376,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IQUITO101"
+  },
+  "IQUITO125": {
+   "last_obs_epoch": 1798326016,
+   "lat": -0.14479,
+   "lon": -78.45577,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IQUITO125"
+  },
+  "IQUITO126": {
+   "last_obs_epoch": 1798333312,
+   "lat": -0.1225,
+   "lon": -78.49615,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IQUITO126"
+  },
+  "IQUITO27": {
+   "last_obs_epoch": 1798312960,
+   "lat": -0.22448,
+   "lon": -78.42793,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IQUITO27"
+  },
+  "IQUITO32": {
+   "last_obs_epoch": 1798328448,
+   "lat": -0.21079,
+   "lon": -78.48708,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IQUITO32"
+  },
+  "IQUITO91": {
+   "last_obs_epoch": 1798287744,
+   "lat": -0.20201,
+   "lon": -78.41088,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IQUITO91"
+  },
+  "ISANVI206": {
+   "last_obs_epoch": 1798313088,
+   "lat": -0.47139,
+   "lon": -80.45191,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISANVI206"
+  }
+ },
+ "stats": {
+  "matched": 19,
+  "sites": 63,
+  "stations": 16,
+  "truncated": 0,
+  "unmatched": 44
+ }
+}

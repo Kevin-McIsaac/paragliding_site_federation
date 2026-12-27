@@ -1,0 +1,754 @@
+{
+ "bbox": {
+  "max_lat": 23.9841,
+  "max_lon": 121.1296,
+  "min_lat": 22.8454,
+  "min_lon": 120.9692
+ },
+ "country": "tw",
+ "generated_utc": "2026-12-27T00:31:44Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10233": {
+   "alt": "155",
+   "lat": 24.8848,
+   "lon": 121.842,
+   "name": "Wai Ao, To Cheung",
+   "stations": []
+  },
+  "pge:10233-lz": {
+   "alt": "0",
+   "lat": 24.8788,
+   "lon": 121.843,
+   "name": "Wai Ao, To Cheung Landing",
+   "stations": []
+  },
+  "pge:10234": {
+   "alt": "660",
+   "lat": 23.7058,
+   "lon": 121.393,
+   "name": "ming li",
+   "stations": []
+  },
+  "pge:10234-lz": {
+   "alt": "166",
+   "lat": 23.7182,
+   "lon": 121.404,
+   "name": "ming li Landing",
+   "stations": []
+  },
+  "pge:10235": {
+   "alt": "396",
+   "lat": 23.6984,
+   "lon": 121.54,
+   "name": "Ji Chi",
+   "stations": []
+  },
+  "pge:10235-lz": {
+   "alt": "11",
+   "lat": 23.7019,
+   "lon": 121.549,
+   "name": "Ji Chi Landing",
+   "stations": []
+  },
+  "pge:10728": {
+   "alt": "280",
+   "lat": 22.3738,
+   "lon": 120.902,
+   "name": "Big Bird N",
+   "stations": []
+  },
+  "pge:10728-lz": {
+   "alt": "4",
+   "lat": 22.3809,
+   "lon": 120.913,
+   "name": "Big Bird N Landing",
+   "stations": []
+  },
+  "pge:10737": {
+   "alt": "184",
+   "lat": 22.238,
+   "lon": 120.674,
+   "name": "Xr To San",
+   "stations": []
+  },
+  "pge:10737-lz": {
+   "alt": "7",
+   "lat": 22.2381,
+   "lon": 120.669,
+   "name": "Xr To San Landing",
+   "stations": []
+  },
+  "pge:10741": {
+   "alt": "415",
+   "lat": 22.2738,
+   "lon": 120.668,
+   "name": "FS  station",
+   "stations": []
+  },
+  "pge:10741-lz": {
+   "alt": "25",
+   "lat": 22.2628,
+   "lon": 120.672,
+   "name": "FS  station Landing",
+   "stations": []
+  },
+  "pge:10758": {
+   "alt": "500",
+   "lat": 22.4007,
+   "lon": 120.907,
+   "name": "wu bai",
+   "stations": []
+  },
+  "pge:10758-lz": {
+   "alt": "6",
+   "lat": 22.3813,
+   "lon": 120.913,
+   "name": "wu bai Landing",
+   "stations": []
+  },
+  "pge:10760": {
+   "alt": "809",
+   "lat": 22.6213,
+   "lon": 120.976,
+   "name": "taimali 1",
+   "stations": []
+  },
+  "pge:10760-lz": {
+   "alt": "0",
+   "lat": 22.6124,
+   "lon": 121.011,
+   "name": "taimali 1 Landing",
+   "stations": []
+  },
+  "pge:10764": {
+   "alt": "403",
+   "lat": 22.2755,
+   "lon": 120.661,
+   "name": "fang san xi",
+   "stations": []
+  },
+  "pge:10764-lz": {
+   "alt": "1",
+   "lat": 22.2583,
+   "lon": 120.65,
+   "name": "fang san xi Landing",
+   "stations": []
+  },
+  "pge:10767": {
+   "alt": "1084",
+   "lat": 22.6492,
+   "lon": 120.969,
+   "name": "Bigfoot",
+   "stations": []
+  },
+  "pge:10767-lz": {
+   "alt": "11",
+   "lat": 22.614,
+   "lon": 121.011,
+   "name": "Bigfoot Landing",
+   "stations": []
+  },
+  "pge:10828": {
+   "alt": "283",
+   "lat": 22.3725,
+   "lon": 120.902,
+   "name": "big bird South",
+   "stations": []
+  },
+  "pge:10828-lz": {
+   "alt": "4",
+   "lat": 22.3648,
+   "lon": 120.909,
+   "name": "big bird South Landing",
+   "stations": []
+  },
+  "pge:10993": {
+   "alt": "296",
+   "lat": 22.3735,
+   "lon": 120.902,
+   "name": "Big Bird  East",
+   "stations": []
+  },
+  "pge:10993-lz": {
+   "alt": "5",
+   "lat": 22.381,
+   "lon": 120.913,
+   "name": "Big Bird  East Landing",
+   "stations": []
+  },
+  "pge:11067": {
+   "alt": "344",
+   "lat": 22.3247,
+   "lon": 120.649,
+   "name": "ping pu tso san",
+   "stations": []
+  },
+  "pge:11067-lz": {
+   "alt": "7",
+   "lat": 22.3259,
+   "lon": 120.626,
+   "name": "ping pu tso san Landing",
+   "stations": []
+  },
+  "pge:11103": {
+   "alt": "47",
+   "lat": 22.9435,
+   "lon": 121.279,
+   "name": "jindzen, dong huh",
+   "stations": []
+  },
+  "pge:11103-lz": {
+   "alt": "11",
+   "lat": 22.9446,
+   "lon": 121.281,
+   "name": "jindzen, dong huh Landing",
+   "stations": []
+  },
+  "pge:11104": {
+   "alt": "260",
+   "lat": 22.8614,
+   "lon": 121.19,
+   "name": "dulan 1, the finger",
+   "stations": []
+  },
+  "pge:11104-lz": {
+   "alt": "4",
+   "lat": 22.847,
+   "lon": 121.189,
+   "name": "dulan 1, the finger Landing",
+   "stations": []
+  },
+  "pge:11105": {
+   "alt": "397",
+   "lat": 22.8675,
+   "lon": 121.185,
+   "name": "Dulan 2 N elbow",
+   "stations": []
+  },
+  "pge:11105-lz": {
+   "alt": "6",
+   "lat": 22.8343,
+   "lon": 121.186,
+   "name": "Dulan 2 N elbow Landing",
+   "stations": []
+  },
+  "pge:11106": {
+   "alt": "990",
+   "lat": 22.5725,
+   "lon": 120.942,
+   "name": "Jin Loon 1000",
+   "stations": []
+  },
+  "pge:11106-lz": {
+   "alt": "12",
+   "lat": 22.5307,
+   "lon": 120.969,
+   "name": "Jin Loon 1000 Landing",
+   "stations": []
+  },
+  "pge:11107": {
+   "alt": "551",
+   "lat": 22.6111,
+   "lon": 120.982,
+   "name": "jindzen san S point",
+   "stations": []
+  },
+  "pge:11107-lz": {
+   "alt": "11",
+   "lat": 22.6146,
+   "lon": 121.011,
+   "name": "jindzen san S point Landing",
+   "stations": []
+  },
+  "pge:11108": {
+   "alt": "694",
+   "lat": 22.7907,
+   "lon": 121.053,
+   "name": "Li Jya",
+   "stations": []
+  },
+  "pge:11108-lz": {
+   "alt": "85",
+   "lat": 22.7786,
+   "lon": 121.075,
+   "name": "Li Jya Landing",
+   "stations": []
+  },
+  "pge:11109": {
+   "alt": "60",
+   "lat": 22.3894,
+   "lon": 120.916,
+   "name": "Stop and drop",
+   "stations": []
+  },
+  "pge:11109-lz": {
+   "alt": "2",
+   "lat": 22.3836,
+   "lon": 120.914,
+   "name": "Stop and drop Landing",
+   "stations": []
+  },
+  "pge:11215": {
+   "alt": "403",
+   "lat": 22.2756,
+   "lon": 120.662,
+   "name": "Xr Dze X",
+   "stations": []
+  },
+  "pge:11215-lz": {
+   "alt": "1",
+   "lat": 22.2663,
+   "lon": 120.652,
+   "name": "Xr Dze X Landing",
+   "stations": []
+  },
+  "pge:11231": {
+   "alt": "700",
+   "lat": 22.5148,
+   "lon": 120.942,
+   "name": "wu jin",
+   "stations": []
+  },
+  "pge:11231-lz": {
+   "alt": "5",
+   "lat": 22.5235,
+   "lon": 120.966,
+   "name": "wu jin Landing",
+   "stations": []
+  },
+  "pge:11234": {
+   "alt": "940",
+   "lat": 23.2221,
+   "lon": 121.317,
+   "name": "60 egg mtn",
+   "stations": []
+  },
+  "pge:11234-lz": {
+   "alt": "194",
+   "lat": 23.2259,
+   "lon": 121.277,
+   "name": "60 egg mtn Landing",
+   "stations": []
+  },
+  "pge:11235": {
+   "alt": "672",
+   "lat": 22.6766,
+   "lon": 121.007,
+   "name": "jr bun",
+   "stations": []
+  },
+  "pge:11235-lz": {
+   "alt": "60",
+   "lat": 22.6956,
+   "lon": 121.023,
+   "name": "jr bun Landing",
+   "stations": []
+  },
+  "pge:11246": {
+   "alt": "590",
+   "lat": 22.9669,
+   "lon": 120.577,
+   "name": "yeh kwang san",
+   "stations": []
+  },
+  "pge:11246-lz": {
+   "alt": "157",
+   "lat": 22.9781,
+   "lon": 120.558,
+   "name": "yeh kwang san Landing",
+   "stations": []
+  },
+  "pge:11250": {
+   "alt": "257",
+   "lat": 22.5083,
+   "lon": 120.954,
+   "name": "Duo Liang",
+   "stations": []
+  },
+  "pge:11250-lz": {
+   "alt": "2",
+   "lat": 22.5054,
+   "lon": 120.959,
+   "name": "Duo Liang Landing",
+   "stations": []
+  },
+  "pge:11257": {
+   "alt": "184",
+   "lat": 22.2687,
+   "lon": 120.665,
+   "name": "Fang San station",
+   "stations": []
+  },
+  "pge:11257-lz": {
+   "alt": "31",
+   "lat": 22.264,
+   "lon": 120.662,
+   "name": "Fang San station Landing",
+   "stations": []
+  },
+  "pge:11285": {
+   "alt": "295",
+   "lat": 22.3174,
+   "lon": 120.65,
+   "name": "nan xr",
+   "stations": []
+  },
+  "pge:11285-lz": {
+   "alt": "16",
+   "lat": 22.3104,
+   "lon": 120.646,
+   "name": "nan xr Landing",
+   "stations": []
+  },
+  "pge:12983": {
+   "alt": "344",
+   "lat": 24.8564,
+   "lon": 121.791,
+   "name": "I-Lan 61K",
+   "stations": []
+  },
+  "pge:12983-lz": {
+   "alt": "17",
+   "lat": 24.8491,
+   "lon": 121.797,
+   "name": "I-Lan 61K Landing",
+   "stations": []
+  },
+  "pge:13298": {
+   "alt": "525",
+   "lat": 24.6898,
+   "lon": 121.113,
+   "name": "Wood Mountain",
+   "stations": []
+  },
+  "pge:14492": {
+   "alt": "333",
+   "lat": 22.6172,
+   "lon": 120.994,
+   "name": "taimali 250",
+   "stations": []
+  },
+  "pge:14492-lz": {
+   "alt": "57",
+   "lat": 22.6189,
+   "lon": 121.005,
+   "name": "taimali 250 Landing",
+   "stations": []
+  },
+  "pge:16085": {
+   "alt": "199",
+   "lat": 22.2052,
+   "lon": 120.89,
+   "name": "grasslands Hsu hai",
+   "stations": []
+  },
+  "pge:16085-lz": {
+   "alt": "0",
+   "lat": 22.1992,
+   "lon": 120.894,
+   "name": "grasslands Hsu hai Landing",
+   "stations": []
+  },
+  "pge:16097": {
+   "alt": "204",
+   "lat": 22.2055,
+   "lon": 120.888,
+   "name": "Hsu Hai North",
+   "stations": []
+  },
+  "pge:16097-lz": {
+   "alt": "210",
+   "lat": 22.2059,
+   "lon": 120.888,
+   "name": "Hsu Hai North Landing",
+   "stations": []
+  },
+  "pge:16747": {
+   "alt": "424",
+   "lat": 22.9415,
+   "lon": 120.548,
+   "name": "Hunag Di",
+   "stations": []
+  },
+  "pge:16747-lz": {
+   "alt": "96",
+   "lat": 22.942,
+   "lon": 120.535,
+   "name": "Hunag Di Landing",
+   "stations": []
+  },
+  "pge:16751": {
+   "alt": "411",
+   "lat": 22.9804,
+   "lon": 120.572,
+   "name": "lion  mtn",
+   "stations": []
+  },
+  "pge:16751-lz": {
+   "alt": "158",
+   "lat": 22.9789,
+   "lon": 120.564,
+   "name": "lion  mtn Landing",
+   "stations": []
+  },
+  "pge:16752": {
+   "alt": "397",
+   "lat": 22.9819,
+   "lon": 120.575,
+   "name": "lion north",
+   "stations": []
+  },
+  "pge:16752-lz": {
+   "alt": "163",
+   "lat": 22.9907,
+   "lon": 120.571,
+   "name": "lion north Landing",
+   "stations": []
+  },
+  "pge:16953": {
+   "alt": "97",
+   "lat": 22.27,
+   "lon": 120.889,
+   "name": "Road 26 - East",
+   "stations": []
+  },
+  "pge:16953-lz": {
+   "alt": "3",
+   "lat": 22.2708,
+   "lon": 120.892,
+   "name": "Road 26 - East Landing",
+   "stations": []
+  },
+  "pge:17079": {
+   "alt": "166",
+   "lat": 22.3003,
+   "lon": 120.651,
+   "name": "Nei Xr",
+   "stations": []
+  },
+  "pge:17079-lz": {
+   "alt": "15",
+   "lat": 22.2958,
+   "lon": 120.647,
+   "name": "Nei Xr Landing",
+   "stations": []
+  },
+  "pge:17080": {
+   "alt": "166",
+   "lat": 22.3003,
+   "lon": 120.651,
+   "name": "nei shr",
+   "stations": []
+  },
+  "pge:17080-lz": {
+   "alt": "0",
+   "lat": 22.2964,
+   "lon": 120.643,
+   "name": "nei shr Landing",
+   "stations": []
+  },
+  "pge:17082": {
+   "alt": "166",
+   "lat": 22.3,
+   "lon": 120.651,
+   "name": "pingway",
+   "stations": []
+  },
+  "pge:17082-lz": {
+   "alt": "8",
+   "lat": 22.2988,
+   "lon": 120.643,
+   "name": "pingway Landing",
+   "stations": []
+  },
+  "pge:17087": {
+   "alt": "635",
+   "lat": 23.2928,
+   "lon": 120.602,
+   "name": "Dapu",
+   "stations": []
+  },
+  "pge:17087-lz": {
+   "alt": "224",
+   "lat": 23.2993,
+   "lon": 120.583,
+   "name": "Dapu Landing",
+   "stations": []
+  },
+  "pge:17395": {
+   "alt": "441",
+   "lat": 22.9074,
+   "lon": 120.596,
+   "name": "Cha Ding",
+   "stations": []
+  },
+  "pge:17395-lz": {
+   "alt": "69",
+   "lat": 22.9141,
+   "lon": 120.581,
+   "name": "Cha Ding Landing",
+   "stations": []
+  },
+  "pge:17830": {
+   "alt": "473",
+   "lat": 22.5747,
+   "lon": 120.649,
+   "name": "eagle's nest",
+   "stations": []
+  },
+  "pge:17830-lz": {
+   "alt": "59",
+   "lat": 22.5755,
+   "lon": 120.634,
+   "name": "eagle's nest Landing",
+   "stations": []
+  },
+  "pge:22862": {
+   "alt": "9",
+   "lat": 24.1447,
+   "lon": 121.662,
+   "name": "Xiulin",
+   "stations": []
+  },
+  "pge:22862-lz": {
+   "alt": "15",
+   "lat": 24.1452,
+   "lon": 121.663,
+   "name": "Xiulin Landing",
+   "stations": []
+  },
+  "pge:6919": {
+   "alt": "411",
+   "lat": 22.7533,
+   "lon": 120.647,
+   "name": "Saijia",
+   "stations": []
+  },
+  "pge:6919-lz": {
+   "alt": "86",
+   "lat": 22.7586,
+   "lon": 120.637,
+   "name": "Saijia Landing",
+   "stations": []
+  },
+  "pge:7394": {
+   "alt": "479",
+   "lat": 23.9636,
+   "lon": 120.989,
+   "name": "Hu To San, Tigerhead Mtn",
+   "stations": [
+    {
+     "distance_m": 59,
+     "id": "IPULI2",
+     "tier": "on-site"
+    }
+   ]
+  },
+  "pge:7394-lz": {
+   "alt": "450",
+   "lat": 23.962,
+   "lon": 120.981,
+   "name": "Hu To San, Tigerhead Mtn Landing",
+   "stations": [
+    {
+     "distance_m": 868,
+     "id": "IPULI2",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:7401": {
+   "alt": "348",
+   "lat": 22.9127,
+   "lon": 121.12,
+   "name": "Lu Yeh, Gao Tai",
+   "stations": []
+  },
+  "pge:7401-lz": {
+   "alt": "199",
+   "lat": 22.908,
+   "lon": 121.121,
+   "name": "Lu Yeh, Gao Tai Landing",
+   "stations": [
+    {
+     "distance_m": 4873,
+     "id": "IBEINA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7402": {
+   "alt": "889",
+   "lat": 22.9284,
+   "lon": 121.1,
+   "name": "Taiping San",
+   "stations": []
+  },
+  "pge:7405": {
+   "alt": "184",
+   "lat": 25.1818,
+   "lon": 121.684,
+   "name": "Wan Li",
+   "stations": []
+  },
+  "pge:7405-lz": {
+   "alt": "3",
+   "lat": 25.1825,
+   "lon": 121.689,
+   "name": "Wan Li Landing",
+   "stations": []
+  },
+  "pge:7406": {
+   "alt": "669",
+   "lat": 23.9664,
+   "lon": 120.99,
+   "name": "Puli old",
+   "stations": [
+    {
+     "distance_m": 269,
+     "id": "IPULI2",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:7406-lz": {
+   "alt": "445",
+   "lat": 23.9577,
+   "lon": 120.982,
+   "name": "Puli old Landing",
+   "stations": [
+    {
+     "distance_m": 1022,
+     "id": "IPULI2",
+     "tier": "nearby"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "IBEINA1": {
+   "last_obs_epoch": 1798306304,
+   "lat": 22.86545,
+   "lon": 121.10962,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBEINA1"
+  },
+  "IPULI2": {
+   "last_obs_epoch": 1798292864,
+   "lat": 23.96409,
+   "lon": 120.98923,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPULI2"
+  }
+ },
+ "stats": {
+  "matched": 5,
+  "sites": 98,
+  "stations": 2,
+  "truncated": 0,
+  "unmatched": 93
+ }
+}

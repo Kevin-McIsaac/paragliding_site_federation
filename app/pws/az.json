@@ -1,0 +1,407 @@
+{
+ "bbox": {
+  "max_lat": 40.7259,
+  "max_lon": 48.6779,
+  "min_lat": 40.6858,
+  "min_lon": 48.6379
+ },
+ "country": "az",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10295": {
+   "alt": "363",
+   "lat": 40.29,
+   "lon": 49.632,
+   "name": "Black Hills 1",
+   "stations": []
+  },
+  "pge:10301": {
+   "alt": "371",
+   "lat": 40.2435,
+   "lon": 49.5251,
+   "name": "Black Hills 2",
+   "stations": []
+  },
+  "pge:10302": {
+   "alt": "122",
+   "lat": 40.3357,
+   "lon": 49.7118,
+   "name": "Lokbatan Views",
+   "stations": []
+  },
+  "pge:10349": {
+   "alt": "439",
+   "lat": 40.9541,
+   "lon": 49.2343,
+   "name": "Beshbarmag",
+   "stations": []
+  },
+  "pge:10349-lz": {
+   "alt": "",
+   "lat": 40.9662,
+   "lon": 49.2406,
+   "name": "Beshbarmag Landing",
+   "stations": []
+  },
+  "pge:10745": {
+   "alt": "1842",
+   "lat": 41.3626,
+   "lon": 48.1843,
+   "name": "South face",
+   "stations": []
+  },
+  "pge:10746": {
+   "alt": "2335",
+   "lat": 41.2945,
+   "lon": 48.1502,
+   "name": "NNE face",
+   "stations": []
+  },
+  "pge:10860": {
+   "alt": "576",
+   "lat": 39.0112,
+   "lon": 48.4973,
+   "name": "Masally Views",
+   "stations": []
+  },
+  "pge:10908": {
+   "alt": "1714",
+   "lat": 41.2636,
+   "lon": 48.2903,
+   "name": "Kyiryizdakhna Gates",
+   "stations": []
+  },
+  "pge:11037": {
+   "alt": "860",
+   "lat": 41.0479,
+   "lon": 49.037,
+   "name": "Radar",
+   "stations": []
+  },
+  "pge:11037-lz": {
+   "alt": "119",
+   "lat": 41.055,
+   "lon": 49.078,
+   "name": "Radar Landing",
+   "stations": []
+  },
+  "pge:11466": {
+   "alt": "192",
+   "lat": 41.084,
+   "lon": 49.0949,
+   "name": "Siezan Slinger",
+   "stations": []
+  },
+  "pge:11485": {
+   "alt": "698",
+   "lat": 40.5992,
+   "lon": 48.3743,
+   "name": "bombakimmi",
+   "stations": []
+  },
+  "pge:11485-lz": {
+   "alt": "193",
+   "lat": 40.5789,
+   "lon": 48.3939,
+   "name": "bombakimmi Landing",
+   "stations": []
+  },
+  "pge:11493": {
+   "alt": "1035",
+   "lat": 40.4178,
+   "lon": 49.0088,
+   "name": "Gicki mountains",
+   "stations": []
+  },
+  "pge:11493-lz": {
+   "alt": "699",
+   "lat": 40.4302,
+   "lon": 49.027,
+   "name": "Gicki mountains Landing",
+   "stations": []
+  },
+  "pge:11580": {
+   "alt": "704",
+   "lat": 40.4972,
+   "lon": 49.2223,
+   "name": "Prish hill",
+   "stations": []
+  },
+  "pge:11580-lz": {
+   "alt": "349",
+   "lat": 40.501,
+   "lon": 49.2605,
+   "name": "Prish hill Landing",
+   "stations": []
+  },
+  "pge:17862": {
+   "alt": "576",
+   "lat": 40.4902,
+   "lon": 49.191,
+   "name": "South Point",
+   "stations": []
+  },
+  "pge:17862-lz": {
+   "alt": "537",
+   "lat": 40.488,
+   "lon": 49.191,
+   "name": "South Point Landing",
+   "stations": []
+  },
+  "pge:17863": {
+   "alt": "380",
+   "lat": 40.5075,
+   "lon": 49.3546,
+   "name": "Prickles Hill 1",
+   "stations": []
+  },
+  "pge:17863-lz": {
+   "alt": "264",
+   "lat": 40.5009,
+   "lon": 49.3586,
+   "name": "Prickles Hill 1 Landing",
+   "stations": []
+  },
+  "pge:17864": {
+   "alt": "385",
+   "lat": 40.5055,
+   "lon": 49.342,
+   "name": "Prickles Hill 2",
+   "stations": []
+  },
+  "pge:17864-lz": {
+   "alt": "275",
+   "lat": 40.4995,
+   "lon": 49.342,
+   "name": "Prickles Hill 2 Landing",
+   "stations": []
+  },
+  "pge:18099": {
+   "alt": "405",
+   "lat": 40.526,
+   "lon": 49.2951,
+   "name": "Paragon",
+   "stations": []
+  },
+  "pge:18837": {
+   "alt": "673",
+   "lat": 40.4542,
+   "lon": 48.667,
+   "name": "Goyler",
+   "stations": []
+  },
+  "pge:18837-lz": {
+   "alt": "149",
+   "lat": 40.45,
+   "lon": 48.6,
+   "name": "Goyler Landing",
+   "stations": []
+  },
+  "pge:19380": {
+   "alt": "1420",
+   "lat": 39.7494,
+   "lon": 46.7516,
+   "name": "Shusha",
+   "stations": []
+  },
+  "pge:19380-lz": {
+   "alt": "1326",
+   "lat": 39.741,
+   "lon": 46.7633,
+   "name": "Shusha Landing",
+   "stations": []
+  },
+  "pge:19466": {
+   "alt": "140",
+   "lat": 40.3276,
+   "lon": 49.6844,
+   "name": "CanFly Lokbatan",
+   "stations": []
+  },
+  "pge:19466-lz": {
+   "alt": "",
+   "lat": 40.3214,
+   "lon": 49.6793,
+   "name": "CanFly Lokbatan Landing",
+   "stations": []
+  },
+  "pge:19515": {
+   "alt": "381",
+   "lat": 40.5049,
+   "lon": 49.2833,
+   "name": "Safronova",
+   "stations": []
+  },
+  "pge:19515-lz": {
+   "alt": "333",
+   "lat": 40.5028,
+   "lon": 49.2725,
+   "name": "Safronova Landing",
+   "stations": []
+  },
+  "pge:19531": {
+   "alt": "418",
+   "lat": 40.472,
+   "lon": 49.2744,
+   "name": "Spirit",
+   "stations": []
+  },
+  "pge:19531-lz": {
+   "alt": "311",
+   "lat": 40.4759,
+   "lon": 49.2926,
+   "name": "Spirit Landing",
+   "stations": []
+  },
+  "pge:19539": {
+   "alt": "1875",
+   "lat": 41.6307,
+   "lon": 46.7863,
+   "name": "Zaqatali Forest",
+   "stations": []
+  },
+  "pge:19539-lz": {
+   "alt": "582",
+   "lat": 41.578,
+   "lon": 46.7551,
+   "name": "Zaqatali Forest Landing",
+   "stations": []
+  },
+  "pge:19540": {
+   "alt": "2029",
+   "lat": 41.6421,
+   "lon": 46.8058,
+   "name": "Zaqatali",
+   "stations": []
+  },
+  "pge:19540-lz": {
+   "alt": "585",
+   "lat": 41.5785,
+   "lon": 46.7612,
+   "name": "Zaqatali Landing",
+   "stations": []
+  },
+  "pge:19595": {
+   "alt": "818",
+   "lat": 40.5247,
+   "lon": 48.9996,
+   "name": "Ferz",
+   "stations": []
+  },
+  "pge:19595-lz": {
+   "alt": "588",
+   "lat": 40.5134,
+   "lon": 48.9975,
+   "name": "Ferz Landing",
+   "stations": []
+  },
+  "pge:19596": {
+   "alt": "767",
+   "lat": 40.5296,
+   "lon": 49.0325,
+   "name": "Festina Lente",
+   "stations": []
+  },
+  "pge:19596-lz": {
+   "alt": "684",
+   "lat": 40.5173,
+   "lon": 49.0349,
+   "name": "Festina Lente Landing",
+   "stations": []
+  },
+  "pge:19834": {
+   "alt": "1508",
+   "lat": 41.0245,
+   "lon": 47.8824,
+   "name": "Bajenov Team Qabala Spot",
+   "stations": []
+  },
+  "pge:19834-lz": {
+   "alt": "961",
+   "lat": 41.0048,
+   "lon": 47.8837,
+   "name": "Bajenov Team Qabala Spot Landing",
+   "stations": []
+  },
+  "pge:21455": {
+   "alt": "1932",
+   "lat": 41.2386,
+   "lon": 47.2264,
+   "name": "Xanyalaq Da\u011f\u0131 (MARXAL-SHEKI)",
+   "stations": []
+  },
+  "pge:21455-lz": {
+   "alt": "987",
+   "lat": 41.2464,
+   "lon": 47.2029,
+   "name": "Landing in front of main building",
+   "stations": []
+  },
+  "pge:22214": {
+   "alt": "2284",
+   "lat": 41.066,
+   "lon": 47.9092,
+   "name": "CavFa (Hungu) Laza Gabala",
+   "stations": []
+  },
+  "pge:23460": {
+   "alt": "1254",
+   "lat": 40.6811,
+   "lon": 48.6759,
+   "name": "Shamo-Araz",
+   "stations": [
+    {
+     "distance_m": 3143,
+     "id": "ISHAMA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23461": {
+   "alt": "238",
+   "lat": 40.4778,
+   "lon": 49.5221,
+   "name": "Pirishkul @ Emil",
+   "stations": []
+  },
+  "pge:23462": {
+   "alt": "265",
+   "lat": 40.4764,
+   "lon": 49.5228,
+   "name": "Pirishkul @ Ziya Sensey",
+   "stations": []
+  },
+  "pge:23463": {
+   "alt": "",
+   "lat": 40.3364,
+   "lon": 49.8401,
+   "name": "Bayraq Meyd Groundhandling",
+   "stations": []
+  },
+  "pge:23798": {
+   "alt": "",
+   "lat": 40.4665,
+   "lon": 50.2458,
+   "name": "Dubandi Soaring",
+   "stations": []
+  }
+ },
+ "stations": {
+  "ISHAMA1": {
+   "last_obs_epoch": 1798386944,
+   "lat": 40.70585,
+   "lon": 48.6579,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISHAMA1"
+  }
+ },
+ "stats": {
+  "matched": 1,
+  "sites": 53,
+  "stations": 1,
+  "truncated": 0,
+  "unmatched": 52
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "bbox": {
+  "max_lat": -17.5982,
+  "max_lon": -149.5701,
+  "min_lat": -17.6675,
+  "min_lon": -149.6119
+ },
+ "country": "pf",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10372": {
+   "alt": "515",
+   "lat": -17.6393,
+   "lon": -149.583,
+   "name": "Punaruu 600",
+   "stations": [
+    {
+     "distance_m": 1315,
+     "id": "ITAHIT34",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2461,
+     "id": "ITAHIT52",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10372-lz": {
+   "alt": "11",
+   "lat": -17.6388,
+   "lon": -149.61,
+   "name": "Punaruu 600 Landing",
+   "stations": [
+    {
+     "distance_m": 2150,
+     "id": "ITAHIT34",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3110,
+     "id": "ITAHIT52",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10385": {
+   "alt": "304",
+   "lat": -17.6419,
+   "lon": -149.596,
+   "name": "Punaruu 350",
+   "stations": [
+    {
+     "distance_m": 763,
+     "id": "ITAHIT34",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2705,
+     "id": "ITAHIT52",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10421": {
+   "alt": "169",
+   "lat": -17.7558,
+   "lon": -149.171,
+   "name": "Tautira",
+   "stations": []
+  },
+  "pge:10421-lz": {
+   "alt": "7",
+   "lat": -17.7531,
+   "lon": -149.167,
+   "name": "Tautira Landing",
+   "stations": []
+  },
+  "pge:10422": {
+   "alt": "1374",
+   "lat": -17.6074,
+   "lon": -149.533,
+   "name": "Mt Marau",
+   "stations": []
+  },
+  "pge:10427": {
+   "alt": "561",
+   "lat": -17.5632,
+   "lon": -149.53,
+   "name": "Le belvedere",
+   "stations": []
+  },
+  "pge:10452": {
+   "alt": "185",
+   "lat": -17.5295,
+   "lon": -149.78,
+   "name": "Vaiare",
+   "stations": []
+  },
+  "pge:10453": {
+   "alt": "70",
+   "lat": -16.5352,
+   "lon": -151.738,
+   "name": "autemanu",
+   "stations": []
+  },
+  "pge:10454": {
+   "alt": "160",
+   "lat": -8.9177,
+   "lon": -140.114,
+   "name": "taiohae",
+   "stations": []
+  },
+  "pge:10455": {
+   "alt": "323",
+   "lat": -16.7431,
+   "lon": -151.452,
+   "name": "Uturoa",
+   "stations": []
+  },
+  "pge:10455-lz": {
+   "alt": "7",
+   "lat": -16.7302,
+   "lon": -151.441,
+   "name": "Pos\u00e9 Quai",
+   "stations": []
+  },
+  "pge:10456": {
+   "alt": "188",
+   "lat": -23.3673,
+   "lon": -149.446,
+   "name": "Tubuai",
+   "stations": []
+  },
+  "pge:10457": {
+   "alt": "70",
+   "lat": -16.7762,
+   "lon": -150.96,
+   "name": "Tefarerii 60",
+   "stations": []
+  },
+  "pge:10457-lz": {
+   "alt": "12",
+   "lat": -16.7762,
+   "lon": -150.958,
+   "name": "Tefarerii 60 Landing",
+   "stations": []
+  },
+  "pge:10499": {
+   "alt": "393",
+   "lat": -17.6284,
+   "lon": -149.59,
+   "name": "350 SAGE",
+   "stations": [
+    {
+     "distance_m": 1131,
+     "id": "ITAHIT52",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2138,
+     "id": "ITAHIT34",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19363": {
+   "alt": "837",
+   "lat": -17.6218,
+   "lon": -149.579,
+   "name": "900 To'a Rotu Rahi",
+   "stations": [
+    {
+     "distance_m": 1243,
+     "id": "ITAHIT52",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3172,
+     "id": "ITAHIT34",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19363-lz": {
+   "alt": "1",
+   "lat": -17.6192,
+   "lon": -149.615,
+   "name": "900 To'a Rotu Rahi Landing",
+   "stations": [
+    {
+     "distance_m": 2640,
+     "id": "ITAHIT52",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3990,
+     "id": "ITAHIT34",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21845": {
+   "alt": "78",
+   "lat": -16.8019,
+   "lon": -151.407,
+   "name": "Faaroa",
+   "stations": []
+  },
+  "pge:21845-lz": {
+   "alt": "0",
+   "lat": -16.8216,
+   "lon": -151.421,
+   "name": "Pos\u00e9 faaroa",
+   "stations": []
+  }
+ },
+ "stations": {
+  "ITAHIT34": {
+   "last_obs_epoch": 1798409088,
+   "lat": -17.64754,
+   "lon": -149.5919,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITAHIT34"
+  },
+  "ITAHIT52": {
+   "last_obs_epoch": 1798415104,
+   "lat": -17.61823,
+   "lon": -149.59011,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITAHIT52"
+  }
+ },
+ "stats": {
+  "matched": 6,
+  "sites": 20,
+  "stations": 2,
+  "truncated": 0,
+  "unmatched": 14
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "bbox": {
+  "max_lat": -9.2889,
+  "max_lon": 13.153,
+  "min_lat": -9.3288,
+  "min_lon": 13.113
+ },
+ "country": "ao",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10149": {
+   "alt": "58",
+   "lat": -9.30833,
+   "lon": 13.1333,
+   "name": "Barra do Cuanza",
+   "stations": [
+    {
+     "distance_m": 67,
+     "id": "IBELAS24",
+     "tier": "on-site"
+    }
+   ]
+  },
+  "pge:10149-lz": {
+   "alt": "58",
+   "lat": -9.30833,
+   "lon": 13.1333,
+   "name": "Barra do Cuanza Landing",
+   "stations": [
+    {
+     "distance_m": 67,
+     "id": "IBELAS24",
+     "tier": "on-site"
+    }
+   ]
+  },
+  "pge:10547": {
+   "alt": "42",
+   "lat": -9.6634,
+   "lon": 13.225,
+   "name": "Cabo Ledo",
+   "stations": []
+  },
+  "pge:10548": {
+   "alt": "11",
+   "lat": -12.6076,
+   "lon": 13.2687,
+   "name": "Caota",
+   "stations": []
+  },
+  "pge:10549": {
+   "alt": "40",
+   "lat": -9.16655,
+   "lon": 13.0519,
+   "name": "Km 51 Estrada Luanda - Porto Amboim",
+   "stations": []
+  },
+  "pge:10550": {
+   "alt": "1751",
+   "lat": -14.9167,
+   "lon": 13.5,
+   "name": "Lubango",
+   "stations": []
+  },
+  "pge:10551": {
+   "alt": "19",
+   "lat": -8.6691,
+   "lon": 13.4314,
+   "name": "Santiago Centre",
+   "stations": []
+  },
+  "pge:10552": {
+   "alt": "67",
+   "lat": -9.22133,
+   "lon": 13.0897,
+   "name": "Miradouro da Lua",
+   "stations": []
+  },
+  "pge:10553": {
+   "alt": "0",
+   "lat": -11.2,
+   "lon": 13.8333,
+   "name": "Sumbe",
+   "stations": []
+  },
+  "pge:12627": {
+   "alt": "87",
+   "lat": -9.38094,
+   "lon": 13.1649,
+   "name": "Deco lado sul da Barra do Kwanza",
+   "stations": []
+  },
+  "pge:13653": {
+   "alt": "0",
+   "lat": -9.35612,
+   "lon": 13.1527,
+   "name": "BARRA DO KWANZA",
+   "stations": []
+  },
+  "pge:14717": {
+   "alt": "8",
+   "lat": -8.42868,
+   "lon": 13.3891,
+   "name": "North Side of Barra do Dande",
+   "stations": []
+  },
+  "pge:16375": {
+   "alt": "22",
+   "lat": -9.54512,
+   "lon": 13.2027,
+   "name": "Beach of  Sangano",
+   "stations": []
+  },
+  "pge:21729": {
+   "alt": "53",
+   "lat": -8.67184,
+   "lon": 13.4337,
+   "name": "Santiago Southern Hill",
+   "stations": []
+  },
+  "pge:21730": {
+   "alt": "39",
+   "lat": -8.6637,
+   "lon": 13.432,
+   "name": "Santiago North Ridge",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IBELAS24": {
+   "last_obs_epoch": 1798378752,
+   "lat": -9.30885,
+   "lon": 13.133,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IBELAS24"
+  }
+ },
+ "stats": {
+  "matched": 2,
+  "sites": 15,
+  "stations": 1,
+  "truncated": 0,
+  "unmatched": 13
+ }
+}

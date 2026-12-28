@@ -1,0 +1,240 @@
+{
+ "bbox": {
+  "max_lat": 18.0858,
+  "max_lon": -76.7208,
+  "min_lat": 17.8712,
+  "min_lon": -77.6668
+ },
+ "country": "jm",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10009": {
+   "alt": "445",
+   "lat": 18.0302,
+   "lon": -76.7408,
+   "name": "Skyline",
+   "stations": [
+    {
+     "distance_m": 41,
+     "id": "IKINGSTO18",
+     "tier": "on-site"
+    },
+    {
+     "distance_m": 2693,
+     "id": "IKINGS486",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2776,
+     "id": "IKINGS489",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3816,
+     "id": "ISAINT10972",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4242,
+     "id": "ISAINT2771",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10009-lz": {
+   "alt": "225",
+   "lat": 18.0206,
+   "lon": -76.7425,
+   "name": "Skyline Landing",
+   "stations": [
+    {
+     "distance_m": 1123,
+     "id": "IKINGSTO18",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2968,
+     "id": "IKINGS486",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3196,
+     "id": "IKINGS489",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4343,
+     "id": "IKINGS410",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4808,
+     "id": "ISAINT10972",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11035": {
+   "alt": "603",
+   "lat": 17.9688,
+   "lon": -77.716,
+   "name": "John Crow Hill",
+   "stations": []
+  },
+  "pge:11035-lz": {
+   "alt": "15",
+   "lat": 17.9638,
+   "lon": -77.7305,
+   "name": "John Crow Hill Landing",
+   "stations": []
+  },
+  "pge:11036": {
+   "alt": "567",
+   "lat": 18.4198,
+   "lon": -77.2674,
+   "name": "Freehill",
+   "stations": []
+  },
+  "pge:11036-lz": {
+   "alt": "29",
+   "lat": 18.4505,
+   "lon": -77.2548,
+   "name": "Freehill Landing",
+   "stations": []
+  },
+  "pge:16134": {
+   "alt": "845",
+   "lat": 18.1031,
+   "lon": -77.489,
+   "name": "Pen Hill - Kirkvine",
+   "stations": []
+  },
+  "pge:16134-lz": {
+   "alt": "383",
+   "lat": 18.0878,
+   "lon": -77.4772,
+   "name": "Pen Hill - Kirkvine Landing",
+   "stations": []
+  },
+  "pge:17028": {
+   "alt": "600",
+   "lat": 17.9862,
+   "lon": -77.5647,
+   "name": "Spur Tree South",
+   "stations": []
+  },
+  "pge:17028-lz": {
+   "alt": "280",
+   "lat": 17.9798,
+   "lon": -77.5694,
+   "name": "Spur Tree South Landing",
+   "stations": []
+  },
+  "pge:17711": {
+   "alt": "509",
+   "lat": 17.869,
+   "lon": -77.6612,
+   "name": "Lovers Leap",
+   "stations": [
+    {
+     "distance_m": 2895,
+     "id": "IJUNCT16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17711-lz": {
+   "alt": "517",
+   "lat": 17.8722,
+   "lon": -77.6545,
+   "name": "Lovers Leap Landing",
+   "stations": [
+    {
+     "distance_m": 2259,
+     "id": "IJUNCT16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19735": {
+   "alt": "870",
+   "lat": 17.9554,
+   "lon": -76.5864,
+   "name": "Cabbage Hill",
+   "stations": []
+  },
+  "pge:19735-lz": {
+   "alt": "200",
+   "lat": 17.9428,
+   "lon": -76.6078,
+   "name": "Cabbage Hill Landing",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IJUNCT16": {
+   "last_obs_epoch": 1783097728,
+   "lat": 17.89117,
+   "lon": -77.64685,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJUNCT16"
+  },
+  "IKINGS410": {
+   "last_obs_epoch": 1798377600,
+   "lat": 18.00543,
+   "lon": -76.78035,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKINGS410"
+  },
+  "IKINGS486": {
+   "last_obs_epoch": 1783067648,
+   "lat": 18.03579,
+   "lon": -76.76558,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKINGS486"
+  },
+  "IKINGS489": {
+   "last_obs_epoch": 1798359296,
+   "lat": 18.03971,
+   "lon": -76.76508,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKINGS489"
+  },
+  "IKINGSTO18": {
+   "last_obs_epoch": 1798369152,
+   "lat": 18.03057,
+   "lon": -76.74082,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKINGSTO18"
+  },
+  "ISAINT10972": {
+   "last_obs_epoch": 1798417664,
+   "lat": 18.063,
+   "lon": -76.75141,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT10972"
+  },
+  "ISAINT2771": {
+   "last_obs_epoch": 1798388608,
+   "lat": 18.06582,
+   "lon": -76.75517,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT2771"
+  }
+ },
+ "stats": {
+  "matched": 4,
+  "sites": 14,
+  "stations": 7,
+  "truncated": 0,
+  "unmatched": 10
+ }
+}

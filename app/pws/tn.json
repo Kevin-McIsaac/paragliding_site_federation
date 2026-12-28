@@ -1,0 +1,320 @@
+{
+ "bbox": {
+  "max_lat": 37.2592,
+  "max_lon": 10.612,
+  "min_lat": 36.7807,
+  "min_lon": 10.0099
+ },
+ "country": "tn",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:21947": {
+   "alt": "192",
+   "lat": 37.1823,
+   "lon": 10.1382,
+   "name": "Zouz Roet.",
+   "stations": [
+    {
+     "distance_m": 4723,
+     "id": "IGHARA3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21948": {
+   "alt": "149",
+   "lat": 37.0312,
+   "lon": 10.01,
+   "name": "les trois mousquetaires",
+   "stations": []
+  },
+  "pge:21949": {
+   "alt": "1219",
+   "lat": 35.7431,
+   "lon": 8.38128,
+   "name": "La table de Jugurtha",
+   "stations": []
+  },
+  "pge:22283": {
+   "alt": "127",
+   "lat": 37.3204,
+   "lon": 9.79236,
+   "name": "Hallouf",
+   "stations": []
+  },
+  "pge:22284": {
+   "alt": "232",
+   "lat": 37.1784,
+   "lon": 10.2027,
+   "name": "Rafraf .skyriders",
+   "stations": [
+    {
+     "distance_m": 1702,
+     "id": "IGHARA3",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:23242": {
+   "alt": "181",
+   "lat": 37.2868,
+   "lon": 9.76897,
+   "name": "mraya.skyriders",
+   "stations": []
+  },
+  "pge:23370": {
+   "alt": "212",
+   "lat": 37.2574,
+   "lon": 10.0549,
+   "name": "D\u00c9MNA.skyriders",
+   "stations": [
+    {
+     "distance_m": 3001,
+     "id": "IRASDJ1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23373": {
+   "alt": "205",
+   "lat": 37.2532,
+   "lon": 10.0602,
+   "name": "Sidi Bouchoucha.skyriders",
+   "stations": [
+    {
+     "distance_m": 3103,
+     "id": "IRASDJ1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23374": {
+   "alt": "438",
+   "lat": 37.0887,
+   "lon": 8.99549,
+   "name": "MIRAAA skyriders",
+   "stations": []
+  },
+  "pge:23375": {
+   "alt": "19",
+   "lat": 37.107,
+   "lon": 8.98747,
+   "name": "CAP N\u00c9GRO .skyriders",
+   "stations": []
+  },
+  "pge:23378": {
+   "alt": "408",
+   "lat": 36.3794,
+   "lon": 10.1119,
+   "name": "zag ..skyriders",
+   "stations": []
+  },
+  "pge:23379": {
+   "alt": "273",
+   "lat": 36.6132,
+   "lon": 10.333,
+   "name": "Houma ... skyridres",
+   "stations": []
+  },
+  "pge:23380": {
+   "alt": "148",
+   "lat": 36.7887,
+   "lon": 10.5563,
+   "name": "skyriders kobros",
+   "stations": [
+    {
+     "distance_m": 3448,
+     "id": "INABEU2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23381": {
+   "alt": "0",
+   "lat": 36.8939,
+   "lon": 10.7384,
+   "name": "waga..skyriders",
+   "stations": []
+  },
+  "pge:23382": {
+   "alt": "522",
+   "lat": 36.7912,
+   "lon": 10.7587,
+   "name": "Sidi Abd Mekki.. skyriders",
+   "stations": []
+  },
+  "pge:23383": {
+   "alt": "367",
+   "lat": 37.0714,
+   "lon": 11.0416,
+   "name": "El Haouaria. .skyriders",
+   "stations": []
+  },
+  "pge:23384": {
+   "alt": "20",
+   "lat": 35.7837,
+   "lon": 10.8102,
+   "name": "mona skyriders",
+   "stations": []
+  },
+  "pge:23387": {
+   "alt": "1189",
+   "lat": 35.7085,
+   "lon": 8.6985,
+   "name": "boulahnach..skyriders",
+   "stations": []
+  },
+  "pge:23391": {
+   "alt": "467",
+   "lat": 32.9871,
+   "lon": 10.2513,
+   "name": "Guermessa skyriders",
+   "stations": []
+  },
+  "pge:23392": {
+   "alt": "183",
+   "lat": 32.9436,
+   "lon": 10.8384,
+   "name": "tata ...skyridres",
+   "stations": []
+  },
+  "pge:23393": {
+   "alt": "582",
+   "lat": 33.2731,
+   "lon": 10.1826,
+   "name": "Zamza.skyriders",
+   "stations": []
+  },
+  "pge:23394": {
+   "alt": "578",
+   "lat": 33.2776,
+   "lon": 10.194,
+   "name": "zamour.skyriders",
+   "stations": []
+  },
+  "pge:23395": {
+   "alt": "524",
+   "lat": 33.2827,
+   "lon": 10.2368,
+   "name": "skyriders  sans nom",
+   "stations": []
+  },
+  "pge:23396": {
+   "alt": "571",
+   "lat": 33.3828,
+   "lon": 10.1474,
+   "name": "Gab\u00e8s.... skyriderstunisia.",
+   "stations": []
+  },
+  "pge:23397": {
+   "alt": "558",
+   "lat": 33.4797,
+   "lon": 10.1203,
+   "name": "toujane skyriders",
+   "stations": []
+  },
+  "pge:23398": {
+   "alt": "111",
+   "lat": 34.035,
+   "lon": 8.2806,
+   "name": "El Mahassen rep\u00e8re de skyriders",
+   "stations": []
+  },
+  "pge:23399": {
+   "alt": "666",
+   "lat": 34.3634,
+   "lon": 8.09891,
+   "name": "errdaif skyriders spot",
+   "stations": []
+  },
+  "pge:23401": {
+   "alt": "510",
+   "lat": 36.6105,
+   "lon": 10.3361,
+   "name": "le Mont rsass skyriders",
+   "stations": []
+  },
+  "pge:23403": {
+   "alt": "147",
+   "lat": 37.3197,
+   "lon": 9.78829,
+   "name": "Beni Ouff",
+   "stations": []
+  },
+  "pge:23534": {
+   "alt": "270",
+   "lat": 37.1953,
+   "lon": 10.0628,
+   "name": "pente EOL",
+   "stations": []
+  },
+  "pge:23653": {
+   "alt": "274",
+   "lat": 37.1783,
+   "lon": 10.1931,
+   "name": "PAF",
+   "stations": [
+    {
+     "distance_m": 1204,
+     "id": "IGHARA3",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:23821": {
+   "alt": "753",
+   "lat": 35.8253,
+   "lon": 8.64295,
+   "name": "Djerissa",
+   "stations": []
+  },
+  "pge:23837": {
+   "alt": "890",
+   "lat": 36.2415,
+   "lon": 8.8043,
+   "name": "Curly",
+   "stations": []
+  },
+  "pge:23909": {
+   "alt": "149",
+   "lat": 37.3305,
+   "lon": 9.83941,
+   "name": "skyblanc",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IGHARA3": {
+   "last_obs_epoch": 1798358016,
+   "lat": 37.16813,
+   "lon": 10.18845,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGHARA3"
+  },
+  "INABEU2": {
+   "last_obs_epoch": 1798356224,
+   "lat": 36.80068,
+   "lon": 10.59201,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INABEU2"
+  },
+  "IRASDJ1": {
+   "last_obs_epoch": 1798382720,
+   "lat": 37.23919,
+   "lon": 10.02988,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRASDJ1"
+  }
+ },
+ "stats": {
+  "matched": 6,
+  "sites": 34,
+  "stations": 3,
+  "truncated": 0,
+  "unmatched": 28
+ }
+}

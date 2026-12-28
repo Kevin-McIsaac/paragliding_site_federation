@@ -1,0 +1,112 @@
+{
+ "bbox": {
+  "max_lat": -20.3071,
+  "max_lon": 21.1755,
+  "min_lat": -29.3084,
+  "min_lon": 13.2686
+ },
+ "country": "na",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:11619": {
+   "alt": "1634",
+   "lat": -23.6337,
+   "lon": 16.184,
+   "name": "Spreets Hoogte",
+   "stations": []
+  },
+  "pge:11619-lz": {
+   "alt": "1634",
+   "lat": -23.6337,
+   "lon": 16.184,
+   "name": "Spreets Hoogte Landing",
+   "stations": []
+  },
+  "pge:13283": {
+   "alt": "1389",
+   "lat": -25.0015,
+   "lon": 16.903,
+   "name": "Take off Pad Burgsdorf",
+   "stations": []
+  },
+  "pge:13332": {
+   "alt": "833",
+   "lat": -29.2884,
+   "lon": 21.1555,
+   "name": "Hohingeslost",
+   "stations": []
+  },
+  "pge:13838": {
+   "alt": "1274",
+   "lat": -23.6401,
+   "lon": 17.7223,
+   "name": "Pokweni",
+   "stations": []
+  },
+  "pge:13843": {
+   "alt": "1423",
+   "lat": -25.0961,
+   "lon": 16.9023,
+   "name": "Farm Moreson Maltahoehe District",
+   "stations": []
+  },
+  "pge:16139": {
+   "alt": "23",
+   "lat": -23.3086,
+   "lon": 14.4999,
+   "name": "Sandwich Harbour",
+   "stations": []
+  },
+  "pge:16177": {
+   "alt": "8",
+   "lat": -22.0813,
+   "lon": 14.2438,
+   "name": "Henties Bay",
+   "stations": []
+  },
+  "pge:16647": {
+   "alt": "26",
+   "lat": -20.3271,
+   "lon": 13.2886,
+   "name": "Torra Bay",
+   "stations": []
+  },
+  "pge:16653": {
+   "alt": "1712",
+   "lat": -24.1504,
+   "lon": 16.3462,
+   "name": "B\u00fcllsport 1",
+   "stations": []
+  },
+  "pge:17307": {
+   "alt": "13",
+   "lat": -22.7685,
+   "lon": 14.5434,
+   "name": "Langstrand Dunes",
+   "stations": []
+  },
+  "pge:19359": {
+   "alt": "518",
+   "lat": -23.057,
+   "lon": 14.986,
+   "name": "Vogelberg",
+   "stations": []
+  },
+  "pge:19359-lz": {
+   "alt": "481",
+   "lat": -23.0544,
+   "lon": 14.9854,
+   "name": "Vogelberg Landing",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 13,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 13
+ }
+}

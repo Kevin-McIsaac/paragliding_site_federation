@@ -1,0 +1,279 @@
+{
+ "bbox": {
+  "max_lat": 14.7671,
+  "max_lon": -90.4997,
+  "min_lat": 14.3892,
+  "min_lon": -91.1733
+ },
+ "country": "gt",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:11968": {
+   "alt": "1802",
+   "lat": 14.403,
+   "lon": -90.5318,
+   "name": "St. Elena Barillas",
+   "stations": [
+    {
+     "distance_m": 3075,
+     "id": "IVILLA1212",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4493,
+     "id": "IAMATI2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12183": {
+   "alt": "711",
+   "lat": 15.0376,
+   "lon": -89.6931,
+   "name": "Pasabien Rio hondo",
+   "stations": []
+  },
+  "pge:12744": {
+   "alt": "2001",
+   "lat": 14.7138,
+   "lon": -91.2922,
+   "name": "San Pedro",
+   "stations": []
+  },
+  "pge:14940": {
+   "alt": "1995",
+   "lat": 14.5594,
+   "lon": -90.8074,
+   "name": "El Sitio",
+   "stations": [
+    {
+     "distance_m": 4670,
+     "id": "ISANAN179",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15712": {
+   "alt": "1661",
+   "lat": 14.4251,
+   "lon": -90.6419,
+   "name": "Palin",
+   "stations": [
+    {
+     "distance_m": 4097,
+     "id": "IPALN8",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16540": {
+   "alt": "1935",
+   "lat": 14.6485,
+   "lon": -90.7701,
+   "name": "Chipoton",
+   "stations": []
+  },
+  "pge:16550": {
+   "alt": "2180",
+   "lat": 14.6029,
+   "lon": -90.8424,
+   "name": "San Andres Itzapa",
+   "stations": [
+    {
+     "distance_m": 3904,
+     "id": "ISANAN179",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16988": {
+   "alt": "1179",
+   "lat": 15.0886,
+   "lon": -90.3208,
+   "name": "Cerro de la Cruz, Salama",
+   "stations": []
+  },
+  "pge:17032": {
+   "alt": "1431",
+   "lat": 15.1698,
+   "lon": -90.2962,
+   "name": "Cerro El Carnero",
+   "stations": []
+  },
+  "pge:17258": {
+   "alt": "3143",
+   "lat": 15.439,
+   "lon": -91.4547,
+   "name": "Paquish",
+   "stations": []
+  },
+  "pge:17259": {
+   "alt": "3036",
+   "lat": 15.4004,
+   "lon": -91.4405,
+   "name": "Mirador Cuchumatanes",
+   "stations": []
+  },
+  "pge:17294": {
+   "alt": "3741",
+   "lat": 14.5027,
+   "lon": -90.8718,
+   "name": "Acatenango Volcano",
+   "stations": []
+  },
+  "pge:21898": {
+   "alt": "1139",
+   "lat": 14.7238,
+   "lon": -90.1296,
+   "name": "El Aguaje, Sansare",
+   "stations": []
+  },
+  "pge:21933": {
+   "alt": "1270",
+   "lat": 14.8007,
+   "lon": -89.4639,
+   "name": "Jocotan",
+   "stations": []
+  },
+  "pge:22730": {
+   "alt": "1762",
+   "lat": 14.6757,
+   "lon": -90.7919,
+   "name": "Paramotor Club",
+   "stations": []
+  },
+  "pge:22779": {
+   "alt": "937",
+   "lat": 14.7187,
+   "lon": -89.5371,
+   "name": "Rampa Villafuerte",
+   "stations": []
+  },
+  "pge:23261": {
+   "alt": "3520",
+   "lat": 14.5833,
+   "lon": -91.1856,
+   "name": "Atitl\u00e1n Volcano",
+   "stations": []
+  },
+  "pge:23261-lz": {
+   "alt": "807",
+   "lat": 14.5293,
+   "lon": -91.1334,
+   "name": "Landing Zone",
+   "stations": []
+  },
+  "pge:23266": {
+   "alt": "1990",
+   "lat": 14.7373,
+   "lon": -91.1426,
+   "name": "San Andres Panajachel",
+   "stations": [
+    {
+     "distance_m": 1024,
+     "id": "IPANAJ3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1587,
+     "id": "IPANAJ2",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:7259": {
+   "alt": "2064",
+   "lat": 14.7313,
+   "lon": -91.1283,
+   "name": "Panajachel",
+   "stations": [
+    {
+     "distance_m": 2678,
+     "id": "IPANAJ3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3214,
+     "id": "IPANAJ2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7259-lz": {
+   "alt": "1559",
+   "lat": 14.7354,
+   "lon": -91.1577,
+   "name": "Panajachel Landing",
+   "stations": [
+    {
+     "distance_m": 709,
+     "id": "IPANAJ3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1385,
+     "id": "IPANAJ2",
+     "tier": "nearby"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "IAMATI2": {
+   "last_obs_epoch": 1798389760,
+   "lat": 14.43455,
+   "lon": -90.55787,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAMATI2"
+  },
+  "IPALN8": {
+   "last_obs_epoch": 1798333056,
+   "lat": 14.40924,
+   "lon": -90.67624,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPALN8"
+  },
+  "IPANAJ2": {
+   "last_obs_epoch": 1798412800,
+   "lat": 14.74711,
+   "lon": -91.15332,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPANAJ2"
+  },
+  "IPANAJ3": {
+   "last_obs_epoch": 1798403584,
+   "lat": 14.73864,
+   "lon": -91.15202,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPANAJ3"
+  },
+  "ISANAN179": {
+   "last_obs_epoch": 1798336128,
+   "lat": 14.60138,
+   "lon": -90.80615,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/ISANAN179"
+  },
+  "IVILLA1212": {
+   "last_obs_epoch": 1798402944,
+   "lat": 14.42803,
+   "lon": -90.51965,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IVILLA1212"
+  }
+ },
+ "stats": {
+  "matched": 7,
+  "sites": 21,
+  "stations": 6,
+  "truncated": 0,
+  "unmatched": 14
+ }
+}

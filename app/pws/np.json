@@ -1,0 +1,217 @@
+{
+ "bbox": {
+  "max_lat": 28.2229,
+  "max_lon": 83.9977,
+  "min_lat": 27.852,
+  "min_lon": 83.5382
+ },
+ "country": "np",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:12621": {
+   "alt": "3241",
+   "lat": 28.3902,
+   "lon": 83.9349,
+   "name": "Korchon",
+   "stations": []
+  },
+  "pge:13229": {
+   "alt": "1613",
+   "lat": 28.0588,
+   "lon": 83.7689,
+   "name": "Killumn",
+   "stations": []
+  },
+  "pge:17326": {
+   "alt": "1718",
+   "lat": 28.2694,
+   "lon": 83.921,
+   "name": "Mandredhunga",
+   "stations": []
+  },
+  "pge:17326-lz": {
+   "alt": "797",
+   "lat": 28.2267,
+   "lon": 83.934,
+   "name": "Mandredhunga Landing",
+   "stations": []
+  },
+  "pge:19635": {
+   "alt": "1630",
+   "lat": 28.2591,
+   "lon": 83.9343,
+   "name": "Toripani",
+   "stations": []
+  },
+  "pge:19635-lz": {
+   "alt": "804",
+   "lat": 28.2275,
+   "lon": 83.937,
+   "name": "Toripani Landing",
+   "stations": [
+    {
+     "distance_m": 4841,
+     "id": "IPOKHA2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19674": {
+   "alt": "3535",
+   "lat": 28.4329,
+   "lon": 83.8676,
+   "name": "Mardi Himal - High Camp",
+   "stations": []
+  },
+  "pge:19990": {
+   "alt": "2032",
+   "lat": 27.5977,
+   "lon": 85.4024,
+   "name": "Godawari-Kathmandu",
+   "stations": []
+  },
+  "pge:20816": {
+   "alt": "5047",
+   "lat": 27.9564,
+   "lon": 86.6866,
+   "name": "Gokyo Ri",
+   "stations": []
+  },
+  "pge:21567": {
+   "alt": "1663",
+   "lat": 28.1217,
+   "lon": 84.4896,
+   "name": "Rainaskot",
+   "stations": []
+  },
+  "pge:21567-lz": {
+   "alt": "503",
+   "lat": 28.1095,
+   "lon": 84.4345,
+   "name": "Paudi Bazar",
+   "stations": []
+  },
+  "pge:21581": {
+   "alt": "939",
+   "lat": 26.8426,
+   "lon": 87.3039,
+   "name": "Dharan",
+   "stations": []
+  },
+  "pge:22958": {
+   "alt": "",
+   "lat": 28.6979,
+   "lon": 83.4897,
+   "name": "Mudi",
+   "stations": []
+  },
+  "pge:23067": {
+   "alt": "1386",
+   "lat": 27.8707,
+   "lon": 83.5359,
+   "name": "Tansen",
+   "stations": [
+    {
+     "distance_m": 2193,
+     "id": "IWESTERN685",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6938": {
+   "alt": "1438",
+   "lat": 28.2436,
+   "lon": 83.9515,
+   "name": "Sarangkot",
+   "stations": []
+  },
+  "pge:6938-lz": {
+   "alt": "799",
+   "lat": 28.2213,
+   "lon": 83.9506,
+   "name": "Sarangkot Landing",
+   "stations": [
+    {
+     "distance_m": 3357,
+     "id": "IPOKHA2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9854": {
+   "alt": "1479",
+   "lat": 28.2909,
+   "lon": 83.9787,
+   "name": "Diki Danda",
+   "stations": []
+  },
+  "pge:9854-lz": {
+   "alt": "967",
+   "lat": 28.278,
+   "lon": 83.9845,
+   "name": "Diki Danda Landing",
+   "stations": []
+  },
+  "pge:9889": {
+   "alt": "1067",
+   "lat": 27.9391,
+   "lon": 84.3967,
+   "name": "Bandipur",
+   "stations": []
+  },
+  "pge:9889-lz": {
+   "alt": "691",
+   "lat": 27.928,
+   "lon": 84.391,
+   "name": "Bandipur Landing",
+   "stations": []
+  },
+  "pge:9894": {
+   "alt": "1739",
+   "lat": 28.18,
+   "lon": 83.8596,
+   "name": "Galem",
+   "stations": []
+  },
+  "pge:9896": {
+   "alt": "1551",
+   "lat": 28.0226,
+   "lon": 83.7325,
+   "name": "Sirkot",
+   "stations": []
+  },
+  "pge:9896-lz": {
+   "alt": "737",
+   "lat": 28.0377,
+   "lon": 83.7796,
+   "name": "LZ2",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IPOKHA2": {
+   "last_obs_epoch": 1798359296,
+   "lat": 28.20286,
+   "lon": 83.97773,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPOKHA2"
+  },
+  "IWESTERN685": {
+   "last_obs_epoch": 1798407040,
+   "lat": 27.87202,
+   "lon": 83.55816,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IWESTERN685"
+  }
+ },
+ "stats": {
+  "matched": 3,
+  "sites": 23,
+  "stations": 2,
+  "truncated": 0,
+  "unmatched": 20
+ }
+}

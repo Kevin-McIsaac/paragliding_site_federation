@@ -1,0 +1,210 @@
+{
+ "bbox": {
+  "max_lat": 66.9551,
+  "max_lon": -51.707,
+  "min_lat": 64.1457,
+  "min_lon": -53.6814
+ },
+ "country": "gl",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:13025": {
+   "alt": "253",
+   "lat": 65.6384,
+   "lon": -37.9397,
+   "name": "\u00c3\u0152kat\u00c3\u00a8q",
+   "stations": []
+  },
+  "pge:16539": {
+   "alt": "303",
+   "lat": 60.9837,
+   "lon": -47.5242,
+   "name": "Isortoq",
+   "stations": []
+  },
+  "pge:16607": {
+   "alt": "1",
+   "lat": 60.8233,
+   "lon": -47.9901,
+   "name": "Nunarsuit- paramotor bay",
+   "stations": []
+  },
+  "pge:16972": {
+   "alt": "240",
+   "lat": 64.1909,
+   "lon": -51.6554,
+   "name": "Qinngorput. Nuuk",
+   "stations": [
+    {
+     "distance_m": 4073,
+     "id": "INUUK23",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4884,
+     "id": "INUUK25",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21231": {
+   "alt": "363",
+   "lat": 66.9696,
+   "lon": -52.6319,
+   "name": "Maligiaq",
+   "stations": []
+  },
+  "pge:21231-lz": {
+   "alt": "0",
+   "lat": 66.9579,
+   "lon": -52.5424,
+   "name": "Maligiaq Landing",
+   "stations": []
+  },
+  "pge:23640": {
+   "alt": "10",
+   "lat": 64.1722,
+   "lon": -51.7489,
+   "name": "Nuuk city",
+   "stations": [
+    {
+     "distance_m": 901,
+     "id": "INUUK25",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1061,
+     "id": "INUUK23",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:23641": {
+   "alt": "685",
+   "lat": 60.9151,
+   "lon": -46.013,
+   "name": "Narsaq",
+   "stations": []
+  },
+  "pge:23641-lz": {
+   "alt": "",
+   "lat": 60.9132,
+   "lon": -46.0538,
+   "name": "Narsaq Landing",
+   "stations": []
+  },
+  "pge:23642": {
+   "alt": "620",
+   "lat": 66.9279,
+   "lon": -53.5868,
+   "name": "Nasassaq seddle",
+   "stations": [
+    {
+     "distance_m": 2824,
+     "id": "ISISIM12",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3007,
+     "id": "ISISIM5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3345,
+     "id": "ISISIM2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23643": {
+   "alt": "550",
+   "lat": 66.906,
+   "lon": -51.7806,
+   "name": "Canoe center",
+   "stations": []
+  },
+  "pge:23643-lz": {
+   "alt": "",
+   "lat": 66.9201,
+   "lon": -51.7617,
+   "name": "Canoe center Landing",
+   "stations": []
+  },
+  "pge:9275": {
+   "alt": "450",
+   "lat": 64.19,
+   "lon": -51.65,
+   "name": "Nuuk Area",
+   "stations": [
+    {
+     "distance_m": 4249,
+     "id": "INUUK23",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9275-lz": {
+   "alt": "100",
+   "lat": 64.19,
+   "lon": -51.65,
+   "name": "Nuuk Area Landing",
+   "stations": [
+    {
+     "distance_m": 4249,
+     "id": "INUUK23",
+     "tier": "extended"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "INUUK23": {
+   "last_obs_epoch": 1798410240,
+   "lat": 64.1717,
+   "lon": -51.72703,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INUUK23"
+  },
+  "INUUK25": {
+   "last_obs_epoch": 1798393344,
+   "lat": 64.16566,
+   "lon": -51.73792,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INUUK25"
+  },
+  "ISISIM12": {
+   "last_obs_epoch": 1798383616,
+   "lat": 66.93512,
+   "lon": -53.64895,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISISIM12"
+  },
+  "ISISIM2": {
+   "last_obs_epoch": 1798404480,
+   "lat": 66.93505,
+   "lon": -53.66137,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISISIM2"
+  },
+  "ISISIM5": {
+   "last_obs_epoch": 1798412032,
+   "lat": 66.93249,
+   "lon": -53.6548,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISISIM5"
+  }
+ },
+ "stats": {
+  "matched": 5,
+  "sites": 14,
+  "stations": 5,
+  "truncated": 0,
+  "unmatched": 9
+ }
+}

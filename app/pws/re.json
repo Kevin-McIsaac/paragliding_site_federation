@@ -1,0 +1,600 @@
+{
+ "bbox": {
+  "max_lat": -20.9423,
+  "max_lon": 55.7465,
+  "min_lat": -21.4043,
+  "min_lon": 55.246
+ },
+ "country": "re",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:14451": {
+   "alt": "1092",
+   "lat": -21.0198,
+   "lon": 55.3527,
+   "name": "bellemene 1200",
+   "stations": [
+    {
+     "distance_m": 4038,
+     "id": "ISAINT9681",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4094,
+     "id": "ISAINTPA1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4882,
+     "id": "ILAPOS6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6876": {
+   "alt": "770",
+   "lat": -21.1316,
+   "lon": 55.3032,
+   "name": "colimacon 800",
+   "stations": [
+    {
+     "distance_m": 1296,
+     "id": "ISAINT8279",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4822,
+     "id": "ISAINT10583",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6876-lz": {
+   "alt": "9",
+   "lat": -21.1524,
+   "lon": 55.279,
+   "name": "colimacon 800 Landing",
+   "stations": [
+    {
+     "distance_m": 2438,
+     "id": "ISAINT8279",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6877": {
+   "alt": "1390",
+   "lat": -21.1509,
+   "lon": 55.3427,
+   "name": "Saint Leu 1400",
+   "stations": [
+    {
+     "distance_m": 4497,
+     "id": "ISAINT8279",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6878": {
+   "alt": "858",
+   "lat": -20.9774,
+   "lon": 55.3687,
+   "name": "dos d\\'ane",
+   "stations": [
+    {
+     "distance_m": 922,
+     "id": "ILAPOS6",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4150,
+     "id": "ILAPOS13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4390,
+     "id": "ISAINT9681",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6878-lz": {
+   "alt": "949",
+   "lat": -21.0033,
+   "lon": 55.356,
+   "name": "dos d\\'ane Landing",
+   "stations": [
+    {
+     "distance_m": 3119,
+     "id": "ISAINT9681",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3183,
+     "id": "ILAPOS6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3857,
+     "id": "ISAINTPA1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4966,
+     "id": "ISAINT8103",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4987,
+     "id": "ILAPOS13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6879": {
+   "alt": "2148",
+   "lat": -21.192,
+   "lon": 55.64,
+   "name": "riviere des remparts",
+   "stations": []
+  },
+  "pge:6888": {
+   "alt": "2129",
+   "lat": -21.1876,
+   "lon": 55.6351,
+   "name": "piton textor",
+   "stations": []
+  },
+  "pge:6889": {
+   "alt": "2173",
+   "lat": -21.0997,
+   "lon": 55.4808,
+   "name": "piton des neiges",
+   "stations": []
+  },
+  "pge:6890": {
+   "alt": "451",
+   "lat": -21.3591,
+   "lon": 55.6964,
+   "name": "matouta",
+   "stations": [
+    {
+     "distance_m": 3126,
+     "id": "ISAINT6660",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3419,
+     "id": "ISAINTPI63",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6891": {
+   "alt": "2012",
+   "lat": -21.0593,
+   "lon": 55.3818,
+   "name": "maido",
+   "stations": []
+  },
+  "pge:6892": {
+   "alt": "930",
+   "lat": -21.3207,
+   "lon": 55.5932,
+   "name": "plaine des gregues",
+   "stations": [
+    {
+     "distance_m": 2888,
+     "id": "IPETIT17",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6893": {
+   "alt": "441",
+   "lat": -21.3568,
+   "lon": 55.6145,
+   "name": "piton entonnoir",
+   "stations": [
+    {
+     "distance_m": 2720,
+     "id": "ISAINTPI149",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4576,
+     "id": "ISAINT121",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4679,
+     "id": "ISAINT11033",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6894": {
+   "alt": "1413",
+   "lat": -21.1549,
+   "lon": 55.5976,
+   "name": "piton rond",
+   "stations": [
+    {
+     "distance_m": 4760,
+     "id": "ILETAM7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6895": {
+   "alt": "1648",
+   "lat": -21.1901,
+   "lon": 55.4846,
+   "name": "le dimitile",
+   "stations": []
+  },
+  "pge:6895-lz": {
+   "alt": "368",
+   "lat": -21.2477,
+   "lon": 55.4662,
+   "name": "le dimitile Landing",
+   "stations": [
+    {
+     "distance_m": 1314,
+     "id": "IENTRE50",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2076,
+     "id": "ILESTROI4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3548,
+     "id": "ISAINT7608",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3860,
+     "id": "ILETAM28",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4710,
+     "id": "ISAINT2633",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4819,
+     "id": "ILETAM24",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6896": {
+   "alt": "713",
+   "lat": -21.0224,
+   "lon": 55.3212,
+   "name": "bellemene",
+   "stations": [
+    {
+     "distance_m": 2416,
+     "id": "ISAINT12072",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2418,
+     "id": "ISAINTPA1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3584,
+     "id": "ISAINT9681",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3672,
+     "id": "ISAINT7504",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4796,
+     "id": "ISAINT8103",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6896-lz": {
+   "alt": "6",
+   "lat": -21.0033,
+   "lon": 55.2983,
+   "name": "bellemene Landing",
+   "stations": [
+    {
+     "distance_m": 2161,
+     "id": "ISAINTPA1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2544,
+     "id": "ISAINT9017",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3181,
+     "id": "ISAINT8103",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3468,
+     "id": "ISAINT9681",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3754,
+     "id": "ISAINT7504",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3921,
+     "id": "ISAINT12072",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4629,
+     "id": "ISAINT9903",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4842,
+     "id": "ISAINT2105",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6904": {
+   "alt": "1528",
+   "lat": -21.1674,
+   "lon": 55.3541,
+   "name": "colimacons 1500",
+   "stations": []
+  },
+  "pge:6904-lz": {
+   "alt": "9",
+   "lat": -21.1524,
+   "lon": 55.2791,
+   "name": "colimacons 1500 Landing",
+   "stations": [
+    {
+     "distance_m": 2428,
+     "id": "ISAINT8279",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6908": {
+   "alt": "1438",
+   "lat": -21.19,
+   "lon": 55.4075,
+   "name": "MAKES",
+   "stations": []
+  },
+  "pge:6908-lz": {
+   "alt": "924",
+   "lat": -21.2053,
+   "lon": 55.398,
+   "name": "MAKES Landing",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IENTRE50": {
+   "last_obs_epoch": 1798402304,
+   "lat": -21.236,
+   "lon": 55.468,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IENTRE50"
+  },
+  "ILAPOS13": {
+   "last_obs_epoch": 1798376192,
+   "lat": -20.965,
+   "lon": 55.331,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILAPOS13"
+  },
+  "ILAPOS6": {
+   "last_obs_epoch": 1798363776,
+   "lat": -20.98179,
+   "lon": 55.37623,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILAPOS6"
+  },
+  "ILESTROI4": {
+   "last_obs_epoch": 1798354304,
+   "lat": -21.2566,
+   "lon": 55.48381,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILESTROI4"
+  },
+  "ILETAM24": {
+   "last_obs_epoch": 1798389248,
+   "lat": -21.24083,
+   "lon": 55.51211,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILETAM24"
+  },
+  "ILETAM28": {
+   "last_obs_epoch": 1798352000,
+   "lat": -21.25822,
+   "lon": 55.5017,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILETAM28"
+  },
+  "ILETAM7": {
+   "last_obs_epoch": 1798364800,
+   "lat": -21.1926,
+   "lon": 55.57586,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILETAM7"
+  },
+  "IPETIT17": {
+   "last_obs_epoch": 1798393216,
+   "lat": -21.33028,
+   "lon": 55.56728,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPETIT17"
+  },
+  "ISAINT10583": {
+   "last_obs_epoch": 1798356864,
+   "lat": -21.0911,
+   "lon": 55.28657,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT10583"
+  },
+  "ISAINT11033": {
+   "last_obs_epoch": 1798418048,
+   "lat": -21.37919,
+   "lon": 55.65276,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT11033"
+  },
+  "ISAINT12072": {
+   "last_obs_epoch": 1798385408,
+   "lat": -21.038,
+   "lon": 55.305,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT12072"
+  },
+  "ISAINT121": {
+   "last_obs_epoch": 1798346752,
+   "lat": -21.3843,
+   "lon": 55.64737,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT121"
+  },
+  "ISAINT2105": {
+   "last_obs_epoch": 1798370944,
+   "lat": -20.96226,
+   "lon": 55.28272,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT2105"
+  },
+  "ISAINT2633": {
+   "last_obs_epoch": 1798345856,
+   "lat": -21.28309,
+   "lon": 55.44123,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT2633"
+  },
+  "ISAINT6660": {
+   "last_obs_epoch": 1798352000,
+   "lat": -21.36122,
+   "lon": 55.7265,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT6660"
+  },
+  "ISAINT7504": {
+   "last_obs_epoch": 1798357504,
+   "lat": -21.0359,
+   "lon": 55.28891,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT7504"
+  },
+  "ISAINT7608": {
+   "last_obs_epoch": 1798381952,
+   "lat": -21.27196,
+   "lon": 55.48844,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT7608"
+  },
+  "ISAINT8103": {
+   "last_obs_epoch": 1798384256,
+   "lat": -20.9796,
+   "lon": 55.31546,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT8103"
+  },
+  "ISAINT8279": {
+   "last_obs_epoch": 1798359040,
+   "lat": -21.14291,
+   "lon": 55.30019,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT8279"
+  },
+  "ISAINT9017": {
+   "last_obs_epoch": 1798360192,
+   "lat": -21.00854,
+   "lon": 55.27444,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT9017"
+  },
+  "ISAINT9681": {
+   "last_obs_epoch": 1798359040,
+   "lat": -20.991,
+   "lon": 55.329,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT9681"
+  },
+  "ISAINT9903": {
+   "last_obs_epoch": 1798352640,
+   "lat": -21.032,
+   "lon": 55.266,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINT9903"
+  },
+  "ISAINTPA1": {
+   "last_obs_epoch": 1798408320,
+   "lat": -21.00076,
+   "lon": 55.31894,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINTPA1"
+  },
+  "ISAINTPI149": {
+   "last_obs_epoch": 1798413312,
+   "lat": -21.38113,
+   "lon": 55.61725,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINTPI149"
+  },
+  "ISAINTPI63": {
+   "last_obs_epoch": 1798344320,
+   "lat": -21.35866,
+   "lon": 55.66339,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAINTPI63"
+  }
+ },
+ "stats": {
+  "matched": 14,
+  "sites": 22,
+  "stations": 25,
+  "truncated": 0,
+  "unmatched": 8
+ }
+}

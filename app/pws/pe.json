@@ -1,0 +1,338 @@
+{
+ "bbox": {
+  "max_lat": -12.0754,
+  "max_lon": -72.085,
+  "min_lat": -13.4084,
+  "min_lon": -77.087
+ },
+ "country": "pe",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10322": {
+   "alt": "3923",
+   "lat": -12.1793,
+   "lon": -75.2584,
+   "name": "Chupuro",
+   "stations": []
+  },
+  "pge:10322-lz": {
+   "alt": "3174",
+   "lat": -12.1652,
+   "lon": -75.2474,
+   "name": "Chupuro Landing",
+   "stations": []
+  },
+  "pge:10324": {
+   "alt": "3718",
+   "lat": -13.3633,
+   "lon": -72.0678,
+   "name": "Valle Sagrado Incas",
+   "stations": [
+    {
+     "distance_m": 4897,
+     "id": "IMARAS2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10324-lz": {
+   "alt": "3725",
+   "lat": -13.4003,
+   "lon": -72.061,
+   "name": "Valle Sagrado Incas Landing",
+   "stations": [
+    {
+     "distance_m": 4944,
+     "id": "IMARAS2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10710": {
+   "alt": "3509",
+   "lat": -13.2034,
+   "lon": -74.2438,
+   "name": "Ayacucho",
+   "stations": []
+  },
+  "pge:10710-lz": {
+   "alt": "2891",
+   "lat": -13.1829,
+   "lon": -74.2241,
+   "name": "Ayacucho Landing",
+   "stations": []
+  },
+  "pge:11724": {
+   "alt": "3995",
+   "lat": -13.3179,
+   "lon": -74.4689,
+   "name": "Stoneforest",
+   "stations": []
+  },
+  "pge:11949": {
+   "alt": "29",
+   "lat": -13.941,
+   "lon": -76.2789,
+   "name": "Paracas",
+   "stations": []
+  },
+  "pge:12143": {
+   "alt": "3342",
+   "lat": -13.0274,
+   "lon": -74.2397,
+   "name": "Huanta",
+   "stations": []
+  },
+  "pge:12232": {
+   "alt": "3864",
+   "lat": -13.3573,
+   "lon": -72.1105,
+   "name": "Cerro Sacro",
+   "stations": [
+    {
+     "distance_m": 3504,
+     "id": "IMARAS2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12232-lz": {
+   "alt": "3352",
+   "lat": -13.3483,
+   "lon": -72.1197,
+   "name": "Cerro Sacro Landing",
+   "stations": [
+    {
+     "distance_m": 4729,
+     "id": "IMARAS2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12263": {
+   "alt": "408",
+   "lat": -15.7881,
+   "lon": -74.3589,
+   "name": "Atiquipa",
+   "stations": []
+  },
+  "pge:14898": {
+   "alt": "3711",
+   "lat": -13.0305,
+   "lon": -74.1197,
+   "name": "Pampa de Quinua",
+   "stations": []
+  },
+  "pge:15000": {
+   "alt": "3218",
+   "lat": -13.6056,
+   "lon": -73.2708,
+   "name": "Sondor",
+   "stations": []
+  },
+  "pge:15005": {
+   "alt": "3665",
+   "lat": -9.59443,
+   "lon": -77.5306,
+   "name": "Wilkacocha",
+   "stations": []
+  },
+  "pge:15015": {
+   "alt": "3245",
+   "lat": -9.05958,
+   "lon": -77.7678,
+   "name": "Paron - Caraz",
+   "stations": []
+  },
+  "pge:15035": {
+   "alt": "3552",
+   "lat": -9.42938,
+   "lon": -77.5877,
+   "name": "Jangas",
+   "stations": []
+  },
+  "pge:15070": {
+   "alt": "4134",
+   "lat": -9.55057,
+   "lon": -77.6135,
+   "name": "Huaraz Punta Callan",
+   "stations": []
+  },
+  "pge:15393": {
+   "alt": "3067",
+   "lat": -13.657,
+   "lon": -72.8799,
+   "name": "Abancay",
+   "stations": []
+  },
+  "pge:16461": {
+   "alt": "4057",
+   "lat": -13.4326,
+   "lon": -72.3243,
+   "name": "Ancahuasi",
+   "stations": []
+  },
+  "pge:16792": {
+   "alt": "37",
+   "lat": -13.3316,
+   "lon": -76.2364,
+   "name": "Chincha",
+   "stations": []
+  },
+  "pge:19820": {
+   "alt": "286",
+   "lat": -13.9241,
+   "lon": -76.2575,
+   "name": "Cerro El Maldito",
+   "stations": []
+  },
+  "pge:19820-lz": {
+   "alt": "58",
+   "lat": -13.9125,
+   "lon": -76.2625,
+   "name": "Cerro El Maldito Landing",
+   "stations": []
+  },
+  "pge:21364": {
+   "alt": "3611",
+   "lat": -9.47505,
+   "lon": -77.5049,
+   "name": "Wamantanga",
+   "stations": []
+  },
+  "pge:21364-lz": {
+   "alt": "3384",
+   "lat": -9.48166,
+   "lon": -77.5122,
+   "name": "Wikawain",
+   "stations": []
+  },
+  "pge:7395": {
+   "alt": "3552",
+   "lat": -9.42938,
+   "lon": -77.5877,
+   "name": "Jangas",
+   "stations": []
+  },
+  "pge:9920": {
+   "alt": "56",
+   "lat": -12.1259,
+   "lon": -77.0375,
+   "name": "Miraflores",
+   "stations": [
+    {
+     "distance_m": 606,
+     "id": "IMIRAF57",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1229,
+     "id": "IMIRAF50",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4279,
+     "id": "ILIMA33",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4664,
+     "id": "IMAGDA43",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9920-lz": {
+   "alt": "56",
+   "lat": -12.1259,
+   "lon": -77.0375,
+   "name": "Miraflores Landing",
+   "stations": [
+    {
+     "distance_m": 606,
+     "id": "IMIRAF57",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1229,
+     "id": "IMIRAF50",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4279,
+     "id": "ILIMA33",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4664,
+     "id": "IMAGDA43",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9980": {
+   "alt": "451",
+   "lat": -12.1904,
+   "lon": -76.8395,
+   "name": "Pachacamac",
+   "stations": []
+  },
+  "pge:9980-lz": {
+   "alt": "252",
+   "lat": -12.1973,
+   "lon": -76.8374,
+   "name": "Aterrizaje Puerta",
+   "stations": []
+  }
+ },
+ "stations": {
+  "ILIMA33": {
+   "last_obs_epoch": 1798391552,
+   "lat": -12.13096,
+   "lon": -76.99848,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILIMA33"
+  },
+  "IMAGDA43": {
+   "last_obs_epoch": 1783027456,
+   "lat": -12.09544,
+   "lon": -77.06699,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IMAGDA43"
+  },
+  "IMARAS2": {
+   "last_obs_epoch": 1798385024,
+   "lat": -13.38836,
+   "lon": -72.10503,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMARAS2"
+  },
+  "IMIRAF50": {
+   "last_obs_epoch": 1798404096,
+   "lat": -12.13,
+   "lon": -77.027,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMIRAF50"
+  },
+  "IMIRAF57": {
+   "last_obs_epoch": 1798400640,
+   "lat": -12.12342,
+   "lon": -77.03254,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMIRAF57"
+  }
+ },
+ "stats": {
+  "matched": 6,
+  "sites": 30,
+  "stations": 5,
+  "truncated": 0,
+  "unmatched": 24
+ }
+}

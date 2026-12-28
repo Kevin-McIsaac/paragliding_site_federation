@@ -1,0 +1,195 @@
+{
+ "bbox": {
+  "max_lat": 42.5171,
+  "max_lon": 44.5275,
+  "min_lat": 42.4771,
+  "min_lon": 44.4875
+ },
+ "country": "ge",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10688": {
+   "alt": "746",
+   "lat": 41.5544,
+   "lon": 44.9346,
+   "name": "Rustavi",
+   "stations": []
+  },
+  "pge:10688-lz": {
+   "alt": "507",
+   "lat": 41.5654,
+   "lon": 44.9337,
+   "name": "Rustavi Landing",
+   "stations": []
+  },
+  "pge:10689": {
+   "alt": "1036",
+   "lat": 41.7572,
+   "lon": 44.9195,
+   "name": "Tbilisi Sea",
+   "stations": []
+  },
+  "pge:10689-lz": {
+   "alt": "887",
+   "lat": 41.7501,
+   "lon": 44.9219,
+   "name": "Tbilisi Sea Landing",
+   "stations": []
+  },
+  "pge:10690": {
+   "alt": "1549",
+   "lat": 42.1663,
+   "lon": 44.8507,
+   "name": "Jijeti",
+   "stations": []
+  },
+  "pge:10690-lz": {
+   "alt": "1168",
+   "lat": 42.1273,
+   "lon": 44.8997,
+   "name": "Jijeti Landing",
+   "stations": []
+  },
+  "pge:10703": {
+   "alt": "1285",
+   "lat": 42.391,
+   "lon": 43.006,
+   "name": "Tkhibuli Crater",
+   "stations": []
+  },
+  "pge:10703-lz": {
+   "alt": "786",
+   "lat": 42.3736,
+   "lon": 43.0139,
+   "name": "Tkhibuli Crater Landing",
+   "stations": []
+  },
+  "pge:12547": {
+   "alt": "2656",
+   "lat": 42.4871,
+   "lon": 44.5017,
+   "name": "Gudauri",
+   "stations": [
+    {
+     "distance_m": 1206,
+     "id": "IMTSKH9",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:16093": {
+   "alt": "2161",
+   "lat": 42.6645,
+   "lon": 44.6193,
+   "name": "Kazbegi",
+   "stations": []
+  },
+  "pge:16093-lz": {
+   "alt": "1761",
+   "lat": 42.6208,
+   "lon": 44.6182,
+   "name": "Kazbegi Landing",
+   "stations": []
+  },
+  "pge:19641": {
+   "alt": "2975",
+   "lat": 42.4973,
+   "lon": 44.5073,
+   "name": "Gudauri (skyatlantida.com)",
+   "stations": [
+    {
+     "distance_m": 30,
+     "id": "IMTSKH9",
+     "tier": "on-site"
+    }
+   ]
+  },
+  "pge:19641-lz": {
+   "alt": "2147",
+   "lat": 42.4709,
+   "lon": 44.4863,
+   "name": "Gudauri (skyatlantida.com) Landing",
+   "stations": [
+    {
+     "distance_m": 3390,
+     "id": "IMTSKH9",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21945": {
+   "alt": "944",
+   "lat": 41.6842,
+   "lon": 45.2818,
+   "name": "Kazaniani",
+   "stations": []
+  },
+  "pge:21946": {
+   "alt": "1678",
+   "lat": 41.7878,
+   "lon": 45.3417,
+   "name": "Koda",
+   "stations": []
+  },
+  "pge:22329": {
+   "alt": "658",
+   "lat": 41.546,
+   "lon": 44.9516,
+   "name": "xcaucasus.ge",
+   "stations": []
+  },
+  "pge:22543": {
+   "alt": "2310",
+   "lat": 43.0648,
+   "lon": 42.7194,
+   "name": "Mestia",
+   "stations": []
+  },
+  "pge:22543-lz": {
+   "alt": "1441",
+   "lat": 43.0573,
+   "lon": 42.7478,
+   "name": "Mestia Landing",
+   "stations": []
+  },
+  "pge:23153": {
+   "alt": "1125",
+   "lat": 41.6925,
+   "lon": 45.5838,
+   "name": "Kandaura",
+   "stations": []
+  },
+  "pge:23154": {
+   "alt": "1588",
+   "lat": 41.7795,
+   "lon": 45.4502,
+   "name": "Manavi Tsivi",
+   "stations": []
+  },
+  "pge:23155": {
+   "alt": "779",
+   "lat": 42.0992,
+   "lon": 45.418,
+   "name": "Lalisquri",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IMTSKH9": {
+   "last_obs_epoch": 1798352768,
+   "lat": 42.49707,
+   "lon": 44.5075,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMTSKH9"
+  }
+ },
+ "stats": {
+  "matched": 3,
+  "sites": 21,
+  "stations": 1,
+  "truncated": 0,
+  "unmatched": 18
+ }
+}

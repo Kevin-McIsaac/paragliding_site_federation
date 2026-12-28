@@ -1,0 +1,391 @@
+{
+ "bbox": {
+  "max_lat": -22.2328,
+  "max_lon": 166.589,
+  "min_lat": -22.3227,
+  "min_lon": 166.4206
+ },
+ "country": "nc",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:21733": {
+   "alt": "139",
+   "lat": -21.5988,
+   "lon": 165.378,
+   "name": "Oua Kou\u00e9",
+   "stations": []
+  },
+  "pge:21733-lz": {
+   "alt": "18",
+   "lat": -21.5988,
+   "lon": 165.371,
+   "name": "Parking landing",
+   "stations": []
+  },
+  "pge:21807": {
+   "alt": "1130",
+   "lat": -21.9348,
+   "lon": 166.25,
+   "name": "Mont Tonta",
+   "stations": []
+  },
+  "pge:21807-lz": {
+   "alt": "8",
+   "lat": -21.9691,
+   "lon": 166.21,
+   "name": "Tontouta river shore",
+   "stations": []
+  },
+  "pge:21808": {
+   "alt": "9",
+   "lat": -22.2622,
+   "lon": 166.389,
+   "name": "Kendu beach cliff",
+   "stations": []
+  },
+  "pge:21809": {
+   "alt": "219",
+   "lat": -21.9145,
+   "lon": 165.975,
+   "name": "Bourak\u00e9",
+   "stations": []
+  },
+  "pge:21809-lz": {
+   "alt": "15",
+   "lat": -21.9234,
+   "lon": 165.974,
+   "name": "Landing",
+   "stations": []
+  },
+  "pge:21810": {
+   "alt": "157",
+   "lat": -21.9817,
+   "lon": 165.997,
+   "name": "Lepr\u00e9dour",
+   "stations": []
+  },
+  "pge:21810-lz": {
+   "alt": "6",
+   "lat": -21.9819,
+   "lon": 165.99,
+   "name": "Track landing",
+   "stations": []
+  },
+  "pge:21811": {
+   "alt": "296",
+   "lat": -20.6924,
+   "lon": 164.96,
+   "name": "ga Wiva\u00e9k",
+   "stations": []
+  },
+  "pge:21811-lz": {
+   "alt": "2",
+   "lat": -20.6916,
+   "lon": 164.947,
+   "name": "Soccer stadium",
+   "stations": []
+  },
+  "pge:21812": {
+   "alt": "51",
+   "lat": -21.8705,
+   "lon": 165.822,
+   "name": "Ouano",
+   "stations": []
+  },
+  "pge:21812-lz": {
+   "alt": "6",
+   "lat": -21.8706,
+   "lon": 165.824,
+   "name": "Ouano",
+   "stations": []
+  },
+  "pge:6881": {
+   "alt": "70",
+   "lat": -22.3077,
+   "lon": 166.458,
+   "name": "Ouen Toro",
+   "stations": [
+    {
+     "distance_m": 676,
+     "id": "INOUME7",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1971,
+     "id": "INOUMA43",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2590,
+     "id": "INOUMA8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2782,
+     "id": "INOUME9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3035,
+     "id": "INOUMA6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3128,
+     "id": "INOUME1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3537,
+     "id": "INOUME8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4748,
+     "id": "INOUME6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6881-lz": {
+   "alt": "34",
+   "lat": -22.3095,
+   "lon": 166.457,
+   "name": "Ouen Toro Landing",
+   "stations": [
+    {
+     "distance_m": 806,
+     "id": "INOUME7",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2168,
+     "id": "INOUMA43",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2672,
+     "id": "INOUMA8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2971,
+     "id": "INOUME9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3157,
+     "id": "INOUMA6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3253,
+     "id": "INOUME1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3757,
+     "id": "INOUME8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4949,
+     "id": "INOUME6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6882": {
+   "alt": "618",
+   "lat": -22.1102,
+   "lon": 166.447,
+   "name": "Dzumac",
+   "stations": []
+  },
+  "pge:6882-lz": {
+   "alt": "7",
+   "lat": -22.1446,
+   "lon": 166.458,
+   "name": "Dumbea golf field",
+   "stations": []
+  },
+  "pge:6883": {
+   "alt": "91",
+   "lat": -22.2607,
+   "lon": 166.399,
+   "name": "Kuendu Beach",
+   "stations": []
+  },
+  "pge:6883-lz": {
+   "alt": "4",
+   "lat": -22.261,
+   "lon": 166.393,
+   "name": "Kuendu Beach Landing",
+   "stations": []
+  },
+  "pge:6884": {
+   "alt": "347",
+   "lat": -22.2802,
+   "lon": 166.602,
+   "name": "Mont Dore",
+   "stations": [
+    {
+     "distance_m": 4557,
+     "id": "ISOUTH1520",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6884-lz": {
+   "alt": "8",
+   "lat": -22.2898,
+   "lon": 166.594,
+   "name": "Atterro",
+   "stations": [
+    {
+     "distance_m": 4847,
+     "id": "ISOUTH1520",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6885": {
+   "alt": "44",
+   "lat": -22.1988,
+   "lon": 166.354,
+   "name": "Gadji",
+   "stations": []
+  },
+  "pge:6885-lz": {
+   "alt": "7",
+   "lat": -22.1996,
+   "lon": 166.356,
+   "name": "Gadji Landing",
+   "stations": []
+  },
+  "pge:6886": {
+   "alt": "163",
+   "lat": -20.6885,
+   "lon": 164.939,
+   "name": "Ga Kaleon",
+   "stations": []
+  },
+  "pge:6886-lz": {
+   "alt": "0",
+   "lat": -20.691,
+   "lon": 164.947,
+   "name": "Ga Kaleon Landing",
+   "stations": []
+  },
+  "pge:6887": {
+   "alt": "52",
+   "lat": -21.6064,
+   "lon": 165.456,
+   "name": "La Roche Percee",
+   "stations": []
+  },
+  "pge:6887-lz": {
+   "alt": "12",
+   "lat": -21.6064,
+   "lon": 165.455,
+   "name": "Turtle bay beach",
+   "stations": []
+  },
+  "pge:6925": {
+   "alt": "675",
+   "lat": -21.4544,
+   "lon": 165.368,
+   "name": "Barendeu",
+   "stations": []
+  },
+  "pge:6925-lz": {
+   "alt": "114",
+   "lat": -21.4724,
+   "lon": 165.376,
+   "name": "Barendeu Landing",
+   "stations": []
+  }
+ },
+ "stations": {
+  "INOUMA43": {
+   "last_obs_epoch": 1798342528,
+   "lat": -22.29,
+   "lon": 166.457,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOUMA43"
+  },
+  "INOUMA6": {
+   "last_obs_epoch": 1798336896,
+   "lat": -22.28451,
+   "lon": 166.44244,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOUMA6"
+  },
+  "INOUMA8": {
+   "last_obs_epoch": 1798418048,
+   "lat": -22.29087,
+   "lon": 166.4406,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOUMA8"
+  },
+  "INOUME1": {
+   "last_obs_epoch": 1798348160,
+   "lat": -22.28356,
+   "lon": 166.44239,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOUME1"
+  },
+  "INOUME6": {
+   "last_obs_epoch": 1798409088,
+   "lat": -22.265,
+   "lon": 166.458,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOUME6"
+  },
+  "INOUME7": {
+   "last_obs_epoch": 1798401536,
+   "lat": -22.30271,
+   "lon": 166.45425,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOUME7"
+  },
+  "INOUME8": {
+   "last_obs_epoch": 1798400384,
+   "lat": -22.277,
+   "lon": 166.467,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOUME8"
+  },
+  "INOUME9": {
+   "last_obs_epoch": 1798363136,
+   "lat": -22.28287,
+   "lon": 166.45469,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INOUME9"
+  },
+  "ISOUTH1520": {
+   "last_obs_epoch": 1798400640,
+   "lat": -22.25284,
+   "lon": 166.56903,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISOUTH1520"
+  }
+ },
+ "stats": {
+  "matched": 4,
+  "sites": 29,
+  "stations": 9,
+  "truncated": 0,
+  "unmatched": 25
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "bbox": {
+  "max_lat": -13.2686,
+  "max_lon": 48.2312,
+  "min_lat": -23.562,
+  "min_lon": 43.7319
+ },
+ "country": "mg",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:21929": {
+   "alt": "1827",
+   "lat": -19.0036,
+   "lon": 46.8636,
+   "name": "Ambohimiangara",
+   "stations": []
+  },
+  "pge:21930": {
+   "alt": "72",
+   "lat": -23.542,
+   "lon": 43.7519,
+   "name": "Saint Augustin",
+   "stations": []
+  },
+  "pge:21931": {
+   "alt": "1459",
+   "lat": -18.9779,
+   "lon": 46.6985,
+   "name": "Ambatondranijay",
+   "stations": []
+  },
+  "pge:22799": {
+   "alt": "1550",
+   "lat": -18.4527,
+   "lon": 47.1619,
+   "name": "Ambohitromby",
+   "stations": []
+  },
+  "pge:22800": {
+   "alt": "1518",
+   "lat": -17.9503,
+   "lon": 47.1209,
+   "name": "Amborokely 1",
+   "stations": []
+  },
+  "pge:22801": {
+   "alt": "1504",
+   "lat": -17.9256,
+   "lon": 47.1094,
+   "name": "Amborokely 2",
+   "stations": []
+  },
+  "pge:22802": {
+   "alt": "1362",
+   "lat": -18.2804,
+   "lon": 47.1426,
+   "name": "Ankazobe Soaring East",
+   "stations": []
+  },
+  "pge:22803": {
+   "alt": "1414",
+   "lat": -18.9746,
+   "lon": 47.612,
+   "name": "Ambohimanambola",
+   "stations": []
+  },
+  "pge:22804": {
+   "alt": "1396",
+   "lat": -18.9627,
+   "lon": 47.5915,
+   "name": "Alasora",
+   "stations": []
+  },
+  "pge:22805": {
+   "alt": "1363",
+   "lat": -18.8796,
+   "lon": 47.6168,
+   "name": "Inflating spot",
+   "stations": []
+  },
+  "pge:22806": {
+   "alt": "1385",
+   "lat": -18.9304,
+   "lon": 47.6247,
+   "name": "Ambohimanambola West",
+   "stations": []
+  },
+  "pge:22807": {
+   "alt": "1385",
+   "lat": -18.9304,
+   "lon": 47.6247,
+   "name": "Ambohimanambola West",
+   "stations": []
+  },
+  "pge:22808": {
+   "alt": "203",
+   "lat": -13.3687,
+   "lon": 48.2112,
+   "name": "Ambondrona",
+   "stations": []
+  },
+  "pge:22809": {
+   "alt": "133",
+   "lat": -13.2886,
+   "lon": 48.2077,
+   "name": "Andilana",
+   "stations": []
+  },
+  "pge:22810": {
+   "alt": "1473",
+   "lat": -19.0843,
+   "lon": 46.7379,
+   "name": "Rocher du Farihy",
+   "stations": []
+  },
+  "pge:22811": {
+   "alt": "1511",
+   "lat": -19.274,
+   "lon": 46.7901,
+   "name": "Route de Faratsio",
+   "stations": []
+  },
+  "pge:22812": {
+   "alt": "1505",
+   "lat": -19.0566,
+   "lon": 46.7127,
+   "name": "Topy",
+   "stations": []
+  },
+  "pge:22813": {
+   "alt": "1240",
+   "lat": -18.9587,
+   "lon": 46.6944,
+   "name": "Pente ecole Analavory",
+   "stations": []
+  },
+  "pge:22814": {
+   "alt": "1387",
+   "lat": -22.0976,
+   "lon": 46.7865,
+   "name": "Cam\u00e9l\u00e9on",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 19,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 19
+ }
+}

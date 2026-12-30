@@ -1,0 +1,35 @@
+{
+ "bbox": {
+  "max_lat": -0.249,
+  "max_lon": 30.5468,
+  "min_lat": -0.3039,
+  "min_lon": 30.496
+ },
+ "country": "ug",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:17641": {
+   "alt": "1966",
+   "lat": -0.269,
+   "lon": 30.516,
+   "name": "Isingero; Felix and Robert's place",
+   "stations": []
+  },
+  "pge:17641-lz": {
+   "alt": "1478",
+   "lat": -0.2839,
+   "lon": 30.5268,
+   "name": "Isingero; Felix and Robert's place Landing",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 2,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 2
+ }
+}

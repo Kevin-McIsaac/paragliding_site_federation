@@ -1,0 +1,35 @@
+{
+ "bbox": {
+  "max_lat": -26.2327,
+  "max_lon": 31.1492,
+  "min_lat": -26.2752,
+  "min_lon": 31.1088
+ },
+ "country": "sz",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:6141": {
+   "alt": "1389",
+   "lat": -26.2527,
+   "lon": 31.1292,
+   "name": "Snake Hill",
+   "stations": []
+  },
+  "pge:6141-lz": {
+   "alt": "1388",
+   "lat": -26.2552,
+   "lon": 31.1288,
+   "name": "Snake Hill Landing",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 2,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 2
+ }
+}

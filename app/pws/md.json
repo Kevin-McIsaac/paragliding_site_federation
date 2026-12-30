@@ -1,0 +1,111 @@
+{
+ "bbox": {
+  "max_lat": 47.3705,
+  "max_lon": 29.1295,
+  "min_lat": 47.3304,
+  "min_lon": 29.0895
+ },
+ "country": "md",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10137": {
+   "alt": "125",
+   "lat": 46.7758,
+   "lon": 28.2138,
+   "name": "Roghi",
+   "stations": []
+  },
+  "pge:10137-lz": {
+   "alt": "62",
+   "lat": 46.782,
+   "lon": 28.1996,
+   "name": "Roghi Landing",
+   "stations": []
+  },
+  "pge:10501": {
+   "alt": "113",
+   "lat": 47.3352,
+   "lon": 29.1665,
+   "name": "Rogi - Dachi",
+   "stations": [
+    {
+     "distance_m": 4615,
+     "id": "IMOLOV2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10501-lz": {
+   "alt": "124",
+   "lat": 47.335,
+   "lon": 29.1682,
+   "name": "Rogi - Dachi Landing",
+   "stations": [
+    {
+     "distance_m": 4742,
+     "id": "IMOLOV2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15547": {
+   "alt": "42",
+   "lat": 47.5687,
+   "lon": 28.5132,
+   "name": "Imasu Negureni",
+   "stations": []
+  },
+  "pge:23314": {
+   "alt": "158",
+   "lat": 46.7851,
+   "lon": 29.287,
+   "name": "Firladeni",
+   "stations": []
+  },
+  "pge:23943": {
+   "alt": "107",
+   "lat": 47.3638,
+   "lon": 29.0769,
+   "name": "Molovata",
+   "stations": [
+    {
+     "distance_m": 2872,
+     "id": "IMOLOV2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23944": {
+   "alt": "124",
+   "lat": 47.3099,
+   "lon": 28.9615,
+   "name": "Trebujeni south",
+   "stations": []
+  },
+  "pge:23945": {
+   "alt": "103",
+   "lat": 47.3087,
+   "lon": 28.9922,
+   "name": "Trebujeni west",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IMOLOV2": {
+   "last_obs_epoch": 1798479360,
+   "lat": 47.35045,
+   "lon": 29.10954,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMOLOV2"
+  }
+ },
+ "stats": {
+  "matched": 3,
+  "sites": 9,
+  "stations": 1,
+  "truncated": 0,
+  "unmatched": 6
+ }
+}

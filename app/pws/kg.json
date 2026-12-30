@@ -1,0 +1,42 @@
+{
+ "bbox": {
+  "max_lat": 42.7468,
+  "max_lon": 74.6236,
+  "min_lat": 42.6607,
+  "min_lon": 74.5759
+ },
+ "country": "kg",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:19757": {
+   "alt": "1488",
+   "lat": 42.7149,
+   "lon": 74.6036,
+   "name": "Chon-Tash",
+   "stations": []
+  },
+  "pge:19757-lz": {
+   "alt": "1222",
+   "lat": 42.7268,
+   "lon": 74.5975,
+   "name": "Chon-Tash Landing",
+   "stations": []
+  },
+  "pge:23948": {
+   "alt": "2311",
+   "lat": 42.6807,
+   "lon": 74.5959,
+   "name": "Tysha",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 3,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 3
+ }
+}

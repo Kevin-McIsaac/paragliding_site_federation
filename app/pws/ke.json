@@ -1,0 +1,84 @@
+{
+ "bbox": {
+  "max_lat": 0.6768,
+  "max_lon": 39.4911,
+  "min_lat": -4.185,
+  "min_lon": 35.4912
+ },
+ "country": "ke",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10620": {
+   "alt": "2344",
+   "lat": 0.6568,
+   "lon": 35.5112,
+   "name": "Kerio Valley",
+   "stations": []
+  },
+  "pge:10620-lz": {
+   "alt": "2344",
+   "lat": 0.6568,
+   "lon": 35.5112,
+   "name": "Kerio Valley Landing",
+   "stations": []
+  },
+  "pge:10763": {
+   "alt": "395",
+   "lat": -4.165,
+   "lon": 39.4711,
+   "name": "Shimba Hills",
+   "stations": []
+  },
+  "pge:11189": {
+   "alt": "1433",
+   "lat": -2.00765,
+   "lon": 37.4585,
+   "name": "Masue Hill",
+   "stations": []
+  },
+  "pge:15653": {
+   "alt": "2037",
+   "lat": -2.13312,
+   "lon": 36.7621,
+   "name": "Ilbisil",
+   "stations": []
+  },
+  "pge:20015": {
+   "alt": "1257",
+   "lat": -3.48027,
+   "lon": 38.3616,
+   "name": "Taita Hills",
+   "stations": []
+  },
+  "pge:7237": {
+   "alt": "2003",
+   "lat": -1.49978,
+   "lon": 37.1844,
+   "name": "Katelembo",
+   "stations": []
+  },
+  "pge:7238": {
+   "alt": "1819",
+   "lat": -2.13,
+   "lon": 37.2392,
+   "name": "Kibini Hill",
+   "stations": []
+  },
+  "pge:7389": {
+   "alt": "2615",
+   "lat": -0.911,
+   "lon": 36.546,
+   "name": "Kijabe",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 9,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 9
+ }
+}

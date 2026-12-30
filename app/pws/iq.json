@@ -1,0 +1,190 @@
+{
+ "bbox": {
+  "max_lat": 35.9721,
+  "max_lon": 45.5075,
+  "min_lat": 35.5119,
+  "min_lon": 44.9355
+ },
+ "country": "iq",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:19253": {
+   "alt": "1477",
+   "lat": 35.5769,
+   "lon": 45.4876,
+   "name": "Goyja",
+   "stations": [
+    {
+     "distance_m": 3045,
+     "id": "IKANIS1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3464,
+     "id": "ISULAY18",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4079,
+     "id": "I90583618",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19253-lz": {
+   "alt": "1051",
+   "lat": 35.572,
+   "lon": 45.4736,
+   "name": "Goyja Landing",
+   "stations": [
+    {
+     "distance_m": 2143,
+     "id": "ISULAY18",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2371,
+     "id": "IKANIS1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2722,
+     "id": "I90583618",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4632,
+     "id": "ISULAY13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19254": {
+   "alt": "1646",
+   "lat": 35.5803,
+   "lon": 45.4959,
+   "name": "Azmar",
+   "stations": [
+    {
+     "distance_m": 3686,
+     "id": "IKANIS1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4295,
+     "id": "ISULAY18",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4905,
+     "id": "I90583618",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19254-lz": {
+   "alt": "1057",
+   "lat": 35.5902,
+   "lon": 45.5224,
+   "name": "Azmar Landing",
+   "stations": []
+  },
+  "pge:19817": {
+   "alt": "834",
+   "lat": 35.9323,
+   "lon": 44.9823,
+   "name": "Dukan - Sarah Mountain",
+   "stations": [
+    {
+     "distance_m": 3271,
+     "id": "ISULAY12",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19817-lz": {
+   "alt": "415",
+   "lat": 35.9172,
+   "lon": 44.9726,
+   "name": "Dukan - Sarah Mountain Landing",
+   "stations": [
+    {
+     "distance_m": 4180,
+     "id": "ISULAY12",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19818": {
+   "alt": "1626",
+   "lat": 37.1168,
+   "lon": 43.4814,
+   "name": "Amedi - Maten Mountain",
+   "stations": []
+  },
+  "pge:19818-lz": {
+   "alt": "896",
+   "lat": 37.0775,
+   "lon": 43.4925,
+   "name": "Amedi - Maten Mountain Landing",
+   "stations": []
+  },
+  "pge:23473": {
+   "alt": "1038",
+   "lat": 36.4983,
+   "lon": 43.4402,
+   "name": "mar matiy",
+   "stations": []
+  }
+ },
+ "stations": {
+  "I90583618": {
+   "last_obs_epoch": 1798439808,
+   "lat": 35.56738,
+   "lon": 45.44405,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/I90583618"
+  },
+  "IKANIS1": {
+   "last_obs_epoch": 1798503040,
+   "lat": 35.55087,
+   "lon": 45.47714,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKANIS1"
+  },
+  "ISULAY12": {
+   "last_obs_epoch": 1798451968,
+   "lat": 35.95214,
+   "lon": 44.95547,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISULAY12"
+  },
+  "ISULAY13": {
+   "last_obs_epoch": 1798494080,
+   "lat": 35.5319,
+   "lon": 45.48746,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISULAY13"
+  },
+  "ISULAY18": {
+   "last_obs_epoch": 1798478720,
+   "lat": 35.55848,
+   "lon": 45.45671,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISULAY18"
+  }
+ },
+ "stats": {
+  "matched": 5,
+  "sites": 9,
+  "stations": 5,
+  "truncated": 0,
+  "unmatched": 4
+ }
+}

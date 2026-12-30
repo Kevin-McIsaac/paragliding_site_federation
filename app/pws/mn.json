@@ -1,0 +1,42 @@
+{
+ "bbox": {
+  "max_lat": 49.3777,
+  "max_lon": 107.162,
+  "min_lat": 47.6876,
+  "min_lon": 91.9825
+ },
+ "country": "mn",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:23474": {
+   "alt": "1817",
+   "lat": 47.8968,
+   "lon": 107.142,
+   "name": "Bayanzurh Mountain",
+   "stations": []
+  },
+  "pge:23788": {
+   "alt": "1228",
+   "lat": 49.3577,
+   "lon": 93.1216,
+   "name": "Sugar take off",
+   "stations": []
+  },
+  "pge:23923": {
+   "alt": "1449",
+   "lat": 47.7076,
+   "lon": 92.0025,
+   "name": "JoMo Takeoff",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 3,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 3
+ }
+}

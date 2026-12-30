@@ -1,0 +1,287 @@
+{
+ "bbox": {
+  "max_lat": 22.5452,
+  "max_lon": 114.351,
+  "min_lat": 22.2226,
+  "min_lon": 113.9611
+ },
+ "country": "hk",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:12139": {
+   "alt": "131",
+   "lat": 22.3702,
+   "lon": 114.374,
+   "name": "Long Ke Wan",
+   "stations": []
+  },
+  "pge:13564": {
+   "alt": "342",
+   "lat": 22.2437,
+   "lon": 113.951,
+   "name": "Lantau",
+   "stations": [
+    {
+     "distance_m": 3104,
+     "id": "IISLAN30",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15110": {
+   "alt": "112",
+   "lat": 22.6915,
+   "lon": 114.538,
+   "name": "Wingwaging",
+   "stations": []
+  },
+  "pge:9766": {
+   "alt": "500",
+   "lat": 22.5105,
+   "lon": 114.212,
+   "name": "Pat Sin",
+   "stations": [
+    {
+     "distance_m": 2335,
+     "id": "IHONGK91",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3658,
+     "id": "I0000002",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9767": {
+   "alt": "393",
+   "lat": 22.3912,
+   "lon": 114.253,
+   "name": "Ma On Shan",
+   "stations": [
+    {
+     "distance_m": 3419,
+     "id": "IHKKEILI3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3441,
+     "id": "ITAIPO18",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3606,
+     "id": "ISHATI27",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3756,
+     "id": "IHONGK93",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4517,
+     "id": "IHONGK67",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9767-lz": {
+   "alt": "19",
+   "lat": 22.3895,
+   "lon": 114.269,
+   "name": "Ma On Shan Landing",
+   "stations": [
+    {
+     "distance_m": 3258,
+     "id": "ITAIPO18",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3285,
+     "id": "IHKKEILI3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3615,
+     "id": "IHONGK93",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9768": {
+   "alt": "418",
+   "lat": 22.4755,
+   "lon": 114.17,
+   "name": "Cloudy Hills",
+   "stations": [
+    {
+     "distance_m": 1667,
+     "id": "IHONGK28",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1965,
+     "id": "ITAIPO12",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2774,
+     "id": "I0000002",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4887,
+     "id": "ITAIPO22",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9769": {
+   "alt": "409",
+   "lat": 22.4228,
+   "lon": 114.323,
+   "name": "Pak Tam Au",
+   "stations": [
+    {
+     "distance_m": 1741,
+     "id": "IHONGK69",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:9769-lz": {
+   "alt": "18",
+   "lat": 22.4355,
+   "lon": 114.331,
+   "name": "Pak Tam Au Landing",
+   "stations": [
+    {
+     "distance_m": 122,
+     "id": "IHONGK69",
+     "tier": "on-site"
+    }
+   ]
+  },
+  "pge:9770": {
+   "alt": "279",
+   "lat": 22.24,
+   "lon": 114.242,
+   "name": "Shek-O (Dragon's Back)",
+   "stations": []
+  },
+  "pge:9770-lz": {
+   "alt": "2",
+   "lat": 22.2321,
+   "lon": 114.252,
+   "name": "Shek-O (Dragon's Back) Landing",
+   "stations": []
+  }
+ },
+ "stations": {
+  "I0000002": {
+   "last_obs_epoch": 1798501248,
+   "lat": 22.49916,
+   "lon": 114.17857,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/I0000002"
+  },
+  "IHKKEILI3": {
+   "last_obs_epoch": 1798439552,
+   "lat": 22.419,
+   "lon": 114.2672,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHKKEILI3"
+  },
+  "IHONGK28": {
+   "last_obs_epoch": 1798467840,
+   "lat": 22.4637,
+   "lon": 114.16,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHONGK28"
+  },
+  "IHONGK67": {
+   "last_obs_epoch": 1798500224,
+   "lat": 22.43,
+   "lon": 114.24,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHONGK67"
+  },
+  "IHONGK69": {
+   "last_obs_epoch": 1798470016,
+   "lat": 22.4366,
+   "lon": 114.331,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHONGK69"
+  },
+  "IHONGK91": {
+   "last_obs_epoch": 1798471424,
+   "lat": 22.52518,
+   "lon": 114.19575,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHONGK91"
+  },
+  "IHONGK93": {
+   "last_obs_epoch": 1798423296,
+   "lat": 22.422,
+   "lon": 114.268,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHONGK93"
+  },
+  "IISLAN30": {
+   "last_obs_epoch": 1798448256,
+   "lat": 22.24261,
+   "lon": 113.98114,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IISLAN30"
+  },
+  "ISHATI27": {
+   "last_obs_epoch": 1798432384,
+   "lat": 22.408,
+   "lon": 114.223,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISHATI27"
+  },
+  "ITAIPO12": {
+   "last_obs_epoch": 1782226176,
+   "lat": 22.46922,
+   "lon": 114.15212,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/ITAIPO12"
+  },
+  "ITAIPO18": {
+   "last_obs_epoch": 1798447104,
+   "lat": 22.41879,
+   "lon": 114.26816,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITAIPO18"
+  },
+  "ITAIPO22": {
+   "last_obs_epoch": 1798478208,
+   "lat": 22.43195,
+   "lon": 114.16357,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITAIPO22"
+  }
+ },
+ "stats": {
+  "matched": 7,
+  "sites": 11,
+  "stations": 12,
+  "truncated": 0,
+  "unmatched": 4
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "bbox": {
+  "max_lat": -2.5974,
+  "max_lon": 38.3002,
+  "min_lat": -8.8972,
+  "min_lon": 33.3486
+ },
+ "country": "tz",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:14289": {
+   "alt": "2496",
+   "lat": -2.87275,
+   "lon": 35.9556,
+   "name": "Kerimasi Crater",
+   "stations": []
+  },
+  "pge:14437": {
+   "alt": "2432",
+   "lat": -8.83103,
+   "lon": 33.5418,
+   "name": "World's en View",
+   "stations": []
+  },
+  "pge:14437-lz": {
+   "alt": "1750",
+   "lat": -8.87717,
+   "lon": 33.5469,
+   "name": "World's en View Landing",
+   "stations": []
+  },
+  "pge:17144": {
+   "alt": "1882",
+   "lat": -2.841,
+   "lon": 37.148,
+   "name": "Ol'molog",
+   "stations": []
+  },
+  "pge:17296": {
+   "alt": "1486",
+   "lat": -3.79272,
+   "lon": 35.6757,
+   "name": "Manyara South",
+   "stations": []
+  },
+  "pge:17324": {
+   "alt": "1689",
+   "lat": -2.77018,
+   "lon": 35.9365,
+   "name": "Lengai Volcano SE",
+   "stations": []
+  },
+  "pge:17325": {
+   "alt": "1016",
+   "lat": -2.61737,
+   "lon": 35.8675,
+   "name": "Engare Sero",
+   "stations": []
+  },
+  "pge:17332": {
+   "alt": "1498",
+   "lat": -3.4427,
+   "lon": 36.6043,
+   "name": "Ol-joro",
+   "stations": []
+  },
+  "pge:20487": {
+   "alt": "5725",
+   "lat": -3.07963,
+   "lon": 37.3624,
+   "name": "Kilimanjaro Stella Point",
+   "stations": []
+  },
+  "pge:22280": {
+   "alt": "2819",
+   "lat": -8.83996,
+   "lon": 33.3686,
+   "name": "Mount Mbeya",
+   "stations": []
+  },
+  "pge:22281": {
+   "alt": "2594",
+   "lat": -8.86171,
+   "lon": 33.4256,
+   "name": "Mbeya Cross",
+   "stations": []
+  },
+  "pge:6606": {
+   "alt": "986",
+   "lat": -4.83787,
+   "lon": 38.2802,
+   "name": "Usambara ridge",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 12,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 12
+ }
+}

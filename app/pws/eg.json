@@ -1,0 +1,28 @@
+{
+ "bbox": {
+  "max_lat": 29.4884,
+  "max_lon": 32.4192,
+  "min_lat": 29.4484,
+  "min_lon": 32.3792
+ },
+ "country": "eg",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:22462": {
+   "alt": "751",
+   "lat": 29.4684,
+   "lon": 32.3992,
+   "name": "Galala 1 Ain soukhna",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 1,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 1
+ }
+}

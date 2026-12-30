@@ -1,0 +1,147 @@
+{
+ "bbox": {
+  "max_lat": 42.136,
+  "max_lon": 20.8338,
+  "min_lat": 40.136,
+  "min_lon": 19.4632
+ },
+ "country": "al",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10597": {
+   "alt": "687",
+   "lat": 40.4103,
+   "lon": 19.5073,
+   "name": "Kanine",
+   "stations": []
+  },
+  "pge:10597-lz": {
+   "alt": "1",
+   "lat": 40.4188,
+   "lon": 19.4861,
+   "name": "Kanine Landing",
+   "stations": []
+  },
+  "pge:11442": {
+   "alt": "700",
+   "lat": 40.3732,
+   "lon": 19.5331,
+   "name": "Eagles-Sky",
+   "stations": []
+  },
+  "pge:11442-lz": {
+   "alt": "11",
+   "lat": 40.3724,
+   "lon": 19.4832,
+   "name": "Eagles-Sky Landing",
+   "stations": []
+  },
+  "pge:12960": {
+   "alt": "33",
+   "lat": 40.1598,
+   "lon": 19.6034,
+   "name": "Drymades beach",
+   "stations": []
+  },
+  "pge:13095": {
+   "alt": "1038",
+   "lat": 41.3692,
+   "lon": 19.9039,
+   "name": "Dajti",
+   "stations": []
+  },
+  "pge:13095-lz": {
+   "alt": "194",
+   "lat": 41.3702,
+   "lon": 19.8604,
+   "name": "Dajti Landing",
+   "stations": []
+  },
+  "pge:13097": {
+   "alt": "899",
+   "lat": 40.1884,
+   "lon": 19.5993,
+   "name": "Dhermi",
+   "stations": []
+  },
+  "pge:13097-lz": {
+   "alt": "3",
+   "lat": 40.156,
+   "lon": 19.6089,
+   "name": "Dhermi Landing",
+   "stations": []
+  },
+  "pge:13098": {
+   "alt": "1344",
+   "lat": 40.1988,
+   "lon": 19.5727,
+   "name": "Llogara Antenna",
+   "stations": []
+  },
+  "pge:13098-lz": {
+   "alt": "2",
+   "lat": 40.156,
+   "lon": 19.6086,
+   "name": "Llogara Antenna Landing",
+   "stations": []
+  },
+  "pge:13962": {
+   "alt": "845",
+   "lat": 42.116,
+   "lon": 20.3927,
+   "name": "Pusi Thate",
+   "stations": []
+  },
+  "pge:15448": {
+   "alt": "1343",
+   "lat": 40.6106,
+   "lon": 20.8138,
+   "name": "korca take off",
+   "stations": []
+  },
+  "pge:15448-lz": {
+   "alt": "1070",
+   "lat": 40.6168,
+   "lon": 20.8065,
+   "name": "korca take off Landing",
+   "stations": []
+  },
+  "pge:22932": {
+   "alt": "883",
+   "lat": 40.1726,
+   "lon": 20.1696,
+   "name": "Gjirokastra",
+   "stations": []
+  },
+  "pge:22933": {
+   "alt": "919",
+   "lat": 40.1687,
+   "lon": 20.1706,
+   "name": "Gjirokastra",
+   "stations": []
+  },
+  "pge:23811": {
+   "alt": "3",
+   "lat": 40.1713,
+   "lon": 19.5817,
+   "name": "Landeplatz",
+   "stations": []
+  },
+  "pge:23812": {
+   "alt": "2337",
+   "lat": 40.637,
+   "lon": 20.1596,
+   "name": "Morgen Tomorr 2400m",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 18,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 18
+ }
+}

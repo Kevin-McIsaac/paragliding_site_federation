@@ -1,0 +1,2247 @@
+{
+ "bbox": {
+  "max_lat": 39.2551,
+  "max_lon": 61.1943,
+  "min_lat": 25.1429,
+  "min_lon": 44.4243
+ },
+ "country": "ir",
+ "generated_utc": "2026-12-21T00:30:50Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10186": {
+   "alt": "2320",
+   "lat": 35.8076,
+   "lon": 51.2851,
+   "name": "shahran (peak)",
+   "stations": []
+  },
+  "pge:10186-lz": {
+   "alt": "1565",
+   "lat": 35.7778,
+   "lon": 51.3011,
+   "name": "shahran (peak) Landing",
+   "stations": []
+  },
+  "pge:10417": {
+   "alt": "2198",
+   "lat": 35.863,
+   "lon": 51.0227,
+   "name": "Azimiye East",
+   "stations": []
+  },
+  "pge:10417-lz": {
+   "alt": "1403",
+   "lat": 35.8508,
+   "lon": 50.9899,
+   "name": "Tehran Art University",
+   "stations": []
+  },
+  "pge:10448": {
+   "alt": "3933",
+   "lat": 35.8841,
+   "lon": 51.4191,
+   "name": "Tochal",
+   "stations": []
+  },
+  "pge:10448-lz": {
+   "alt": "1785",
+   "lat": 35.8216,
+   "lon": 51.4309,
+   "name": "Tochal Landing",
+   "stations": []
+  },
+  "pge:10463": {
+   "alt": "2281",
+   "lat": 36.2903,
+   "lon": 52.1867,
+   "name": "Turan Kala",
+   "stations": []
+  },
+  "pge:10463-lz": {
+   "alt": "",
+   "lat": 36.5786,
+   "lon": 52.0107,
+   "name": "Turan Kala Landing",
+   "stations": []
+  },
+  "pge:10464": {
+   "alt": "1900",
+   "lat": 36.412,
+   "lon": 51.9755,
+   "name": "Surdar",
+   "stations": []
+  },
+  "pge:10464-lz": {
+   "alt": "46",
+   "lat": 36.5145,
+   "lon": 51.9779,
+   "name": "Surdar Landing",
+   "stations": []
+  },
+  "pge:10522": {
+   "alt": "819",
+   "lat": 36.9414,
+   "lon": 55.1347,
+   "name": "Ramian_1",
+   "stations": []
+  },
+  "pge:10522-lz": {
+   "alt": "464",
+   "lat": 36.935,
+   "lon": 55.1232,
+   "name": "Ramian_1 Landing",
+   "stations": []
+  },
+  "pge:10576": {
+   "alt": "2659",
+   "lat": 32.3438,
+   "lon": 51.0415,
+   "name": "gardaneh rokh",
+   "stations": []
+  },
+  "pge:10576-lz": {
+   "alt": "2112",
+   "lat": 32.3508,
+   "lon": 51.057,
+   "name": "gardaneh rokh Landing",
+   "stations": []
+  },
+  "pge:11002": {
+   "alt": "2612",
+   "lat": 37.9803,
+   "lon": 46.6375,
+   "name": "Tak Alti",
+   "stations": []
+  },
+  "pge:11002-lz": {
+   "alt": "1825",
+   "lat": 37.9653,
+   "lon": 46.6089,
+   "name": "Tak Alti Landing",
+   "stations": []
+  },
+  "pge:11004": {
+   "alt": "2250",
+   "lat": 37.6759,
+   "lon": 45.9721,
+   "name": "Azarshahr",
+   "stations": []
+  },
+  "pge:11004-lz": {
+   "alt": "1769",
+   "lat": 37.6615,
+   "lon": 45.9624,
+   "name": "Azarshahr Landing",
+   "stations": []
+  },
+  "pge:11006": {
+   "alt": "1910",
+   "lat": 36.8033,
+   "lon": 48.8705,
+   "name": "tarom #1 site(ya ali)",
+   "stations": []
+  },
+  "pge:11006-lz": {
+   "alt": "550",
+   "lat": 36.8255,
+   "lon": 48.938,
+   "name": "tarom #1 site(ya ali) Landing",
+   "stations": []
+  },
+  "pge:11011": {
+   "alt": "1411",
+   "lat": 36.8102,
+   "lon": 48.8912,
+   "name": "tarom #2 site(ya zahra)",
+   "stations": []
+  },
+  "pge:11011-lz": {
+   "alt": "558",
+   "lat": 36.8253,
+   "lon": 48.9377,
+   "name": "tarom #2 site(ya zahra) Landing",
+   "stations": []
+  },
+  "pge:11012": {
+   "alt": "1074",
+   "lat": 36.8108,
+   "lon": 48.912,
+   "name": "tarom #3site(ya hoseyn)",
+   "stations": []
+  },
+  "pge:11012-lz": {
+   "alt": "558",
+   "lat": 36.8254,
+   "lon": 48.9377,
+   "name": "tarom #3site(ya hoseyn) Landing",
+   "stations": []
+  },
+  "pge:11014": {
+   "alt": "2107",
+   "lat": 36.7138,
+   "lon": 48.5323,
+   "name": "Gavazang",
+   "stations": []
+  },
+  "pge:11014-lz": {
+   "alt": "1835",
+   "lat": 36.7126,
+   "lon": 48.5231,
+   "name": "Gavazang Landing",
+   "stations": []
+  },
+  "pge:11015": {
+   "alt": "1985",
+   "lat": 36.5973,
+   "lon": 48.5146,
+   "name": "Ghare Tape",
+   "stations": []
+  },
+  "pge:11015-lz": {
+   "alt": "1884",
+   "lat": 36.5943,
+   "lon": 48.5116,
+   "name": "Ghare Tape Landing",
+   "stations": []
+  },
+  "pge:11017": {
+   "alt": "2129",
+   "lat": 36.875,
+   "lon": 48.7388,
+   "name": "Zarni",
+   "stations": []
+  },
+  "pge:11017-lz": {
+   "alt": "664",
+   "lat": 36.9207,
+   "lon": 48.7965,
+   "name": "Zarni Landing",
+   "stations": []
+  },
+  "pge:11021": {
+   "alt": "1923",
+   "lat": 38.025,
+   "lon": 46.6163,
+   "name": "Estiar",
+   "stations": []
+  },
+  "pge:11021-lz": {
+   "alt": "1727",
+   "lat": 38.0289,
+   "lon": 46.5975,
+   "name": "Estiar Landing",
+   "stations": []
+  },
+  "pge:11023": {
+   "alt": "1534",
+   "lat": 38.0415,
+   "lon": 46.362,
+   "name": "Practice Site",
+   "stations": []
+  },
+  "pge:11023-lz": {
+   "alt": "1534",
+   "lat": 38.0415,
+   "lon": 46.362,
+   "name": "Practice Site Landing",
+   "stations": []
+  },
+  "pge:11032": {
+   "alt": "1653",
+   "lat": 27.4,
+   "lon": 56.1808,
+   "name": "Geno Takavar",
+   "stations": []
+  },
+  "pge:11032-lz": {
+   "alt": "308",
+   "lat": 27.3498,
+   "lon": 56.1541,
+   "name": "Geno Landing Site",
+   "stations": []
+  },
+  "pge:11247": {
+   "alt": "2124",
+   "lat": 36.3023,
+   "lon": 49.2327,
+   "name": "Veystan",
+   "stations": []
+  },
+  "pge:11247-lz": {
+   "alt": "1804",
+   "lat": 36.2852,
+   "lon": 49.2425,
+   "name": "Veystan Landing",
+   "stations": []
+  },
+  "pge:11446": {
+   "alt": "2534",
+   "lat": 36.1806,
+   "lon": 59.1161,
+   "name": "Darrud",
+   "stations": []
+  },
+  "pge:11446-lz": {
+   "alt": "1512",
+   "lat": 36.154,
+   "lon": 59.0694,
+   "name": "Darrud Landing",
+   "stations": []
+  },
+  "pge:11448": {
+   "alt": "2492",
+   "lat": 36.5573,
+   "lon": 48.4278,
+   "name": "Zayandor",
+   "stations": []
+  },
+  "pge:11448-lz": {
+   "alt": "1860",
+   "lat": 36.5932,
+   "lon": 48.4233,
+   "name": "Zayandor Landing",
+   "stations": []
+  },
+  "pge:11460": {
+   "alt": "2690",
+   "lat": 32.3428,
+   "lon": 51.0367,
+   "name": "Rokh - south",
+   "stations": []
+  },
+  "pge:11460-lz": {
+   "alt": "2237",
+   "lat": 32.3253,
+   "lon": 51.0333,
+   "name": "Rokh - south Landing",
+   "stations": []
+  },
+  "pge:11461": {
+   "alt": "2601",
+   "lat": 36.7027,
+   "lon": 48.7136,
+   "name": "Dastjerd",
+   "stations": []
+  },
+  "pge:11461-lz": {
+   "alt": "1929",
+   "lat": 36.6507,
+   "lon": 48.7209,
+   "name": "Dastjerd Landing",
+   "stations": []
+  },
+  "pge:11462": {
+   "alt": "2294",
+   "lat": 36.7925,
+   "lon": 48.8074,
+   "name": "Ghale",
+   "stations": []
+  },
+  "pge:11462-lz": {
+   "alt": "382",
+   "lat": 36.8774,
+   "lon": 48.9455,
+   "name": "Ghale Landing",
+   "stations": []
+  },
+  "pge:11489": {
+   "alt": "2934",
+   "lat": 37.3949,
+   "lon": 44.8084,
+   "name": "khalil",
+   "stations": []
+  },
+  "pge:11489-lz": {
+   "alt": "1567",
+   "lat": 37.4242,
+   "lon": 44.8795,
+   "name": "khalil Landing",
+   "stations": []
+  },
+  "pge:14484": {
+   "alt": "2002",
+   "lat": 38.043,
+   "lon": 45.1013,
+   "name": "bari",
+   "stations": []
+  },
+  "pge:14484-lz": {
+   "alt": "1467",
+   "lat": 38.0432,
+   "lon": 45.1304,
+   "name": "bari Landing",
+   "stations": []
+  },
+  "pge:14495": {
+   "alt": "1397",
+   "lat": 37.6204,
+   "lon": 45.1562,
+   "name": "faze 2",
+   "stations": []
+  },
+  "pge:14495-lz": {
+   "alt": "1310",
+   "lat": 37.6176,
+   "lon": 45.158,
+   "name": "faze 2 Landing",
+   "stations": []
+  },
+  "pge:15329": {
+   "alt": "2534",
+   "lat": 29.6688,
+   "lon": 52.4211,
+   "name": "Derak",
+   "stations": []
+  },
+  "pge:15329-lz": {
+   "alt": "1638",
+   "lat": 29.6625,
+   "lon": 52.4525,
+   "name": "Derak Landing",
+   "stations": []
+  },
+  "pge:15444": {
+   "alt": "2538",
+   "lat": 29.5792,
+   "lon": 51.9202,
+   "name": "Kotal kazeroun",
+   "stations": []
+  },
+  "pge:15444-lz": {
+   "alt": "1327",
+   "lat": 29.5581,
+   "lon": 51.8861,
+   "name": "Kotal kazeroun Landing",
+   "stations": []
+  },
+  "pge:15539": {
+   "alt": "2605",
+   "lat": 32.2447,
+   "lon": 51.2036,
+   "name": "Farshid-1 Eagle Roost",
+   "stations": []
+  },
+  "pge:15539-lz": {
+   "alt": "2140",
+   "lat": 32.2575,
+   "lon": 51.215,
+   "name": "Farshid-1 Eagle Roost Landing",
+   "stations": []
+  },
+  "pge:15540": {
+   "alt": "2380",
+   "lat": 32.2489,
+   "lon": 51.2108,
+   "name": "Farshid-2 Eagle Eyes",
+   "stations": []
+  },
+  "pge:15541": {
+   "alt": "2550",
+   "lat": 32.2278,
+   "lon": 51.175,
+   "name": "Farshid-3 Eagle Fly",
+   "stations": []
+  },
+  "pge:15541-lz": {
+   "alt": "2266",
+   "lat": 32.2203,
+   "lon": 51.1544,
+   "name": "Farshid-3 Eagle Fly Landing",
+   "stations": []
+  },
+  "pge:15603": {
+   "alt": "2934",
+   "lat": 37.3953,
+   "lon": 44.8082,
+   "name": "koohe khalil",
+   "stations": []
+  },
+  "pge:15876": {
+   "alt": "1835",
+   "lat": 36.3676,
+   "lon": 50.0872,
+   "name": "Qazvin Blue Sky",
+   "stations": []
+  },
+  "pge:15876-lz": {
+   "alt": "1485",
+   "lat": 36.3584,
+   "lon": 50.0821,
+   "name": "Qazvin Blue Sky Landing",
+   "stations": []
+  },
+  "pge:15917": {
+   "alt": "1177",
+   "lat": 37.094,
+   "lon": 55.5633,
+   "name": "Tarseh",
+   "stations": []
+  },
+  "pge:15917-lz": {
+   "alt": "911",
+   "lat": 37.0968,
+   "lon": 55.5507,
+   "name": "Tarseh Landing",
+   "stations": []
+  },
+  "pge:15923": {
+   "alt": "1907",
+   "lat": 29.8068,
+   "lon": 52.4599,
+   "name": "250m sadra",
+   "stations": []
+  },
+  "pge:15923-lz": {
+   "alt": "1759",
+   "lat": 29.7957,
+   "lon": 52.4495,
+   "name": "250m sadra Landing",
+   "stations": []
+  },
+  "pge:15984": {
+   "alt": "2272",
+   "lat": 31.3638,
+   "lon": 50.1735,
+   "name": "Seydun",
+   "stations": []
+  },
+  "pge:15984-lz": {
+   "alt": "930",
+   "lat": 31.368,
+   "lon": 50.0746,
+   "name": "Seydun Landing",
+   "stations": []
+  },
+  "pge:16054": {
+   "alt": "1701",
+   "lat": 34.5072,
+   "lon": 46.8644,
+   "name": "Vays",
+   "stations": []
+  },
+  "pge:16054-lz": {
+   "alt": "1322",
+   "lat": 34.5044,
+   "lon": 46.8489,
+   "name": "Vays Landing",
+   "stations": []
+  },
+  "pge:16055": {
+   "alt": "1790",
+   "lat": 34.2698,
+   "lon": 47.0359,
+   "name": "Sarab Ghambar",
+   "stations": []
+  },
+  "pge:16055-lz": {
+   "alt": "1518",
+   "lat": 34.2692,
+   "lon": 47.0473,
+   "name": "Sarab Ghambar Landing",
+   "stations": []
+  },
+  "pge:16056": {
+   "alt": "1922",
+   "lat": 33.9583,
+   "lon": 46.3623,
+   "name": "Ghalajeh",
+   "stations": []
+  },
+  "pge:16056-lz": {
+   "alt": "1298",
+   "lat": 33.9253,
+   "lon": 46.357,
+   "name": "Ghalajeh Landing",
+   "stations": []
+  },
+  "pge:16057": {
+   "alt": "2576",
+   "lat": 35.2758,
+   "lon": 46.1773,
+   "name": "Tatah",
+   "stations": []
+  },
+  "pge:16057-lz": {
+   "alt": "1391",
+   "lat": 35.3697,
+   "lon": 46.1402,
+   "name": "Tatah Landing",
+   "stations": []
+  },
+  "pge:16067": {
+   "alt": "1995",
+   "lat": 31.1564,
+   "lon": 52.6685,
+   "name": "milky way",
+   "stations": []
+  },
+  "pge:16067-lz": {
+   "alt": "2496",
+   "lat": 30.4487,
+   "lon": 53.4375,
+   "name": "milky way Landing",
+   "stations": []
+  },
+  "pge:16078": {
+   "alt": "2264",
+   "lat": 34.9359,
+   "lon": 46.993,
+   "name": "Gavoshan Dam",
+   "stations": []
+  },
+  "pge:16078-lz": {
+   "alt": "1544",
+   "lat": 34.9593,
+   "lon": 47.0038,
+   "name": "Gavoshan Dam Landing",
+   "stations": []
+  },
+  "pge:16096": {
+   "alt": "1470",
+   "lat": 36.4395,
+   "lon": 51.8594,
+   "name": "Road Kodir",
+   "stations": []
+  },
+  "pge:16096-lz": {
+   "alt": "535",
+   "lat": 36.4405,
+   "lon": 51.9035,
+   "name": "Road Kodir Landing",
+   "stations": []
+  },
+  "pge:16112": {
+   "alt": "2086",
+   "lat": 35.7777,
+   "lon": 51.1503,
+   "name": "Vard Avard",
+   "stations": []
+  },
+  "pge:16112-lz": {
+   "alt": "1274",
+   "lat": 35.7463,
+   "lon": 51.1592,
+   "name": "Vard Avard Landing",
+   "stations": []
+  },
+  "pge:16118": {
+   "alt": "1931",
+   "lat": 30.0614,
+   "lon": 57.1317,
+   "name": "Joupar",
+   "stations": []
+  },
+  "pge:16118-lz": {
+   "alt": "1857",
+   "lat": 30.0645,
+   "lon": 57.131,
+   "name": "Joupar Landing",
+   "stations": []
+  },
+  "pge:17061": {
+   "alt": "1249",
+   "lat": 36.9349,
+   "lon": 55.1547,
+   "name": "Ramian_Al Hadi",
+   "stations": []
+  },
+  "pge:17062": {
+   "alt": "1206",
+   "lat": 36.9209,
+   "lon": 55.1039,
+   "name": "Ramian_Pa Qale",
+   "stations": []
+  },
+  "pge:17063": {
+   "alt": "2281",
+   "lat": 36.6699,
+   "lon": 54.1501,
+   "name": "Kordkuy_Derazno",
+   "stations": []
+  },
+  "pge:17063-lz": {
+   "alt": "47",
+   "lat": 36.7697,
+   "lon": 54.1272,
+   "name": "Kordkuy_Derazno Landing",
+   "stations": []
+  },
+  "pge:17064": {
+   "alt": "873",
+   "lat": 36.9408,
+   "lon": 55.138,
+   "name": "Ramian_2",
+   "stations": []
+  },
+  "pge:17065": {
+   "alt": "1064",
+   "lat": 36.9397,
+   "lon": 55.1463,
+   "name": "Ramian_3",
+   "stations": []
+  },
+  "pge:17075": {
+   "alt": "30",
+   "lat": 37.2477,
+   "lon": 55.1009,
+   "name": "AirPort1 Digche (Gonbad)",
+   "stations": []
+  },
+  "pge:17075-lz": {
+   "alt": "30",
+   "lat": 37.2445,
+   "lon": 55.0908,
+   "name": "AirPort1 Digche (Gonbad) Landing",
+   "stations": []
+  },
+  "pge:17077": {
+   "alt": "66",
+   "lat": 37.2006,
+   "lon": 55.2734,
+   "name": "AirPort2 Pashmak (Gonbad)",
+   "stations": []
+  },
+  "pge:17077-lz": {
+   "alt": "65",
+   "lat": 37.2013,
+   "lon": 55.2641,
+   "name": "AirPort2 Pashmak (Gonbad) Landing",
+   "stations": []
+  },
+  "pge:17117": {
+   "alt": "1233",
+   "lat": 31.5677,
+   "lon": 49.9484,
+   "name": "Bagh Malek",
+   "stations": []
+  },
+  "pge:17117-lz": {
+   "alt": "856",
+   "lat": 31.545,
+   "lon": 49.936,
+   "name": "Bagh Malek Landing",
+   "stations": []
+  },
+  "pge:17518": {
+   "alt": "410",
+   "lat": 32.3119,
+   "lon": 48.7929,
+   "name": "Shahid Safabakhsh Gotvand",
+   "stations": []
+  },
+  "pge:17849": {
+   "alt": "2250",
+   "lat": 35.3027,
+   "lon": 46.9547,
+   "name": "Abidar 2",
+   "stations": []
+  },
+  "pge:17849-lz": {
+   "alt": "1470",
+   "lat": 35.3314,
+   "lon": 46.9676,
+   "name": "Abidar 2 Landing",
+   "stations": []
+  },
+  "pge:17850": {
+   "alt": "2522",
+   "lat": 35.3143,
+   "lon": 46.925,
+   "name": "ABIDAR 1",
+   "stations": []
+  },
+  "pge:17850-lz": {
+   "alt": "1470",
+   "lat": 35.3305,
+   "lon": 46.9661,
+   "name": "ABIDAR 1 Landing",
+   "stations": []
+  },
+  "pge:18174": {
+   "alt": "477",
+   "lat": 36.0,
+   "lon": 45.0,
+   "name": "yedi gez",
+   "stations": []
+  },
+  "pge:18174-lz": {
+   "alt": "477",
+   "lat": 36.0,
+   "lon": 45.0,
+   "name": "yedi gez Landing",
+   "stations": []
+  },
+  "pge:18181": {
+   "alt": "649",
+   "lat": 27.3622,
+   "lon": 56.1628,
+   "name": "Geno Navy",
+   "stations": []
+  },
+  "pge:18181-lz": {
+   "alt": "308",
+   "lat": 27.3498,
+   "lon": 56.1542,
+   "name": "Geno Land",
+   "stations": []
+  },
+  "pge:18692": {
+   "alt": "1372",
+   "lat": 36.4396,
+   "lon": 50.2714,
+   "name": "Herif",
+   "stations": []
+  },
+  "pge:18692-lz": {
+   "alt": "1108",
+   "lat": 36.4493,
+   "lon": 50.2692,
+   "name": "Herif Landing",
+   "stations": []
+  },
+  "pge:18693": {
+   "alt": "1266",
+   "lat": 36.0316,
+   "lon": 50.5557,
+   "name": "Abyek",
+   "stations": []
+  },
+  "pge:18693-lz": {
+   "alt": "1243",
+   "lat": 36.0299,
+   "lon": 50.5553,
+   "name": "Abyek Landing",
+   "stations": []
+  },
+  "pge:18834": {
+   "alt": "2659",
+   "lat": 29.1775,
+   "lon": 53.5888,
+   "name": "Kharman Kooh",
+   "stations": []
+  },
+  "pge:18834-lz": {
+   "alt": "1514",
+   "lat": 29.1323,
+   "lon": 53.6199,
+   "name": "Kharman Kooh Landing",
+   "stations": []
+  },
+  "pge:18836": {
+   "alt": "2074",
+   "lat": 29.2273,
+   "lon": 52.9326,
+   "name": "shekooh",
+   "stations": []
+  },
+  "pge:18836-lz": {
+   "alt": "1522",
+   "lat": 29.2318,
+   "lon": 52.951,
+   "name": "shekooh Landing",
+   "stations": []
+  },
+  "pge:18877": {
+   "alt": "1041",
+   "lat": 36.1959,
+   "lon": 53.2612,
+   "name": "Farim",
+   "stations": []
+  },
+  "pge:18877-lz": {
+   "alt": "721",
+   "lat": 36.1818,
+   "lon": 53.2632,
+   "name": "Farim Landing",
+   "stations": []
+  },
+  "pge:18880": {
+   "alt": "1494",
+   "lat": 28.8382,
+   "lon": 53.7325,
+   "name": "Fasa Fly",
+   "stations": []
+  },
+  "pge:18880-lz": {
+   "alt": "1261",
+   "lat": 28.8456,
+   "lon": 53.7288,
+   "name": "Fasa Fly Landing",
+   "stations": []
+  },
+  "pge:19198": {
+   "alt": "2398",
+   "lat": 38.3383,
+   "lon": 47.7101,
+   "name": "ardabi-meshkin-savalan-goy dag",
+   "stations": []
+  },
+  "pge:19198-lz": {
+   "alt": "1583",
+   "lat": 38.3687,
+   "lon": 47.675,
+   "name": "ardabi-meshkin-savalan-goy dag Landing",
+   "stations": []
+  },
+  "pge:19199": {
+   "alt": "3925",
+   "lat": 38.2376,
+   "lon": 47.8394,
+   "name": "ardabil-savalan-alvares",
+   "stations": []
+  },
+  "pge:19199-lz": {
+   "alt": "1669",
+   "lat": 38.1503,
+   "lon": 48.0717,
+   "name": "ardabil-savalan-alvares Landing",
+   "stations": []
+  },
+  "pge:19200": {
+   "alt": "2104",
+   "lat": 38.2897,
+   "lon": 48.0341,
+   "name": "sardabe",
+   "stations": []
+  },
+  "pge:19202": {
+   "alt": "2401",
+   "lat": 38.3386,
+   "lon": 47.7107,
+   "name": "ardabil-meshkin-goy dag",
+   "stations": []
+  },
+  "pge:19202-lz": {
+   "alt": "1586",
+   "lat": 38.3679,
+   "lon": 47.6756,
+   "name": "ardabil-meshkin-goy dag Landing",
+   "stations": []
+  },
+  "pge:19203": {
+   "alt": "1692",
+   "lat": 38.4238,
+   "lon": 48.5729,
+   "name": "ardabil-gardane heyran",
+   "stations": []
+  },
+  "pge:19203-lz": {
+   "alt": "945",
+   "lat": 38.4029,
+   "lon": 48.6026,
+   "name": "ardabil-gardane heyran Landing",
+   "stations": []
+  },
+  "pge:19205": {
+   "alt": "2918",
+   "lat": 38.2202,
+   "lon": 47.542,
+   "name": "ardabil-meshkin-samanlu",
+   "stations": []
+  },
+  "pge:19205-lz": {
+   "alt": "1500",
+   "lat": 38.3352,
+   "lon": 47.571,
+   "name": "ardabil-meshkin-samanlu Landing",
+   "stations": []
+  },
+  "pge:19285": {
+   "alt": "2684",
+   "lat": 32.4499,
+   "lon": 50.1147,
+   "name": "Chelgerd",
+   "stations": []
+  },
+  "pge:19285-lz": {
+   "alt": "2309",
+   "lat": 32.4551,
+   "lon": 50.1289,
+   "name": "Chelgerd Landing",
+   "stations": []
+  },
+  "pge:19291": {
+   "alt": "1815",
+   "lat": 36.9212,
+   "lon": 49.911,
+   "name": "DEYLAMAN",
+   "stations": []
+  },
+  "pge:19291-lz": {
+   "alt": "1633",
+   "lat": 36.9129,
+   "lon": 49.9081,
+   "name": "DEYLAMAN Landing",
+   "stations": []
+  },
+  "pge:19292": {
+   "alt": "371",
+   "lat": 37.1612,
+   "lon": 50.1382,
+   "name": "Abchalaki",
+   "stations": []
+  },
+  "pge:19292-lz": {
+   "alt": "",
+   "lat": 37.1692,
+   "lon": 50.1511,
+   "name": "Abchalaki Landing",
+   "stations": []
+  },
+  "pge:19296": {
+   "alt": "2669",
+   "lat": 36.8885,
+   "lon": 49.703,
+   "name": "Dorfak South",
+   "stations": []
+  },
+  "pge:19296-lz": {
+   "alt": "1392",
+   "lat": 36.8502,
+   "lon": 49.7311,
+   "name": "Dorfak South Landing",
+   "stations": []
+  },
+  "pge:19301": {
+   "alt": "392",
+   "lat": 36.6784,
+   "lon": 53.7173,
+   "name": "Soleyman Tangeh Dam",
+   "stations": []
+  },
+  "pge:19301-lz": {
+   "alt": "5",
+   "lat": 36.7194,
+   "lon": 53.7002,
+   "name": "Soleyman Tangeh Dam Landing",
+   "stations": []
+  },
+  "pge:19304": {
+   "alt": "1610",
+   "lat": 29.9248,
+   "lon": 52.8625,
+   "name": "Marvdasht Paramotor",
+   "stations": []
+  },
+  "pge:19304-lz": {
+   "alt": "1613",
+   "lat": 29.9236,
+   "lon": 52.8584,
+   "name": "Marvdasht Paramotor Landing",
+   "stations": []
+  },
+  "pge:19316": {
+   "alt": "2427",
+   "lat": 29.1612,
+   "lon": 54.0486,
+   "name": "dakal stahban",
+   "stations": []
+  },
+  "pge:19316-lz": {
+   "alt": "1733",
+   "lat": 29.1294,
+   "lon": 54.0641,
+   "name": "dakal stahban Landing",
+   "stations": []
+  },
+  "pge:19319": {
+   "alt": "938",
+   "lat": 36.9321,
+   "lon": 49.4788,
+   "name": "Rostamabad",
+   "stations": []
+  },
+  "pge:19319-lz": {
+   "alt": "128",
+   "lat": 36.9172,
+   "lon": 49.5102,
+   "name": "Rostamabad Landing",
+   "stations": []
+  },
+  "pge:19320": {
+   "alt": "2128",
+   "lat": 36.742,
+   "lon": 49.7713,
+   "name": "Damash",
+   "stations": []
+  },
+  "pge:19320-lz": {
+   "alt": "1217",
+   "lat": 36.7698,
+   "lon": 49.7416,
+   "name": "Damash Landing",
+   "stations": []
+  },
+  "pge:19321": {
+   "alt": "2735",
+   "lat": 36.3414,
+   "lon": 51.116,
+   "name": "Delir",
+   "stations": []
+  },
+  "pge:19321-lz": {
+   "alt": "2007",
+   "lat": 36.3238,
+   "lon": 51.1044,
+   "name": "Delir Landing",
+   "stations": []
+  },
+  "pge:19322": {
+   "alt": "1672",
+   "lat": 36.54,
+   "lon": 51.2452,
+   "name": "Kelardasht-Bsim",
+   "stations": []
+  },
+  "pge:19322-lz": {
+   "alt": "1073",
+   "lat": 36.5094,
+   "lon": 51.2104,
+   "name": "Kelardasht-Bsim Landing",
+   "stations": []
+  },
+  "pge:19323": {
+   "alt": "816",
+   "lat": 34.319,
+   "lon": 51.8835,
+   "name": "Maranjab",
+   "stations": []
+  },
+  "pge:19323-lz": {
+   "alt": "790",
+   "lat": 34.3188,
+   "lon": 51.879,
+   "name": "Maranjab Landing",
+   "stations": []
+  },
+  "pge:19327": {
+   "alt": "1359",
+   "lat": 28.9211,
+   "lon": 53.6354,
+   "name": "Fasa groundhanding",
+   "stations": []
+  },
+  "pge:19327-lz": {
+   "alt": "1359",
+   "lat": 28.921,
+   "lon": 53.6356,
+   "name": "Fasa groundhanding Landing",
+   "stations": []
+  },
+  "pge:19328": {
+   "alt": "1377",
+   "lat": 28.8689,
+   "lon": 53.6813,
+   "name": "Sahra rood",
+   "stations": []
+  },
+  "pge:19328-lz": {
+   "alt": "1296",
+   "lat": 28.8649,
+   "lon": 53.6791,
+   "name": "Sahra rood Landing",
+   "stations": []
+  },
+  "pge:19365": {
+   "alt": "1408",
+   "lat": 36.5183,
+   "lon": 50.1706,
+   "name": "Imamzadeh Esmaeil",
+   "stations": []
+  },
+  "pge:19365-lz": {
+   "alt": "854",
+   "lat": 36.5398,
+   "lon": 50.1708,
+   "name": "Imamzadeh Esmaeil Landing",
+   "stations": []
+  },
+  "pge:19374": {
+   "alt": "2681",
+   "lat": 34.7241,
+   "lon": 48.4133,
+   "name": "Shahrestaneh",
+   "stations": []
+  },
+  "pge:19374-lz": {
+   "alt": "2270",
+   "lat": 34.7136,
+   "lon": 48.3909,
+   "name": "Shahrestaneh Landing",
+   "stations": []
+  },
+  "pge:19435": {
+   "alt": "859",
+   "lat": 39.2047,
+   "lon": 48.0595,
+   "name": "nima",
+   "stations": []
+  },
+  "pge:19435-lz": {
+   "alt": "339",
+   "lat": 39.1956,
+   "lon": 48.0885,
+   "name": "nima Landing",
+   "stations": []
+  },
+  "pge:19448": {
+   "alt": "1982",
+   "lat": 36.4021,
+   "lon": 51.7256,
+   "name": "Kojor",
+   "stations": []
+  },
+  "pge:19448-lz": {
+   "alt": "1495",
+   "lat": 36.3669,
+   "lon": 51.7403,
+   "name": "Kojor Landing",
+   "stations": []
+  },
+  "pge:19449": {
+   "alt": "1856",
+   "lat": 36.0094,
+   "lon": 50.8211,
+   "name": "Ajin Dojin",
+   "stations": []
+  },
+  "pge:19449-lz": {
+   "alt": "1698",
+   "lat": 36.0042,
+   "lon": 50.8233,
+   "name": "Ajin Dojin Landing",
+   "stations": []
+  },
+  "pge:19450": {
+   "alt": "2005",
+   "lat": 35.9319,
+   "lon": 50.8799,
+   "name": "Sopa",
+   "stations": []
+  },
+  "pge:19450-lz": {
+   "alt": "1473",
+   "lat": 35.9155,
+   "lon": 50.867,
+   "name": "Sopa Landing",
+   "stations": []
+  },
+  "pge:19451": {
+   "alt": "1471",
+   "lat": 36.5532,
+   "lon": 51.3001,
+   "name": "Valasht",
+   "stations": []
+  },
+  "pge:19451-lz": {
+   "alt": "928",
+   "lat": 36.5412,
+   "lon": 51.2866,
+   "name": "Valasht Landing",
+   "stations": []
+  },
+  "pge:19459": {
+   "alt": "1565",
+   "lat": 37.8671,
+   "lon": 48.63,
+   "name": "Agh OV Lar",
+   "stations": []
+  },
+  "pge:19459-lz": {
+   "alt": "1102",
+   "lat": 37.858,
+   "lon": 48.6461,
+   "name": "Agh OV Lar Landing",
+   "stations": []
+  },
+  "pge:19482": {
+   "alt": "1461",
+   "lat": 29.4562,
+   "lon": 52.7235,
+   "name": "Paramotor And Ground Handing",
+   "stations": []
+  },
+  "pge:19482-lz": {
+   "alt": "1461",
+   "lat": 29.4564,
+   "lon": 52.7259,
+   "name": "Paramotor And Ground Handing Landing",
+   "stations": []
+  },
+  "pge:19493": {
+   "alt": "1515",
+   "lat": 36.5149,
+   "lon": 51.1475,
+   "name": "Kord-mahale",
+   "stations": []
+  },
+  "pge:19493-lz": {
+   "alt": "1165",
+   "lat": 36.5198,
+   "lon": 51.1572,
+   "name": "Kord-mahale Landing",
+   "stations": []
+  },
+  "pge:19555": {
+   "alt": "2029",
+   "lat": 33.4255,
+   "lon": 48.5754,
+   "name": "Azna",
+   "stations": []
+  },
+  "pge:19555-lz": {
+   "alt": "1603",
+   "lat": 33.4121,
+   "lon": 48.5671,
+   "name": "Azna Landing",
+   "stations": []
+  },
+  "pge:19572": {
+   "alt": "1730",
+   "lat": 33.4635,
+   "lon": 48.3782,
+   "name": "Bam-e Khorramabad",
+   "stations": []
+  },
+  "pge:19572-lz": {
+   "alt": "1326",
+   "lat": 33.4758,
+   "lon": 48.388,
+   "name": "Bam-e Khorramabad Landing",
+   "stations": []
+  },
+  "pge:19583": {
+   "alt": "1771",
+   "lat": 33.4166,
+   "lon": 48.5118,
+   "name": "Kalateh",
+   "stations": []
+  },
+  "pge:19583-lz": {
+   "alt": "1451",
+   "lat": 33.431,
+   "lon": 48.5186,
+   "name": "Kalateh Landing",
+   "stations": []
+  },
+  "pge:19585": {
+   "alt": "513",
+   "lat": 29.1669,
+   "lon": 51.3461,
+   "name": "emam zade ebrahim",
+   "stations": []
+  },
+  "pge:19585-lz": {
+   "alt": "255",
+   "lat": 29.163,
+   "lon": 51.3332,
+   "name": "emam zade ebrahim Landing",
+   "stations": []
+  },
+  "pge:19639": {
+   "alt": "2394",
+   "lat": 35.0304,
+   "lon": 49.8148,
+   "name": "'Baharan'",
+   "stations": []
+  },
+  "pge:19639-lz": {
+   "alt": "1474",
+   "lat": 35.0617,
+   "lon": 49.8588,
+   "name": "'Baharan' Landing",
+   "stations": []
+  },
+  "pge:19655": {
+   "alt": "1064",
+   "lat": 34.7556,
+   "lon": 50.7022,
+   "name": "Shahid Babaee 1",
+   "stations": []
+  },
+  "pge:19655-lz": {
+   "alt": "922",
+   "lat": 34.7536,
+   "lon": 50.7139,
+   "name": "Shahid Babaee 1 Landing",
+   "stations": []
+  },
+  "pge:19688": {
+   "alt": "1500",
+   "lat": 29.4568,
+   "lon": 52.7196,
+   "name": "Nasim Daryacheh",
+   "stations": []
+  },
+  "pge:19688-lz": {
+   "alt": "1461",
+   "lat": 29.4568,
+   "lon": 52.7235,
+   "name": "Nasim Daryacheh Landing",
+   "stations": []
+  },
+  "pge:19705": {
+   "alt": "529",
+   "lat": 30.5946,
+   "lon": 50.3917,
+   "name": "Melika",
+   "stations": []
+  },
+  "pge:19705-lz": {
+   "alt": "434",
+   "lat": 30.6038,
+   "lon": 50.3751,
+   "name": "Melika Landing",
+   "stations": []
+  },
+  "pge:19719": {
+   "alt": "1048",
+   "lat": 27.6731,
+   "lon": 54.1928,
+   "name": "Gerash",
+   "stations": []
+  },
+  "pge:19719-lz": {
+   "alt": "914",
+   "lat": 27.6704,
+   "lon": 54.1885,
+   "name": "Gerash Landing",
+   "stations": []
+  },
+  "pge:19756": {
+   "alt": "1544",
+   "lat": 27.3974,
+   "lon": 56.169,
+   "name": "Geno Shahi",
+   "stations": []
+  },
+  "pge:19761": {
+   "alt": "405",
+   "lat": 36.6987,
+   "lon": 53.6869,
+   "name": "mahdirajeh",
+   "stations": []
+  },
+  "pge:19761-lz": {
+   "alt": "",
+   "lat": 36.7144,
+   "lon": 53.6811,
+   "name": "mahdirajeh Landing",
+   "stations": []
+  },
+  "pge:19768": {
+   "alt": "2438",
+   "lat": 29.6541,
+   "lon": 52.0263,
+   "name": "Dash Arjen",
+   "stations": []
+  },
+  "pge:19768-lz": {
+   "alt": "2147",
+   "lat": 29.6629,
+   "lon": 52.021,
+   "name": "Dash Arjen Landing",
+   "stations": []
+  },
+  "pge:19773": {
+   "alt": "1804",
+   "lat": 38.3729,
+   "lon": 45.7845,
+   "name": "Ataman",
+   "stations": []
+  },
+  "pge:19773-lz": {
+   "alt": "1601",
+   "lat": 38.3759,
+   "lon": 45.7763,
+   "name": "Ataman Landing",
+   "stations": []
+  },
+  "pge:19801": {
+   "alt": "2299",
+   "lat": 30.0085,
+   "lon": 52.0565,
+   "name": "Harayjan",
+   "stations": []
+  },
+  "pge:19801-lz": {
+   "alt": "2014",
+   "lat": 30.0064,
+   "lon": 52.0468,
+   "name": "Harayjan Landing",
+   "stations": []
+  },
+  "pge:21785": {
+   "alt": "2157",
+   "lat": 30.4755,
+   "lon": 57.3336,
+   "name": "kohpaye paragliding site",
+   "stations": []
+  },
+  "pge:21785-lz": {
+   "alt": "1867",
+   "lat": 30.4743,
+   "lon": 57.3246,
+   "name": "kohpaye paragliding site Landing",
+   "stations": []
+  },
+  "pge:21786": {
+   "alt": "2301",
+   "lat": 30.7344,
+   "lon": 56.7929,
+   "name": "Kh\u0101n\u016bk paragliding site",
+   "stations": []
+  },
+  "pge:21786-lz": {
+   "alt": "1939",
+   "lat": 30.7237,
+   "lon": 56.7708,
+   "name": "Kh\u0101n\u016bk paragliding site Landing",
+   "stations": []
+  },
+  "pge:21797": {
+   "alt": "1832",
+   "lat": 36.3295,
+   "lon": 50.1787,
+   "name": "Dash dagh",
+   "stations": []
+  },
+  "pge:21853": {
+   "alt": "1247",
+   "lat": 30.1376,
+   "lon": 51.5501,
+   "name": "Shohadaye Nourabad",
+   "stations": []
+  },
+  "pge:21853-lz": {
+   "alt": "958",
+   "lat": 30.1362,
+   "lon": 51.5386,
+   "name": "Landing",
+   "stations": []
+  },
+  "pge:21879": {
+   "alt": "2185",
+   "lat": 36.5394,
+   "lon": 50.0052,
+   "name": "Kamasar",
+   "stations": []
+  },
+  "pge:21879-lz": {
+   "alt": "1566",
+   "lat": 36.5543,
+   "lon": 49.9914,
+   "name": "Kamasar Landing",
+   "stations": []
+  },
+  "pge:22004": {
+   "alt": "2000",
+   "lat": 25.385,
+   "lon": 60.4118,
+   "name": "niroye-havaei",
+   "stations": []
+  },
+  "pge:22016": {
+   "alt": "8",
+   "lat": 25.1629,
+   "lon": 61.1743,
+   "name": "beris",
+   "stations": []
+  },
+  "pge:22017": {
+   "alt": "20",
+   "lat": 25.2756,
+   "lon": 60.6902,
+   "name": "divare chabahar",
+   "stations": []
+  },
+  "pge:22376": {
+   "alt": "1711",
+   "lat": 33.4441,
+   "lon": 48.001,
+   "name": "Sorena(south)",
+   "stations": []
+  },
+  "pge:22377": {
+   "alt": "1382",
+   "lat": 32.8007,
+   "lon": 47.9894,
+   "name": "Siavash",
+   "stations": []
+  },
+  "pge:22377-lz": {
+   "alt": "326",
+   "lat": 32.8167,
+   "lon": 48.0502,
+   "name": "Siavash Landing",
+   "stations": []
+  },
+  "pge:22378": {
+   "alt": "2196",
+   "lat": 35.871,
+   "lon": 51.0209,
+   "name": "Azimieh West",
+   "stations": []
+  },
+  "pge:22378-lz": {
+   "alt": "1413",
+   "lat": 35.8515,
+   "lon": 50.99,
+   "name": "Tehran Art University",
+   "stations": []
+  },
+  "pge:22419": {
+   "alt": "252",
+   "lat": 36.7441,
+   "lon": 50.8619,
+   "name": "tonekabon",
+   "stations": []
+  },
+  "pge:22419-lz": {
+   "alt": "20",
+   "lat": 36.7496,
+   "lon": 50.8727,
+   "name": "tonekabon",
+   "stations": []
+  },
+  "pge:22420": {
+   "alt": "1269",
+   "lat": 36.6467,
+   "lon": 50.7462,
+   "name": "dohezar-tonekabon",
+   "stations": []
+  },
+  "pge:22420-lz": {
+   "alt": "808",
+   "lat": 36.6345,
+   "lon": 50.75,
+   "name": "dohezar-tonekabon",
+   "stations": []
+  },
+  "pge:22679": {
+   "alt": "660",
+   "lat": 32.7316,
+   "lon": 47.3106,
+   "name": "Tapoo",
+   "stations": []
+  },
+  "pge:22679-lz": {
+   "alt": "344",
+   "lat": 32.7206,
+   "lon": 47.3103,
+   "name": "Tapoo",
+   "stations": []
+  },
+  "pge:22682": {
+   "alt": "1859",
+   "lat": 33.0664,
+   "lon": 47.3326,
+   "name": "Kabir Kuh N",
+   "stations": []
+  },
+  "pge:22682-lz": {
+   "alt": "836",
+   "lat": 33.0958,
+   "lon": 47.3549,
+   "name": "Kabir Kuh N Landing",
+   "stations": []
+  },
+  "pge:22684": {
+   "alt": "1885",
+   "lat": 33.0623,
+   "lon": 47.33,
+   "name": "Kabir Kuh S",
+   "stations": []
+  },
+  "pge:22684-lz": {
+   "alt": "1088",
+   "lat": 33.0343,
+   "lon": 47.3265,
+   "name": "Kabir Kuh S Landing",
+   "stations": []
+  },
+  "pge:22770": {
+   "alt": "2108",
+   "lat": 33.3348,
+   "lon": 48.3533,
+   "name": "Siamak M",
+   "stations": []
+  },
+  "pge:22770-lz": {
+   "alt": "1229",
+   "lat": 33.3882,
+   "lon": 48.3763,
+   "name": "Siamak M Landing",
+   "stations": []
+  },
+  "pge:22771": {
+   "alt": "736",
+   "lat": 32.8964,
+   "lon": 46.8259,
+   "name": "Teeno",
+   "stations": []
+  },
+  "pge:22771-lz": {
+   "alt": "366",
+   "lat": 32.8851,
+   "lon": 46.8183,
+   "name": "Teeno",
+   "stations": []
+  },
+  "pge:23116": {
+   "alt": "2230",
+   "lat": 30.5723,
+   "lon": 53.1075,
+   "name": "Site Paramotor Tayebi",
+   "stations": []
+  },
+  "pge:23142": {
+   "alt": "2270",
+   "lat": 34.737,
+   "lon": 50.0224,
+   "name": "Chita Tafresh",
+   "stations": []
+  },
+  "pge:23150": {
+   "alt": "277",
+   "lat": 36.9307,
+   "lon": 49.5377,
+   "name": "Chita Estalakhjan",
+   "stations": []
+  },
+  "pge:23174": {
+   "alt": "308",
+   "lat": 27.3498,
+   "lon": 56.1542,
+   "name": "Geno Paraglider Landing Site",
+   "stations": []
+  },
+  "pge:23177": {
+   "alt": "585",
+   "lat": 27.3624,
+   "lon": 56.1548,
+   "name": "Geno Madrese",
+   "stations": []
+  },
+  "pge:23177-lz": {
+   "alt": "302",
+   "lat": 27.3506,
+   "lon": 56.1554,
+   "name": "Geno Land",
+   "stations": []
+  },
+  "pge:23178": {
+   "alt": "1682",
+   "lat": 27.4636,
+   "lon": 54.3045,
+   "name": "Pardi",
+   "stations": []
+  },
+  "pge:23179": {
+   "alt": "1280",
+   "lat": 27.8171,
+   "lon": 56.3866,
+   "name": "Segh",
+   "stations": []
+  },
+  "pge:23194": {
+   "alt": "479",
+   "lat": 27.6162,
+   "lon": 56.2206,
+   "name": "AbShirin Ridge",
+   "stations": []
+  },
+  "pge:23194-lz": {
+   "alt": "413",
+   "lat": 27.6133,
+   "lon": 56.2216,
+   "name": "AbShirin Ridge Landing",
+   "stations": []
+  },
+  "pge:23195": {
+   "alt": "0",
+   "lat": 26.8261,
+   "lon": 56.1138,
+   "name": "Naz Island East",
+   "stations": []
+  },
+  "pge:23195-lz": {
+   "alt": "0",
+   "lat": 26.8163,
+   "lon": 56.1062,
+   "name": "Naz Island",
+   "stations": []
+  },
+  "pge:23196": {
+   "alt": "2",
+   "lat": 26.8081,
+   "lon": 56.0939,
+   "name": "Naz Island West",
+   "stations": []
+  },
+  "pge:23196-lz": {
+   "alt": "4",
+   "lat": 26.8159,
+   "lon": 56.1056,
+   "name": "Naz Island",
+   "stations": []
+  },
+  "pge:23197": {
+   "alt": "1394",
+   "lat": 26.9355,
+   "lon": 54.3869,
+   "name": "Kuh Sefid",
+   "stations": []
+  },
+  "pge:23207": {
+   "alt": "2438",
+   "lat": 33.7702,
+   "lon": 49.893,
+   "name": "SayadShirazi (Varche) | \u0648\u0631\u0686\u0647",
+   "stations": []
+  },
+  "pge:23207-lz": {
+   "alt": "2189",
+   "lat": 33.7798,
+   "lon": 49.8997,
+   "name": "SayadShirazi (Varche) | \u0648\u0631\u0686\u0647 Landing",
+   "stations": []
+  },
+  "pge:23236": {
+   "alt": "2200",
+   "lat": 36.4166,
+   "lon": 50.1214,
+   "name": "Mizuj",
+   "stations": []
+  },
+  "pge:23236-lz": {
+   "alt": "1845",
+   "lat": 36.4028,
+   "lon": 50.1171,
+   "name": "Mizuj landing",
+   "stations": []
+  },
+  "pge:23237": {
+   "alt": "2502",
+   "lat": 36.389,
+   "lon": 50.2281,
+   "name": "Ali Younes",
+   "stations": []
+  },
+  "pge:23240": {
+   "alt": "2391",
+   "lat": 36.3829,
+   "lon": 50.2134,
+   "name": "Alamut Eagles",
+   "stations": []
+  },
+  "pge:23270": {
+   "alt": "2355",
+   "lat": 28.8515,
+   "lon": 54.573,
+   "name": "Darab- Azarakhsh",
+   "stations": []
+  },
+  "pge:23270-lz": {
+   "alt": "1485",
+   "lat": 28.8264,
+   "lon": 54.5428,
+   "name": "Darab- Azarakhsh Landing Site",
+   "stations": []
+  },
+  "pge:23271": {
+   "alt": "0",
+   "lat": 27.186,
+   "lon": 56.333,
+   "name": "Bandar Abbas Paragliders Ground Handling Site",
+   "stations": []
+  },
+  "pge:23280": {
+   "alt": "2204",
+   "lat": 37.4578,
+   "lon": 45.0145,
+   "name": "takeoff Heydarloo",
+   "stations": []
+  },
+  "pge:23280-lz": {
+   "alt": "1483",
+   "lat": 37.4818,
+   "lon": 45.0516,
+   "name": "\u0644\u0646\u062f\u06cc\u0646\u06af \u0645\u0648\u0642\u062a \u062d\u06cc\u062f\u0631\u0644\u0648",
+   "stations": []
+  },
+  "pge:23365": {
+   "alt": "2378",
+   "lat": 33.8028,
+   "lon": 49.2914,
+   "name": "Chal Homa | \u0686\u0627\u0644\u0647\u0645\u0627",
+   "stations": []
+  },
+  "pge:23405": {
+   "alt": "2373",
+   "lat": 39.2351,
+   "lon": 44.4443,
+   "name": "\u0633\u0627\u06cc\u062a \u067e\u0631\u0648\u0627\u0632\u06cc \u062a\u0631\u06a9\u0627\u0646 \u0645\u0627\u06a9\u0648",
+   "stations": []
+  },
+  "pge:23406": {
+   "alt": "2157",
+   "lat": 34.0525,
+   "lon": 49.6768,
+   "name": "Gerdoo | \u06af\u0631\u062f\u0648",
+   "stations": []
+  },
+  "pge:23406-lz": {
+   "alt": "1851",
+   "lat": 34.0581,
+   "lon": 49.6853,
+   "name": "\u0644\u0646\u062f\u06cc\u0646\u06af \u06a9\u0648\u0647 \u06af\u0631\u062f\u0648",
+   "stations": []
+  },
+  "pge:23411": {
+   "alt": "2588",
+   "lat": 33.8476,
+   "lon": 49.4249,
+   "name": "\u0634\u0647\u0628\u0627\u0632 | Shahbaz",
+   "stations": []
+  },
+  "pge:23412": {
+   "alt": "1756",
+   "lat": 34.0162,
+   "lon": 49.8893,
+   "name": "\u0627\u0631\u06af\u0646 \u0627\u0645\u0627\u0646 \u0622\u0628\u0627\u062f | Argan",
+   "stations": []
+  },
+  "pge:23413": {
+   "alt": "2274",
+   "lat": 34.0372,
+   "lon": 49.7442,
+   "name": "\u0646\u0638\u0645 \u0622\u0628\u0627\u062f | Nazm Abad",
+   "stations": []
+  },
+  "pge:23439": {
+   "alt": "1565",
+   "lat": 37.2958,
+   "lon": 56.9397,
+   "name": "garmak",
+   "stations": []
+  },
+  "pge:23488": {
+   "alt": "1554",
+   "lat": 28.7382,
+   "lon": 52.4575,
+   "name": "\u0633\u0627\u06cc\u062a \u067e\u0631\u0648\u0627\u0632\u06cc \u06a9\u0646\u0627\u0631\u0633\u06cc\u0627\u0647 blackjujube flying site",
+   "stations": []
+  },
+  "pge:23489": {
+   "alt": "1554",
+   "lat": 28.7382,
+   "lon": 52.4575,
+   "name": "\u0633\u0627\u06cc\u062a \u067e\u0631\u0648\u0627\u0632\u06cc \u06a9\u0646\u0627\u0631\u0633\u06cc\u0627\u0647",
+   "stations": []
+  },
+  "pge:23492": {
+   "alt": "1292",
+   "lat": 28.8123,
+   "lon": 52.4756,
+   "name": "Firoozabad Nodoran Airport",
+   "stations": []
+  },
+  "pge:23510": {
+   "alt": "92",
+   "lat": 27.333,
+   "lon": 56.0298,
+   "name": "Drykha Training Ridge",
+   "stations": []
+  },
+  "pge:23510-lz": {
+   "alt": "91",
+   "lat": 27.3327,
+   "lon": 56.0298,
+   "name": "Drykha Training Ridge Landing",
+   "stations": []
+  },
+  "pge:23515": {
+   "alt": "1850",
+   "lat": 27.7536,
+   "lon": 54.4596,
+   "name": "Kourdeh North",
+   "stations": []
+  },
+  "pge:23516": {
+   "alt": "1822",
+   "lat": 27.7509,
+   "lon": 54.4556,
+   "name": "Kourdeh South",
+   "stations": []
+  },
+  "pge:23517": {
+   "alt": "507",
+   "lat": 27.2731,
+   "lon": 55.7855,
+   "name": "Keshar - Anguran",
+   "stations": []
+  },
+  "pge:23586": {
+   "alt": "3078",
+   "lat": 36.2508,
+   "lon": 52.1551,
+   "name": "Caspiandolphins1",
+   "stations": []
+  },
+  "pge:23587": {
+   "alt": "2868",
+   "lat": 36.2414,
+   "lon": 52.2119,
+   "name": "Caspiandolphins2",
+   "stations": []
+  },
+  "pge:38": {
+   "alt": "1987",
+   "lat": 35.7935,
+   "lon": 51.2967,
+   "name": "shah-raan (lower hill)",
+   "stations": []
+  },
+  "pge:38-lz": {
+   "alt": "1561",
+   "lat": 35.7782,
+   "lon": 51.301,
+   "name": "shah-raan (lower hill) Landing",
+   "stations": []
+  },
+  "pge:39": {
+   "alt": "1012",
+   "lat": 34.5053,
+   "lon": 45.942,
+   "name": "Rijab",
+   "stations": []
+  },
+  "pge:39-lz": {
+   "alt": "666",
+   "lat": 34.5017,
+   "lon": 45.9343,
+   "name": "Rijab Landing",
+   "stations": []
+  },
+  "pge:40": {
+   "alt": "620",
+   "lat": 34.4702,
+   "lon": 45.858,
+   "name": "Sarpol-e Zahab",
+   "stations": []
+  },
+  "pge:41": {
+   "alt": "2014",
+   "lat": 34.2809,
+   "lon": 46.2557,
+   "name": "Kerend-Gharb",
+   "stations": []
+  },
+  "pge:41-lz": {
+   "alt": "1541",
+   "lat": 34.273,
+   "lon": 46.2431,
+   "name": "Kerend-Gharb Landing",
+   "stations": []
+  },
+  "pge:42": {
+   "alt": "1857",
+   "lat": 34.4061,
+   "lon": 47.1187,
+   "name": "Kermanshah",
+   "stations": []
+  },
+  "pge:43": {
+   "alt": "1352",
+   "lat": 31.9521,
+   "lon": 54.4598,
+   "name": "Ardeshir",
+   "stations": []
+  },
+  "pge:44": {
+   "alt": "1330",
+   "lat": 31.9325,
+   "lon": 54.4794,
+   "name": "Yazd, school site",
+   "stations": []
+  },
+  "pge:46": {
+   "alt": "2003",
+   "lat": 31.726,
+   "lon": 54.179,
+   "name": "Taft",
+   "stations": []
+  },
+  "pge:46-lz": {
+   "alt": "1587",
+   "lat": 31.7383,
+   "lon": 54.1794,
+   "name": "Taft Landing",
+   "stations": []
+  },
+  "pge:47": {
+   "alt": "2306",
+   "lat": 29.8361,
+   "lon": 52.4761,
+   "name": "Sadra",
+   "stations": []
+  },
+  "pge:47-lz": {
+   "alt": "1782",
+   "lat": 29.8494,
+   "lon": 52.4887,
+   "name": "Sadra Landing",
+   "stations": []
+  },
+  "pge:48": {
+   "alt": "1648",
+   "lat": 29.4611,
+   "lon": 52.8661,
+   "name": "Gandilac",
+   "stations": []
+  },
+  "pge:48-lz": {
+   "alt": "1463",
+   "lat": 29.455,
+   "lon": 52.8793,
+   "name": "Gandilac Landing",
+   "stations": []
+  },
+  "pge:49": {
+   "alt": "2480",
+   "lat": 30.0281,
+   "lon": 53.0077,
+   "name": "Seyedan",
+   "stations": []
+  },
+  "pge:49-lz": {
+   "alt": "1662",
+   "lat": 30.0017,
+   "lon": 53.0083,
+   "name": "Seyedan Landing",
+   "stations": []
+  },
+  "pge:50": {
+   "alt": "1394",
+   "lat": 32.3309,
+   "lon": 54.2393,
+   "name": "montain",
+   "stations": []
+  },
+  "pge:50-lz": {
+   "alt": "1232",
+   "lat": 32.3312,
+   "lon": 54.2335,
+   "name": "montain Landing",
+   "stations": []
+  },
+  "pge:51": {
+   "alt": "2730",
+   "lat": 35.778,
+   "lon": 52.0416,
+   "name": "Emam Zadeh Hashem (Mosha)",
+   "stations": []
+  },
+  "pge:51-lz": {
+   "alt": "2288",
+   "lat": 35.7643,
+   "lon": 52.0345,
+   "name": "Emam Zadeh Hashem (Mosha) Landing",
+   "stations": []
+  },
+  "pge:52": {
+   "alt": "2844",
+   "lat": 35.7129,
+   "lon": 52.135,
+   "name": "Abb-E-Sard",
+   "stations": []
+  },
+  "pge:52-lz": {
+   "alt": "2232",
+   "lat": 35.6996,
+   "lon": 52.1158,
+   "name": "Abb-E-Sard Landing",
+   "stations": []
+  },
+  "pge:9762": {
+   "alt": "972",
+   "lat": 37.1204,
+   "lon": 55.4803,
+   "name": "rig cheshmeh",
+   "stations": []
+  },
+  "pge:9762-lz": {
+   "alt": "453",
+   "lat": 37.1425,
+   "lon": 55.4749,
+   "name": "rig cheshmeh Landing",
+   "stations": []
+  },
+  "pge:9764": {
+   "alt": "748",
+   "lat": 37.1945,
+   "lon": 55.4443,
+   "name": "zangolab",
+   "stations": []
+  },
+  "pge:9764-lz": {
+   "alt": "190",
+   "lat": 37.2336,
+   "lon": 55.3963,
+   "name": "zangolab Landing",
+   "stations": []
+  },
+  "pge:9765": {
+   "alt": "396",
+   "lat": 37.2241,
+   "lon": 55.3908,
+   "name": "cheragh tappeh",
+   "stations": []
+  },
+  "pge:9765-lz": {
+   "alt": "157",
+   "lat": 37.2283,
+   "lon": 55.3832,
+   "name": "cheragh tappeh Landing",
+   "stations": []
+  },
+  "pge:9874": {
+   "alt": "1240",
+   "lat": 37.4178,
+   "lon": 55.7381,
+   "name": "tangerah",
+   "stations": []
+  },
+  "pge:9874-lz": {
+   "alt": "350",
+   "lat": 37.3854,
+   "lon": 55.7073,
+   "name": "tangerah Landing",
+   "stations": []
+  },
+  "pge:9875": {
+   "alt": "408",
+   "lat": 37.2312,
+   "lon": 55.4095,
+   "name": "Aseman students site",
+   "stations": []
+  },
+  "pge:9875-lz": {
+   "alt": "204",
+   "lat": 37.2344,
+   "lon": 55.3983,
+   "name": "Aseman students site Landing",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 318,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 318
+ }
+}

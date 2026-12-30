@@ -1,0 +1,1138 @@
+{
+ "bbox": {
+  "max_lat": 22.3618,
+  "max_lon": 114.2801,
+  "min_lat": 22.3216,
+  "min_lon": 114.2401
+ },
+ "country": "cn",
+ "generated_utc": "2026-12-27T00:31:44Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10195": {
+   "alt": "2248",
+   "lat": 24.9101,
+   "lon": 102.633,
+   "name": "Xi Shan  West mountain",
+   "stations": []
+  },
+  "pge:10195-lz": {
+   "alt": "1911",
+   "lat": 24.9128,
+   "lon": 102.644,
+   "name": "Xi Shan  West mountain Landing",
+   "stations": []
+  },
+  "pge:10308": {
+   "alt": "2162",
+   "lat": 24.9235,
+   "lon": 102.637,
+   "name": "Xi Shan  West mountain lower launch",
+   "stations": []
+  },
+  "pge:10308-lz": {
+   "alt": "1890",
+   "lat": 24.9162,
+   "lon": 102.643,
+   "name": "Xi Shan  West mountain lower launch Landing",
+   "stations": []
+  },
+  "pge:10309": {
+   "alt": "2671",
+   "lat": 25.0288,
+   "lon": 103.011,
+   "name": "exploration",
+   "stations": []
+  },
+  "pge:10309-lz": {
+   "alt": "1768",
+   "lat": 24.9571,
+   "lon": 103.012,
+   "name": "exploration Landing",
+   "stations": []
+  },
+  "pge:10870": {
+   "alt": "2643",
+   "lat": 26.1345,
+   "lon": 103.225,
+   "name": "Dongchuan, north face",
+   "stations": []
+  },
+  "pge:10870-lz": {
+   "alt": "1557",
+   "lat": 26.11,
+   "lon": 103.192,
+   "name": "Dongchuan, north face Landing",
+   "stations": []
+  },
+  "pge:11445": {
+   "alt": "1918",
+   "lat": 27.4527,
+   "lon": 114.171,
+   "name": "Mt.Wugong",
+   "stations": []
+  },
+  "pge:11445-lz": {
+   "alt": "354",
+   "lat": 27.4971,
+   "lon": 114.117,
+   "name": "Mt.Wugong Landing",
+   "stations": []
+  },
+  "pge:11451": {
+   "alt": "1188",
+   "lat": 36.1489,
+   "lon": 113.735,
+   "name": "Linzhou T1/\u6797\u5dde1\u53f7",
+   "stations": []
+  },
+  "pge:11451-lz": {
+   "alt": "332",
+   "lat": 36.1516,
+   "lon": 113.772,
+   "name": "Linzhou T1/\u6797\u5dde1\u53f7 Landing",
+   "stations": []
+  },
+  "pge:12227": {
+   "alt": "864",
+   "lat": 34.0283,
+   "lon": 108.919,
+   "name": "ziwuzhen",
+   "stations": []
+  },
+  "pge:12358": {
+   "alt": "374",
+   "lat": 29.8735,
+   "lon": 119.921,
+   "name": "YongAnShan",
+   "stations": []
+  },
+  "pge:13485": {
+   "alt": "577",
+   "lat": 22.8967,
+   "lon": 114.939,
+   "name": "Shuidi Shan",
+   "stations": []
+  },
+  "pge:13613": {
+   "alt": "131",
+   "lat": 22.6892,
+   "lon": 114.533,
+   "name": "Siu Ying Tsui",
+   "stations": []
+  },
+  "pge:13643": {
+   "alt": "428",
+   "lat": 39.5916,
+   "lon": 115.703,
+   "name": "ZhangFang",
+   "stations": []
+  },
+  "pge:13643-lz": {
+   "alt": "137",
+   "lat": 39.5832,
+   "lon": 115.705,
+   "name": "ZhangFang Landing",
+   "stations": []
+  },
+  "pge:14074": {
+   "alt": "689",
+   "lat": 23.0828,
+   "lon": 114.825,
+   "name": "Xi Wah Shan",
+   "stations": []
+  },
+  "pge:15385": {
+   "alt": "1402",
+   "lat": 31.4119,
+   "lon": 104.111,
+   "name": "JiuLong/\u4e5d\u9f99",
+   "stations": []
+  },
+  "pge:16605": {
+   "alt": "405",
+   "lat": 29.383,
+   "lon": 121.662,
+   "name": "Ningbou New Site",
+   "stations": []
+  },
+  "pge:16915": {
+   "alt": "1085",
+   "lat": 36.0313,
+   "lon": 113.714,
+   "name": "LinZhou TO 2",
+   "stations": []
+  },
+  "pge:17023": {
+   "alt": "278",
+   "lat": 22.8053,
+   "lon": 115.016,
+   "name": "Lion Mountain North Slope",
+   "stations": []
+  },
+  "pge:17390": {
+   "alt": "51",
+   "lat": 22.4323,
+   "lon": 113.659,
+   "name": "Qi'ao island No. 2",
+   "stations": []
+  },
+  "pge:17390-lz": {
+   "alt": "3",
+   "lat": 22.4332,
+   "lon": 113.657,
+   "name": "Qi'ao island No. 2 Landing",
+   "stations": []
+  },
+  "pge:17391": {
+   "alt": "89",
+   "lat": 22.435,
+   "lon": 113.645,
+   "name": "Qi'ao island No. 1",
+   "stations": []
+  },
+  "pge:17391-lz": {
+   "alt": "0",
+   "lat": 22.433,
+   "lon": 113.657,
+   "name": "Qi'ao island No. 1 Landing",
+   "stations": []
+  },
+  "pge:17392": {
+   "alt": "130",
+   "lat": 22.4204,
+   "lon": 113.653,
+   "name": "Qi'ao island No. 3",
+   "stations": []
+  },
+  "pge:17392-lz": {
+   "alt": "3",
+   "lat": 22.4255,
+   "lon": 113.655,
+   "name": "Qi'ao island No. 3 Landing",
+   "stations": []
+  },
+  "pge:17393": {
+   "alt": "67",
+   "lat": 22.4136,
+   "lon": 113.648,
+   "name": "Qi'ao island No. 4",
+   "stations": []
+  },
+  "pge:17393-lz": {
+   "alt": "2",
+   "lat": 22.4105,
+   "lon": 113.646,
+   "name": "Qi'ao island No. 4 Landing",
+   "stations": []
+  },
+  "pge:17394": {
+   "alt": "1250",
+   "lat": 28.8364,
+   "lon": 109.254,
+   "name": "Bamianshan",
+   "stations": []
+  },
+  "pge:17394-lz": {
+   "alt": "900",
+   "lat": 28.8374,
+   "lon": 109.262,
+   "name": "Bamianshan Landing",
+   "stations": []
+  },
+  "pge:17398": {
+   "alt": "293",
+   "lat": 22.1094,
+   "lon": 113.525,
+   "name": "NaoBei Mountain",
+   "stations": []
+  },
+  "pge:17398-lz": {
+   "alt": "293",
+   "lat": 22.1094,
+   "lon": 113.525,
+   "name": "NaoBei Mountain Landing",
+   "stations": []
+  },
+  "pge:17399": {
+   "alt": "55",
+   "lat": 21.8602,
+   "lon": 113.16,
+   "name": "Hebao island No. 1",
+   "stations": []
+  },
+  "pge:17399-lz": {
+   "alt": "6",
+   "lat": 21.8589,
+   "lon": 113.161,
+   "name": "Hebao island No. 1 Landing",
+   "stations": []
+  },
+  "pge:17401": {
+   "alt": "86",
+   "lat": 21.8605,
+   "lon": 113.172,
+   "name": "Hebao island No. 2",
+   "stations": []
+  },
+  "pge:19560": {
+   "alt": "100",
+   "lat": 21.5668,
+   "lon": 111.83,
+   "name": "Wangliaoling, Hailing island",
+   "stations": []
+  },
+  "pge:19560-lz": {
+   "alt": "13",
+   "lat": 21.5681,
+   "lon": 111.833,
+   "name": "Wangliaoling, Hailing island Landing",
+   "stations": []
+  },
+  "pge:19561": {
+   "alt": "207",
+   "lat": 22.0746,
+   "lon": 111.587,
+   "name": "Qiguling",
+   "stations": []
+  },
+  "pge:19561-lz": {
+   "alt": "21",
+   "lat": 22.0726,
+   "lon": 111.597,
+   "name": "Qiguling Landing",
+   "stations": []
+  },
+  "pge:19562": {
+   "alt": "855",
+   "lat": 22.1811,
+   "lon": 111.601,
+   "name": "Goujiding",
+   "stations": []
+  },
+  "pge:19562-lz": {
+   "alt": "27",
+   "lat": 22.1602,
+   "lon": 111.626,
+   "name": "Goujiding Landing",
+   "stations": []
+  },
+  "pge:19565": {
+   "alt": "775",
+   "lat": 22.7208,
+   "lon": 112.776,
+   "name": "Zaomushan",
+   "stations": []
+  },
+  "pge:19565-lz": {
+   "alt": "57",
+   "lat": 22.7405,
+   "lon": 112.747,
+   "name": "Zaomushan Landing",
+   "stations": []
+  },
+  "pge:19569": {
+   "alt": "2384",
+   "lat": 26.2977,
+   "lon": 99.9577,
+   "name": "HAIXIHAI \uff0d1",
+   "stations": []
+  },
+  "pge:19569-lz": {
+   "alt": "2141",
+   "lat": 26.3014,
+   "lon": 99.977,
+   "name": "HAIXIHAI \uff0d1 Landing",
+   "stations": []
+  },
+  "pge:19970": {
+   "alt": "2277",
+   "lat": 37.4943,
+   "lon": 102.876,
+   "name": "Gulang",
+   "stations": []
+  },
+  "pge:21222": {
+   "alt": "648",
+   "lat": 29.9132,
+   "lon": 104.086,
+   "name": "Ren Shou",
+   "stations": []
+  },
+  "pge:21222-lz": {
+   "alt": "429",
+   "lat": 29.9108,
+   "lon": 104.095,
+   "name": "Ren Shou Landing",
+   "stations": []
+  },
+  "pge:21566": {
+   "alt": "954",
+   "lat": 30.6432,
+   "lon": 103.398,
+   "name": "Daping",
+   "stations": []
+  },
+  "pge:21598": {
+   "alt": "2949",
+   "lat": 26.0006,
+   "lon": 99.8523,
+   "name": "LTX",
+   "stations": []
+  },
+  "pge:21599": {
+   "alt": "2952",
+   "lat": 25.9991,
+   "lon": 99.854,
+   "name": "LTX",
+   "stations": []
+  },
+  "pge:21599-lz": {
+   "alt": "2165",
+   "lat": 25.9944,
+   "lon": 99.8117,
+   "name": "LTX Landing",
+   "stations": []
+  },
+  "pge:21634": {
+   "alt": "3051",
+   "lat": 25.9018,
+   "lon": 99.9092,
+   "name": "Baimachang",
+   "stations": []
+  },
+  "pge:21635": {
+   "alt": "3010",
+   "lat": 25.6965,
+   "lon": 100.11,
+   "name": "Dali 3 Pagodas",
+   "stations": []
+  },
+  "pge:21636": {
+   "alt": "3306",
+   "lat": 25.6236,
+   "lon": 99.1765,
+   "name": "Mekong North",
+   "stations": []
+  },
+  "pge:21637": {
+   "alt": "3308",
+   "lat": 25.726,
+   "lon": 99.1592,
+   "name": "Mekong north",
+   "stations": []
+  },
+  "pge:21638": {
+   "alt": "3115",
+   "lat": 26.9357,
+   "lon": 100.101,
+   "name": "Lijiang Tower",
+   "stations": []
+  },
+  "pge:21640": {
+   "alt": "2155",
+   "lat": 26.696,
+   "lon": 100.722,
+   "name": "Hanghai road",
+   "stations": []
+  },
+  "pge:21641": {
+   "alt": "2141",
+   "lat": 24.8997,
+   "lon": 100.313,
+   "name": "Mekong tunnel pass",
+   "stations": []
+  },
+  "pge:21642": {
+   "alt": "1571",
+   "lat": 23.5103,
+   "lon": 100.657,
+   "name": "Jinggu",
+   "stations": []
+  },
+  "pge:21734": {
+   "alt": "1819",
+   "lat": 40.8747,
+   "lon": 115.457,
+   "name": "\u592a\u821e\u6ed1\u96ea\u573a",
+   "stations": []
+  },
+  "pge:21734-lz": {
+   "alt": "1408",
+   "lat": 40.8669,
+   "lon": 115.479,
+   "name": "\u592a\u821e\u6ed1\u96ea\u573a Landing",
+   "stations": []
+  },
+  "pge:21740": {
+   "alt": "266",
+   "lat": 28.454,
+   "lon": 112.987,
+   "name": "Heimifeng",
+   "stations": []
+  },
+  "pge:21740-lz": {
+   "alt": "53",
+   "lat": 28.4517,
+   "lon": 112.976,
+   "name": "Heimifeng Landing",
+   "stations": []
+  },
+  "pge:21741": {
+   "alt": "311",
+   "lat": 28.1303,
+   "lon": 112.79,
+   "name": "Lianhuashan",
+   "stations": []
+  },
+  "pge:21741-lz": {
+   "alt": "75",
+   "lat": 28.12,
+   "lon": 112.797,
+   "name": "Lianhuashan Landing",
+   "stations": []
+  },
+  "pge:21747": {
+   "alt": "1912",
+   "lat": 43.354,
+   "lon": 117.706,
+   "name": "802",
+   "stations": []
+  },
+  "pge:21784": {
+   "alt": "1152",
+   "lat": 30.3103,
+   "lon": 103.147,
+   "name": "Tiantaishan Mountain",
+   "stations": []
+  },
+  "pge:21784-lz": {
+   "alt": "664",
+   "lat": 30.3034,
+   "lon": 103.16,
+   "name": "Tiantaishan Mountain",
+   "stations": []
+  },
+  "pge:21823": {
+   "alt": "233",
+   "lat": 31.8535,
+   "lon": 120.289,
+   "name": "Hua Shan",
+   "stations": []
+  },
+  "pge:21823-lz": {
+   "alt": "12",
+   "lat": 31.8455,
+   "lon": 120.282,
+   "name": "Hua Shan Landing",
+   "stations": []
+  },
+  "pge:21901": {
+   "alt": "846",
+   "lat": 40.4499,
+   "lon": 116.55,
+   "name": "Mutianyu Great Wall",
+   "stations": []
+  },
+  "pge:22074": {
+   "alt": "246",
+   "lat": 22.3334,
+   "lon": 114.257,
+   "name": "Big Love",
+   "stations": [
+    {
+     "distance_m": 968,
+     "id": "ISAIKU20",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 990,
+     "id": "IHONGKON73",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:22074-lz": {
+   "alt": "139",
+   "lat": 22.3376,
+   "lon": 114.259,
+   "name": "Bailout",
+   "stations": [
+    {
+     "distance_m": 461,
+     "id": "ISAIKU20",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 484,
+     "id": "IHONGKON73",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:22123": {
+   "alt": "1344",
+   "lat": 31.0462,
+   "lon": 116.261,
+   "name": "Niucao Mountain",
+   "stations": []
+  },
+  "pge:22154": {
+   "alt": "624",
+   "lat": 40.163,
+   "lon": 117.584,
+   "name": "mt. Huanghuashan/\u9ec4\u82b1\u5c71",
+   "stations": []
+  },
+  "pge:22154-lz": {
+   "alt": "100",
+   "lat": 40.1469,
+   "lon": 117.578,
+   "name": "mt. Huanghuashan/\u9ec4\u82b1\u5c71 Landing",
+   "stations": []
+  },
+  "pge:22717": {
+   "alt": "399",
+   "lat": 39.6234,
+   "lon": 115.834,
+   "name": "Luojiayu",
+   "stations": []
+  },
+  "pge:22717-lz": {
+   "alt": "143",
+   "lat": 39.618,
+   "lon": 115.837,
+   "name": "Luojiayu/\u7f57\u5bb6\u5cea",
+   "stations": []
+  },
+  "pge:22718": {
+   "alt": "797",
+   "lat": 28.9649,
+   "lon": 106.628,
+   "name": "Gujianshan/\u53e4\u5251\u5c71",
+   "stations": []
+  },
+  "pge:22718-lz": {
+   "alt": "386",
+   "lat": 28.9673,
+   "lon": 106.644,
+   "name": "Gujianshan/\u53e4\u5251\u5c71 Landing",
+   "stations": []
+  },
+  "pge:22863": {
+   "alt": "621",
+   "lat": 40.5258,
+   "lon": 115.961,
+   "name": "Shijinglong Ski",
+   "stations": []
+  },
+  "pge:22863-lz": {
+   "alt": "528",
+   "lat": 40.5227,
+   "lon": 115.963,
+   "name": "Shijinglong Ski Landing",
+   "stations": []
+  },
+  "pge:22864": {
+   "alt": "1534",
+   "lat": 40.9303,
+   "lon": 111.719,
+   "name": "mt. DaQingShan",
+   "stations": []
+  },
+  "pge:22864-lz": {
+   "alt": "1140",
+   "lat": 40.9125,
+   "lon": 111.726,
+   "name": "mt. DaQingShan Landing",
+   "stations": []
+  },
+  "pge:22905": {
+   "alt": "414",
+   "lat": 30.5981,
+   "lon": 117.806,
+   "name": "JiuHuaShan",
+   "stations": []
+  },
+  "pge:22910": {
+   "alt": "1015",
+   "lat": 35.9976,
+   "lon": 113.694,
+   "name": "Linzhou/\u6797\u5dde\u4e09\u53f7",
+   "stations": []
+  },
+  "pge:22913": {
+   "alt": "429",
+   "lat": 29.9119,
+   "lon": 114.815,
+   "name": "HuanXian",
+   "stations": []
+  },
+  "pge:23102": {
+   "alt": "424",
+   "lat": 18.5729,
+   "lon": 110.111,
+   "name": "HongJiaoLing International Paragliding Flight Camp",
+   "stations": []
+  },
+  "pge:23247": {
+   "alt": "815",
+   "lat": 27.6072,
+   "lon": 114.237,
+   "name": "Mt.MingyueShan/\u660e\u6708\u5c71",
+   "stations": []
+  },
+  "pge:23247-lz": {
+   "alt": "348",
+   "lat": 27.6182,
+   "lon": 114.242,
+   "name": "Club PG MingyueShan",
+   "stations": []
+  },
+  "pge:23310": {
+   "alt": "675",
+   "lat": 41.2153,
+   "lon": 124.141,
+   "name": "mt.wansuishan",
+   "stations": []
+  },
+  "pge:23310-lz": {
+   "alt": "262",
+   "lat": 41.2171,
+   "lon": 124.126,
+   "name": "mt.wansuishan/\u4e07\u5c81\u5c71",
+   "stations": []
+  },
+  "pge:23437": {
+   "alt": "472",
+   "lat": 22.8609,
+   "lon": 114.284,
+   "name": "mumianshan",
+   "stations": []
+  },
+  "pge:23437-lz": {
+   "alt": "0",
+   "lat": 22.8529,
+   "lon": 114.275,
+   "name": "\u83dc\u56ed1",
+   "stations": []
+  },
+  "pge:23448": {
+   "alt": "179",
+   "lat": 30.3503,
+   "lon": 120.762,
+   "name": "DaJianShan/\u5927\u5c16\u5c71",
+   "stations": []
+  },
+  "pge:23448-lz": {
+   "alt": "9",
+   "lat": 30.3516,
+   "lon": 120.755,
+   "name": "DaJianShan Landing",
+   "stations": []
+  },
+  "pge:23484": {
+   "alt": "520",
+   "lat": 28.3406,
+   "lon": 120.774,
+   "name": "kamayami paragliding(nanxijiang river)",
+   "stations": []
+  },
+  "pge:23552": {
+   "alt": "609",
+   "lat": 29.4503,
+   "lon": 117.533,
+   "name": "JingDeZhen",
+   "stations": []
+  },
+  "pge:23553": {
+   "alt": "829",
+   "lat": 23.5523,
+   "lon": 108.341,
+   "name": "DaMingShan",
+   "stations": []
+  },
+  "pge:23558": {
+   "alt": "1666",
+   "lat": 40.4981,
+   "lon": 115.414,
+   "name": "mt. babaoshan",
+   "stations": []
+  },
+  "pge:23559": {
+   "alt": "336",
+   "lat": 40.2103,
+   "lon": 117.315,
+   "name": "Fly ZhiYou",
+   "stations": []
+  },
+  "pge:23670": {
+   "alt": "356",
+   "lat": 38.8974,
+   "lon": 115.076,
+   "name": "Mt. Bailongshan",
+   "stations": []
+  },
+  "pge:23767": {
+   "alt": "467",
+   "lat": 29.7842,
+   "lon": 119.51,
+   "name": "JinJiaShan/\u91d1\u5bb6\u5c71",
+   "stations": []
+  },
+  "pge:23767-lz": {
+   "alt": "189",
+   "lat": 29.7757,
+   "lon": 119.516,
+   "name": "JinJiaShan landing",
+   "stations": []
+  },
+  "pge:23768": {
+   "alt": "664",
+   "lat": 30.4854,
+   "lon": 119.447,
+   "name": "AnJi YuFeng/\u9a6d\u98ce",
+   "stations": []
+  },
+  "pge:23768-lz": {
+   "alt": "150",
+   "lat": 30.4981,
+   "lon": 119.443,
+   "name": "YuFeng landing",
+   "stations": []
+  },
+  "pge:23769": {
+   "alt": "304",
+   "lat": 30.4666,
+   "lon": 119.726,
+   "name": "LuNiao/\u9e2c\u9e1f",
+   "stations": []
+  },
+  "pge:23769-lz": {
+   "alt": "98",
+   "lat": 30.458,
+   "lon": 119.725,
+   "name": "LuNiao landing",
+   "stations": []
+  },
+  "pge:23770": {
+   "alt": "386",
+   "lat": 29.6247,
+   "lon": 120.959,
+   "name": "ShaoXing HeiBao/\u9ed1\u8c79",
+   "stations": []
+  },
+  "pge:23770-lz": {
+   "alt": "101",
+   "lat": 29.6193,
+   "lon": 120.952,
+   "name": "HeiBao landing",
+   "stations": []
+  },
+  "pge:23771": {
+   "alt": "535",
+   "lat": 29.2377,
+   "lon": 120.908,
+   "name": "BaiHe/\u767d\u9e64",
+   "stations": []
+  },
+  "pge:23771-lz": {
+   "alt": "126",
+   "lat": 29.242,
+   "lon": 120.928,
+   "name": "BaiHe landing",
+   "stations": []
+  },
+  "pge:23772": {
+   "alt": "432",
+   "lat": 29.9931,
+   "lon": 119.611,
+   "name": "Fuyang DieKong/\u53e0\u7a7a",
+   "stations": []
+  },
+  "pge:23772-lz": {
+   "alt": "88",
+   "lat": 29.9844,
+   "lon": 119.619,
+   "name": "DieKong landing",
+   "stations": []
+  },
+  "pge:23803": {
+   "alt": "665",
+   "lat": 35.4688,
+   "lon": 113.489,
+   "name": "HuiXian International Flying Club Taking Off Site",
+   "stations": []
+  },
+  "pge:23813": {
+   "alt": "587",
+   "lat": 30.6905,
+   "lon": 118.541,
+   "name": "YueLiangWan/\u6708\u4eae\u6e7e",
+   "stations": []
+  },
+  "pge:23813-lz": {
+   "alt": "60",
+   "lat": 30.7136,
+   "lon": 118.548,
+   "name": "YueLiangWan/\u6708\u4eae\u6e7e Landing",
+   "stations": []
+  },
+  "pge:23823": {
+   "alt": "656",
+   "lat": 40.5017,
+   "lon": 116.785,
+   "name": "the Whale",
+   "stations": []
+  },
+  "pge:23833": {
+   "alt": "519",
+   "lat": 29.7352,
+   "lon": 114.645,
+   "name": "\u5927\u5e55\u5c71\u6ed1\u7fd4\u4f1e\u57fa\u5730",
+   "stations": []
+  },
+  "pge:23833-lz": {
+   "alt": "0",
+   "lat": 29.7454,
+   "lon": 114.643,
+   "name": "\u5927\u5e55\u5c71\u964d\u843d\u573a",
+   "stations": []
+  },
+  "pge:23863": {
+   "alt": "1346",
+   "lat": 31.1564,
+   "lon": 103.778,
+   "name": "Jindouyun \u7b4b\u6597\u4e91",
+   "stations": []
+  },
+  "pge:23863-lz": {
+   "alt": "902",
+   "lat": 31.1631,
+   "lon": 103.791,
+   "name": "Jindouyun \u7b4b\u6597\u4e91 Landing",
+   "stations": []
+  },
+  "pge:23896": {
+   "alt": "1190",
+   "lat": 31.0829,
+   "lon": 103.662,
+   "name": "Puhong",
+   "stations": []
+  },
+  "pge:23896-lz": {
+   "alt": "810",
+   "lat": 31.0695,
+   "lon": 103.669,
+   "name": "Puhong Landing",
+   "stations": []
+  },
+  "pge:23897": {
+   "alt": "1016",
+   "lat": 31.9146,
+   "lon": 104.812,
+   "name": "Douchuan Mountain",
+   "stations": []
+  },
+  "pge:23898": {
+   "alt": "848",
+   "lat": 30.5598,
+   "lon": 104.328,
+   "name": "Manbuyunduan",
+   "stations": []
+  },
+  "pge:23898-lz": {
+   "alt": "657",
+   "lat": 30.5595,
+   "lon": 104.333,
+   "name": "Manbuyunduan Landing",
+   "stations": []
+  },
+  "pge:23899": {
+   "alt": "834",
+   "lat": 30.7886,
+   "lon": 104.539,
+   "name": "Little Cloud",
+   "stations": []
+  },
+  "pge:23899-lz": {
+   "alt": "460",
+   "lat": 30.7928,
+   "lon": 104.555,
+   "name": "Little Cloud Landing",
+   "stations": []
+  },
+  "pge:23905": {
+   "alt": "1730",
+   "lat": 29.3823,
+   "lon": 102.66,
+   "name": "Hanyuan",
+   "stations": []
+  },
+  "pge:23905-lz": {
+   "alt": "874",
+   "lat": 29.3618,
+   "lon": 102.639,
+   "name": "Hanyuan landing",
+   "stations": []
+  },
+  "pge:23916": {
+   "alt": "1559",
+   "lat": 31.0054,
+   "lon": 103.562,
+   "name": "yuzui850",
+   "stations": []
+  },
+  "pge:23916-lz": {
+   "alt": "744",
+   "lat": 31.0145,
+   "lon": 103.588,
+   "name": "yuzui850 Landing",
+   "stations": []
+  },
+  "pge:23917": {
+   "alt": "576",
+   "lat": 30.8181,
+   "lon": 104.563,
+   "name": "\u540c\u6e29\u5c42 > ENGLISH please - otherwise site will be cancelled!",
+   "stations": []
+  },
+  "pge:23917-lz": {
+   "alt": "478",
+   "lat": 30.817,
+   "lon": 104.567,
+   "name": "\u540c\u6e29\u5c42 > ENGLISH please - otherwise site will be cancelled! Landing",
+   "stations": []
+  },
+  "pge:7279": {
+   "alt": "597",
+   "lat": 40.658,
+   "lon": 117.285,
+   "name": "Simatai Great Wall",
+   "stations": []
+  },
+  "pge:7280": {
+   "alt": "1209",
+   "lat": 40.0778,
+   "lon": 116.047,
+   "name": "mt. MiaoFengshan",
+   "stations": []
+  },
+  "pge:7280-lz": {
+   "alt": "91",
+   "lat": 40.0753,
+   "lon": 116.103,
+   "name": "mt. MiaoFengshan Landing",
+   "stations": []
+  },
+  "pge:7288": {
+   "alt": "781",
+   "lat": 40.704,
+   "lon": 116.061,
+   "name": "Chicheng chaoyang cliff",
+   "stations": []
+  },
+  "pge:7583": {
+   "alt": "1275",
+   "lat": 31.0467,
+   "lon": 103.558,
+   "name": "Dujiangyan zipingpu",
+   "stations": []
+  },
+  "pge:7583-lz": {
+   "alt": "936",
+   "lat": 31.0447,
+   "lon": 103.57,
+   "name": "Dujiangyan zipingpu Landing",
+   "stations": []
+  },
+  "pge:9740": {
+   "alt": "2491",
+   "lat": 24.9681,
+   "lon": 102.402,
+   "name": "Anning",
+   "stations": []
+  },
+  "pge:9740-lz": {
+   "alt": "1912",
+   "lat": 24.9548,
+   "lon": 102.379,
+   "name": "Anning Landing",
+   "stations": []
+  },
+  "pge:9839": {
+   "alt": "2403",
+   "lat": 24.4138,
+   "lon": 102.606,
+   "name": "yuxi",
+   "stations": []
+  },
+  "pge:9839-lz": {
+   "alt": "1661",
+   "lat": 24.4248,
+   "lon": 102.568,
+   "name": "yuxi Landing",
+   "stations": []
+  },
+  "pge:9840": {
+   "alt": "2173",
+   "lat": 24.9609,
+   "lon": 102.99,
+   "name": "Yang Zhong Hai",
+   "stations": []
+  },
+  "pge:9840-lz": {
+   "alt": "1768",
+   "lat": 24.9661,
+   "lon": 103.011,
+   "name": "Yang Zhong Hai Landing",
+   "stations": []
+  },
+  "pge:9842": {
+   "alt": "2214",
+   "lat": 24.867,
+   "lon": 102.626,
+   "name": "Haikou",
+   "stations": []
+  },
+  "pge:9842-lz": {
+   "alt": "1932",
+   "lat": 24.8663,
+   "lon": 102.611,
+   "name": "Haikou Landing",
+   "stations": []
+  },
+  "pge:9883": {
+   "alt": "861",
+   "lat": 34.0283,
+   "lon": 108.919,
+   "name": "north mountain sunset dam",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IHONGKON73": {
+   "last_obs_epoch": 1798213888,
+   "lat": 22.34183,
+   "lon": 114.26009,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHONGKON73"
+  },
+  "ISAIKU20": {
+   "last_obs_epoch": 1798172160,
+   "lat": 22.34161,
+   "lon": 114.26014,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAIKU20"
+  }
+ },
+ "stats": {
+  "matched": 2,
+  "sites": 154,
+  "stations": 2,
+  "truncated": 0,
+  "unmatched": 152
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "bbox": {
+  "max_lat": -20.1852,
+  "max_lon": 57.5044,
+  "min_lat": -20.3353,
+  "min_lon": 57.3681
+ },
+ "country": "mu",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:15605": {
+   "alt": "727",
+   "lat": -20.1994,
+   "lon": 57.5299,
+   "name": "Le Pouce",
+   "stations": [
+    {
+     "distance_m": 4790,
+     "id": "IMOKA3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15605-lz": {
+   "alt": "376",
+   "lat": -20.2081,
+   "lon": 57.527,
+   "name": "Le Pouce Landing",
+   "stations": [
+    {
+     "distance_m": 4455,
+     "id": "IMOKA3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19274": {
+   "alt": "322",
+   "lat": -20.4252,
+   "lon": 57.3838,
+   "name": "Pyramid",
+   "stations": []
+  },
+  "pge:19274-lz": {
+   "alt": "18",
+   "lat": -20.4219,
+   "lon": 57.3672,
+   "name": "Pyramid Landing",
+   "stations": []
+  },
+  "pge:23753": {
+   "alt": "108",
+   "lat": -20.3083,
+   "lon": 57.7747,
+   "name": "Quatre Soeurs VCA",
+   "stations": []
+  },
+  "pge:23754": {
+   "alt": "107",
+   "lat": -20.4538,
+   "lon": 57.3304,
+   "name": "Le Morne VCA",
+   "stations": []
+  },
+  "pge:23755": {
+   "alt": "19",
+   "lat": -20.5246,
+   "lon": 57.5306,
+   "name": "Souillac VCA",
+   "stations": []
+  },
+  "pge:23756": {
+   "alt": "155",
+   "lat": -20.3129,
+   "lon": 57.775,
+   "name": "Le Chat",
+   "stations": []
+  },
+  "pge:23962": {
+   "alt": "343",
+   "lat": -20.251,
+   "lon": 57.4496,
+   "name": "Corps de Garde",
+   "stations": [
+    {
+     "distance_m": 2679,
+     "id": "IQUATR14",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3870,
+     "id": "IPLAIN36",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4042,
+     "id": "IQUATR27",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23963": {
+   "alt": "432",
+   "lat": -20.2659,
+   "lon": 57.4295,
+   "name": "Mt Saint Piere",
+   "stations": [
+    {
+     "distance_m": 4525,
+     "id": "IQUATR14",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23964": {
+   "alt": "516",
+   "lat": -20.3473,
+   "lon": 57.3763,
+   "name": "La tourelle Tamarin",
+   "stations": [
+    {
+     "distance_m": 3766,
+     "id": "ITAMAR18",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7293": {
+   "alt": "279",
+   "lat": -20.1514,
+   "lon": 57.5525,
+   "name": "Montagne Longue",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IMOKA3": {
+   "last_obs_epoch": 1798451712,
+   "lat": -20.20524,
+   "lon": 57.48442,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMOKA3"
+  },
+  "IPLAIN36": {
+   "last_obs_epoch": 1798494592,
+   "lat": -20.23429,
+   "lon": 57.48214,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPLAIN36"
+  },
+  "IQUATR14": {
+   "last_obs_epoch": 1798469120,
+   "lat": -20.26165,
+   "lon": 57.47264,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IQUATR14"
+  },
+  "IQUATR27": {
+   "last_obs_epoch": 1798466048,
+   "lat": -20.27206,
+   "lon": 57.48118,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IQUATR27"
+  },
+  "ITAMAR18": {
+   "last_obs_epoch": 1798446336,
+   "lat": -20.31528,
+   "lon": 57.38807,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITAMAR18"
+  }
+ },
+ "stats": {
+  "matched": 5,
+  "sites": 12,
+  "stations": 5,
+  "truncated": 0,
+  "unmatched": 7
+ }
+}

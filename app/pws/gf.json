@@ -1,0 +1,56 @@
+{
+ "bbox": {
+  "max_lat": 4.935,
+  "max_lon": -52.248,
+  "min_lat": 4.895,
+  "min_lon": -52.288
+ },
+ "country": "gf",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:6869": {
+   "alt": "100",
+   "lat": 4.88712,
+   "lon": -52.2507,
+   "name": "St Hilaire du Rorota",
+   "stations": [
+    {
+     "distance_m": 3645,
+     "id": "IREMIR14",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6869-lz": {
+   "alt": "27",
+   "lat": 4.8901,
+   "lon": -52.2534,
+   "name": "St Hilaire du Rorota Landing",
+   "stations": [
+    {
+     "distance_m": 3207,
+     "id": "IREMIR14",
+     "tier": "extended"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "IREMIR14": {
+   "last_obs_epoch": 1798459264,
+   "lat": 4.915,
+   "lon": -52.268,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IREMIR14"
+  }
+ },
+ "stats": {
+  "matched": 2,
+  "sites": 2,
+  "stations": 1,
+  "truncated": 0,
+  "unmatched": 0
+ }
+}

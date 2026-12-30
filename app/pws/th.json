@@ -1,0 +1,328 @@
+{
+ "bbox": {
+  "max_lat": 18.8586,
+  "max_lon": 101.9364,
+  "min_lat": 7.7622,
+  "min_lon": 98.2795
+ },
+ "country": "th",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:11697": {
+   "alt": "26",
+   "lat": 12.9234,
+   "lon": 100.776,
+   "name": "Koh Larn",
+   "stations": []
+  },
+  "pge:11698": {
+   "alt": "99",
+   "lat": 12.6356,
+   "lon": 100.947,
+   "name": "Nongkajong",
+   "stations": []
+  },
+  "pge:11720": {
+   "alt": "187",
+   "lat": 13.0994,
+   "lon": 101.054,
+   "name": "Phu Noom",
+   "stations": []
+  },
+  "pge:11846": {
+   "alt": "1582",
+   "lat": 16.8981,
+   "lon": 101.109,
+   "name": "Phu Thap Boek",
+   "stations": []
+  },
+  "pge:11920": {
+   "alt": "1426",
+   "lat": 19.3944,
+   "lon": 100.484,
+   "name": "Phu Lungka top",
+   "stations": []
+  },
+  "pge:11966": {
+   "alt": "219",
+   "lat": 13.5736,
+   "lon": 99.4861,
+   "name": "Khao Son",
+   "stations": []
+  },
+  "pge:11967": {
+   "alt": "86",
+   "lat": 12.5609,
+   "lon": 101.925,
+   "name": "Moo Dud",
+   "stations": [
+    {
+     "distance_m": 2611,
+     "id": "ITHAMA11",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11979": {
+   "alt": "98",
+   "lat": 12.6534,
+   "lon": 100.859,
+   "name": "Arphakorn",
+   "stations": []
+  },
+  "pge:14607": {
+   "alt": "486",
+   "lat": 14.8934,
+   "lon": 101.571,
+   "name": "Khao Prig",
+   "stations": []
+  },
+  "pge:16421": {
+   "alt": "191",
+   "lat": 12.6907,
+   "lon": 100.919,
+   "name": "Khao morn",
+   "stations": []
+  },
+  "pge:19255": {
+   "alt": "35",
+   "lat": 7.7702,
+   "lon": 98.3062,
+   "name": "Nai Harn Beach",
+   "stations": [
+    {
+     "distance_m": 1828,
+     "id": "IMUEAN389",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3682,
+     "id": "IMUEAN360",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4309,
+     "id": "IMUEAN440",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19255-lz": {
+   "alt": "5",
+   "lat": 7.7743,
+   "lon": 98.3067,
+   "name": "Nai Harn Beach Landing",
+   "stations": [
+    {
+     "distance_m": 1483,
+     "id": "IMUEAN389",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3308,
+     "id": "IMUEAN360",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3872,
+     "id": "IMUEAN440",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19279": {
+   "alt": "453",
+   "lat": 18.8395,
+   "lon": 99.1773,
+   "name": "Doi Pha-Phueng",
+   "stations": [
+    {
+     "distance_m": 2406,
+     "id": "IDOISA2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19279-lz": {
+   "alt": "346",
+   "lat": 18.8346,
+   "lon": 99.1778,
+   "name": "Doi Pha-Phueng Landing",
+   "stations": [
+    {
+     "distance_m": 2496,
+     "id": "IDOISA2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19610": {
+   "alt": "320",
+   "lat": 18.2537,
+   "lon": 103.812,
+   "name": "Phu Sing",
+   "stations": []
+  },
+  "pge:19611": {
+   "alt": "455",
+   "lat": 18.0372,
+   "lon": 102.309,
+   "name": "Pha Tak Suea",
+   "stations": []
+  },
+  "pge:19627": {
+   "alt": "255",
+   "lat": 13.1003,
+   "lon": 101.048,
+   "name": "El Setero",
+   "stations": []
+  },
+  "pge:19627-lz": {
+   "alt": "104",
+   "lat": 13.102,
+   "lon": 101.04,
+   "name": "El Setero Landing",
+   "stations": []
+  },
+  "pge:19800": {
+   "alt": "9",
+   "lat": 12.6784,
+   "lon": 101.098,
+   "name": "Songkrasip Trainning Hill",
+   "stations": [
+    {
+     "distance_m": 4999,
+     "id": "IMUEAN556",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19800-lz": {
+   "alt": "9",
+   "lat": 12.678,
+   "lon": 101.098,
+   "name": "Songkrasip Trainning Hill Landing",
+   "stations": [
+    {
+     "distance_m": 4999,
+     "id": "IMUEAN556",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21413": {
+   "alt": "495",
+   "lat": 16.0793,
+   "lon": 102.099,
+   "name": "Wat Prong Chang Pha Sawan",
+   "stations": []
+  },
+  "pge:23840": {
+   "alt": "325",
+   "lat": 13.163,
+   "lon": 101.417,
+   "name": "Khao Raboet",
+   "stations": []
+  },
+  "pge:23840-lz": {
+   "alt": "82",
+   "lat": 13.1534,
+   "lon": 101.416,
+   "name": "Khao Raboet",
+   "stations": []
+  },
+  "pge:6289": {
+   "alt": "523",
+   "lat": 14.92,
+   "lon": 101.598,
+   "name": "Sik Hiu  -  Khao Sadao",
+   "stations": []
+  },
+  "pge:6289-lz": {
+   "alt": "317",
+   "lat": 14.9142,
+   "lon": 101.594,
+   "name": "Sik Hiu  -  Khao Sadao Landing",
+   "stations": []
+  },
+  "pge:6290": {
+   "alt": "290",
+   "lat": 13.0342,
+   "lon": 99.7989,
+   "name": "Petchaburi  -  Khoa Dan",
+   "stations": []
+  },
+  "pge:6290-lz": {
+   "alt": "50",
+   "lat": 13.0381,
+   "lon": 99.8063,
+   "name": "Petchaburi  -  Khoa Dan Landing",
+   "stations": []
+  },
+  "pge:6291": {
+   "alt": "41",
+   "lat": 10.5833,
+   "lon": 99.1333,
+   "name": "Chumpon  - Khoa Pang",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IDOISA2": {
+   "last_obs_epoch": 1798408832,
+   "lat": 18.83861,
+   "lon": 99.15446,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDOISA2"
+  },
+  "IMUEAN360": {
+   "last_obs_epoch": 1798380032,
+   "lat": 7.79547,
+   "lon": 98.3278,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMUEAN360"
+  },
+  "IMUEAN389": {
+   "last_obs_epoch": 1798343296,
+   "lat": 7.78216,
+   "lon": 98.31758,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMUEAN389"
+  },
+  "IMUEAN440": {
+   "last_obs_epoch": 1798374656,
+   "lat": 7.80838,
+   "lon": 98.29949,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMUEAN440"
+  },
+  "IMUEAN556": {
+   "last_obs_epoch": 1797901440,
+   "lat": 12.67856,
+   "lon": 101.14408,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMUEAN556"
+  },
+  "ITHAMA11": {
+   "last_obs_epoch": 1798361472,
+   "lat": 12.58283,
+   "lon": 101.9164,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITHAMA11"
+  }
+ },
+ "stats": {
+  "matched": 7,
+  "sites": 28,
+  "stations": 6,
+  "truncated": 0,
+  "unmatched": 21
+ }
+}

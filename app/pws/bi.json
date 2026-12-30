@@ -1,0 +1,91 @@
+{
+ "bbox": {
+  "max_lat": -3.0873,
+  "max_lon": 29.8887,
+  "min_lat": -3.9649,
+  "min_lon": 29.3254
+ },
+ "country": "bi",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:18113": {
+   "alt": "2123",
+   "lat": -3.9091,
+   "lon": 29.8462,
+   "name": "Rutovu",
+   "stations": []
+  },
+  "pge:18113-lz": {
+   "alt": "1869",
+   "lat": -3.915,
+   "lon": 29.8577,
+   "name": "Rutovu Landing",
+   "stations": []
+  },
+  "pge:18114": {
+   "alt": "1658",
+   "lat": -3.6127,
+   "lon": 29.371,
+   "name": "Mutumba",
+   "stations": []
+  },
+  "pge:18114-lz": {
+   "alt": "773",
+   "lat": -3.6162,
+   "lon": 29.3454,
+   "name": "Mutumba Landing",
+   "stations": []
+  },
+  "pge:18115": {
+   "alt": "885",
+   "lat": -3.5032,
+   "lon": 29.349,
+   "name": "Kabezi",
+   "stations": []
+  },
+  "pge:18115-lz": {
+   "alt": "814",
+   "lat": -3.5031,
+   "lon": 29.3469,
+   "name": "Kabezi Landing",
+   "stations": []
+  },
+  "pge:18608": {
+   "alt": "1949",
+   "lat": -3.94495,
+   "lon": 29.8687,
+   "name": "Rutovu - Ouest",
+   "stations": []
+  },
+  "pge:18608-lz": {
+   "alt": "1924",
+   "lat": -3.94111,
+   "lon": 29.8679,
+   "name": "Rutovu - Ouest Landing",
+   "stations": []
+  },
+  "pge:18609": {
+   "alt": "2067",
+   "lat": -3.1073,
+   "lon": 29.6073,
+   "name": "Banga",
+   "stations": []
+  },
+  "pge:18610": {
+   "alt": "1588",
+   "lat": -3.5097,
+   "lon": 29.3951,
+   "name": "Kabezi 2",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 10,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 10
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "bbox": {
+  "max_lat": 6.1487,
+  "max_lon": 116.2767,
+  "min_lat": 4.1903,
+  "min_lon": 113.8861
+ },
+ "country": "my",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10119": {
+   "alt": "100",
+   "lat": 2.8354,
+   "lon": 101.418,
+   "name": "Bukit Jugra, Banting",
+   "stations": []
+  },
+  "pge:10119-lz": {
+   "alt": "11",
+   "lat": 2.8325,
+   "lon": 101.414,
+   "name": "Bukit Jugra, Banting Landing",
+   "stations": []
+  },
+  "pge:10526": {
+   "alt": "353",
+   "lat": 2.78523,
+   "lon": 102.402,
+   "name": "Bukit Naga",
+   "stations": []
+  },
+  "pge:10636": {
+   "alt": "594",
+   "lat": 5.9111,
+   "lon": 116.686,
+   "name": "Bukit Lohan Ulu, Ranau",
+   "stations": []
+  },
+  "pge:10655": {
+   "alt": "354",
+   "lat": 2.7812,
+   "lon": 102.406,
+   "name": "Bukit Jeram",
+   "stations": []
+  },
+  "pge:10798": {
+   "alt": "278",
+   "lat": 6.1362,
+   "lon": 116.279,
+   "name": "Ruhiang Hill Tamparuli",
+   "stations": [
+    {
+     "distance_m": 2608,
+     "id": "ITAMPA3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10798-lz": {
+   "alt": "14",
+   "lat": 6.1334,
+   "lon": 116.268,
+   "name": "Ruhiang Hill Tamparuli Landing",
+   "stations": [
+    {
+     "distance_m": 1359,
+     "id": "ITAMPA3",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:10909": {
+   "alt": "844",
+   "lat": 6.0291,
+   "lon": 116.21,
+   "name": "Kokol Hill",
+   "stations": []
+  },
+  "pge:10909-lz": {
+   "alt": "28",
+   "lat": 6.0566,
+   "lon": 116.178,
+   "name": "Kokol Hill Landing",
+   "stations": []
+  },
+  "pge:10913": {
+   "alt": "176",
+   "lat": 5.8417,
+   "lon": 118.099,
+   "name": "Bukit Simsim, Sandakan",
+   "stations": []
+  },
+  "pge:10913-lz": {
+   "alt": "1",
+   "lat": 5.8345,
+   "lon": 118.102,
+   "name": "Bukit Simsim, Sandakan Landing",
+   "stations": []
+  },
+  "pge:10914": {
+   "alt": "176",
+   "lat": 5.8417,
+   "lon": 118.099,
+   "name": "Trig Hill, Sandakan",
+   "stations": []
+  },
+  "pge:10914-lz": {
+   "alt": "1",
+   "lat": 5.8341,
+   "lon": 118.102,
+   "name": "Trig Hill, Sandakan Landing",
+   "stations": []
+  },
+  "pge:11229": {
+   "alt": "1025",
+   "lat": 2.36603,
+   "lon": 102.609,
+   "name": "Gunung Ledang",
+   "stations": []
+  },
+  "pge:11229-lz": {
+   "alt": "56",
+   "lat": 2.3408,
+   "lon": 102.632,
+   "name": "Gunung Ledang Landing",
+   "stations": []
+  },
+  "pge:14762": {
+   "alt": "694",
+   "lat": 5.99458,
+   "lon": 116.691,
+   "name": "Kg. Lohan, Ranau",
+   "stations": []
+  },
+  "pge:14762-lz": {
+   "alt": "572",
+   "lat": 5.99701,
+   "lon": 116.694,
+   "name": "Kg. Lohan, Ranau Landing",
+   "stations": []
+  },
+  "pge:14807": {
+   "alt": "300",
+   "lat": 6.49862,
+   "lon": 116.546,
+   "name": "Lambayan",
+   "stations": []
+  },
+  "pge:14807-lz": {
+   "alt": "5",
+   "lat": 6.49862,
+   "lon": 116.546,
+   "name": "Lambayan Landing",
+   "stations": []
+  },
+  "pge:14841": {
+   "alt": "3665",
+   "lat": 6.0652,
+   "lon": 116.565,
+   "name": "Mount Kinabalu South Peak",
+   "stations": []
+  },
+  "pge:14841-lz": {
+   "alt": "1480",
+   "lat": 6.0125,
+   "lon": 116.597,
+   "name": "Mount Kinabalu South Peak Landing",
+   "stations": []
+  },
+  "pge:15826": {
+   "alt": "15",
+   "lat": 4.20013,
+   "lon": 113.887,
+   "name": "Sungai Paga",
+   "stations": [
+    {
+     "distance_m": 2397,
+     "id": "IMIRI6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15827": {
+   "alt": "22",
+   "lat": 1.93228,
+   "lon": 104.125,
+   "name": "Sedili",
+   "stations": []
+  },
+  "pge:18358": {
+   "alt": "127",
+   "lat": 6.605,
+   "lon": 100.277,
+   "name": "Bukit Batu Reput",
+   "stations": []
+  },
+  "pge:18358-lz": {
+   "alt": "86",
+   "lat": 6.6059,
+   "lon": 100.277,
+   "name": "Bukit Batu Reput Landing",
+   "stations": []
+  },
+  "pge:18776": {
+   "alt": "219",
+   "lat": 2.65355,
+   "lon": 102.046,
+   "name": "Hijauan Heights, Pedas",
+   "stations": []
+  },
+  "pge:18776-lz": {
+   "alt": "86",
+   "lat": 2.647,
+   "lon": 102.043,
+   "name": "Hijauan Heights, Pedas Landing",
+   "stations": []
+  },
+  "pge:18784": {
+   "alt": "426",
+   "lat": 3.5588,
+   "lon": 101.678,
+   "name": "Kuala Kubu Bharu",
+   "stations": []
+  },
+  "pge:18784-lz": {
+   "alt": "59",
+   "lat": 3.54455,
+   "lon": 101.675,
+   "name": "Kuala Kubu Bharu Landing",
+   "stations": []
+  },
+  "pge:18861": {
+   "alt": "706",
+   "lat": 5.81331,
+   "lon": 100.44,
+   "name": "Gunung Jerai",
+   "stations": []
+  },
+  "pge:18861-lz": {
+   "alt": "7",
+   "lat": 5.84156,
+   "lon": 100.451,
+   "name": "Gunung Jerai Landing",
+   "stations": []
+  },
+  "pge:19389": {
+   "alt": "95",
+   "lat": 5.4988,
+   "lon": 102.952,
+   "name": "Bukit Bidong",
+   "stations": []
+  },
+  "pge:19389-lz": {
+   "alt": "13",
+   "lat": 5.49915,
+   "lon": 102.956,
+   "name": "Bukit Bidong Landing",
+   "stations": []
+  },
+  "pge:19621": {
+   "alt": "702",
+   "lat": 5.0,
+   "lon": 116.0,
+   "name": "Canang Hill",
+   "stations": []
+  },
+  "pge:19621-lz": {
+   "alt": "376",
+   "lat": 5.0,
+   "lon": 116.0,
+   "name": "Canang Hill Landing",
+   "stations": []
+  },
+  "pge:19622": {
+   "alt": "768",
+   "lat": 5.0,
+   "lon": 116.0,
+   "name": "Tiogon Hill",
+   "stations": []
+  },
+  "pge:19715": {
+   "alt": "50",
+   "lat": 5.79029,
+   "lon": 102.618,
+   "name": "Bukit Bubus",
+   "stations": []
+  },
+  "pge:19715-lz": {
+   "alt": "0",
+   "lat": 5.78747,
+   "lon": 102.619,
+   "name": "Besut Paragliding Park Official",
+   "stations": []
+  },
+  "pge:21206": {
+   "alt": "793",
+   "lat": 6.36821,
+   "lon": 99.8164,
+   "name": "Gunung Raya",
+   "stations": []
+  },
+  "pge:21206-lz": {
+   "alt": "16",
+   "lat": 6.3376,
+   "lon": 99.7771,
+   "name": "Gunung Raya Landing",
+   "stations": []
+  },
+  "pge:21207": {
+   "alt": "122",
+   "lat": 5.85398,
+   "lon": 118.126,
+   "name": "Sim Sim",
+   "stations": []
+  },
+  "pge:23315": {
+   "alt": "232",
+   "lat": 5.89357,
+   "lon": 102.176,
+   "name": "Bukit Panau Paragliding Park",
+   "stations": []
+  },
+  "pge:23838": {
+   "alt": "96",
+   "lat": 5.66899,
+   "lon": 100.372,
+   "name": "Pantai Merdeka",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IMIRI6": {
+   "last_obs_epoch": 1798364032,
+   "lat": 4.21029,
+   "lon": 113.90606,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMIRI6"
+  },
+  "ITAMPA3": {
+   "last_obs_epoch": 1798385792,
+   "lat": 6.12868,
+   "lon": 116.25666,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITAMPA3"
+  }
+ },
+ "stats": {
+  "matched": 3,
+  "sites": 43,
+  "stations": 2,
+  "truncated": 0,
+  "unmatched": 40
+ }
+}

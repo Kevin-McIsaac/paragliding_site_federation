@@ -1,0 +1,656 @@
+{
+ "bbox": {
+  "max_lat": 34.4894,
+  "max_lon": 36.0243,
+  "min_lat": 33.808,
+  "min_lon": 35.593
+ },
+ "country": "lb",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10166": {
+   "alt": "2410",
+   "lat": 33.9654,
+   "lon": 35.8392,
+   "name": "Faraya - Mzar",
+   "stations": [
+    {
+     "distance_m": 1852,
+     "id": "IMATND1",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:10166-lz": {
+   "alt": "1726",
+   "lat": 33.9577,
+   "lon": 35.8,
+   "name": "Faraya - Mzar Landing",
+   "stations": [
+    {
+     "distance_m": 2064,
+     "id": "IMATND1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3501,
+     "id": "IKESER5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10851": {
+   "alt": "10",
+   "lat": 34.1288,
+   "lon": 35.6426,
+   "name": "Jbeil",
+   "stations": [
+    {
+     "distance_m": 1926,
+     "id": "IBYBLO11",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1984,
+     "id": "IBYBLO9",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:10851-lz": {
+   "alt": "1",
+   "lat": 34.1284,
+   "lon": 35.6424,
+   "name": "Jbeil Landing",
+   "stations": [
+    {
+     "distance_m": 1966,
+     "id": "IBYBLO9",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1974,
+     "id": "IBYBLO11",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:10859": {
+   "alt": "229",
+   "lat": 34.3866,
+   "lon": 35.7989,
+   "name": "Dedeh",
+   "stations": [
+    {
+     "distance_m": 1102,
+     "id": "ITRIPOLI9",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:10859-lz": {
+   "alt": "2",
+   "lat": 34.3951,
+   "lon": 35.7959,
+   "name": "Dedeh Landing",
+   "stations": [
+    {
+     "distance_m": 1053,
+     "id": "ITRIPOLI9",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:11443": {
+   "alt": "1817",
+   "lat": 34.245,
+   "lon": 36.0376,
+   "name": "The Cedars - Soaring ridge",
+   "stations": [
+    {
+     "distance_m": 3146,
+     "id": "IBSHAR3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11443-lz": {
+   "alt": "1817",
+   "lat": 34.245,
+   "lon": 36.0376,
+   "name": "The Cedars - Soaring ridge Landing",
+   "stations": [
+    {
+     "distance_m": 3146,
+     "id": "IBSHAR3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14845": {
+   "alt": "1256",
+   "lat": 34.1152,
+   "lon": 35.758,
+   "name": "Annaya",
+   "stations": []
+  },
+  "pge:14845-lz": {
+   "alt": "745",
+   "lat": 34.1057,
+   "lon": 35.762,
+   "name": "Annaya Landing",
+   "stations": []
+  },
+  "pge:16164": {
+   "alt": "1781",
+   "lat": 34.2918,
+   "lon": 35.9857,
+   "name": "EHDEN",
+   "stations": [
+    {
+     "distance_m": 1512,
+     "id": "IZGHAR1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1903,
+     "id": "IZGHAR25",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2428,
+     "id": "IZGHAR10",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2737,
+     "id": "IZGHAR14",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3775,
+     "id": "IASELBHA2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4786,
+     "id": "IBSHAR3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23760": {
+   "alt": "10",
+   "lat": 34.4648,
+   "lon": 35.9037,
+   "name": "Al Minieh",
+   "stations": [
+    {
+     "distance_m": 1966,
+     "id": "IMINIY5",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:9290": {
+   "alt": "1481",
+   "lat": 33.8073,
+   "lon": 35.7425,
+   "name": "Hammana",
+   "stations": [
+    {
+     "distance_m": 2507,
+     "id": "I90582278",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2511,
+     "id": "IBAABD3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4185,
+     "id": "IBAABD5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9290-lz": {
+   "alt": "1195",
+   "lat": 33.8123,
+   "lon": 35.7328,
+   "name": "Hammana Landing",
+   "stations": [
+    {
+     "distance_m": 1915,
+     "id": "IBAABD3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2574,
+     "id": "I90582278",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3369,
+     "id": "IBAABD5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4391,
+     "id": "IBAABD6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9295": {
+   "alt": "2670",
+   "lat": 34.2339,
+   "lon": 36.0797,
+   "name": "The Cedars - Top takeoff",
+   "stations": []
+  },
+  "pge:9295-lz": {
+   "alt": "1996",
+   "lat": 34.2459,
+   "lon": 36.0632,
+   "name": "The Cedars - Top takeoff Landing",
+   "stations": []
+  },
+  "pge:9296": {
+   "alt": "2543",
+   "lat": 34.2043,
+   "lon": 36.0593,
+   "name": "The Cedars - Bekaa side",
+   "stations": []
+  },
+  "pge:9296-lz": {
+   "alt": "1818",
+   "lat": 34.203,
+   "lon": 36.0814,
+   "name": "The Cedars - Bekaa side Landing",
+   "stations": []
+  },
+  "pge:9297": {
+   "alt": "2370",
+   "lat": 34.2323,
+   "lon": 36.0654,
+   "name": "The Cedars - Intermediate takeoff",
+   "stations": []
+  },
+  "pge:9297-lz": {
+   "alt": "1996",
+   "lat": 34.246,
+   "lon": 36.0632,
+   "name": "The Cedars - Intermediate takeoff Landing",
+   "stations": []
+  },
+  "pge:9739": {
+   "alt": "703",
+   "lat": 33.9946,
+   "lon": 35.669,
+   "name": "Ghosta",
+   "stations": [
+    {
+     "distance_m": 847,
+     "id": "IKESER15",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1657,
+     "id": "IKESER3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1689,
+     "id": "IKESER19",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1892,
+     "id": "IKESER18",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3602,
+     "id": "IKESER4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4061,
+     "id": "IKESER8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4061,
+     "id": "IKESER14",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4080,
+     "id": "IMOUNTLE8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4201,
+     "id": "IKESER13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9739-lz": {
+   "alt": "3",
+   "lat": 33.9955,
+   "lon": 35.6409,
+   "name": "Ghosta Landing",
+   "stations": [
+    {
+     "distance_m": 1048,
+     "id": "IKESER18",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1254,
+     "id": "IKESER3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1329,
+     "id": "IKESER19",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1886,
+     "id": "IKESER4",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2403,
+     "id": "IKESER13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3413,
+     "id": "IKESER15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3909,
+     "id": "IKESER7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9753": {
+   "alt": "842",
+   "lat": 34.3427,
+   "lon": 35.9264,
+   "name": "Miziara",
+   "stations": [
+    {
+     "distance_m": 58,
+     "id": "IZGHAR22",
+     "tier": "on-site"
+    },
+    {
+     "distance_m": 4386,
+     "id": "IASELBHA2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9753-lz": {
+   "alt": "293",
+   "lat": 34.3531,
+   "lon": 35.9182,
+   "name": "Miziara Landing",
+   "stations": [
+    {
+     "distance_m": 1330,
+     "id": "IZGHAR22",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:9864": {
+   "alt": "2289",
+   "lat": 33.9912,
+   "lon": 35.8748,
+   "name": "Faraya - Wardeh",
+   "stations": []
+  },
+  "pge:9864-lz": {
+   "alt": "2017",
+   "lat": 33.998,
+   "lon": 35.8639,
+   "name": "Faraya - Wardeh Landing",
+   "stations": []
+  }
+ },
+ "stations": {
+  "I90582278": {
+   "last_obs_epoch": 1783069440,
+   "lat": 33.82799,
+   "lon": 35.75329,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/I90582278"
+  },
+  "IASELBHA2": {
+   "last_obs_epoch": 1798381440,
+   "lat": 34.32209,
+   "lon": 35.96713,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IASELBHA2"
+  },
+  "IBAABD3": {
+   "last_obs_epoch": 1798345472,
+   "lat": 33.82928,
+   "lon": 35.73626,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IBAABD3"
+  },
+  "IBAABD5": {
+   "last_obs_epoch": 1798337536,
+   "lat": 33.84177,
+   "lon": 35.72431,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBAABD5"
+  },
+  "IBAABD6": {
+   "last_obs_epoch": 1798373248,
+   "lat": 33.85099,
+   "lon": 35.72331,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBAABD6"
+  },
+  "IBSHAR3": {
+   "last_obs_epoch": 1798352256,
+   "lat": 34.2516,
+   "lon": 36.00432,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBSHAR3"
+  },
+  "IBYBLO11": {
+   "last_obs_epoch": 1798364032,
+   "lat": 34.145,
+   "lon": 35.65,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBYBLO11"
+  },
+  "IBYBLO9": {
+   "last_obs_epoch": 1798397696,
+   "lat": 34.11623,
+   "lon": 35.65789,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBYBLO9"
+  },
+  "IKESER13": {
+   "last_obs_epoch": 1798398336,
+   "lat": 34.01551,
+   "lon": 35.63104,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKESER13"
+  },
+  "IKESER14": {
+   "last_obs_epoch": 1798408960,
+   "lat": 33.96589,
+   "lon": 35.69622,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKESER14"
+  },
+  "IKESER15": {
+   "last_obs_epoch": 1798402176,
+   "lat": 33.99215,
+   "lon": 35.6777,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKESER15"
+  },
+  "IKESER18": {
+   "last_obs_epoch": 1798379136,
+   "lat": 34.00111,
+   "lon": 35.65004,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IKESER18"
+  },
+  "IKESER19": {
+   "last_obs_epoch": 1798362624,
+   "lat": 34.002,
+   "lon": 35.653,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKESER19"
+  },
+  "IKESER3": {
+   "last_obs_epoch": 1798405504,
+   "lat": 34.001,
+   "lon": 35.65277,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKESER3"
+  },
+  "IKESER4": {
+   "last_obs_epoch": 1798407296,
+   "lat": 33.97939,
+   "lon": 35.63451,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKESER4"
+  },
+  "IKESER5": {
+   "last_obs_epoch": 1798344704,
+   "lat": 33.98679,
+   "lon": 35.78548,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKESER5"
+  },
+  "IKESER7": {
+   "last_obs_epoch": 1798324736,
+   "lat": 33.96905,
+   "lon": 35.61297,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKESER7"
+  },
+  "IKESER8": {
+   "last_obs_epoch": 1798391168,
+   "lat": 33.95852,
+   "lon": 35.67581,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKESER8"
+  },
+  "IMATND1": {
+   "last_obs_epoch": 1798385280,
+   "lat": 33.96719,
+   "lon": 35.81923,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMATND1"
+  },
+  "IMINIY5": {
+   "last_obs_epoch": 1798352000,
+   "lat": 34.46942,
+   "lon": 35.9244,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMINIY5"
+  },
+  "IMOUNTLE8": {
+   "last_obs_epoch": 1798384384,
+   "lat": 33.96341,
+   "lon": 35.69231,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMOUNTLE8"
+  },
+  "ITRIPOLI9": {
+   "last_obs_epoch": 1798334976,
+   "lat": 34.38891,
+   "lon": 35.78722,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITRIPOLI9"
+  },
+  "IZGHAR1": {
+   "last_obs_epoch": 1798380672,
+   "lat": 34.27946,
+   "lon": 35.97879,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IZGHAR1"
+  },
+  "IZGHAR10": {
+   "last_obs_epoch": 1798354560,
+   "lat": 34.29319,
+   "lon": 35.95932,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IZGHAR10"
+  },
+  "IZGHAR14": {
+   "last_obs_epoch": 1798352896,
+   "lat": 34.28717,
+   "lon": 35.95644,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IZGHAR14"
+  },
+  "IZGHAR22": {
+   "last_obs_epoch": 1798403072,
+   "lat": 34.34322,
+   "lon": 35.92636,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IZGHAR22"
+  },
+  "IZGHAR25": {
+   "last_obs_epoch": 1798395264,
+   "lat": 34.2911,
+   "lon": 35.965,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IZGHAR25"
+  }
+ },
+ "stats": {
+  "matched": 16,
+  "sites": 26,
+  "stations": 27,
+  "truncated": 0,
+  "unmatched": 10
+ }
+}

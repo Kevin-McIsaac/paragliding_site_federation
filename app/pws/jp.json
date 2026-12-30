@@ -1,0 +1,1873 @@
+{
+ "bbox": {
+  "max_lat": 43.3261,
+  "max_lon": 141.7801,
+  "min_lat": 26.6757,
+  "min_lon": 127.9287
+ },
+ "country": "jp",
+ "generated_utc": "2026-12-23T00:30:51Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10404": {
+   "alt": "1395",
+   "lat": 36.6974,
+   "lon": 137.816,
+   "name": "Hakuba -Happo One",
+   "stations": []
+  },
+  "pge:10404-lz": {
+   "alt": "758",
+   "lat": 36.6957,
+   "lon": 137.839,
+   "name": "Hakuba -Happo One Landing",
+   "stations": []
+  },
+  "pge:11291": {
+   "alt": "295",
+   "lat": 36.1717,
+   "lon": 140.166,
+   "name": "Tsukuba -NiihariKomachi",
+   "stations": []
+  },
+  "pge:11291-lz": {
+   "alt": "36",
+   "lat": 36.1629,
+   "lon": 140.16,
+   "name": "Tsukuba -NiihariKomachi Landing",
+   "stations": []
+  },
+  "pge:11960": {
+   "alt": "297",
+   "lat": 36.3178,
+   "lon": 140.188,
+   "name": "Mt Itajiki Hangglider Area",
+   "stations": []
+  },
+  "pge:11960-lz": {
+   "alt": "43",
+   "lat": 36.305,
+   "lon": 140.179,
+   "name": "Mt Itajiki Hangglider Area Landing",
+   "stations": []
+  },
+  "pge:12122": {
+   "alt": "1070",
+   "lat": 33.992,
+   "lon": 133.964,
+   "name": "Misunomaru",
+   "stations": []
+  },
+  "pge:12122-lz": {
+   "alt": "70",
+   "lat": 34.0436,
+   "lon": 133.943,
+   "name": "Misunomaru Landing",
+   "stations": []
+  },
+  "pge:12388": {
+   "alt": "640",
+   "lat": 35.2398,
+   "lon": 134.979,
+   "name": "Iwayasan Flight Area",
+   "stations": []
+  },
+  "pge:12388-lz": {
+   "alt": "135",
+   "lat": 35.2493,
+   "lon": 134.994,
+   "name": "Iwayasan Flight Area Landing",
+   "stations": []
+  },
+  "pge:13195": {
+   "alt": "1001",
+   "lat": 35.3728,
+   "lon": 138.547,
+   "name": "Asagiri Inogashira (Wingkiss)",
+   "stations": [
+    {
+     "distance_m": 3650,
+     "id": "IFUJIN4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:13195-lz": {
+   "alt": "716",
+   "lat": 35.3729,
+   "lon": 138.555,
+   "name": "Asagiri Inogashira (Wingkiss) Landing",
+   "stations": [
+    {
+     "distance_m": 3091,
+     "id": "IFUJIN4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15463": {
+   "alt": "541",
+   "lat": 32.0338,
+   "lon": 130.722,
+   "name": "Uono",
+   "stations": []
+  },
+  "pge:15463-lz": {
+   "alt": "240",
+   "lat": 32.0323,
+   "lon": 130.734,
+   "name": "Uono Landing",
+   "stations": []
+  },
+  "pge:15464": {
+   "alt": "718",
+   "lat": 32.0844,
+   "lon": 130.771,
+   "name": "Yatake",
+   "stations": []
+  },
+  "pge:15464-lz": {
+   "alt": "288",
+   "lat": 32.0713,
+   "lon": 130.779,
+   "name": "Yatake Landing",
+   "stations": []
+  },
+  "pge:15560": {
+   "alt": "297",
+   "lat": 34.3616,
+   "lon": 133.903,
+   "name": "Oogoshi (Sakaide)",
+   "stations": []
+  },
+  "pge:15560-lz": {
+   "alt": "2",
+   "lat": 34.3759,
+   "lon": 133.901,
+   "name": "Oogoshi (Sakaide) Landing",
+   "stations": []
+  },
+  "pge:15688": {
+   "alt": "546",
+   "lat": 34.077,
+   "lon": 132.149,
+   "name": "Koshojiyama",
+   "stations": []
+  },
+  "pge:15688-lz": {
+   "alt": "118",
+   "lat": 34.0708,
+   "lon": 132.132,
+   "name": "Koshojiyama Landing",
+   "stations": []
+  },
+  "pge:15710": {
+   "alt": "880",
+   "lat": 35.0833,
+   "lon": 133.543,
+   "name": "Ohsayama Flight Area (Mt.Osa)",
+   "stations": []
+  },
+  "pge:15710-lz": {
+   "alt": "490",
+   "lat": 35.0788,
+   "lon": 133.551,
+   "name": "Ohsayama Flight Area (Mt.Osa) Landing",
+   "stations": []
+  },
+  "pge:15853": {
+   "alt": "640",
+   "lat": 35.1684,
+   "lon": 135.668,
+   "name": "Keihoku",
+   "stations": []
+  },
+  "pge:15853-lz": {
+   "alt": "252",
+   "lat": 35.1743,
+   "lon": 135.661,
+   "name": "Keihoku Landing",
+   "stations": []
+  },
+  "pge:15873": {
+   "alt": "500",
+   "lat": 38.0639,
+   "lon": 140.193,
+   "name": "Nanyo Skypark",
+   "stations": []
+  },
+  "pge:15873-lz": {
+   "alt": "200",
+   "lat": 38.0536,
+   "lon": 140.183,
+   "name": "Nanyo Skypark Landing",
+   "stations": []
+  },
+  "pge:15894": {
+   "alt": "440",
+   "lat": 32.4239,
+   "lon": 130.331,
+   "name": "Kuratake",
+   "stations": [
+    {
+     "distance_m": 2190,
+     "id": "IAMAKU2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3385,
+     "id": "IAMAKU1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15894-lz": {
+   "alt": "",
+   "lat": 32.4239,
+   "lon": 130.352,
+   "name": "Kuratake Landing",
+   "stations": [
+    {
+     "distance_m": 2407,
+     "id": "IAMAKU2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15895": {
+   "alt": "660",
+   "lat": 33.2663,
+   "lon": 131.138,
+   "name": "Kirikabu-yama",
+   "stations": []
+  },
+  "pge:15895-lz": {
+   "alt": "328",
+   "lat": 33.274,
+   "lon": 131.139,
+   "name": "Kirikabu-yama Landing",
+   "stations": []
+  },
+  "pge:15947": {
+   "alt": "641",
+   "lat": 35.1046,
+   "lon": 139.035,
+   "name": "Kannami (eX Paragliding)",
+   "stations": []
+  },
+  "pge:15947-lz": {
+   "alt": "241",
+   "lat": 35.1031,
+   "lon": 139.019,
+   "name": "Kannami (eX Paragliding) Landing",
+   "stations": []
+  },
+  "pge:16394": {
+   "alt": "218",
+   "lat": 34.4614,
+   "lon": 133.881,
+   "name": "Ojigatake/ Ojigadake",
+   "stations": []
+  },
+  "pge:16394-lz": {
+   "alt": "7",
+   "lat": 34.4565,
+   "lon": 133.881,
+   "name": "Ojigatake/ Ojigadake Landing",
+   "stations": []
+  },
+  "pge:16599": {
+   "alt": "183",
+   "lat": 34.6804,
+   "lon": 137.239,
+   "name": "Kinugasa",
+   "stations": []
+  },
+  "pge:16756": {
+   "alt": "334",
+   "lat": 31.8128,
+   "lon": 130.449,
+   "name": "Iriki",
+   "stations": []
+  },
+  "pge:16756-lz": {
+   "alt": "66",
+   "lat": 31.8112,
+   "lon": 130.438,
+   "name": "Iriki Landing",
+   "stations": []
+  },
+  "pge:16787": {
+   "alt": "577",
+   "lat": 36.4463,
+   "lon": 136.647,
+   "name": "Sky Shishiku",
+   "stations": []
+  },
+  "pge:16787-lz": {
+   "alt": "149",
+   "lat": 36.4428,
+   "lon": 136.638,
+   "name": "Sky Shishiku Landing",
+   "stations": []
+  },
+  "pge:16986": {
+   "alt": "681",
+   "lat": 36.4217,
+   "lon": 137.916,
+   "name": "Ikusaka",
+   "stations": []
+  },
+  "pge:16986-lz": {
+   "alt": "487",
+   "lat": 36.4257,
+   "lon": 137.92,
+   "name": "Ikusaka Landing",
+   "stations": []
+  },
+  "pge:17400": {
+   "alt": "936",
+   "lat": 34.4549,
+   "lon": 135.682,
+   "name": "Mt. Katsuragi",
+   "stations": [
+    {
+     "distance_m": 3147,
+     "id": "IMINAM62",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17400-lz": {
+   "alt": "169",
+   "lat": 34.4345,
+   "lon": 135.712,
+   "name": "Mt. Katsuragi Landing",
+   "stations": []
+  },
+  "pge:17474": {
+   "alt": "930",
+   "lat": 32.9965,
+   "lon": 131.067,
+   "name": "Daikanbo",
+   "stations": []
+  },
+  "pge:17474-lz": {
+   "alt": "481",
+   "lat": 32.9875,
+   "lon": 131.05,
+   "name": "Daikanbo Landing",
+   "stations": []
+  },
+  "pge:17652": {
+   "alt": "644",
+   "lat": 32.4837,
+   "lon": 131.409,
+   "name": "Zojiro",
+   "stations": []
+  },
+  "pge:17652-lz": {
+   "alt": "63",
+   "lat": 32.4649,
+   "lon": 131.423,
+   "name": "Zojiro Landing",
+   "stations": []
+  },
+  "pge:17696": {
+   "alt": "700",
+   "lat": 34.7944,
+   "lon": 138.994,
+   "name": "imaihama flying school",
+   "stations": []
+  },
+  "pge:17696-lz": {
+   "alt": "417",
+   "lat": 34.7848,
+   "lon": 138.994,
+   "name": "imaihama flying school Landing",
+   "stations": []
+  },
+  "pge:18351": {
+   "alt": "519",
+   "lat": 34.0595,
+   "lon": 133.929,
+   "name": "Takayama East",
+   "stations": []
+  },
+  "pge:18351-lz": {
+   "alt": "68",
+   "lat": 34.0484,
+   "lon": 133.927,
+   "name": "Takayama East Landing",
+   "stations": []
+  },
+  "pge:18617": {
+   "alt": "458",
+   "lat": 31.6629,
+   "lon": 131.079,
+   "name": "Kanemi-dake",
+   "stations": []
+  },
+  "pge:18617-lz": {
+   "alt": "186",
+   "lat": 31.6711,
+   "lon": 131.066,
+   "name": "Kanemi-dake Landing",
+   "stations": []
+  },
+  "pge:18618": {
+   "alt": "45",
+   "lat": 31.7846,
+   "lon": 131.487,
+   "name": "Aoshima",
+   "stations": []
+  },
+  "pge:18618-lz": {
+   "alt": "3",
+   "lat": 31.783,
+   "lon": 131.488,
+   "name": "Aoshima Landing",
+   "stations": []
+  },
+  "pge:18813": {
+   "alt": "185",
+   "lat": 34.2025,
+   "lon": 134.439,
+   "name": "hiketa",
+   "stations": []
+  },
+  "pge:18813-lz": {
+   "alt": "3",
+   "lat": 34.2078,
+   "lon": 134.435,
+   "name": "hiketa Landing",
+   "stations": []
+  },
+  "pge:18814": {
+   "alt": "395",
+   "lat": 34.1787,
+   "lon": 133.666,
+   "name": "nio",
+   "stations": []
+  },
+  "pge:18814-lz": {
+   "alt": "4",
+   "lat": 34.1894,
+   "lon": 133.649,
+   "name": "nio Landing",
+   "stations": []
+  },
+  "pge:18817": {
+   "alt": "10",
+   "lat": 34.6683,
+   "lon": 137.186,
+   "name": "sora_park",
+   "stations": []
+  },
+  "pge:18817-lz": {
+   "alt": "10",
+   "lat": 34.6683,
+   "lon": 137.186,
+   "name": "sora_park Landing",
+   "stations": []
+  },
+  "pge:18852": {
+   "alt": "733",
+   "lat": 33.9576,
+   "lon": 134.504,
+   "name": "katsuura",
+   "stations": []
+  },
+  "pge:18852-lz": {
+   "alt": "28",
+   "lat": 33.9365,
+   "lon": 134.524,
+   "name": "katsuura Landing",
+   "stations": []
+  },
+  "pge:18890": {
+   "alt": "812",
+   "lat": 34.8047,
+   "lon": 138.996,
+   "name": "misuji",
+   "stations": []
+  },
+  "pge:18890-lz": {
+   "alt": "418",
+   "lat": 34.796,
+   "lon": 139.013,
+   "name": "misuji Landing",
+   "stations": []
+  },
+  "pge:19249": {
+   "alt": "70",
+   "lat": 34.3736,
+   "lon": 133.823,
+   "name": "Bisan-Seto",
+   "stations": []
+  },
+  "pge:19249-lz": {
+   "alt": "4",
+   "lat": 34.3844,
+   "lon": 133.823,
+   "name": "Bisan-Seto Landing",
+   "stations": []
+  },
+  "pge:19409": {
+   "alt": "643",
+   "lat": 37.2178,
+   "lon": 138.497,
+   "name": "Okamidake (Ogami)",
+   "stations": []
+  },
+  "pge:19409-lz": {
+   "alt": "251",
+   "lat": 37.2119,
+   "lon": 138.483,
+   "name": "Okamidake (Ogami) Landing",
+   "stations": []
+  },
+  "pge:19612": {
+   "alt": "523",
+   "lat": 36.2753,
+   "lon": 140.146,
+   "name": "Soratopia (aka Ashio / Ashio-san)",
+   "stations": []
+  },
+  "pge:19612-lz": {
+   "alt": "32",
+   "lat": 36.2622,
+   "lon": 140.169,
+   "name": "Soratopia (aka Ashio / Ashio-san) Landing",
+   "stations": []
+  },
+  "pge:19628": {
+   "alt": "1498",
+   "lat": 36.6614,
+   "lon": 137.816,
+   "name": "Paratopia (Goryu)",
+   "stations": []
+  },
+  "pge:19628-lz": {
+   "alt": "737",
+   "lat": 36.6732,
+   "lon": 137.839,
+   "name": "Paratopia (Goryu) Landing",
+   "stations": []
+  },
+  "pge:19984": {
+   "alt": "551",
+   "lat": 33.606,
+   "lon": 130.54,
+   "name": "Komenoyama",
+   "stations": []
+  },
+  "pge:19984-lz": {
+   "alt": "67",
+   "lat": 33.6121,
+   "lon": 130.521,
+   "name": "Komenoyama Landing",
+   "stations": []
+  },
+  "pge:20829": {
+   "alt": "479",
+   "lat": 35.3615,
+   "lon": 139.134,
+   "name": "Matsuda_Yamazaki",
+   "stations": []
+  },
+  "pge:20829-lz": {
+   "alt": "53",
+   "lat": 35.3464,
+   "lon": 139.13,
+   "name": "Matsuda_Yamazaki Landing",
+   "stations": []
+  },
+  "pge:21171": {
+   "alt": "1044",
+   "lat": 36.5617,
+   "lon": 137.426,
+   "name": "JMB Tateyama",
+   "stations": []
+  },
+  "pge:21171-lz": {
+   "alt": "551",
+   "lat": 36.576,
+   "lon": 137.428,
+   "name": "JMB Tateyama Landing",
+   "stations": []
+  },
+  "pge:21214": {
+   "alt": "220",
+   "lat": 33.5982,
+   "lon": 130.161,
+   "name": "Hiyama",
+   "stations": [
+    {
+     "distance_m": 4504,
+     "id": "IITOSH5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21214-lz": {
+   "alt": "5",
+   "lat": 33.5994,
+   "lon": 130.152,
+   "name": "Hiyama Landing",
+   "stations": [
+    {
+     "distance_m": 3711,
+     "id": "IITOSH5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21215": {
+   "alt": "776",
+   "lat": 35.4387,
+   "lon": 136.528,
+   "name": "Ikedayama (Mt.Ikeda)",
+   "stations": []
+  },
+  "pge:21215-lz": {
+   "alt": "27",
+   "lat": 35.4356,
+   "lon": 136.559,
+   "name": "Ikedayama (Mt.Ikeda) Landing",
+   "stations": []
+  },
+  "pge:21217": {
+   "alt": "20",
+   "lat": 35.5453,
+   "lon": 134.231,
+   "name": "Tottori -Sakyu (Sanddunes)",
+   "stations": []
+  },
+  "pge:21217-lz": {
+   "alt": "20",
+   "lat": 35.5453,
+   "lon": 134.231,
+   "name": "Tottori -Sakyu (Sanddunes) Landing",
+   "stations": []
+  },
+  "pge:21258": {
+   "alt": "298",
+   "lat": 34.2418,
+   "lon": 135.382,
+   "name": "Kinokawa Flight Park",
+   "stations": []
+  },
+  "pge:21258-lz": {
+   "alt": "24",
+   "lat": 34.249,
+   "lon": 135.374,
+   "name": "Kinokawa Flight Park Landing",
+   "stations": []
+  },
+  "pge:21324": {
+   "alt": "1132",
+   "lat": 35.2842,
+   "lon": 137.57,
+   "name": "Chunichi-Paraglider",
+   "stations": []
+  },
+  "pge:21324-lz": {
+   "alt": "1082",
+   "lat": 35.2819,
+   "lon": 137.568,
+   "name": "Chunichi-Paraglider Landing",
+   "stations": []
+  },
+  "pge:21325": {
+   "alt": "1111",
+   "lat": 35.2824,
+   "lon": 137.56,
+   "name": "Ikenodaira",
+   "stations": []
+  },
+  "pge:21325-lz": {
+   "alt": "775",
+   "lat": 35.2745,
+   "lon": 137.555,
+   "name": "Ikenodaira",
+   "stations": []
+  },
+  "pge:21326": {
+   "alt": "32",
+   "lat": 34.8704,
+   "lon": 136.869,
+   "name": "Meihan motor-para site",
+   "stations": []
+  },
+  "pge:21327": {
+   "alt": "",
+   "lat": 34.6032,
+   "lon": 136.584,
+   "name": "Matsunaze motor-para site",
+   "stations": []
+  },
+  "pge:21328": {
+   "alt": "4",
+   "lat": 44.7105,
+   "lon": 141.787,
+   "name": "Embetsu",
+   "stations": []
+  },
+  "pge:21330": {
+   "alt": "1792",
+   "lat": 35.5537,
+   "lon": 138.079,
+   "name": "\u014cshika-mura",
+   "stations": [
+    {
+     "distance_m": 3050,
+     "id": "ISHIMO10",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21330-lz": {
+   "alt": "712",
+   "lat": 35.5576,
+   "lon": 138.038,
+   "name": "\u014cshika-mura Landing",
+   "stations": [
+    {
+     "distance_m": 816,
+     "id": "ISHIMO10",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:21334": {
+   "alt": "1065",
+   "lat": 35.6798,
+   "lon": 137.435,
+   "name": "Tsukechi",
+   "stations": []
+  },
+  "pge:21334-lz": {
+   "alt": "469",
+   "lat": 35.6718,
+   "lon": 137.42,
+   "name": "Tsukechi Landing",
+   "stations": []
+  },
+  "pge:21338": {
+   "alt": "696",
+   "lat": 42.7515,
+   "lon": 140.887,
+   "name": "Rusutsu",
+   "stations": []
+  },
+  "pge:21338-lz": {
+   "alt": "380",
+   "lat": 42.7432,
+   "lon": 140.876,
+   "name": "Rusutsu Landing",
+   "stations": []
+  },
+  "pge:21339": {
+   "alt": "516",
+   "lat": 43.6497,
+   "lon": 144.252,
+   "name": "Bihoro T\u014dge",
+   "stations": []
+  },
+  "pge:21339-lz": {
+   "alt": "385",
+   "lat": 43.6439,
+   "lon": 144.252,
+   "name": "Bihoro T\u014dge Landing",
+   "stations": []
+  },
+  "pge:21340": {
+   "alt": "71",
+   "lat": 44.0647,
+   "lon": 141.665,
+   "name": "Obira",
+   "stations": []
+  },
+  "pge:21342": {
+   "alt": "488",
+   "lat": 34.4625,
+   "lon": 136.792,
+   "name": "ISE-SHIMA Skyline",
+   "stations": []
+  },
+  "pge:21342-lz": {
+   "alt": "75",
+   "lat": 34.4735,
+   "lon": 136.798,
+   "name": "ISE-SHIMA Skyline Landing",
+   "stations": []
+  },
+  "pge:21344": {
+   "alt": "983",
+   "lat": 42.7096,
+   "lon": 140.924,
+   "name": "Mt.Nukkibetsu",
+   "stations": []
+  },
+  "pge:21345": {
+   "alt": "955",
+   "lat": 42.8638,
+   "lon": 140.66,
+   "name": "Niseko",
+   "stations": []
+  },
+  "pge:21350": {
+   "alt": "531",
+   "lat": 33.756,
+   "lon": 130.914,
+   "name": "Hiraodai",
+   "stations": []
+  },
+  "pge:21350-lz": {
+   "alt": "22",
+   "lat": 33.7445,
+   "lon": 130.931,
+   "name": "Hiraodai",
+   "stations": []
+  },
+  "pge:21583": {
+   "alt": "791",
+   "lat": 36.1274,
+   "lon": 137.223,
+   "name": "Harayama",
+   "stations": []
+  },
+  "pge:21583-lz": {
+   "alt": "662",
+   "lat": 36.1313,
+   "lon": 137.22,
+   "name": "Harayama Landing",
+   "stations": []
+  },
+  "pge:21657": {
+   "alt": "",
+   "lat": 44.2389,
+   "lon": 143.596,
+   "name": "Y\u016bbetsu",
+   "stations": []
+  },
+  "pge:21658": {
+   "alt": "17",
+   "lat": 45.0196,
+   "lon": 141.854,
+   "name": "Horonobe",
+   "stations": []
+  },
+  "pge:21662": {
+   "alt": "290",
+   "lat": 34.8202,
+   "lon": 137.598,
+   "name": "HAMANAKO FLIGHT PARK",
+   "stations": []
+  },
+  "pge:21662-lz": {
+   "alt": "57",
+   "lat": 34.8149,
+   "lon": 137.591,
+   "name": "Mikkabi",
+   "stations": []
+  },
+  "pge:21677": {
+   "alt": "559",
+   "lat": 43.6951,
+   "lon": 142.203,
+   "name": "Kamui",
+   "stations": []
+  },
+  "pge:21677-lz": {
+   "alt": "147",
+   "lat": 43.7033,
+   "lon": 142.187,
+   "name": "Kamui Landing",
+   "stations": []
+  },
+  "pge:21691": {
+   "alt": "560",
+   "lat": 43.9364,
+   "lon": 142.507,
+   "name": "Pippu",
+   "stations": []
+  },
+  "pge:21764": {
+   "alt": "31",
+   "lat": 41.9428,
+   "lon": 140.138,
+   "name": "Gorinsawa",
+   "stations": []
+  },
+  "pge:21765": {
+   "alt": "379",
+   "lat": 41.9379,
+   "lon": 140.626,
+   "name": "Niyama K\u014dgen Ski J\u014d",
+   "stations": []
+  },
+  "pge:21793": {
+   "alt": "2",
+   "lat": 42.5294,
+   "lon": 141.324,
+   "name": "Shiraoi",
+   "stations": []
+  },
+  "pge:21794": {
+   "alt": "417",
+   "lat": 43.1036,
+   "lon": 140.845,
+   "name": "Akaigawa",
+   "stations": []
+  },
+  "pge:21794-lz": {
+   "alt": "164",
+   "lat": 43.0954,
+   "lon": 140.837,
+   "name": "Akaigawa Landing",
+   "stations": []
+  },
+  "pge:21854": {
+   "alt": "669",
+   "lat": 33.3061,
+   "lon": 130.69,
+   "name": "Minou-Kankake  (Mino-Kankake)",
+   "stations": []
+  },
+  "pge:21854-lz": {
+   "alt": "14",
+   "lat": 33.3344,
+   "lon": 130.687,
+   "name": "main landing",
+   "stations": []
+  },
+  "pge:21855": {
+   "alt": "617",
+   "lat": 32.698,
+   "lon": 131.759,
+   "name": "Kagami-yama",
+   "stations": []
+  },
+  "pge:21855-lz": {
+   "alt": "5",
+   "lat": 32.6754,
+   "lon": 131.781,
+   "name": "Kagamiyama Landing",
+   "stations": []
+  },
+  "pge:21935": {
+   "alt": "989",
+   "lat": 38.2265,
+   "lon": 140.165,
+   "name": "Shirataka",
+   "stations": [
+    {
+     "distance_m": 64,
+     "id": "INISHIOK3",
+     "tier": "on-site"
+    }
+   ]
+  },
+  "pge:21935-lz": {
+   "alt": "485",
+   "lat": 38.2333,
+   "lon": 140.149,
+   "name": "Shirataka LD",
+   "stations": [
+    {
+     "distance_m": 1543,
+     "id": "INISHIOK3",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:22036": {
+   "alt": "814",
+   "lat": 35.9977,
+   "lon": 139.187,
+   "name": "Dodaira S",
+   "stations": []
+  },
+  "pge:22036-lz": {
+   "alt": "527",
+   "lat": 35.9906,
+   "lon": 139.186,
+   "name": "Love1",
+   "stations": []
+  },
+  "pge:22037": {
+   "alt": "865",
+   "lat": 36.0066,
+   "lon": 139.19,
+   "name": "Dodaira W",
+   "stations": []
+  },
+  "pge:22037-lz": {
+   "alt": "468",
+   "lat": 36.0122,
+   "lon": 139.18,
+   "name": "Sky1",
+   "stations": []
+  },
+  "pge:22050": {
+   "alt": "897",
+   "lat": 34.9953,
+   "lon": 138.051,
+   "name": "nanamagari skypark",
+   "stations": []
+  },
+  "pge:22050-lz": {
+   "alt": "176",
+   "lat": 34.9859,
+   "lon": 138.074,
+   "name": "River bed",
+   "stations": []
+  },
+  "pge:22051": {
+   "alt": "604",
+   "lat": 34.9558,
+   "lon": 138.104,
+   "name": "kawane skypark",
+   "stations": []
+  },
+  "pge:22059": {
+   "alt": "620",
+   "lat": 33.299,
+   "lon": 130.637,
+   "name": "Glideryama",
+   "stations": []
+  },
+  "pge:22059-lz": {
+   "alt": "17",
+   "lat": 33.326,
+   "lon": 130.631,
+   "name": "Glideryama Landing",
+   "stations": []
+  },
+  "pge:22105": {
+   "alt": "756",
+   "lat": 43.3259,
+   "lon": 142.331,
+   "name": "Furano",
+   "stations": []
+  },
+  "pge:22105-lz": {
+   "alt": "320",
+   "lat": 43.3264,
+   "lon": 142.353,
+   "name": "Furano Landing",
+   "stations": []
+  },
+  "pge:22144": {
+   "alt": "951",
+   "lat": 32.9723,
+   "lon": 131.017,
+   "name": "Kabuto-Iwa",
+   "stations": []
+  },
+  "pge:22144-lz": {
+   "alt": "475",
+   "lat": 32.9642,
+   "lon": 131.034,
+   "name": "Sportsfield",
+   "stations": []
+  },
+  "pge:22424": {
+   "alt": "947",
+   "lat": 36.0744,
+   "lon": 136.574,
+   "name": "Jam sport",
+   "stations": []
+  },
+  "pge:22424-lz": {
+   "alt": "624",
+   "lat": 36.071,
+   "lon": 136.559,
+   "name": "Main landing",
+   "stations": []
+  },
+  "pge:22425": {
+   "alt": "466",
+   "lat": 36.6181,
+   "lon": 139.761,
+   "name": "Sky park Utsunomiya",
+   "stations": []
+  },
+  "pge:22425-lz": {
+   "alt": "219",
+   "lat": 36.6129,
+   "lon": 139.757,
+   "name": "Sky park Utsunomiya Landing",
+   "stations": []
+  },
+  "pge:22426": {
+   "alt": "1158",
+   "lat": 35.2088,
+   "lon": 135.886,
+   "name": "Biwako sky park",
+   "stations": [
+    {
+     "distance_m": 3754,
+     "id": "IOTSUS5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22426-lz": {
+   "alt": "84",
+   "lat": 35.2057,
+   "lon": 135.936,
+   "name": "Biwako sky park Landing",
+   "stations": [
+    {
+     "distance_m": 2704,
+     "id": "IOTSUS5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22427": {
+   "alt": "817",
+   "lat": 33.6551,
+   "lon": 132.638,
+   "name": "Futami",
+   "stations": []
+  },
+  "pge:22427-lz": {
+   "alt": "9",
+   "lat": 33.6857,
+   "lon": 132.634,
+   "name": "Futami Landing",
+   "stations": []
+  },
+  "pge:22428": {
+   "alt": "1559",
+   "lat": 35.347,
+   "lon": 137.628,
+   "name": "Takane(JMB chubu)",
+   "stations": []
+  },
+  "pge:22428-lz": {
+   "alt": "930",
+   "lat": 35.3204,
+   "lon": 137.633,
+   "name": "Takane(JMB chubu) Landing",
+   "stations": []
+  },
+  "pge:22429": {
+   "alt": "421",
+   "lat": 35.0099,
+   "lon": 138.919,
+   "name": "Katsuragi(Ohito)",
+   "stations": [
+    {
+     "distance_m": 2025,
+     "id": "IIZUNO1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3010,
+     "id": "IIZUSH1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22429-lz": {
+   "alt": "13",
+   "lat": 35.0132,
+   "lon": 138.939,
+   "name": "Katsuragi(Ohito) Landing",
+   "stations": [
+    {
+     "distance_m": 252,
+     "id": "IIZUNO1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2692,
+     "id": "IIZUSH1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22438": {
+   "alt": "383",
+   "lat": 36.3607,
+   "lon": 139.677,
+   "name": "Ohira Sky Club",
+   "stations": []
+  },
+  "pge:22438-lz": {
+   "alt": "43",
+   "lat": 36.3499,
+   "lon": 139.686,
+   "name": "Ohira Sky Club Landing",
+   "stations": []
+  },
+  "pge:22465": {
+   "alt": "22",
+   "lat": 43.0607,
+   "lon": 141.764,
+   "name": "Naganuma",
+   "stations": [
+    {
+     "distance_m": 3720,
+     "id": "IYUBAR2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22466": {
+   "alt": "179",
+   "lat": 43.7885,
+   "lon": 142.489,
+   "name": "Sakuraoka",
+   "stations": []
+  },
+  "pge:22490": {
+   "alt": "1319",
+   "lat": 35.8403,
+   "lon": 137.881,
+   "name": "Hatobukiyama",
+   "stations": []
+  },
+  "pge:22490-lz": {
+   "alt": "906",
+   "lat": 35.8469,
+   "lon": 137.896,
+   "name": "Hatobukiyama Landing",
+   "stations": []
+  },
+  "pge:22569": {
+   "alt": "25",
+   "lat": 43.3022,
+   "lon": 141.403,
+   "name": "Mourai",
+   "stations": [
+    {
+     "distance_m": 500,
+     "id": "IISHIK5",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 514,
+     "id": "IISHIK4",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:22967": {
+   "alt": "1281",
+   "lat": 36.5713,
+   "lon": 137.823,
+   "name": "Lake Kisaki / Kizaki / \u6728\u5d0e\u6e56\u30d5\u30e9\u30a4\u30c8\u30d1\u30fc\u30af/",
+   "stations": []
+  },
+  "pge:22967-lz": {
+   "alt": "760",
+   "lat": 36.5671,
+   "lon": 137.834,
+   "name": "Lake Kisaki / Kizaki / \u6728\u5d0e\u6e56\u30d5\u30e9\u30a4\u30c8\u30d1\u30fc\u30af/ Landing",
+   "stations": []
+  },
+  "pge:23117": {
+   "alt": "783",
+   "lat": 35.4269,
+   "lon": 139.205,
+   "name": "Area Tanzawa",
+   "stations": [
+    {
+     "distance_m": 4745,
+     "id": "IHADAN7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23117-lz": {
+   "alt": "213",
+   "lat": 35.3977,
+   "lon": 139.191,
+   "name": "main landing",
+   "stations": [
+    {
+     "distance_m": 4076,
+     "id": "IHADAN7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23118": {
+   "alt": "857",
+   "lat": 35.4277,
+   "lon": 139.198,
+   "name": "Area Tanzawa",
+   "stations": []
+  },
+  "pge:23118-lz": {
+   "alt": "204",
+   "lat": 35.3974,
+   "lon": 139.191,
+   "name": "main landing",
+   "stations": [
+    {
+     "distance_m": 4071,
+     "id": "IHADAN7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23187": {
+   "alt": "1665",
+   "lat": 35.9089,
+   "lon": 138.185,
+   "name": "Fujimi",
+   "stations": []
+  },
+  "pge:23214": {
+   "alt": "217",
+   "lat": 32.8101,
+   "lon": 131.967,
+   "name": "Kamae",
+   "stations": []
+  },
+  "pge:23214-lz": {
+   "alt": "5",
+   "lat": 32.808,
+   "lon": 131.951,
+   "name": "Kamae Landing",
+   "stations": []
+  },
+  "pge:23227": {
+   "alt": "430",
+   "lat": 31.1786,
+   "lon": 130.776,
+   "name": "Nishiharadai",
+   "stations": []
+  },
+  "pge:23227-lz": {
+   "alt": "3",
+   "lat": 31.1871,
+   "lon": 130.766,
+   "name": "Nishiharadai Landing",
+   "stations": []
+  },
+  "pge:23282": {
+   "alt": "1260",
+   "lat": 35.5355,
+   "lon": 138.733,
+   "name": "Kawagutiko",
+   "stations": []
+  },
+  "pge:23282-lz": {
+   "alt": "0",
+   "lat": 35.5229,
+   "lon": 138.735,
+   "name": "Kawagutiko Landing",
+   "stations": []
+  },
+  "pge:23849": {
+   "alt": "786",
+   "lat": 33.4803,
+   "lon": 130.218,
+   "name": "Raizan",
+   "stations": []
+  },
+  "pge:23868": {
+   "alt": "450",
+   "lat": 31.5857,
+   "lon": 131.079,
+   "name": "Miyatayama",
+   "stations": []
+  },
+  "pge:23868-lz": {
+   "alt": "169",
+   "lat": 31.5771,
+   "lon": 131.079,
+   "name": "Miyatayama Landing",
+   "stations": []
+  },
+  "pge:23869": {
+   "alt": "350",
+   "lat": 31.3585,
+   "lon": 130.212,
+   "name": "Kamegaoka",
+   "stations": []
+  },
+  "pge:23869-lz": {
+   "alt": "35",
+   "lat": 31.369,
+   "lon": 130.22,
+   "name": "Kamegaoka Landing",
+   "stations": []
+  },
+  "pge:23870": {
+   "alt": "80",
+   "lat": 31.269,
+   "lon": 130.657,
+   "name": "Uomidake",
+   "stations": []
+  },
+  "pge:23870-lz": {
+   "alt": "0",
+   "lat": 31.2668,
+   "lon": 130.66,
+   "name": "Uomidake Landing",
+   "stations": []
+  },
+  "pge:23871": {
+   "alt": "180",
+   "lat": 32.42,
+   "lon": 131.664,
+   "name": "Komenoyama",
+   "stations": [
+    {
+     "distance_m": 3050,
+     "id": "IHYUGA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23871-lz": {
+   "alt": "63",
+   "lat": 32.4181,
+   "lon": 131.669,
+   "name": "Komenoyama Landing",
+   "stations": [
+    {
+     "distance_m": 3565,
+     "id": "IHYUGA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23872": {
+   "alt": "150",
+   "lat": 32.2743,
+   "lon": 131.552,
+   "name": "Tsuno-winery",
+   "stations": []
+  },
+  "pge:23873": {
+   "alt": "335",
+   "lat": 31.355,
+   "lon": 130.212,
+   "name": "Kamegaoka-ura",
+   "stations": []
+  },
+  "pge:23874": {
+   "alt": "315",
+   "lat": 31.545,
+   "lon": 131.333,
+   "name": "Taemon",
+   "stations": []
+  },
+  "pge:23875": {
+   "alt": "495",
+   "lat": 31.6641,
+   "lon": 131.341,
+   "name": "Ranguino",
+   "stations": []
+  },
+  "pge:23876": {
+   "alt": "320",
+   "lat": 32.0165,
+   "lon": 130.75,
+   "name": "Batou",
+   "stations": []
+  },
+  "pge:23877": {
+   "alt": "205",
+   "lat": 28.2998,
+   "lon": 129.974,
+   "name": "Hyakunodai",
+   "stations": []
+  },
+  "pge:23881": {
+   "alt": "3",
+   "lat": 28.5199,
+   "lon": 129.691,
+   "name": "You",
+   "stations": []
+  },
+  "pge:23882": {
+   "alt": "5",
+   "lat": 28.4072,
+   "lon": 129.632,
+   "name": "Bira",
+   "stations": []
+  },
+  "pge:23883": {
+   "alt": "70",
+   "lat": 28.4758,
+   "lon": 129.62,
+   "name": "Ankyaba",
+   "stations": []
+  },
+  "pge:23884": {
+   "alt": "147",
+   "lat": 28.4048,
+   "lon": 129.613,
+   "name": "Rantya",
+   "stations": []
+  },
+  "pge:23887": {
+   "alt": "31",
+   "lat": 28.5296,
+   "lon": 129.688,
+   "name": "Sani",
+   "stations": []
+  },
+  "pge:23888": {
+   "alt": "468",
+   "lat": 32.2338,
+   "lon": 130.969,
+   "name": "Taragi",
+   "stations": []
+  },
+  "pge:23889": {
+   "alt": "251",
+   "lat": 31.484,
+   "lon": 131.136,
+   "name": "Jingaku",
+   "stations": []
+  },
+  "pge:23920": {
+   "alt": "336",
+   "lat": 32.9463,
+   "lon": 129.991,
+   "name": "KotohiraSkyPark",
+   "stations": [
+    {
+     "distance_m": 3693,
+     "id": "IOMURA3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7321": {
+   "alt": "21",
+   "lat": 26.6956,
+   "lon": 127.978,
+   "name": "Nakijin",
+   "stations": [
+    {
+     "distance_m": 2912,
+     "id": "IKUNIG12",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7321-lz": {
+   "alt": "11",
+   "lat": 26.6949,
+   "lon": 127.98,
+   "name": "Nakijin Landing",
+   "stations": [
+    {
+     "distance_m": 3112,
+     "id": "IKUNIG12",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7327": {
+   "alt": "70",
+   "lat": 26.5526,
+   "lon": 128.115,
+   "name": "Kayo",
+   "stations": []
+  },
+  "pge:7327-lz": {
+   "alt": "4",
+   "lat": 26.5494,
+   "lon": 128.108,
+   "name": "Kayo Landing",
+   "stations": []
+  },
+  "pge:7365": {
+   "alt": "526",
+   "lat": 36.2696,
+   "lon": 140.141,
+   "name": "Ibaraki (Air Park COO)",
+   "stations": []
+  },
+  "pge:7365-lz": {
+   "alt": "36",
+   "lat": 36.2586,
+   "lon": 140.162,
+   "name": "Ibaraki (Air Park COO) Landing",
+   "stations": []
+  },
+  "pge:7380": {
+   "alt": "66",
+   "lat": 26.5783,
+   "lon": 128.139,
+   "name": "Teniya",
+   "stations": []
+  },
+  "pge:7380-lz": {
+   "alt": "12",
+   "lat": 26.572,
+   "lon": 128.145,
+   "name": "Teniya Landing",
+   "stations": []
+  },
+  "pge:9749": {
+   "alt": "1039",
+   "lat": 36.3763,
+   "lon": 138.096,
+   "name": "Paraglider Park Aoki",
+   "stations": [
+    {
+     "distance_m": 2939,
+     "id": "ICHIIS1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9749-lz": {
+   "alt": "579",
+   "lat": 36.3734,
+   "lon": 138.119,
+   "name": "Paraglider Park Aoki Landing",
+   "stations": [
+    {
+     "distance_m": 1098,
+     "id": "ICHIIS1",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:9750": {
+   "alt": "558",
+   "lat": 35.0737,
+   "lon": 135.582,
+   "name": "Kameoka -Birds -Air Park Kyoto",
+   "stations": []
+  },
+  "pge:9750-lz": {
+   "alt": "115",
+   "lat": 35.0686,
+   "lon": 135.569,
+   "name": "Kameoka -Birds -Air Park Kyoto Landing",
+   "stations": []
+  },
+  "pge:9751": {
+   "alt": "1132",
+   "lat": 35.4129,
+   "lon": 138.57,
+   "name": "Asagiri -DK Skygym",
+   "stations": []
+  },
+  "pge:9751-lz": {
+   "alt": "880",
+   "lat": 35.4098,
+   "lon": 138.584,
+   "name": "Asagiri -DK Skygym Landing",
+   "stations": []
+  },
+  "pge:9849": {
+   "alt": "520",
+   "lat": 36.6832,
+   "lon": 139.018,
+   "name": "Minakami ('Grand-Volee')",
+   "stations": [
+    {
+     "distance_m": 84,
+     "id": "ITONEDIS3",
+     "tier": "on-site"
+    }
+   ]
+  },
+  "pge:9849-lz": {
+   "alt": "520",
+   "lat": 36.6832,
+   "lon": 139.018,
+   "name": "Minakami ('Grand-Volee') Landing",
+   "stations": [
+    {
+     "distance_m": 84,
+     "id": "ITONEDIS3",
+     "tier": "on-site"
+    }
+   ]
+  },
+  "pge:9872": {
+   "alt": "590",
+   "lat": 35.0545,
+   "lon": 139.033,
+   "name": "Parafield",
+   "stations": []
+  },
+  "pge:9872-lz": {
+   "alt": "484",
+   "lat": 35.0479,
+   "lon": 139.036,
+   "name": "Parafield Landing",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IAMAKU1": {
+   "last_obs_epoch": 1797975040,
+   "lat": 32.40388,
+   "lon": 130.30383,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAMAKU1"
+  },
+  "IAMAKU2": {
+   "last_obs_epoch": 1797953664,
+   "lat": 32.40534,
+   "lon": 130.3388,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAMAKU2"
+  },
+  "ICHIIS1": {
+   "last_obs_epoch": 1797913600,
+   "lat": 36.37957,
+   "lon": 138.12858,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICHIIS1"
+  },
+  "IFUJIN4": {
+   "last_obs_epoch": 1797938304,
+   "lat": 35.354,
+   "lon": 138.58,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFUJIN4"
+  },
+  "IHADAN7": {
+   "last_obs_epoch": 1797968512,
+   "lat": 35.39219,
+   "lon": 139.23546,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHADAN7"
+  },
+  "IHYUGA1": {
+   "last_obs_epoch": 1797946496,
+   "lat": 32.43143,
+   "lon": 131.63446,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHYUGA1"
+  },
+  "IISHIK4": {
+   "last_obs_epoch": 1797958400,
+   "lat": 43.3061,
+   "lon": 141.40641,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IISHIK4"
+  },
+  "IISHIK5": {
+   "last_obs_epoch": 1797951616,
+   "lat": 43.30591,
+   "lon": 141.4065,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IISHIK5"
+  },
+  "IITOSH5": {
+   "last_obs_epoch": 1584508672,
+   "lat": 33.59195,
+   "lon": 130.11295,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IITOSH5"
+  },
+  "IIZUNO1": {
+   "last_obs_epoch": 1797969792,
+   "lat": 35.01174,
+   "lon": 138.94112,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IIZUNO1"
+  },
+  "IIZUSH1": {
+   "last_obs_epoch": 1797908352,
+   "lat": 34.989,
+   "lon": 138.94,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IIZUSH1"
+  },
+  "IKUNIG12": {
+   "last_obs_epoch": 1797976320,
+   "lat": 26.69571,
+   "lon": 127.94869,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKUNIG12"
+  },
+  "IMINAM62": {
+   "last_obs_epoch": 1797986304,
+   "lat": 34.45298,
+   "lon": 135.64776,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMINAM62"
+  },
+  "INISHIOK3": {
+   "last_obs_epoch": 1797928704,
+   "lat": 38.22635,
+   "lon": 140.16429,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INISHIOK3"
+  },
+  "IOMURA3": {
+   "last_obs_epoch": 1797925376,
+   "lat": 32.91702,
+   "lon": 129.97232,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IOMURA3"
+  },
+  "IOTSUS5": {
+   "last_obs_epoch": 1797938944,
+   "lat": 35.18678,
+   "lon": 135.91731,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IOTSUS5"
+  },
+  "ISHIMO10": {
+   "last_obs_epoch": 1797920000,
+   "lat": 35.55328,
+   "lon": 138.04529,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISHIMO10"
+  },
+  "ITONEDIS3": {
+   "last_obs_epoch": 1797902208,
+   "lat": 36.68259,
+   "lon": 139.01744,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITONEDIS3"
+  },
+  "IYUBAR2": {
+   "last_obs_epoch": 1797913984,
+   "lat": 43.02736,
+   "lon": 141.76014,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IYUBAR2"
+  }
+ },
+ "stats": {
+  "matched": 29,
+  "sites": 215,
+  "stations": 19,
+  "truncated": 0,
+  "unmatched": 186
+ }
+}

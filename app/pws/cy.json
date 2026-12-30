@@ -1,0 +1,802 @@
+{
+ "bbox": {
+  "max_lat": 35.357,
+  "max_lon": 33.702,
+  "min_lat": 34.6438,
+  "min_lon": 32.674
+ },
+ "country": "cy",
+ "generated_utc": "2026-12-16T00:30:26Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:107": {
+   "alt": "687",
+   "lat": 34.8005,
+   "lon": 32.7403,
+   "name": "Dora",
+   "stations": [
+    {
+     "distance_m": 2643,
+     "id": "IARSOS1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:107-lz": {
+   "alt": "488",
+   "lat": 34.8011,
+   "lon": 32.7303,
+   "name": "Dora Landing",
+   "stations": [
+    {
+     "distance_m": 3138,
+     "id": "IARSOS1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11155": {
+   "alt": "128",
+   "lat": 34.6688,
+   "lon": 32.743,
+   "name": "Pissouri",
+   "stations": [
+    {
+     "distance_m": 4129,
+     "id": "IPISSO5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4501,
+     "id": "IPISSO13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11312": {
+   "alt": "91",
+   "lat": 34.6628,
+   "lon": 32.6403,
+   "name": "Petra Tou Romiou",
+   "stations": [
+    {
+     "distance_m": 4916,
+     "id": "IPISSO13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11312-lz": {
+   "alt": "37",
+   "lat": 34.6642,
+   "lon": 32.6366,
+   "name": "Petra Tou Romiou Landing",
+   "stations": []
+  },
+  "pge:11313": {
+   "alt": "453",
+   "lat": 34.7476,
+   "lon": 32.6388,
+   "name": "Fassoula",
+   "stations": []
+  },
+  "pge:11313-lz": {
+   "alt": "260",
+   "lat": 34.7494,
+   "lon": 32.6311,
+   "name": "Fassoula Landing",
+   "stations": []
+  },
+  "pge:11315": {
+   "alt": "456",
+   "lat": 34.775,
+   "lon": 33.2,
+   "name": "Epilas",
+   "stations": [
+    {
+     "distance_m": 2510,
+     "id": "IMONAG5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3876,
+     "id": "IPYRGO5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4561,
+     "id": "IKELLA8",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11315-lz": {
+   "alt": "232",
+   "lat": 34.7696,
+   "lon": 33.1926,
+   "name": "Epilas Landing",
+   "stations": [
+    {
+     "distance_m": 1947,
+     "id": "IMONAG5",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3126,
+     "id": "IPYRGO5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4639,
+     "id": "IKELLA8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4966,
+     "id": "IPAREK1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11347": {
+   "alt": "643",
+   "lat": 34.9121,
+   "lon": 33.3172,
+   "name": "Lefkara",
+   "stations": []
+  },
+  "pge:11347-lz": {
+   "alt": "323",
+   "lat": 34.8999,
+   "lon": 33.3212,
+   "name": "Lefkara Landing",
+   "stations": []
+  },
+  "pge:11357": {
+   "alt": "277",
+   "lat": 35.0198,
+   "lon": 33.5606,
+   "name": "Avdellaro",
+   "stations": []
+  },
+  "pge:11357-lz": {
+   "alt": "168",
+   "lat": 35.0144,
+   "lon": 33.5591,
+   "name": "Avdellaro Landing",
+   "stations": []
+  },
+  "pge:11358": {
+   "alt": "111",
+   "lat": 34.9924,
+   "lon": 33.6515,
+   "name": "Oroklini",
+   "stations": [
+    {
+     "distance_m": 2317,
+     "id": "IPYLA6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3324,
+     "id": "IPYLA3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4338,
+     "id": "ILARNACA13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11358-lz": {
+   "alt": "56",
+   "lat": 34.9953,
+   "lon": 33.6512,
+   "name": "Oroklini Landing",
+   "stations": [
+    {
+     "distance_m": 2376,
+     "id": "IPYLA6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3533,
+     "id": "IPYLA3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4660,
+     "id": "ILARNACA13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11369": {
+   "alt": "78",
+   "lat": 34.9624,
+   "lon": 34.0668,
+   "name": "Cape Greko",
+   "stations": []
+  },
+  "pge:11369-lz": {
+   "alt": "11",
+   "lat": 34.9641,
+   "lon": 34.0726,
+   "name": "Cape Greko Landing",
+   "stations": []
+  },
+  "pge:12356": {
+   "alt": "686",
+   "lat": 35.3137,
+   "lon": 33.2454,
+   "name": "Baba",
+   "stations": [
+    {
+     "distance_m": 2723,
+     "id": "IKARAV6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:127": {
+   "alt": "72",
+   "lat": 34.6687,
+   "lon": 32.8818,
+   "name": "Cirium (Kourion)",
+   "stations": [
+    {
+     "distance_m": 6,
+     "id": "IAKROT1",
+     "tier": "on-site"
+    },
+    {
+     "distance_m": 2000,
+     "id": "ILIMAS52",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3897,
+     "id": "IKANTO3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4906,
+     "id": "IAKROT2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:127-lz": {
+   "alt": "14",
+   "lat": 34.6655,
+   "lon": 32.8817,
+   "name": "Cirium (Kourion) Landing",
+   "stations": [
+    {
+     "distance_m": 350,
+     "id": "IAKROT1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1954,
+     "id": "ILIMAS52",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4252,
+     "id": "IKANTO3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4894,
+     "id": "IAKROT2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12767": {
+   "alt": "326",
+   "lat": 35.011,
+   "lon": 33.5144,
+   "name": "Vougies",
+   "stations": []
+  },
+  "pge:13280": {
+   "alt": "230",
+   "lat": 35.0598,
+   "lon": 33.4318,
+   "name": "Potamia",
+   "stations": [
+    {
+     "distance_m": 3533,
+     "id": "IDALI2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4693,
+     "id": "IDALI1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:13382": {
+   "alt": "647",
+   "lat": 35.0514,
+   "lon": 32.9535,
+   "name": "Mouti tou Dia",
+   "stations": []
+  },
+  "pge:15248": {
+   "alt": "312",
+   "lat": 35.1622,
+   "lon": 32.5949,
+   "name": "Pachyammos",
+   "stations": []
+  },
+  "pge:15801": {
+   "alt": "356",
+   "lat": 34.7622,
+   "lon": 33.0233,
+   "name": "CASTLE OF FASOULA",
+   "stations": [
+    {
+     "distance_m": 416,
+     "id": "IFASOU1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3047,
+     "id": "IPARAM15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3118,
+     "id": "IAGIOS156",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4192,
+     "id": "IGERMA40",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16617": {
+   "alt": "274",
+   "lat": 35.0131,
+   "lon": 33.4302,
+   "name": "Dali",
+   "stations": [
+    {
+     "distance_m": 3327,
+     "id": "ILYMPI1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17247": {
+   "alt": "539",
+   "lat": 34.7626,
+   "lon": 33.0584,
+   "name": "MAU",
+   "stations": [
+    {
+     "distance_m": 1949,
+     "id": "IGERMA40",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2043,
+     "id": "IAGIOS156",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2964,
+     "id": "IFASOU1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18092": {
+   "alt": "20",
+   "lat": 34.9658,
+   "lon": 32.3135,
+   "name": "Lara Bay",
+   "stations": []
+  },
+  "pge:18825": {
+   "alt": "47",
+   "lat": 35.354,
+   "lon": 33.076,
+   "name": "kayalar",
+   "stations": []
+  },
+  "pge:18825-lz": {
+   "alt": "5",
+   "lat": 35.353,
+   "lon": 33.079,
+   "name": "kayalar Landing",
+   "stations": []
+  },
+  "pge:18826": {
+   "alt": "60",
+   "lat": 35.644,
+   "lon": 34.56,
+   "name": "karpaz golden beach",
+   "stations": []
+  },
+  "pge:18827": {
+   "alt": "203",
+   "lat": 35.384,
+   "lon": 33.75,
+   "name": "Tatl\u0131su",
+   "stations": []
+  },
+  "pge:18827-lz": {
+   "alt": "68",
+   "lat": 35.393,
+   "lon": 33.75,
+   "name": "Tatl\u0131su Landing",
+   "stations": []
+  },
+  "pge:19819": {
+   "alt": "268",
+   "lat": 35.293,
+   "lon": 33.0973,
+   "name": "hisarbuyuk",
+   "stations": []
+  },
+  "pge:19819-lz": {
+   "alt": "209",
+   "lat": 35.2895,
+   "lon": 33.0924,
+   "name": "hisarbuyuk Landing",
+   "stations": []
+  },
+  "pge:21393": {
+   "alt": "64",
+   "lat": 35.3496,
+   "lon": 33.0964,
+   "name": "Umut tepe",
+   "stations": []
+  },
+  "pge:21394": {
+   "alt": "327",
+   "lat": 35.2664,
+   "lon": 33.0777,
+   "name": "Djumi tepe",
+   "stations": [
+    {
+     "distance_m": 3072,
+     "id": "IKAPOU1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21395": {
+   "alt": "160",
+   "lat": 35.4622,
+   "lon": 34.0317,
+   "name": "Yudi Suric Dagi",
+   "stations": []
+  },
+  "pge:21396": {
+   "alt": "250",
+   "lat": 35.2929,
+   "lon": 33.0799,
+   "name": "hisar kucuk",
+   "stations": [
+    {
+     "distance_m": 4321,
+     "id": "IKAPOU1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21397": {
+   "alt": "192",
+   "lat": 35.4804,
+   "lon": 34.1011,
+   "name": "Balalan",
+   "stations": []
+  },
+  "pge:7199": {
+   "alt": "990",
+   "lat": 34.8643,
+   "lon": 33.0207,
+   "name": "Kalo Chorio",
+   "stations": [
+    {
+     "distance_m": 3556,
+     "id": "IAYIOS4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7199-lz": {
+   "alt": "703",
+   "lat": 34.854,
+   "lon": 33.0153,
+   "name": "Kalo Chorio Landing",
+   "stations": [
+    {
+     "distance_m": 4781,
+     "id": "IAYIOS4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7378": {
+   "alt": "597",
+   "lat": 34.8886,
+   "lon": 33.4379,
+   "name": "stavrovouni",
+   "stations": [
+    {
+     "distance_m": 82,
+     "id": "IPYRGA3",
+     "tier": "on-site"
+    },
+    {
+     "distance_m": 3978,
+     "id": "IPYRGA2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4329,
+     "id": "IKORNO3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7379": {
+   "alt": "597",
+   "lat": 34.8886,
+   "lon": 33.4379,
+   "name": "Stavrovouni",
+   "stations": [
+    {
+     "distance_m": 82,
+     "id": "IPYRGA3",
+     "tier": "on-site"
+    },
+    {
+     "distance_m": 3978,
+     "id": "IPYRGA2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4329,
+     "id": "IKORNO3",
+     "tier": "extended"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "IAGIOS156": {
+   "last_obs_epoch": 1797315712,
+   "lat": 34.74538,
+   "lon": 33.05061,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAGIOS156"
+  },
+  "IAKROT1": {
+   "last_obs_epoch": 1797323904,
+   "lat": 34.66865,
+   "lon": 32.88178,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAKROT1"
+  },
+  "IAKROT2": {
+   "last_obs_epoch": 1797347968,
+   "lat": 34.66662,
+   "lon": 32.82821,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAKROT2"
+  },
+  "IARSOS1": {
+   "last_obs_epoch": 1797333504,
+   "lat": 34.8213,
+   "lon": 32.7543,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IARSOS1"
+  },
+  "IAYIOS4": {
+   "last_obs_epoch": 1797344896,
+   "lat": 34.89027,
+   "lon": 33.04345,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAYIOS4"
+  },
+  "IDALI1": {
+   "last_obs_epoch": 1797361664,
+   "lat": 35.06495,
+   "lon": 33.38062,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDALI1"
+  },
+  "IDALI2": {
+   "last_obs_epoch": 1797370752,
+   "lat": 35.07155,
+   "lon": 33.39573,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDALI2"
+  },
+  "IFASOU1": {
+   "last_obs_epoch": 1797369344,
+   "lat": 34.75931,
+   "lon": 33.0262,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFASOU1"
+  },
+  "IGERMA40": {
+   "last_obs_epoch": 1797322624,
+   "lat": 34.74584,
+   "lon": 33.06464,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGERMA40"
+  },
+  "IKANTO3": {
+   "last_obs_epoch": 1797362560,
+   "lat": 34.70353,
+   "lon": 32.88657,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKANTO3"
+  },
+  "IKAPOU1": {
+   "last_obs_epoch": 1797318144,
+   "lat": 35.26748,
+   "lon": 33.04389,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKAPOU1"
+  },
+  "IKARAV6": {
+   "last_obs_epoch": 1797320576,
+   "lat": 35.33695,
+   "lon": 33.23597,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKARAV6"
+  },
+  "IKELLA8": {
+   "last_obs_epoch": 1797335552,
+   "lat": 34.80532,
+   "lon": 33.16636,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKELLA8"
+  },
+  "IKORNO3": {
+   "last_obs_epoch": 1797341824,
+   "lat": 34.91385,
+   "lon": 33.40177,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKORNO3"
+  },
+  "ILARNACA13": {
+   "last_obs_epoch": 1797332352,
+   "lat": 34.95339,
+   "lon": 33.65152,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILARNACA13"
+  },
+  "ILIMAS52": {
+   "last_obs_epoch": 1797325824,
+   "lat": 34.66435,
+   "lon": 32.90302,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/ILIMAS52"
+  },
+  "ILYMPI1": {
+   "last_obs_epoch": 1797348608,
+   "lat": 34.99525,
+   "lon": 33.45951,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILYMPI1"
+  },
+  "IMONAG5": {
+   "last_obs_epoch": 1797367808,
+   "lat": 34.75253,
+   "lon": 33.19736,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMONAG5"
+  },
+  "IPARAM15": {
+   "last_obs_epoch": 1797324672,
+   "lat": 34.76342,
+   "lon": 32.98998,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPARAM15"
+  },
+  "IPAREK1": {
+   "last_obs_epoch": 1797351424,
+   "lat": 34.75259,
+   "lon": 33.14233,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPAREK1"
+  },
+  "IPISSO13": {
+   "last_obs_epoch": 1797360768,
+   "lat": 34.66528,
+   "lon": 32.69397,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPISSO13"
+  },
+  "IPISSO5": {
+   "last_obs_epoch": 1797366912,
+   "lat": 34.66385,
+   "lon": 32.69825,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPISSO5"
+  },
+  "IPYLA3": {
+   "last_obs_epoch": 1797329024,
+   "lat": 34.976,
+   "lon": 33.682,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPYLA3"
+  },
+  "IPYLA6": {
+   "last_obs_epoch": 1797358208,
+   "lat": 34.99177,
+   "lon": 33.67692,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPYLA6"
+  },
+  "IPYRGA2": {
+   "last_obs_epoch": 1797375104,
+   "lat": 34.92349,
+   "lon": 33.42824,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPYRGA2"
+  },
+  "IPYRGA3": {
+   "last_obs_epoch": 1797363328,
+   "lat": 34.88788,
+   "lon": 33.43773,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPYRGA3"
+  },
+  "IPYRGO5": {
+   "last_obs_epoch": 1797370240,
+   "lat": 34.74192,
+   "lon": 33.18662,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPYRGO5"
+  }
+ },
+ "stats": {
+  "matched": 21,
+  "sites": 44,
+  "stations": 27,
+  "truncated": 0,
+  "unmatched": 23
+ }
+}

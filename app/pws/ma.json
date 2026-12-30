@@ -1,0 +1,561 @@
+{
+ "bbox": {
+  "max_lat": 33.5804,
+  "max_lon": -7.1607,
+  "min_lat": 33.5404,
+  "min_lon": -7.2007
+ },
+ "country": "ma",
+ "generated_utc": "2026-12-27T00:31:44Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10508": {
+   "alt": "293",
+   "lat": 29.3632,
+   "lon": -10.1711,
+   "name": "Sidi Ifni",
+   "stations": []
+  },
+  "pge:10508-lz": {
+   "alt": "63",
+   "lat": 29.3666,
+   "lon": -10.1782,
+   "name": "Sidi Ifni Landing",
+   "stations": []
+  },
+  "pge:11301": {
+   "alt": "2041",
+   "lat": 30.8605,
+   "lon": -8.377,
+   "name": "Tiz'n Test",
+   "stations": []
+  },
+  "pge:11301-lz": {
+   "alt": "1338",
+   "lat": 30.8391,
+   "lon": -8.39321,
+   "name": "Tiz'n Test Landing",
+   "stations": []
+  },
+  "pge:12800": {
+   "alt": "37",
+   "lat": 30.1837,
+   "lon": -9.63844,
+   "name": "Tifnit",
+   "stations": []
+  },
+  "pge:14206": {
+   "alt": "2241",
+   "lat": 31.4527,
+   "lon": -7.4447,
+   "name": "Touflith / Ait Barka",
+   "stations": []
+  },
+  "pge:14206-lz": {
+   "alt": "1426",
+   "lat": 31.4862,
+   "lon": -7.4563,
+   "name": "Touflith / Ait Barka Landing",
+   "stations": []
+  },
+  "pge:14216": {
+   "alt": "1309",
+   "lat": 31.2139,
+   "lon": -8.5986,
+   "name": "Mzouda",
+   "stations": []
+  },
+  "pge:14216-lz": {
+   "alt": "767",
+   "lat": 31.2382,
+   "lon": -8.59244,
+   "name": "Mzouda Landing",
+   "stations": []
+  },
+  "pge:14590": {
+   "alt": "79",
+   "lat": 32.6153,
+   "lon": -9.17627,
+   "name": "192km",
+   "stations": []
+  },
+  "pge:14921": {
+   "alt": "1288",
+   "lat": 31.0791,
+   "lon": -6.46058,
+   "name": "Skoura",
+   "stations": []
+  },
+  "pge:15891": {
+   "alt": "1213",
+   "lat": 29.5446,
+   "lon": -9.3425,
+   "name": "Kerdous",
+   "stations": []
+  },
+  "pge:15891-lz": {
+   "alt": "771",
+   "lat": 29.5594,
+   "lon": -9.35723,
+   "name": "Localit\u00e9 Tawrirt",
+   "stations": []
+  },
+  "pge:15892": {
+   "alt": "956",
+   "lat": 29.5973,
+   "lon": -9.38149,
+   "name": "Tirhmi",
+   "stations": []
+  },
+  "pge:15892-lz": {
+   "alt": "538",
+   "lat": 29.5926,
+   "lon": -9.3994,
+   "name": "Tirhmi Landing",
+   "stations": []
+  },
+  "pge:15904": {
+   "alt": "286",
+   "lat": 30.5693,
+   "lon": -9.73115,
+   "name": "Taghazout",
+   "stations": []
+  },
+  "pge:15904-lz": {
+   "alt": "85",
+   "lat": 30.5631,
+   "lon": -9.74089,
+   "name": "Taghazout Landing",
+   "stations": []
+  },
+  "pge:17024": {
+   "alt": "2517",
+   "lat": 31.8006,
+   "lon": -6.07042,
+   "name": "Taghia",
+   "stations": []
+  },
+  "pge:17488": {
+   "alt": "137",
+   "lat": 33.9646,
+   "lon": -6.762,
+   "name": "Oulja",
+   "stations": []
+  },
+  "pge:17488-lz": {
+   "alt": "9",
+   "lat": 33.966,
+   "lon": -6.76636,
+   "name": "Oulja Landing",
+   "stations": []
+  },
+  "pge:17489": {
+   "alt": "54",
+   "lat": 34.1477,
+   "lon": -6.73559,
+   "name": "Plage des nations (Plage)",
+   "stations": []
+  },
+  "pge:17489-lz": {
+   "alt": "0",
+   "lat": 34.1502,
+   "lon": -6.73639,
+   "name": "Plage des nations (Plage) Landing",
+   "stations": []
+  },
+  "pge:17490": {
+   "alt": "58",
+   "lat": 34.1608,
+   "lon": -6.72611,
+   "name": "Plage des nations (Grande Dune)",
+   "stations": []
+  },
+  "pge:17490-lz": {
+   "alt": "4",
+   "lat": 34.1611,
+   "lon": -6.72846,
+   "name": "Plage des nations (Grande Dune) Landing",
+   "stations": []
+  },
+  "pge:17491": {
+   "alt": "54",
+   "lat": 34.8963,
+   "lon": -6.28832,
+   "name": "Moulay Bousselham (Plage)",
+   "stations": []
+  },
+  "pge:17491-lz": {
+   "alt": "3",
+   "lat": 34.8964,
+   "lon": -6.2897,
+   "name": "Moulay Bousselham (Plage) Landing",
+   "stations": []
+  },
+  "pge:17492": {
+   "alt": "47",
+   "lat": 34.8678,
+   "lon": -6.29764,
+   "name": "Moulay Bousselham (Grande Dune)",
+   "stations": []
+  },
+  "pge:17492-lz": {
+   "alt": "2",
+   "lat": 34.8688,
+   "lon": -6.29881,
+   "name": "Moulay Bousselham (Grande Dune) Landing",
+   "stations": []
+  },
+  "pge:17496": {
+   "alt": "996",
+   "lat": 33.8006,
+   "lon": -4.7422,
+   "name": "MTERBA",
+   "stations": []
+  },
+  "pge:17496-lz": {
+   "alt": "893",
+   "lat": 33.8008,
+   "lon": -4.74806,
+   "name": "MTERBA Landing",
+   "stations": []
+  },
+  "pge:18611": {
+   "alt": "320",
+   "lat": 30.8352,
+   "lon": -9.8003,
+   "name": "Imsouane",
+   "stations": []
+  },
+  "pge:18611-lz": {
+   "alt": "38",
+   "lat": 30.848,
+   "lon": -9.8206,
+   "name": "Imsouane Landing",
+   "stations": []
+  },
+  "pge:18862": {
+   "alt": "1001",
+   "lat": 33.7997,
+   "lon": -4.7366,
+   "name": "Mzedra-Est",
+   "stations": []
+  },
+  "pge:18862-lz": {
+   "alt": "928",
+   "lat": 33.8034,
+   "lon": -4.734,
+   "name": "Mzedra-Est Landing",
+   "stations": []
+  },
+  "pge:18878": {
+   "alt": "1012",
+   "lat": 33.8001,
+   "lon": -4.7431,
+   "name": "MTERBA-West",
+   "stations": []
+  },
+  "pge:18878-lz": {
+   "alt": "904",
+   "lat": 33.8001,
+   "lon": -4.7478,
+   "name": "MTERBA-West Landing",
+   "stations": []
+  },
+  "pge:18883": {
+   "alt": "859",
+   "lat": 34.1055,
+   "lon": -4.9679,
+   "name": "Zalagh",
+   "stations": []
+  },
+  "pge:18883-lz": {
+   "alt": "320",
+   "lat": 34.0795,
+   "lon": -4.9675,
+   "name": "Zalagh Landing",
+   "stations": []
+  },
+  "pge:19785": {
+   "alt": "49",
+   "lat": 29.4394,
+   "lon": -10.1204,
+   "name": "Legzira Beach (the beach)",
+   "stations": []
+  },
+  "pge:19785-lz": {
+   "alt": "0",
+   "lat": 29.4423,
+   "lon": -10.1188,
+   "name": "Legzira Beach (the beach) Landing",
+   "stations": []
+  },
+  "pge:19996": {
+   "alt": "909",
+   "lat": 33.4649,
+   "lon": -6.47735,
+   "name": "Soly Site",
+   "stations": []
+  },
+  "pge:20006": {
+   "alt": "144",
+   "lat": 33.6568,
+   "lon": -7.28378,
+   "name": "Little Spot",
+   "stations": []
+  },
+  "pge:20007": {
+   "alt": "303",
+   "lat": 33.9317,
+   "lon": -6.11338,
+   "name": "Sidi Abderrazzak Spot",
+   "stations": []
+  },
+  "pge:20008": {
+   "alt": "22",
+   "lat": 34.4824,
+   "lon": -6.51695,
+   "name": "Mnasra Spot",
+   "stations": []
+  },
+  "pge:20009": {
+   "alt": "232",
+   "lat": 33.5504,
+   "lon": -7.18733,
+   "name": "Fedallat Spot",
+   "stations": [
+    {
+     "distance_m": 1271,
+     "id": "IOULAD4",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:20010": {
+   "alt": "293",
+   "lat": 29.5521,
+   "lon": -10.0103,
+   "name": "Id Magha Spot",
+   "stations": []
+  },
+  "pge:20023": {
+   "alt": "247",
+   "lat": 33.7423,
+   "lon": -6.71478,
+   "name": "Abdellah Ibn Yassine",
+   "stations": []
+  },
+  "pge:22256": {
+   "alt": "2287",
+   "lat": 33.3354,
+   "lon": -4.81871,
+   "name": "\"Raven's home\" Crete de Guigou",
+   "stations": []
+  },
+  "pge:22256-lz": {
+   "alt": "1496",
+   "lat": 33.3621,
+   "lon": -4.81875,
+   "name": "Virage guigou",
+   "stations": []
+  },
+  "pge:22257": {
+   "alt": "1962",
+   "lat": 33.3212,
+   "lon": -4.70185,
+   "name": "\"ALMOU\" Soaring boulemane",
+   "stations": []
+  },
+  "pge:22257-lz": {
+   "alt": "1893",
+   "lat": 33.3233,
+   "lon": -4.70361,
+   "name": "Boulemane Landing",
+   "stations": []
+  },
+  "pge:22258": {
+   "alt": "1910",
+   "lat": 33.3315,
+   "lon": -4.69644,
+   "name": "Boulemane North learning place",
+   "stations": []
+  },
+  "pge:22258-lz": {
+   "alt": "1867",
+   "lat": 33.3324,
+   "lon": -4.69891,
+   "name": "atterro",
+   "stations": []
+  },
+  "pge:22259": {
+   "alt": "2774",
+   "lat": 33.3939,
+   "lon": -4.65856,
+   "name": "Titchouk",
+   "stations": []
+  },
+  "pge:22259-lz": {
+   "alt": "0",
+   "lat": 33.3999,
+   "lon": -4.66464,
+   "name": "T land",
+   "stations": []
+  },
+  "pge:22302": {
+   "alt": "1359",
+   "lat": 29.6536,
+   "lon": -8.95628,
+   "name": "Dousderm",
+   "stations": []
+  },
+  "pge:22302-lz": {
+   "alt": "1162",
+   "lat": 29.6604,
+   "lon": -8.96102,
+   "name": "Crossing painted rocks",
+   "stations": []
+  },
+  "pge:22303": {
+   "alt": "1279",
+   "lat": 29.6056,
+   "lon": -9.1547,
+   "name": "Tahala",
+   "stations": []
+  },
+  "pge:22303-lz": {
+   "alt": "1146",
+   "lat": 29.5977,
+   "lon": -9.15024,
+   "name": "Tahala Landing",
+   "stations": []
+  },
+  "pge:23669": {
+   "alt": "865",
+   "lat": 29.5108,
+   "lon": -9.75561,
+   "name": "Bounaamane",
+   "stations": []
+  },
+  "pge:23669-lz": {
+   "alt": "440",
+   "lat": 29.5268,
+   "lon": -9.76167,
+   "name": "Bounaamane Landing",
+   "stations": []
+  },
+  "pge:6820": {
+   "alt": "250",
+   "lat": 29.7004,
+   "lon": -9.9318,
+   "name": "Nid d'Aigle",
+   "stations": []
+  },
+  "pge:6820-lz": {
+   "alt": "70",
+   "lat": 29.704,
+   "lon": -9.936,
+   "name": "Nid d'Aigle Landing",
+   "stations": []
+  },
+  "pge:6821": {
+   "alt": "1717",
+   "lat": 29.711,
+   "lon": -8.84659,
+   "name": "Idikel (Idikl/ Tafraout)",
+   "stations": []
+  },
+  "pge:6821-lz": {
+   "alt": "1494",
+   "lat": 29.7334,
+   "lon": -8.8493,
+   "name": "Idikl",
+   "stations": []
+  },
+  "pge:6901": {
+   "alt": "86",
+   "lat": 29.855,
+   "lon": -9.79218,
+   "name": "Aglou beach",
+   "stations": []
+  },
+  "pge:6901-lz": {
+   "alt": "86",
+   "lat": 29.8549,
+   "lon": -9.79233,
+   "name": "Toplanding",
+   "stations": []
+  },
+  "pge:6902": {
+   "alt": "1350",
+   "lat": 31.2972,
+   "lon": -8.0654,
+   "name": "Aguergour",
+   "stations": []
+  },
+  "pge:6902-lz": {
+   "alt": "803",
+   "lat": 31.3017,
+   "lon": -8.0917,
+   "name": "Aguergour Landing",
+   "stations": []
+  },
+  "pge:6903": {
+   "alt": "946",
+   "lat": 31.5057,
+   "lon": -7.6937,
+   "name": "Ait-ourir",
+   "stations": []
+  },
+  "pge:6903-lz": {
+   "alt": "654",
+   "lat": 31.5109,
+   "lon": -7.7063,
+   "name": "Ait-ourir Landing",
+   "stations": []
+  },
+  "pge:6923": {
+   "alt": "352",
+   "lat": 29.4416,
+   "lon": -10.1008,
+   "name": "Legzira (the hill)",
+   "stations": []
+  },
+  "pge:6923-lz": {
+   "alt": "43",
+   "lat": 29.448,
+   "lon": -10.1133,
+   "name": "Legzira (the hill) Landing",
+   "stations": []
+  },
+  "pge:6924": {
+   "alt": "808",
+   "lat": 31.0773,
+   "lon": -3.9922,
+   "name": "Merzouga Dunes",
+   "stations": []
+  },
+  "pge:6924-lz": {
+   "alt": "808",
+   "lat": 31.0776,
+   "lon": -3.997,
+   "name": "Merzouga Dunes Landing",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IOULAD4": {
+   "last_obs_epoch": 1798288256,
+   "lat": 33.5604,
+   "lon": -7.18069,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IOULAD4"
+  }
+ },
+ "stats": {
+  "matched": 1,
+  "sites": 75,
+  "stations": 1,
+  "truncated": 0,
+  "unmatched": 74
+ }
+}

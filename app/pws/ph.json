@@ -1,0 +1,375 @@
+{
+ "bbox": {
+  "max_lat": 17.4433,
+  "max_lon": 121.0801,
+  "min_lat": 14.2298,
+  "min_lon": 120.4729
+ },
+ "country": "ph",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:14425": {
+   "alt": "114",
+   "lat": 14.2847,
+   "lon": 121.039,
+   "name": "Carmona",
+   "stations": [
+    {
+     "distance_m": 4498,
+     "id": "ISANTA1975",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4964,
+     "id": "IBIAN7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14425-lz": {
+   "alt": "47",
+   "lat": 14.2882,
+   "lon": 121.042,
+   "name": "Carmona Landing",
+   "stations": [
+    {
+     "distance_m": 4570,
+     "id": "IBIAN7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4694,
+     "id": "ISANTA1975",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14493": {
+   "alt": "705",
+   "lat": 10.5203,
+   "lon": 123.324,
+   "name": "Punod",
+   "stations": []
+  },
+  "pge:14493-lz": {
+   "alt": "305",
+   "lat": 10.5093,
+   "lon": 123.333,
+   "name": "Punod Landing",
+   "stations": []
+  },
+  "pge:14855": {
+   "alt": "760",
+   "lat": 10.5047,
+   "lon": 123.315,
+   "name": "Nataban Peak",
+   "stations": []
+  },
+  "pge:15848": {
+   "alt": "324",
+   "lat": 5.9533,
+   "lon": 125.079,
+   "name": "safi ranch",
+   "stations": []
+  },
+  "pge:15848-lz": {
+   "alt": "71",
+   "lat": 5.9486,
+   "lon": 125.095,
+   "name": "safi ranch Landing",
+   "stations": []
+  },
+  "pge:19300": {
+   "alt": "180",
+   "lat": 12.0045,
+   "lon": 120.326,
+   "name": "Marcillia",
+   "stations": []
+  },
+  "pge:19300-lz": {
+   "alt": "0",
+   "lat": 12.0072,
+   "lon": 120.335,
+   "name": "Marcillia Landing",
+   "stations": []
+  },
+  "pge:19306": {
+   "alt": "180",
+   "lat": 12.0771,
+   "lon": 120.182,
+   "name": "St Nicholas valley",
+   "stations": []
+  },
+  "pge:19306-lz": {
+   "alt": "34",
+   "lat": 12.0786,
+   "lon": 120.185,
+   "name": "St Nicholas valley Landing",
+   "stations": []
+  },
+  "pge:19558": {
+   "alt": "45",
+   "lat": 12.1446,
+   "lon": 122.041,
+   "name": "Puro island, Tablas,",
+   "stations": []
+  },
+  "pge:19558-lz": {
+   "alt": "1",
+   "lat": 12.1482,
+   "lon": 122.043,
+   "name": "Puro island, Tablas, Landing",
+   "stations": []
+  },
+  "pge:19574": {
+   "alt": "204",
+   "lat": 17.4332,
+   "lon": 120.455,
+   "name": "NOAH flysite",
+   "stations": [
+    {
+     "distance_m": 4166,
+     "id": "INARVA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19617": {
+   "alt": "611",
+   "lat": 15.027,
+   "lon": 120.197,
+   "name": "Omaya mountain",
+   "stations": []
+  },
+  "pge:19617-lz": {
+   "alt": "61",
+   "lat": 14.9979,
+   "lon": 120.19,
+   "name": "Omaya mountain Landing",
+   "stations": []
+  },
+  "pge:19618": {
+   "alt": "687",
+   "lat": 15.5756,
+   "lon": 120.275,
+   "name": "Labney Grassy mountain",
+   "stations": []
+  },
+  "pge:19618-lz": {
+   "alt": "202",
+   "lat": 15.5629,
+   "lon": 120.3,
+   "name": "Labney Grassy mountain Landing",
+   "stations": []
+  },
+  "pge:19619": {
+   "alt": "538",
+   "lat": 15.5652,
+   "lon": 120.313,
+   "name": "Labney jungle start",
+   "stations": []
+  },
+  "pge:19619-lz": {
+   "alt": "204",
+   "lat": 15.5629,
+   "lon": 120.301,
+   "name": "Labney jungle start Landing",
+   "stations": []
+  },
+  "pge:19646": {
+   "alt": "264",
+   "lat": 9.2262,
+   "lon": 124.707,
+   "name": "Mambajao",
+   "stations": []
+  },
+  "pge:19646-lz": {
+   "alt": "101",
+   "lat": 9.2387,
+   "lon": 124.707,
+   "name": "Mambajao Landing",
+   "stations": []
+  },
+  "pge:19703": {
+   "alt": "18",
+   "lat": 14.0522,
+   "lon": 120.495,
+   "name": "Mike V FlySite",
+   "stations": []
+  },
+  "pge:19703-lz": {
+   "alt": "5",
+   "lat": 14.0526,
+   "lon": 120.495,
+   "name": "Mike V FlySite Landing",
+   "stations": []
+  },
+  "pge:21445": {
+   "alt": "70",
+   "lat": 12.1428,
+   "lon": 122.012,
+   "name": "Pitogo Point, Tabugon, Tablas Island.",
+   "stations": []
+  },
+  "pge:21667": {
+   "alt": "515",
+   "lat": 9.52688,
+   "lon": 123.409,
+   "name": "Oslob, Cebu",
+   "stations": []
+  },
+  "pge:21894": {
+   "alt": "731",
+   "lat": 17.6029,
+   "lon": 120.486,
+   "name": "Mount Caniaw",
+   "stations": []
+  },
+  "pge:21895": {
+   "alt": "1092",
+   "lat": 17.1857,
+   "lon": 120.653,
+   "name": "Tubalina Pass",
+   "stations": []
+  },
+  "pge:22471": {
+   "alt": "236",
+   "lat": 8.42691,
+   "lon": 124.664,
+   "name": "NMPC PG club",
+   "stations": []
+  },
+  "pge:23005": {
+   "alt": "1084",
+   "lat": 8.16111,
+   "lon": 123.688,
+   "name": "Mount Malindang Gardens of the World",
+   "stations": []
+  },
+  "pge:23006": {
+   "alt": "565",
+   "lat": 8.16155,
+   "lon": 123.713,
+   "name": "Mount Malindang East Landing",
+   "stations": []
+  },
+  "pge:23014": {
+   "alt": "188",
+   "lat": 10.9758,
+   "lon": 123.979,
+   "name": "Canangay",
+   "stations": []
+  },
+  "pge:23015": {
+   "alt": "528",
+   "lat": 10.3996,
+   "lon": 123.872,
+   "name": "Cebu City",
+   "stations": []
+  },
+  "pge:23497": {
+   "alt": "348",
+   "lat": 9.78848,
+   "lon": 124.168,
+   "name": "Chocolate Hill",
+   "stations": []
+  },
+  "pge:23497-lz": {
+   "alt": "326",
+   "lat": 9.78795,
+   "lon": 124.169,
+   "name": "Landing",
+   "stations": []
+  },
+  "pge:23498": {
+   "alt": "694",
+   "lat": 9.17731,
+   "lon": 124.755,
+   "name": "Mahinog",
+   "stations": []
+  },
+  "pge:23498-lz": {
+   "alt": "10",
+   "lat": 9.17697,
+   "lon": 124.78,
+   "name": "Mahinog Landing",
+   "stations": []
+  },
+  "pge:9932": {
+   "alt": "310",
+   "lat": 13.4674,
+   "lon": 120.719,
+   "name": "Kasay beach flight park",
+   "stations": []
+  },
+  "pge:9932-lz": {
+   "alt": "2",
+   "lat": 13.4762,
+   "lon": 120.726,
+   "name": "Kasay beach flight park Landing",
+   "stations": []
+  },
+  "pge:9933": {
+   "alt": "14",
+   "lat": 15.3838,
+   "lon": 121.409,
+   "name": "Dingalan",
+   "stations": []
+  },
+  "pge:9934": {
+   "alt": "405",
+   "lat": 14.7251,
+   "lon": 121.167,
+   "name": "Montalban",
+   "stations": []
+  },
+  "pge:9934-lz": {
+   "alt": "27",
+   "lat": 14.7314,
+   "lon": 121.152,
+   "name": "Montalban Landing",
+   "stations": []
+  },
+  "pge:9935": {
+   "alt": "11",
+   "lat": 11.8159,
+   "lon": 122.095,
+   "name": "Nabas",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IBIAN7": {
+   "last_obs_epoch": 1798339456,
+   "lat": 14.32929,
+   "lon": 121.0412,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBIAN7"
+  },
+  "INARVA1": {
+   "last_obs_epoch": 1798406912,
+   "lat": 17.4233,
+   "lon": 120.49287,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INARVA1"
+  },
+  "ISANTA1975": {
+   "last_obs_epoch": 1798394240,
+   "lat": 14.24981,
+   "lon": 121.06012,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISANTA1975"
+  }
+ },
+ "stats": {
+  "matched": 3,
+  "sites": 43,
+  "stations": 3,
+  "truncated": 0,
+  "unmatched": 40
+ }
+}

@@ -1,0 +1,695 @@
+{
+ "bbox": {
+  "max_lat": 36.9645,
+  "max_lon": 129.2453,
+  "min_lat": 34.8383,
+  "min_lon": 127.2493
+ },
+ "country": "kr",
+ "generated_utc": "2026-12-27T00:31:44Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10736": {
+   "alt": "839",
+   "lat": 36.7309,
+   "lon": 128.175,
+   "name": "Mungyeong",
+   "stations": []
+  },
+  "pge:10736-lz": {
+   "alt": "235",
+   "lat": 36.7368,
+   "lon": 128.154,
+   "name": "Mungyeong Landing",
+   "stations": []
+  },
+  "pge:10751": {
+   "alt": "507",
+   "lat": 36.9304,
+   "lon": 127.283,
+   "name": "Anseong",
+   "stations": [
+    {
+     "distance_m": 1987,
+     "id": "IANSEO9",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:10772": {
+   "alt": "644",
+   "lat": 37.8563,
+   "lon": 127.809,
+   "name": "ChunCheon",
+   "stations": []
+  },
+  "pge:10772-lz": {
+   "alt": "167",
+   "lat": 37.8525,
+   "lon": 127.791,
+   "name": "ChunCheon Landing",
+   "stations": []
+  },
+  "pge:10775": {
+   "alt": "429",
+   "lat": 35.5925,
+   "lon": 129.401,
+   "name": "Airport",
+   "stations": []
+  },
+  "pge:10775-lz": {
+   "alt": "101",
+   "lat": 35.5899,
+   "lon": 129.415,
+   "name": "Airport Landing",
+   "stations": []
+  },
+  "pge:10883": {
+   "alt": "694",
+   "lat": 37.3809,
+   "lon": 128.422,
+   "name": "PyeongChang",
+   "stations": []
+  },
+  "pge:10883-lz": {
+   "alt": "297",
+   "lat": 37.373,
+   "lon": 128.41,
+   "name": "PyeongChang Landing",
+   "stations": []
+  },
+  "pge:11080": {
+   "alt": "536",
+   "lat": 36.9957,
+   "lon": 128.397,
+   "name": "Danyang",
+   "stations": []
+  },
+  "pge:11080-lz": {
+   "alt": "151",
+   "lat": 37.0027,
+   "lon": 128.387,
+   "name": "Danyang Landing",
+   "stations": []
+  },
+  "pge:11300": {
+   "alt": "619",
+   "lat": 35.4491,
+   "lon": 126.738,
+   "name": "Mt BangJang",
+   "stations": []
+  },
+  "pge:11300-lz": {
+   "alt": "71",
+   "lat": 35.4293,
+   "lon": 126.727,
+   "name": "Mt BangJang Landing",
+   "stations": []
+  },
+  "pge:11456": {
+   "alt": "777",
+   "lat": 37.1992,
+   "lon": 128.486,
+   "name": "Bongrae Mt.",
+   "stations": []
+  },
+  "pge:11456-lz": {
+   "alt": "186",
+   "lat": 37.179,
+   "lon": 128.47,
+   "name": "Bongrae Mt. Landing",
+   "stations": []
+  },
+  "pge:11811": {
+   "alt": "450",
+   "lat": 35.1801,
+   "lon": 127.48,
+   "name": "Oh san",
+   "stations": []
+  },
+  "pge:11812": {
+   "alt": "520",
+   "lat": 36.3186,
+   "lon": 126.633,
+   "name": "Okmasan",
+   "stations": []
+  },
+  "pge:12131": {
+   "alt": "694",
+   "lat": 35.6511,
+   "lon": 129.103,
+   "name": "Gom Doli",
+   "stations": []
+  },
+  "pge:12131-lz": {
+   "alt": "220",
+   "lat": 35.6356,
+   "lon": 129.12,
+   "name": "Gom Doli Landing",
+   "stations": []
+  },
+  "pge:13033": {
+   "alt": "557",
+   "lat": 35.13,
+   "lon": 127.717,
+   "name": "KoJyae BongSan",
+   "stations": []
+  },
+  "pge:13033-lz": {
+   "alt": "5",
+   "lat": 35.136,
+   "lon": 127.69,
+   "name": "KoJyae BongSan Landing",
+   "stations": []
+  },
+  "pge:13034": {
+   "alt": "1078",
+   "lat": 35.2049,
+   "lon": 127.685,
+   "name": "Hyeong Jyae Bong Mountain",
+   "stations": []
+  },
+  "pge:13034-lz": {
+   "alt": "1078",
+   "lat": 35.2049,
+   "lon": 127.685,
+   "name": "Hyeong Jyae Bong Mountain Landing",
+   "stations": []
+  },
+  "pge:13336": {
+   "alt": "268",
+   "lat": 35.7215,
+   "lon": 127.141,
+   "name": "Sanjo-BumBossa",
+   "stations": []
+  },
+  "pge:13876": {
+   "alt": "267",
+   "lat": 36.0325,
+   "lon": 127.035,
+   "name": "Jeonbuk Iksan",
+   "stations": []
+  },
+  "pge:14515": {
+   "alt": "476",
+   "lat": 37.3172,
+   "lon": 127.282,
+   "name": "Choburi",
+   "stations": []
+  },
+  "pge:14515-lz": {
+   "alt": "125",
+   "lat": 37.3145,
+   "lon": 127.264,
+   "name": "Choburi Landing",
+   "stations": []
+  },
+  "pge:15446": {
+   "alt": "450",
+   "lat": 34.8621,
+   "lon": 128.616,
+   "name": "Geoje-si",
+   "stations": [
+    {
+     "distance_m": 1668,
+     "id": "IGEOJE1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2848,
+     "id": "IGEOJE2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15446-lz": {
+   "alt": "50",
+   "lat": 34.8579,
+   "lon": 128.598,
+   "name": "Geoje-si Landing",
+   "stations": [
+    {
+     "distance_m": 3256,
+     "id": "IGEOJE1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3993,
+     "id": "IGEOJE2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18823": {
+   "alt": "402",
+   "lat": 35.2192,
+   "lon": 128.744,
+   "name": "Jil Lae",
+   "stations": []
+  },
+  "pge:18823-lz": {
+   "alt": "78",
+   "lat": 35.2284,
+   "lon": 128.744,
+   "name": "Jil Lae Landing",
+   "stations": []
+  },
+  "pge:18868": {
+   "alt": "312",
+   "lat": 34.9573,
+   "lon": 128.056,
+   "name": "SamcheonPo",
+   "stations": []
+  },
+  "pge:18868-lz": {
+   "alt": "25",
+   "lat": 34.9629,
+   "lon": 128.066,
+   "name": "SamcheonPo Landing",
+   "stations": []
+  },
+  "pge:18869": {
+   "alt": "183",
+   "lat": 34.9544,
+   "lon": 128.098,
+   "name": "Samsangro",
+   "stations": []
+  },
+  "pge:18869-lz": {
+   "alt": "52",
+   "lat": 34.9504,
+   "lon": 128.094,
+   "name": "Samsangro Landing",
+   "stations": []
+  },
+  "pge:19197": {
+   "alt": "358",
+   "lat": 35.2915,
+   "lon": 128.457,
+   "name": "Haman",
+   "stations": []
+  },
+  "pge:19197-lz": {
+   "alt": "18",
+   "lat": 35.2904,
+   "lon": 128.432,
+   "name": "Haman Landing",
+   "stations": [
+    {
+     "distance_m": 3889,
+     "id": "IHAMAN15",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19260": {
+   "alt": "358",
+   "lat": 35.2915,
+   "lon": 128.457,
+   "name": "Haman 2",
+   "stations": []
+  },
+  "pge:21230": {
+   "alt": "139",
+   "lat": 35.0766,
+   "lon": 129.012,
+   "name": "Songdo",
+   "stations": [
+    {
+     "distance_m": 3118,
+     "id": "ISAHAG6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21230-lz": {
+   "alt": "11",
+   "lat": 35.0759,
+   "lon": 129.015,
+   "name": "Songdo Landing",
+   "stations": [
+    {
+     "distance_m": 3342,
+     "id": "ISAHAG6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21674": {
+   "alt": "488",
+   "lat": 36.797,
+   "lon": 127.208,
+   "name": "H 508 Heliport\ud751\uc131\uc0b0",
+   "stations": []
+  },
+  "pge:21732": {
+   "alt": "90",
+   "lat": 37.2757,
+   "lon": 126.563,
+   "name": "Gubongdo Island",
+   "stations": []
+  },
+  "pge:21732-lz": {
+   "alt": "12",
+   "lat": 37.2772,
+   "lon": 126.561,
+   "name": "Beach landing",
+   "stations": []
+  },
+  "pge:22229": {
+   "alt": "171",
+   "lat": 35.981,
+   "lon": 129.293,
+   "name": "Gangdong-myeon",
+   "stations": []
+  },
+  "pge:22240": {
+   "alt": "638",
+   "lat": 36.968,
+   "lon": 128.381,
+   "name": "Yangbangsan Observatory",
+   "stations": []
+  },
+  "pge:22240-lz": {
+   "alt": "137",
+   "lat": 36.9798,
+   "lon": 128.371,
+   "name": "Yangbangsan Observatory Landing",
+   "stations": []
+  },
+  "pge:22285": {
+   "alt": "3",
+   "lat": 36.9214,
+   "lon": 126.925,
+   "name": "Pyeongtaek-si",
+   "stations": []
+  },
+  "pge:22286": {
+   "alt": "360",
+   "lat": 37.1797,
+   "lon": 127.287,
+   "name": "Munsubong",
+   "stations": []
+  },
+  "pge:22928": {
+   "alt": "424",
+   "lat": 33.3544,
+   "lon": 126.306,
+   "name": "Geum Oreum",
+   "stations": []
+  },
+  "pge:22928-lz": {
+   "alt": "214",
+   "lat": 33.3563,
+   "lon": 126.297,
+   "name": "Geum Oreum Landing",
+   "stations": []
+  },
+  "pge:22963": {
+   "alt": "539",
+   "lat": 34.8119,
+   "lon": 127.211,
+   "name": "Ju wol San",
+   "stations": []
+  },
+  "pge:23252": {
+   "alt": "361",
+   "lat": 34.5056,
+   "lon": 126.699,
+   "name": "Jujak Mt'(\uc8fc\uc791\uc0b0)",
+   "stations": []
+  },
+  "pge:23342": {
+   "alt": "405",
+   "lat": 35.8065,
+   "lon": 129.16,
+   "name": "ByeokDo San",
+   "stations": []
+  },
+  "pge:23345": {
+   "alt": "405",
+   "lat": 35.8065,
+   "lon": 129.16,
+   "name": "ByeokDo San",
+   "stations": []
+  },
+  "pge:23348": {
+   "alt": "405",
+   "lat": 35.8065,
+   "lon": 129.16,
+   "name": "ByeokDo San",
+   "stations": []
+  },
+  "pge:23350": {
+   "alt": "405",
+   "lat": 35.8065,
+   "lon": 129.16,
+   "name": "ByeokDo San",
+   "stations": []
+  },
+  "pge:23351": {
+   "alt": "370",
+   "lat": 35.0819,
+   "lon": 129.055,
+   "name": "Bongrae San",
+   "stations": []
+  },
+  "pge:23352": {
+   "alt": "16",
+   "lat": 35.2054,
+   "lon": 129.227,
+   "name": "Orangdae",
+   "stations": [
+    {
+     "distance_m": 2161,
+     "id": "IBUSAN18",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4209,
+     "id": "IBUSAN25",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23749": {
+   "alt": "86",
+   "lat": 35.3166,
+   "lon": 128.78,
+   "name": "Bonghwasan",
+   "stations": []
+  },
+  "pge:23750": {
+   "alt": "178",
+   "lat": 36.1348,
+   "lon": 129.392,
+   "name": "Kunlun Shan",
+   "stations": []
+  },
+  "pge:23751": {
+   "alt": "752",
+   "lat": 34.8448,
+   "lon": 127.845,
+   "name": "Mangun Shan",
+   "stations": []
+  },
+  "pge:23752": {
+   "alt": "521",
+   "lat": 35.6327,
+   "lon": 129.206,
+   "name": "Yeonhwa san",
+   "stations": []
+  },
+  "pge:6906": {
+   "alt": "425",
+   "lat": 37.3103,
+   "lon": 127.277,
+   "name": "Mt. Jungkwang",
+   "stations": []
+  },
+  "pge:6906-lz": {
+   "alt": "129",
+   "lat": 37.314,
+   "lon": 127.265,
+   "name": "Mt. Jungkwang Landing",
+   "stations": []
+  },
+  "pge:7357": {
+   "alt": "902",
+   "lat": 35.547,
+   "lon": 129.046,
+   "name": "Gan Wahl Jae",
+   "stations": []
+  },
+  "pge:7357-lz": {
+   "alt": "249",
+   "lat": 35.556,
+   "lon": 129.068,
+   "name": "Gan Wahl Jae Landing",
+   "stations": []
+  },
+  "pge:7359": {
+   "alt": "528",
+   "lat": 35.6354,
+   "lon": 128.775,
+   "name": "Cheongdo",
+   "stations": []
+  },
+  "pge:7359-lz": {
+   "alt": "64",
+   "lat": 35.647,
+   "lon": 128.748,
+   "name": "Cheongdo Landing",
+   "stations": []
+  },
+  "pge:7360": {
+   "alt": "137",
+   "lat": 35.4269,
+   "lon": 128.802,
+   "name": "Um Dahl San",
+   "stations": []
+  },
+  "pge:7360-lz": {
+   "alt": "4",
+   "lat": 35.432,
+   "lon": 128.799,
+   "name": "Um Dahl San Landing",
+   "stations": []
+  },
+  "pge:7361": {
+   "alt": "551",
+   "lat": 35.534,
+   "lon": 128.217,
+   "name": "Day Am San",
+   "stations": []
+  },
+  "pge:7361-lz": {
+   "alt": "55",
+   "lat": 35.55,
+   "lon": 128.241,
+   "name": "Day Am San Landing",
+   "stations": []
+  },
+  "pge:7362": {
+   "alt": "1109",
+   "lat": 36.161,
+   "lon": 128.974,
+   "name": "Bohyan San",
+   "stations": []
+  },
+  "pge:7362-lz": {
+   "alt": "411",
+   "lat": 36.14,
+   "lon": 128.998,
+   "name": "Bohyan San Landing",
+   "stations": []
+  },
+  "pge:7373": {
+   "alt": "421",
+   "lat": 35.3417,
+   "lon": 129.005,
+   "name": "Oh Bung San",
+   "stations": []
+  },
+  "pge:7373-lz": {
+   "alt": "2",
+   "lat": 35.325,
+   "lon": 129.01,
+   "name": "Oh Bung San Landing",
+   "stations": []
+  },
+  "pge:9995": {
+   "alt": "575",
+   "lat": 37.5657,
+   "lon": 127.257,
+   "name": "Yebongsan",
+   "stations": []
+  },
+  "pge:9995-lz": {
+   "alt": "21",
+   "lat": 37.5591,
+   "lon": 127.234,
+   "name": "Yebongsan Landing",
+   "stations": []
+  },
+  "pge:9996": {
+   "alt": "804",
+   "lat": 37.5737,
+   "lon": 127.485,
+   "name": "Yumyungsan",
+   "stations": []
+  },
+  "pge:9996-lz": {
+   "alt": "143",
+   "lat": 37.5586,
+   "lon": 127.462,
+   "name": "Yumyungsan Landing",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IANSEO9": {
+   "last_obs_epoch": 1798298112,
+   "lat": 36.9445,
+   "lon": 127.26926,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IANSEO9"
+  },
+  "IBUSAN18": {
+   "last_obs_epoch": 1798285312,
+   "lat": 35.18856,
+   "lon": 129.21512,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBUSAN18"
+  },
+  "IBUSAN25": {
+   "last_obs_epoch": 1798264704,
+   "lat": 35.24323,
+   "lon": 129.22534,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBUSAN25"
+  },
+  "IGEOJE1": {
+   "last_obs_epoch": 1798249984,
+   "lat": 34.8583,
+   "lon": 128.63368,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGEOJE1"
+  },
+  "IGEOJE2": {
+   "last_obs_epoch": 1798315136,
+   "lat": 34.8869,
+   "lon": 128.62382,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGEOJE2"
+  },
+  "IHAMAN15": {
+   "last_obs_epoch": 1798333184,
+   "lat": 35.30195,
+   "lon": 128.39155,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHAMAN15"
+  },
+  "ISAHAG6": {
+   "last_obs_epoch": 1798312192,
+   "lat": 35.09972,
+   "lon": 128.9926,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAHAG6"
+  }
+ },
+ "stats": {
+  "matched": 7,
+  "sites": 80,
+  "stations": 7,
+  "truncated": 0,
+  "unmatched": 73
+ }
+}

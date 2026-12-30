@@ -1,0 +1,250 @@
+{
+ "bbox": {
+  "max_lat": 57.1601,
+  "max_lon": 26.7965,
+  "min_lat": 56.7089,
+  "min_lon": 22.3797
+ },
+ "country": "lv",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:11152": {
+   "alt": "7",
+   "lat": 56.8853,
+   "lon": 24.2194,
+   "name": "Rumbula",
+   "stations": [
+    {
+     "distance_m": 2225,
+     "id": "IEKAVA12",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3223,
+     "id": "IEKAVA15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4020,
+     "id": "IEKAVA6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4340,
+     "id": "ISALAS15",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11152-lz": {
+   "alt": "7",
+   "lat": 56.8853,
+   "lon": 24.2194,
+   "name": "Rumbula Landing",
+   "stations": [
+    {
+     "distance_m": 2225,
+     "id": "IEKAVA12",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3223,
+     "id": "IEKAVA15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4020,
+     "id": "IEKAVA6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4340,
+     "id": "ISALAS15",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11554": {
+   "alt": "89",
+   "lat": 55.8907,
+   "lon": 26.4599,
+   "name": "Gr&#299;va",
+   "stations": []
+  },
+  "pge:13544": {
+   "alt": "8",
+   "lat": 56.6201,
+   "lon": 23.4929,
+   "name": "Nakotne",
+   "stations": []
+  },
+  "pge:16556": {
+   "alt": "41",
+   "lat": 56.7381,
+   "lon": 24.3565,
+   "name": "Baldone",
+   "stations": [
+    {
+     "distance_m": 3213,
+     "id": "IBALDO18",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17685": {
+   "alt": "95",
+   "lat": 56.5348,
+   "lon": 25.8886,
+   "name": "Krustpils air field",
+   "stations": []
+  },
+  "pge:17685-lz": {
+   "alt": "95",
+   "lat": 56.5347,
+   "lon": 25.8883,
+   "name": "Krustpils air field Landing",
+   "stations": []
+  },
+  "pge:23268": {
+   "alt": "121",
+   "lat": 57.1592,
+   "lon": 26.8023,
+   "name": "Gulbene",
+   "stations": [
+    {
+     "distance_m": 2633,
+     "id": "ISTRAD35",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:23269": {
+   "alt": "122",
+   "lat": 57.253,
+   "lon": 26.8953,
+   "name": "Vonadzi\u0146i boat winch",
+   "stations": []
+  },
+  "pge:6645": {
+   "alt": "117",
+   "lat": 56.696,
+   "lon": 22.4356,
+   "name": "Saldus",
+   "stations": [
+    {
+     "distance_m": 4266,
+     "id": "ILUTRI1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6726": {
+   "alt": "8",
+   "lat": 57.0366,
+   "lon": 21.4026,
+   "name": "Jurkalne",
+   "stations": []
+  },
+  "pge:6804": {
+   "alt": "59",
+   "lat": 56.6262,
+   "lon": 25.1209,
+   "name": "Skriveri",
+   "stations": []
+  },
+  "pge:6804-lz": {
+   "alt": "32",
+   "lat": 56.6236,
+   "lon": 25.1164,
+   "name": "Skriveri Landing",
+   "stations": []
+  },
+  "pge:6810": {
+   "alt": "79",
+   "lat": 57.0316,
+   "lon": 22.4985,
+   "name": "Sabile",
+   "stations": [
+    {
+     "distance_m": 3314,
+     "id": "IABAVA4",
+     "tier": "extended"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "IABAVA4": {
+   "last_obs_epoch": 1798395008,
+   "lat": 57.05773,
+   "lon": 22.47214,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IABAVA4"
+  },
+  "IBALDO18": {
+   "last_obs_epoch": 1798340608,
+   "lat": 56.748,
+   "lon": 24.406,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBALDO18"
+  },
+  "IEKAVA12": {
+   "last_obs_epoch": 1798356480,
+   "lat": 56.88056,
+   "lon": 24.18381,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IEKAVA12"
+  },
+  "IEKAVA15": {
+   "last_obs_epoch": 1798398848,
+   "lat": 56.89198,
+   "lon": 24.16777,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IEKAVA15"
+  },
+  "IEKAVA6": {
+   "last_obs_epoch": 1798384640,
+   "lat": 56.877,
+   "lon": 24.155,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IEKAVA6"
+  },
+  "ILUTRI1": {
+   "last_obs_epoch": 1798400512,
+   "lat": 56.72891,
+   "lon": 22.39966,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILUTRI1"
+  },
+  "ISALAS15": {
+   "last_obs_epoch": 1798406656,
+   "lat": 56.88386,
+   "lon": 24.29079,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISALAS15"
+  },
+  "ISTRAD35": {
+   "last_obs_epoch": 1798377728,
+   "lat": 57.14012,
+   "lon": 26.77645,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISTRAD35"
+  }
+ },
+ "stats": {
+  "matched": 6,
+  "sites": 14,
+  "stations": 8,
+  "truncated": 0,
+  "unmatched": 8
+ }
+}

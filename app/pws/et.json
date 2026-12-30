@@ -1,0 +1,182 @@
+{
+ "bbox": {
+  "max_lat": 12.0621,
+  "max_lon": 39.7872,
+  "min_lat": 8.03,
+  "min_lon": 37.8646
+ },
+ "country": "et",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:14190": {
+   "alt": "3071",
+   "lat": 11.9557,
+   "lon": 39.4221,
+   "name": "Dilbe",
+   "stations": []
+  },
+  "pge:14191": {
+   "alt": "2432",
+   "lat": 12.0421,
+   "lon": 39.0369,
+   "name": "Lalibela",
+   "stations": []
+  },
+  "pge:14192": {
+   "alt": "3220",
+   "lat": 8.8102,
+   "lon": 37.8846,
+   "name": "Haro Wenchi Krater",
+   "stations": []
+  },
+  "pge:14194": {
+   "alt": "2712",
+   "lat": 11.7104,
+   "lon": 38.9188,
+   "name": "Debre Zebit",
+   "stations": []
+  },
+  "pge:16160": {
+   "alt": "2976",
+   "lat": 8.09258,
+   "lon": 38.2681,
+   "name": "Butajira",
+   "stations": []
+  },
+  "pge:16161": {
+   "alt": "2291",
+   "lat": 10.1463,
+   "lon": 38.1655,
+   "name": "Dejen",
+   "stations": []
+  },
+  "pge:16162": {
+   "alt": "3069",
+   "lat": 9.84497,
+   "lon": 39.7458,
+   "name": "Debre Sina",
+   "stations": []
+  },
+  "pge:16163": {
+   "alt": "2820",
+   "lat": 11.1231,
+   "lon": 39.6241,
+   "name": "Dessie",
+   "stations": []
+  },
+  "pge:17233": {
+   "alt": "2610",
+   "lat": 9.8237,
+   "lon": 38.8976,
+   "name": "Lemi NW-N-W",
+   "stations": []
+  },
+  "pge:17236": {
+   "alt": "3359",
+   "lat": 9.77998,
+   "lon": 38.642,
+   "name": "Dugem NE",
+   "stations": []
+  },
+  "pge:17283": {
+   "alt": "3153",
+   "lat": 11.782,
+   "lon": 38.1983,
+   "name": "Guna WNW",
+   "stations": []
+  },
+  "pge:17308": {
+   "alt": "2639",
+   "lat": 8.28993,
+   "lon": 38.4832,
+   "name": "Kella NE",
+   "stations": []
+  },
+  "pge:55": {
+   "alt": "2802",
+   "lat": 8.05,
+   "lon": 38.291,
+   "name": "boutajira",
+   "stations": []
+  },
+  "pge:56": {
+   "alt": "2895",
+   "lat": 12.026,
+   "lon": 39.063,
+   "name": "Lalibela",
+   "stations": []
+  },
+  "pge:57": {
+   "alt": "3126",
+   "lat": 8.85411,
+   "lon": 37.9871,
+   "name": "dundee lake",
+   "stations": []
+  },
+  "pge:58": {
+   "alt": "3230",
+   "lat": 9.8197,
+   "lon": 39.735,
+   "name": "Debre Sina",
+   "stations": []
+  },
+  "pge:58-lz": {
+   "alt": "2550",
+   "lat": 9.8405,
+   "lon": 39.7672,
+   "name": "Debre Sina Landing",
+   "stations": []
+  },
+  "pge:9838": {
+   "alt": "3239",
+   "lat": 11.8136,
+   "lon": 39.0564,
+   "name": "Gashena",
+   "stations": []
+  },
+  "pge:9838-lz": {
+   "alt": "3194",
+   "lat": 11.8136,
+   "lon": 39.0454,
+   "name": "Gashena Landing",
+   "stations": []
+  },
+  "pge:9852": {
+   "alt": "3762",
+   "lat": 11.738,
+   "lon": 38.2498,
+   "name": "Guna montain",
+   "stations": []
+  },
+  "pge:9852-lz": {
+   "alt": "3244",
+   "lat": 11.745,
+   "lon": 38.2767,
+   "name": "Guna montain Landing",
+   "stations": []
+  },
+  "pge:9877": {
+   "alt": "2271",
+   "lat": 10.2418,
+   "lon": 38.0958,
+   "name": "Dejen",
+   "stations": []
+  },
+  "pge:9877-lz": {
+   "alt": "2327",
+   "lat": 10.2423,
+   "lon": 38.0949,
+   "name": "Dejen Landing",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 23,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 23
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "bbox": {
+  "max_lat": 54.9787,
+  "max_lon": 25.0536,
+  "min_lat": 54.4561,
+  "min_lon": 23.665
+ },
+ "country": "lt",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:13541": {
+   "alt": "66",
+   "lat": 54.9571,
+   "lon": 24.619,
+   "name": "Zubiskes",
+   "stations": [
+    {
+     "distance_m": 538,
+     "id": "IASLIA1",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:14024": {
+   "alt": "46",
+   "lat": 55.1537,
+   "lon": 23.8622,
+   "name": "Urnieziai",
+   "stations": []
+  },
+  "pge:14593": {
+   "alt": "140",
+   "lat": 54.4791,
+   "lon": 24.9928,
+   "name": "Paluknys",
+   "stations": [
+    {
+     "distance_m": 370,
+     "id": "ITRAK2",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2684,
+     "id": "ITRAK1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14594": {
+   "alt": "98",
+   "lat": 54.5841,
+   "lon": 24.0532,
+   "name": "Birstonas",
+   "stations": []
+  },
+  "pge:16328": {
+   "alt": "104",
+   "lat": 54.3768,
+   "lon": 23.2543,
+   "name": "Juseviciai",
+   "stations": []
+  },
+  "pge:17125": {
+   "alt": "69",
+   "lat": 54.9405,
+   "lon": 23.7218,
+   "name": "Netoniai",
+   "stations": [
+    {
+     "distance_m": 1678,
+     "id": "IRAUDO3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3607,
+     "id": "IGAIZE1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17125-lz": {
+   "alt": "69",
+   "lat": 54.9405,
+   "lon": 23.7216,
+   "name": "Netoniai Landing",
+   "stations": [
+    {
+     "distance_m": 1665,
+     "id": "IRAUDO3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3599,
+     "id": "IGAIZE1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17487": {
+   "alt": "65",
+   "lat": 55.2084,
+   "lon": 24.7023,
+   "name": "Leonpolis",
+   "stations": []
+  },
+  "pge:17487-lz": {
+   "alt": "65",
+   "lat": 55.2085,
+   "lon": 24.7029,
+   "name": "Leonpolis Landing",
+   "stations": []
+  },
+  "pge:6633": {
+   "alt": "119",
+   "lat": 54.3729,
+   "lon": 24.8439,
+   "name": "Valkininkai",
+   "stations": []
+  },
+  "pge:6639": {
+   "alt": "142",
+   "lat": 54.9162,
+   "lon": 25.0419,
+   "name": "Guduline",
+   "stations": []
+  },
+  "pge:6646": {
+   "alt": "114",
+   "lat": 55.0654,
+   "lon": 24.8376,
+   "name": "Bagaslaviskis",
+   "stations": []
+  },
+  "pge:6649": {
+   "alt": "70",
+   "lat": 55.919,
+   "lon": 21.5743,
+   "name": "Kartena",
+   "stations": []
+  },
+  "pge:6702": {
+   "alt": "118",
+   "lat": 55.3773,
+   "lon": 25.1911,
+   "name": "Klabiniai",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IASLIA1": {
+   "last_obs_epoch": 1798384128,
+   "lat": 54.95871,
+   "lon": 24.62694,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IASLIA1"
+  },
+  "IGAIZE1": {
+   "last_obs_epoch": 1798380544,
+   "lat": 54.91589,
+   "lon": 23.68502,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGAIZE1"
+  },
+  "IRAUDO3": {
+   "last_obs_epoch": 1798387968,
+   "lat": 54.94214,
+   "lon": 23.69569,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRAUDO3"
+  },
+  "ITRAK1": {
+   "last_obs_epoch": 1798336256,
+   "lat": 54.48376,
+   "lon": 25.03356,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITRAK1"
+  },
+  "ITRAK2": {
+   "last_obs_epoch": 1798386688,
+   "lat": 54.47612,
+   "lon": 24.99025,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITRAK2"
+  }
+ },
+ "stats": {
+  "matched": 4,
+  "sites": 14,
+  "stations": 5,
+  "truncated": 0,
+  "unmatched": 10
+ }
+}

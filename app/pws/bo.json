@@ -1,0 +1,229 @@
+{
+ "bbox": {
+  "max_lat": -16.6032,
+  "max_lon": -68.0355,
+  "min_lat": -16.6526,
+  "min_lon": -68.1284
+ },
+ "country": "bo",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10131": {
+   "alt": "3300",
+   "lat": -17.3575,
+   "lon": -66.0569,
+   "name": "Huayllani",
+   "stations": []
+  },
+  "pge:10723": {
+   "alt": "4180",
+   "lat": -16.1779,
+   "lon": -69.0866,
+   "name": "Copacabana",
+   "stations": []
+  },
+  "pge:10723-lz": {
+   "alt": "3827",
+   "lat": -16.168,
+   "lon": -69.091,
+   "name": "Copacabana Landing",
+   "stations": []
+  },
+  "pge:10734": {
+   "alt": "3844",
+   "lat": -16.562,
+   "lon": -68.0579,
+   "name": "la Muela del diablo",
+   "stations": []
+  },
+  "pge:10734-lz": {
+   "alt": "3136",
+   "lat": -16.5984,
+   "lon": -68.0758,
+   "name": "la Muela del diablo Landing",
+   "stations": [
+    {
+     "distance_m": 4377,
+     "id": "IMECAP7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4435,
+     "id": "IACHOC2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14517": {
+   "alt": "4155",
+   "lat": -16.3697,
+   "lon": -68.3629,
+   "name": "Patamanta",
+   "stations": []
+  },
+  "pge:14517-lz": {
+   "alt": "3979",
+   "lat": -16.3724,
+   "lon": -68.3733,
+   "name": "Patamanta Landing",
+   "stations": []
+  },
+  "pge:14520": {
+   "alt": "3521",
+   "lat": -16.6497,
+   "lon": -68.0608,
+   "name": "Huajchilla",
+   "stations": [
+    {
+     "distance_m": 1980,
+     "id": "IMECAP7",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:14520-lz": {
+   "alt": "2877",
+   "lat": -16.6665,
+   "lon": -68.0338,
+   "name": "Huajchilla Landing",
+   "stations": [
+    {
+     "distance_m": 4420,
+     "id": "IMECAP7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14521": {
+   "alt": "1849",
+   "lat": -16.1942,
+   "lon": -67.7192,
+   "name": "Coroico",
+   "stations": []
+  },
+  "pge:14521-lz": {
+   "alt": "981",
+   "lat": -16.1595,
+   "lon": -67.7206,
+   "name": "Coroico Landing",
+   "stations": []
+  },
+  "pge:14747": {
+   "alt": "3807",
+   "lat": -18.5802,
+   "lon": -66.8769,
+   "name": "Urmiri",
+   "stations": []
+  },
+  "pge:16156": {
+   "alt": "4253",
+   "lat": -16.94,
+   "lon": -67.9549,
+   "name": "Sapaqui",
+   "stations": []
+  },
+  "pge:16157": {
+   "alt": "4201",
+   "lat": -16.5722,
+   "lon": -68.0168,
+   "name": "The Antenas",
+   "stations": []
+  },
+  "pge:16453": {
+   "alt": "3777",
+   "lat": -17.2912,
+   "lon": -66.2117,
+   "name": "Tiquipaya",
+   "stations": []
+  },
+  "pge:19248": {
+   "alt": "3688",
+   "lat": -16.7062,
+   "lon": -68.0293,
+   "name": "Yanari",
+   "stations": []
+  },
+  "pge:19248-lz": {
+   "alt": "2845",
+   "lat": -16.6855,
+   "lon": -68.0154,
+   "name": "Yanari Landing",
+   "stations": []
+  },
+  "pge:22227": {
+   "alt": "3222",
+   "lat": -17.7053,
+   "lon": -66.3176,
+   "name": "Cap5",
+   "stations": []
+  },
+  "pge:22227-lz": {
+   "alt": "2404",
+   "lat": -17.7213,
+   "lon": -66.2603,
+   "name": "Cap5 Landing",
+   "stations": []
+  },
+  "pge:22674": {
+   "alt": "3739",
+   "lat": -17.3567,
+   "lon": -66.3872,
+   "name": "Vinto",
+   "stations": []
+  },
+  "pge:22675": {
+   "alt": "3792",
+   "lat": -17.3363,
+   "lon": -65.8941,
+   "name": "Colomi",
+   "stations": []
+  },
+  "pge:22676": {
+   "alt": "3951",
+   "lat": -17.9364,
+   "lon": -67.1267,
+   "name": "Municipio Oruro",
+   "stations": []
+  },
+  "pge:22677": {
+   "alt": "4174",
+   "lat": -17.4582,
+   "lon": -65.8586,
+   "name": "TUTI",
+   "stations": []
+  },
+  "pge:22735": {
+   "alt": "2141",
+   "lat": -18.0973,
+   "lon": -63.9276,
+   "name": "Municipio Mairana",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IACHOC2": {
+   "last_obs_epoch": 1798371328,
+   "lat": -16.62322,
+   "lon": -68.10838,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IACHOC2"
+  },
+  "IMECAP7": {
+   "last_obs_epoch": 1798393728,
+   "lat": -16.63263,
+   "lon": -68.05551,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMECAP7"
+  }
+ },
+ "stats": {
+  "matched": 3,
+  "sites": 24,
+  "stations": 2,
+  "truncated": 0,
+  "unmatched": 21
+ }
+}

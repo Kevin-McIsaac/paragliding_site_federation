@@ -1,0 +1,495 @@
+{
+ "bbox": {
+  "max_lat": 33.8294,
+  "max_lon": 74.1928,
+  "min_lat": 31.3758,
+  "min_lon": 72.9325
+ },
+ "country": "pk",
+ "generated_utc": "2026-12-27T00:31:44Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10125": {
+   "alt": "580",
+   "lat": 33.9043,
+   "lon": 72.896,
+   "name": "Mung",
+   "stations": []
+  },
+  "pge:10125-lz": {
+   "alt": "545",
+   "lat": 33.9056,
+   "lon": 72.896,
+   "name": "Mung Landing",
+   "stations": []
+  },
+  "pge:10126": {
+   "alt": "1995",
+   "lat": 33.9031,
+   "lon": 73.4038,
+   "name": "Express Way Site",
+   "stations": []
+  },
+  "pge:10739": {
+   "alt": "2744",
+   "lat": 35.4398,
+   "lon": 75.7419,
+   "name": "Shigar",
+   "stations": []
+  },
+  "pge:10740": {
+   "alt": "2897",
+   "lat": 35.3367,
+   "lon": 75.5008,
+   "name": "Chunda",
+   "stations": []
+  },
+  "pge:11151": {
+   "alt": "801",
+   "lat": 32.7339,
+   "lon": 73.0042,
+   "name": "Choa Saidan Shah",
+   "stations": []
+  },
+  "pge:11151-lz": {
+   "alt": "655",
+   "lat": 32.7336,
+   "lon": 72.9963,
+   "name": "Choa Saidan Shah Landing",
+   "stations": []
+  },
+  "pge:11314": {
+   "alt": "2790",
+   "lat": 34.384,
+   "lon": 73.5446,
+   "name": "Pir Chinasi",
+   "stations": []
+  },
+  "pge:11314-lz": {
+   "alt": "819",
+   "lat": 34.3408,
+   "lon": 73.5065,
+   "name": "Pir Chinasi Landing",
+   "stations": []
+  },
+  "pge:12282": {
+   "alt": "2991",
+   "lat": 36.3958,
+   "lon": 73.3222,
+   "name": "Yasin village soccer field",
+   "stations": []
+  },
+  "pge:13140": {
+   "alt": "4283",
+   "lat": 35.8901,
+   "lon": 75.3424,
+   "name": "end of Shigar Valley",
+   "stations": []
+  },
+  "pge:13141": {
+   "alt": "3619",
+   "lat": 35.8862,
+   "lon": 75.3769,
+   "name": "Shigar",
+   "stations": []
+  },
+  "pge:13142": {
+   "alt": "4233",
+   "lat": 36.8298,
+   "lon": 73.1443,
+   "name": "Lasht",
+   "stations": []
+  },
+  "pge:13143": {
+   "alt": "2571",
+   "lat": 36.286,
+   "lon": 72.316,
+   "name": "Booni",
+   "stations": []
+  },
+  "pge:13144": {
+   "alt": "3492",
+   "lat": 35.9625,
+   "lon": 71.7595,
+   "name": "Chitral",
+   "stations": []
+  },
+  "pge:13145": {
+   "alt": "3303",
+   "lat": 35.8408,
+   "lon": 71.7156,
+   "name": "Chitral",
+   "stations": []
+  },
+  "pge:13146": {
+   "alt": "4368",
+   "lat": 36.1705,
+   "lon": 74.871,
+   "name": "Lake 4700m",
+   "stations": []
+  },
+  "pge:13147": {
+   "alt": "4310",
+   "lat": 36.3622,
+   "lon": 74.2505,
+   "name": "Chalt",
+   "stations": []
+  },
+  "pge:13639": {
+   "alt": "3651",
+   "lat": 36.1976,
+   "lon": 72.8213,
+   "name": "Teru",
+   "stations": []
+  },
+  "pge:13642": {
+   "alt": "3376",
+   "lat": 35.2455,
+   "lon": 74.7441,
+   "name": "Tarashing",
+   "stations": []
+  },
+  "pge:15337": {
+   "alt": "522",
+   "lat": 32.7236,
+   "lon": 73.1919,
+   "name": "Rawaal",
+   "stations": []
+  },
+  "pge:15337-lz": {
+   "alt": "217",
+   "lat": 32.7143,
+   "lon": 73.1928,
+   "name": "Rawaal Landing",
+   "stations": []
+  },
+  "pge:16354": {
+   "alt": "4019",
+   "lat": 36.8171,
+   "lon": 74.2999,
+   "name": "Baba Gundi",
+   "stations": []
+  },
+  "pge:16355": {
+   "alt": "4166",
+   "lat": 36.5433,
+   "lon": 74.9808,
+   "name": "Behind Tupopdan",
+   "stations": []
+  },
+  "pge:16356": {
+   "alt": "4049",
+   "lat": 36.3309,
+   "lon": 74.7251,
+   "name": "Above Faizabad",
+   "stations": []
+  },
+  "pge:16499": {
+   "alt": "3952",
+   "lat": 36.3314,
+   "lon": 74.6047,
+   "name": "Eagle's Nest - West",
+   "stations": []
+  },
+  "pge:16523": {
+   "alt": "3870",
+   "lat": 36.2766,
+   "lon": 73.3718,
+   "name": "Damalgan",
+   "stations": []
+  },
+  "pge:16524": {
+   "alt": "3941",
+   "lat": 36.3615,
+   "lon": 73.8845,
+   "name": "Ishkomen East",
+   "stations": []
+  },
+  "pge:16581": {
+   "alt": "4006",
+   "lat": 36.3271,
+   "lon": 73.7847,
+   "name": "Ishkomen West",
+   "stations": []
+  },
+  "pge:16582": {
+   "alt": "4099",
+   "lat": 36.1016,
+   "lon": 72.5459,
+   "name": "Shandur Pass",
+   "stations": []
+  },
+  "pge:16591": {
+   "alt": "3976",
+   "lat": 36.2983,
+   "lon": 74.266,
+   "name": "Chalt",
+   "stations": []
+  },
+  "pge:16594": {
+   "alt": "3858",
+   "lat": 35.6775,
+   "lon": 74.7189,
+   "name": "Bunji summer village",
+   "stations": []
+  },
+  "pge:16614": {
+   "alt": "3185",
+   "lat": 36.1569,
+   "lon": 72.9551,
+   "name": "Phandur Lake South",
+   "stations": []
+  },
+  "pge:16810": {
+   "alt": "3441",
+   "lat": 35.6559,
+   "lon": 74.6903,
+   "name": "spur above Bunji Jah",
+   "stations": []
+  },
+  "pge:16946": {
+   "alt": "638",
+   "lat": 34.0852,
+   "lon": 72.9486,
+   "name": "Tarbela Dam Darwaza",
+   "stations": []
+  },
+  "pge:16946-lz": {
+   "alt": "471",
+   "lat": 34.0849,
+   "lon": 72.9427,
+   "name": "Tarbela Dam Darwaza Landing",
+   "stations": []
+  },
+  "pge:17728": {
+   "alt": "74",
+   "lat": 24.8578,
+   "lon": 66.6782,
+   "name": "Mubarak Village",
+   "stations": []
+  },
+  "pge:17728-lz": {
+   "alt": "29",
+   "lat": 24.8578,
+   "lon": 66.6835,
+   "name": "Mubarak Village Landing",
+   "stations": []
+  },
+  "pge:17967": {
+   "alt": "63",
+   "lat": 24.8533,
+   "lon": 66.6726,
+   "name": "Mubarak Village II",
+   "stations": []
+  },
+  "pge:17967-lz": {
+   "alt": "39",
+   "lat": 24.8522,
+   "lon": 66.671,
+   "name": "Mubarak Village II Landing",
+   "stations": []
+  },
+  "pge:18801": {
+   "alt": "206",
+   "lat": 31.3549,
+   "lon": 74.1496,
+   "name": "NFC-2 Winch Site",
+   "stations": []
+  },
+  "pge:18801-lz": {
+   "alt": "206",
+   "lat": 31.3572,
+   "lon": 74.153,
+   "name": "NFC-2 Winch Site Landing",
+   "stations": [
+    {
+     "distance_m": 4687,
+     "id": "ILAHOR39",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19228": {
+   "alt": "3275",
+   "lat": 34.9155,
+   "lon": 73.758,
+   "name": "Lalazar Naran",
+   "stations": []
+  },
+  "pge:19228-lz": {
+   "alt": "2685",
+   "lat": 34.9225,
+   "lon": 73.7756,
+   "name": "Lalazar Naran Landing",
+   "stations": []
+  },
+  "pge:19532": {
+   "alt": "913",
+   "lat": 32.8131,
+   "lon": 73.1081,
+   "name": "Ganj Ali Shah",
+   "stations": []
+  },
+  "pge:19532-lz": {
+   "alt": "587",
+   "lat": 32.8155,
+   "lon": 73.0939,
+   "name": "Ganj Ali Shah Landing",
+   "stations": []
+  },
+  "pge:19660": {
+   "alt": "1163",
+   "lat": 34.0218,
+   "lon": 72.7763,
+   "name": "Chinarkot",
+   "stations": []
+  },
+  "pge:19660-lz": {
+   "alt": "527",
+   "lat": 34.0117,
+   "lon": 72.8191,
+   "name": "Chinarkot Landing",
+   "stations": []
+  },
+  "pge:22128": {
+   "alt": "898",
+   "lat": 33.1438,
+   "lon": 71.3711,
+   "name": "Ghunda Shamshaki",
+   "stations": []
+  },
+  "pge:22128-lz": {
+   "alt": "872",
+   "lat": 33.1421,
+   "lon": 71.3714,
+   "name": "Landing",
+   "stations": []
+  },
+  "pge:23244": {
+   "alt": "2271",
+   "lat": 34.7902,
+   "lon": 71.9601,
+   "name": "Laram",
+   "stations": []
+  },
+  "pge:23514": {
+   "alt": "2363",
+   "lat": 34.3816,
+   "lon": 73.5276,
+   "name": "Saran",
+   "stations": []
+  },
+  "pge:23514-lz": {
+   "alt": "814",
+   "lat": 34.3414,
+   "lon": 73.5055,
+   "name": "Muzaffarabad Airport",
+   "stations": []
+  },
+  "pge:6658": {
+   "alt": "2995",
+   "lat": 35.4053,
+   "lon": 74.5854,
+   "name": "Fairy Meadows",
+   "stations": []
+  },
+  "pge:7558": {
+   "alt": "1079",
+   "lat": 33.7771,
+   "lon": 72.9647,
+   "name": "Rajdhani",
+   "stations": [
+    {
+     "distance_m": 3763,
+     "id": "IKHANP2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7558-lz": {
+   "alt": "600",
+   "lat": 33.7891,
+   "lon": 72.9531,
+   "name": "Rajdhani Landing",
+   "stations": [
+    {
+     "distance_m": 2257,
+     "id": "IKHANP2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:7587": {
+   "alt": "2583",
+   "lat": 35.8854,
+   "lon": 71.7666,
+   "name": "Birmoghlasht (Summer Palace)",
+   "stations": []
+  },
+  "pge:7605": {
+   "alt": "2729",
+   "lat": 36.3284,
+   "lon": 74.6801,
+   "name": "Eagle's Nest",
+   "stations": []
+  },
+  "pge:8267": {
+   "alt": "3800",
+   "lat": 36.3182,
+   "lon": 72.1626,
+   "name": "Uttul",
+   "stations": []
+  },
+  "pge:9293": {
+   "alt": "1289",
+   "lat": 33.8419,
+   "lon": 72.953,
+   "name": "Kohala",
+   "stations": [
+    {
+     "distance_m": 3615,
+     "id": "IKHANP2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:9293-lz": {
+   "alt": "597",
+   "lat": 33.8187,
+   "lon": 72.934,
+   "name": "Kohala Landing",
+   "stations": [
+    {
+     "distance_m": 2000,
+     "id": "IKHANP2",
+     "tier": "nearby"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "IKHANP2": {
+   "last_obs_epoch": 1798297344,
+   "lat": 33.80939,
+   "lon": 72.95252,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKHANP2"
+  },
+  "ILAHOR39": {
+   "last_obs_epoch": 1796033408,
+   "lat": 31.39581,
+   "lon": 74.17281,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILAHOR39"
+  }
+ },
+ "stats": {
+  "matched": 5,
+  "sites": 61,
+  "stations": 2,
+  "truncated": 0,
+  "unmatched": 56
+ }
+}

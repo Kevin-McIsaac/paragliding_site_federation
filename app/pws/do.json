@@ -1,0 +1,432 @@
+{
+ "bbox": {
+  "max_lat": 19.3335,
+  "max_lon": -69.5448,
+  "min_lat": 18.8648,
+  "min_lon": -70.7479
+ },
+ "country": "do",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:13651": {
+   "alt": "637",
+   "lat": 18.0295,
+   "lon": -71.1565,
+   "name": "Paraiso",
+   "stations": []
+  },
+  "pge:13651-lz": {
+   "alt": "1",
+   "lat": 17.9912,
+   "lon": -71.1604,
+   "name": "Paraiso Landing",
+   "stations": []
+  },
+  "pge:19658": {
+   "alt": "1479",
+   "lat": 18.8779,
+   "lon": -70.7082,
+   "name": "Constanza",
+   "stations": [
+    {
+     "distance_m": 2475,
+     "id": "ICONST45",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3646,
+     "id": "ICONST5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3904,
+     "id": "ICONST30",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4628,
+     "id": "ICONSTAN40",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19658-lz": {
+   "alt": "1231",
+   "lat": 18.8885,
+   "lon": -70.716,
+   "name": "Constanza Landing",
+   "stations": [
+    {
+     "distance_m": 2279,
+     "id": "ICONST5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3201,
+     "id": "ICONST45",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3213,
+     "id": "ICONSTAN40",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4489,
+     "id": "ICONST30",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19771": {
+   "alt": "157",
+   "lat": 19.3044,
+   "lon": -69.2546,
+   "name": "Playa Rincon",
+   "stations": []
+  },
+  "pge:19771-lz": {
+   "alt": "6",
+   "lat": 19.294,
+   "lon": -69.2548,
+   "name": "Playa Rincon Landing",
+   "stations": []
+  },
+  "pge:19772": {
+   "alt": "356",
+   "lat": 18.6402,
+   "lon": -70.0781,
+   "name": "Matua",
+   "stations": []
+  },
+  "pge:19772-lz": {
+   "alt": "101",
+   "lat": 18.6303,
+   "lon": -70.0794,
+   "name": "Matua Landing",
+   "stations": []
+  },
+  "pge:21896": {
+   "alt": "91",
+   "lat": 19.2895,
+   "lon": -69.5991,
+   "name": "Cos\u00f3n",
+   "stations": [
+    {
+     "distance_m": 4484,
+     "id": "ISAMANAL3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21897": {
+   "alt": "364",
+   "lat": 19.2402,
+   "lon": -69.6022,
+   "name": "Sanchez",
+   "stations": []
+  },
+  "pge:22500": {
+   "alt": "1129",
+   "lat": 19.0824,
+   "lon": -70.6378,
+   "name": "Jarabacoa",
+   "stations": [
+    {
+     "distance_m": 737,
+     "id": "IJARAB1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2456,
+     "id": "IJARAB35",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2837,
+     "id": "IJARAB50",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2950,
+     "id": "IJARAB29",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4181,
+     "id": "IJARAB26",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4947,
+     "id": "IJARAB36",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22500-lz": {
+   "alt": "591",
+   "lat": 19.0979,
+   "lon": -70.6428,
+   "name": "Palo Blanco",
+   "stations": [
+    {
+     "distance_m": 1100,
+     "id": "IJARAB1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2210,
+     "id": "IJARAB35",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2509,
+     "id": "IJARAB26",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3006,
+     "id": "IJARAB50",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3788,
+     "id": "IJARABAC4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3864,
+     "id": "IJARAB36",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3963,
+     "id": "IJARAB29",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4027,
+     "id": "IJARAB37",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4286,
+     "id": "IJARAB8",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6854": {
+   "alt": "1386",
+   "lat": 18.7343,
+   "lon": -71.43,
+   "name": "Vallejuelo",
+   "stations": []
+  },
+  "pge:6855": {
+   "alt": "990",
+   "lat": 18.9597,
+   "lon": -71.2494,
+   "name": "Las Aguitas",
+   "stations": []
+  },
+  "pge:6859": {
+   "alt": "157",
+   "lat": 18.4575,
+   "lon": -70.7079,
+   "name": "Azua",
+   "stations": []
+  },
+  "pge:6860": {
+   "alt": "860",
+   "lat": 19.0332,
+   "lon": -70.4825,
+   "name": "Casabito",
+   "stations": []
+  },
+  "pge:6860-lz": {
+   "alt": "163",
+   "lat": 19.0391,
+   "lon": -70.4461,
+   "name": "Casabito Landing",
+   "stations": []
+  },
+  "pge:7353": {
+   "alt": "109",
+   "lat": 18.3569,
+   "lon": -70.7314,
+   "name": "Playita",
+   "stations": []
+  },
+  "pge:7354": {
+   "alt": "1038",
+   "lat": 18.5606,
+   "lon": -71.3125,
+   "name": "Galvan",
+   "stations": []
+  },
+  "pge:7355": {
+   "alt": "990",
+   "lat": 18.9597,
+   "lon": -71.2492,
+   "name": "San Juan",
+   "stations": []
+  },
+  "pge:7356": {
+   "alt": "715",
+   "lat": 19.1328,
+   "lon": -70.6586,
+   "name": "Jarabacoa",
+   "stations": [
+    {
+     "distance_m": 154,
+     "id": "IJARAB8",
+     "tier": "on-site"
+    },
+    {
+     "distance_m": 1769,
+     "id": "IJARAB37",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1853,
+     "id": "IJARABAC4",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2590,
+     "id": "IJARAB26",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4605,
+     "id": "IJARAB36",
+     "tier": "extended"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "ICONST30": {
+   "last_obs_epoch": 1798384768,
+   "lat": 18.88999,
+   "lon": -70.67336,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/ICONST30"
+  },
+  "ICONST45": {
+   "last_obs_epoch": 1798401024,
+   "lat": 18.88478,
+   "lon": -70.68583,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICONST45"
+  },
+  "ICONST5": {
+   "last_obs_epoch": 1798335360,
+   "lat": 18.90853,
+   "lon": -70.72058,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICONST5"
+  },
+  "ICONSTAN40": {
+   "last_obs_epoch": 1798348544,
+   "lat": 18.91511,
+   "lon": -70.72791,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICONSTAN40"
+  },
+  "IJARAB1": {
+   "last_obs_epoch": 1798381056,
+   "lat": 19.0881,
+   "lon": -70.64137,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJARAB1"
+  },
+  "IJARAB26": {
+   "last_obs_epoch": 1798359424,
+   "lat": 19.12,
+   "lon": -70.638,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJARAB26"
+  },
+  "IJARAB29": {
+   "last_obs_epoch": 1798418304,
+   "lat": 19.08067,
+   "lon": -70.60979,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJARAB29"
+  },
+  "IJARAB35": {
+   "last_obs_epoch": 1798400000,
+   "lat": 19.09848,
+   "lon": -70.62178,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJARAB35"
+  },
+  "IJARAB36": {
+   "last_obs_epoch": 1798398208,
+   "lat": 19.12198,
+   "lon": -70.61629,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJARAB36"
+  },
+  "IJARAB37": {
+   "last_obs_epoch": 1798354944,
+   "lat": 19.12223,
+   "lon": -70.67119,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJARAB37"
+  },
+  "IJARAB50": {
+   "last_obs_epoch": 1798384256,
+   "lat": 19.09505,
+   "lon": -70.61435,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJARAB50"
+  },
+  "IJARAB8": {
+   "last_obs_epoch": 1798339968,
+   "lat": 19.13282,
+   "lon": -70.66007,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJARAB8"
+  },
+  "IJARABAC4": {
+   "last_obs_epoch": 1798414976,
+   "lat": 19.13192,
+   "lon": -70.64099,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IJARABAC4"
+  },
+  "ISAMANAL3": {
+   "last_obs_epoch": 1798382080,
+   "lat": 19.31349,
+   "lon": -69.56476,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAMANAL3"
+  }
+ },
+ "stats": {
+  "matched": 6,
+  "sites": 21,
+  "stations": 14,
+  "truncated": 0,
+  "unmatched": 15
+ }
+}

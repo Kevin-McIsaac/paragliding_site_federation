@@ -1,0 +1,715 @@
+{
+ "bbox": {
+  "max_lat": 18.531,
+  "max_lon": -65.8015,
+  "min_lat": 17.9335,
+  "min_lon": -67.1098
+ },
+ "country": "pr",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:11630": {
+   "alt": "530",
+   "lat": 18.2554,
+   "lon": -65.8514,
+   "name": "Cubuy",
+   "stations": []
+  },
+  "pge:11630-lz": {
+   "alt": "116",
+   "lat": 18.24,
+   "lon": -65.8499,
+   "name": "Cubuy Landing",
+   "stations": [
+    {
+     "distance_m": 3706,
+     "id": "KNAGUABO4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14508": {
+   "alt": "72",
+   "lat": 18.5086,
+   "lon": -67.0513,
+   "name": "el farallon",
+   "stations": [
+    {
+     "distance_m": 1263,
+     "id": "IISABE30",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1765,
+     "id": "IISABE16",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3248,
+     "id": "IISABE18",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4059,
+     "id": "IAGUAD100",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4244,
+     "id": "IAGUAD65",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4345,
+     "id": "ISANAN63",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14508-lz": {
+   "alt": "8",
+   "lat": 18.5107,
+   "lon": -67.0511,
+   "name": "el farallon Landing",
+   "stations": [
+    {
+     "distance_m": 1321,
+     "id": "IISABE30",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1774,
+     "id": "IISABE16",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3258,
+     "id": "IISABE18",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4265,
+     "id": "IAGUAD100",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4342,
+     "id": "IAGUAD65",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4453,
+     "id": "ISANAN63",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15098": {
+   "alt": "493",
+   "lat": 18.2538,
+   "lon": -65.852,
+   "name": "Cubuy",
+   "stations": [
+    {
+     "distance_m": 4913,
+     "id": "KNAGUABO4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18841": {
+   "alt": "409",
+   "lat": 18.2961,
+   "lon": -66.4461,
+   "name": "Morovis",
+   "stations": [
+    {
+     "distance_m": 3644,
+     "id": "ICIALE11",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4869,
+     "id": "ICIALE13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18841-lz": {
+   "alt": "77",
+   "lat": 18.3038,
+   "lon": -66.4396,
+   "name": "Morovis Landing",
+   "stations": [
+    {
+     "distance_m": 3724,
+     "id": "ICIALE11",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4929,
+     "id": "ICIALE13",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18842": {
+   "alt": "198",
+   "lat": 18.0042,
+   "lon": -66.2125,
+   "name": "Rancho Guayama",
+   "stations": [
+    {
+     "distance_m": 4305,
+     "id": "ISALIN61",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18842-lz": {
+   "alt": "45",
+   "lat": 17.9954,
+   "lon": -66.2158,
+   "name": "Rancho Guayama Landing",
+   "stations": [
+    {
+     "distance_m": 3394,
+     "id": "ISALIN61",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4909,
+     "id": "ISALIN57",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18844": {
+   "alt": "551",
+   "lat": 18.0547,
+   "lon": -66.2254,
+   "name": "Salinas",
+   "stations": [
+    {
+     "distance_m": 1823,
+     "id": "ISALIN64",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3832,
+     "id": "ICAYEY37",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18844-lz": {
+   "alt": "78",
+   "lat": 18.0343,
+   "lon": -66.2397,
+   "name": "Salinas Landing",
+   "stations": [
+    {
+     "distance_m": 3172,
+     "id": "ISALIN64",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18845": {
+   "alt": "256",
+   "lat": 18.2674,
+   "lon": -66.0264,
+   "name": "Caguas",
+   "stations": [
+    {
+     "distance_m": 998,
+     "id": "ICAGUA86",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 998,
+     "id": "ICAGUA92",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1874,
+     "id": "ICAGUA84",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2496,
+     "id": "ICAGUA60",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3120,
+     "id": "IGURAB21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3438,
+     "id": "ICAGUA71",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3727,
+     "id": "ICAGUA70",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4372,
+     "id": "IGURAB22",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4822,
+     "id": "IGURAB16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4975,
+     "id": "IGURABOG2",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:18845-lz": {
+   "alt": "56",
+   "lat": 18.2599,
+   "lon": -66.0326,
+   "name": "Caguas Landing",
+   "stations": [
+    {
+     "distance_m": 1059,
+     "id": "ICAGUA84",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1905,
+     "id": "ICAGUA60",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2056,
+     "id": "ICAGUA86",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2056,
+     "id": "ICAGUA92",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2562,
+     "id": "ICAGUA71",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2668,
+     "id": "ICAGUA70",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3415,
+     "id": "IGURAB21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4094,
+     "id": "ICAGUA76",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4366,
+     "id": "IGURAB22",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4627,
+     "id": "IAGUAS21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4630,
+     "id": "IGURABOG2",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:18846": {
+   "alt": "380",
+   "lat": 18.2754,
+   "lon": -65.9332,
+   "name": "La casita",
+   "stations": [
+    {
+     "distance_m": 1748,
+     "id": "IJUNCO21",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1946,
+     "id": "IGURAB18",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3443,
+     "id": "IGURAB20",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4943,
+     "id": "IJUNCO7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18846-lz": {
+   "alt": "64",
+   "lat": 18.2542,
+   "lon": -65.9402,
+   "name": "La casita Landing",
+   "stations": [
+    {
+     "distance_m": 539,
+     "id": "IGURAB18",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 888,
+     "id": "IJUNCO21",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2757,
+     "id": "IJUNCO7",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2803,
+     "id": "IJUNCO13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3166,
+     "id": "IGURAB20",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4872,
+     "id": "IGURAB16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18847": {
+   "alt": "209",
+   "lat": 18.2132,
+   "lon": -65.8334,
+   "name": "Pajaros",
+   "stations": [
+    {
+     "distance_m": 1496,
+     "id": "KNAGUABO4",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3230,
+     "id": "ILASPI21",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4543,
+     "id": "ILASPI38",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18847-lz": {
+   "alt": "98",
+   "lat": 18.2185,
+   "lon": -65.833,
+   "name": "Pajaros Landing",
+   "stations": [
+    {
+     "distance_m": 1237,
+     "id": "KNAGUABO4",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3817,
+     "id": "ILASPI21",
+     "tier": "extended"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "IAGUAD100": {
+   "last_obs_epoch": 1798335872,
+   "lat": 18.47853,
+   "lon": -67.07313,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAGUAD100"
+  },
+  "IAGUAD65": {
+   "last_obs_epoch": 1798353792,
+   "lat": 18.49668,
+   "lon": -67.08953,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAGUAD65"
+  },
+  "IAGUAS21": {
+   "last_obs_epoch": 1798339072,
+   "lat": 18.27169,
+   "lon": -66.07462,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IAGUAS21"
+  },
+  "ICAGUA60": {
+   "last_obs_epoch": 1798412672,
+   "lat": 18.26483,
+   "lon": -66.04988,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAGUA60"
+  },
+  "ICAGUA70": {
+   "last_obs_epoch": 1798351360,
+   "lat": 18.24195,
+   "lon": -66.04936,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAGUA70"
+  },
+  "ICAGUA71": {
+   "last_obs_epoch": 1798400640,
+   "lat": 18.25535,
+   "lon": -66.05638,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAGUA71"
+  },
+  "ICAGUA76": {
+   "last_obs_epoch": 1798389760,
+   "lat": 18.23904,
+   "lon": -66.06455,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAGUA76"
+  },
+  "ICAGUA84": {
+   "last_obs_epoch": 1798419072,
+   "lat": 18.25082,
+   "lon": -66.02959,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAGUA84"
+  },
+  "ICAGUA86": {
+   "last_obs_epoch": 1783080960,
+   "lat": 18.274,
+   "lon": -66.02,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAGUA86"
+  },
+  "ICAGUA92": {
+   "last_obs_epoch": 1798385920,
+   "lat": 18.274,
+   "lon": -66.02,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAGUA92"
+  },
+  "ICAYEY37": {
+   "last_obs_epoch": 1798379904,
+   "lat": 18.06294,
+   "lon": -66.1902,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAYEY37"
+  },
+  "ICIALE11": {
+   "last_obs_epoch": 1798418048,
+   "lat": 18.31851,
+   "lon": -66.47129,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICIALE11"
+  },
+  "ICIALE13": {
+   "last_obs_epoch": 1798404352,
+   "lat": 18.32538,
+   "lon": -66.48039,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICIALE13"
+  },
+  "IGURAB16": {
+   "last_obs_epoch": 1798368384,
+   "lat": 18.24756,
+   "lon": -65.9858,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGURAB16"
+  },
+  "IGURAB18": {
+   "last_obs_epoch": 1798339456,
+   "lat": 18.25903,
+   "lon": -65.93972,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGURAB18"
+  },
+  "IGURAB20": {
+   "last_obs_epoch": 1798375936,
+   "lat": 18.26982,
+   "lon": -65.96527,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGURAB20"
+  },
+  "IGURAB21": {
+   "last_obs_epoch": 1798347776,
+   "lat": 18.25289,
+   "lon": -66.00111,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGURAB21"
+  },
+  "IGURAB22": {
+   "last_obs_epoch": 1798415744,
+   "lat": 18.23939,
+   "lon": -65.99735,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGURAB22"
+  },
+  "IGURABOG2": {
+   "last_obs_epoch": 1798402304,
+   "lat": 18.22754,
+   "lon": -66.00501,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGURABOG2"
+  },
+  "IISABE16": {
+   "last_obs_epoch": 1798393344,
+   "lat": 18.51047,
+   "lon": -67.06792,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IISABE16"
+  },
+  "IISABE18": {
+   "last_obs_epoch": 1798408832,
+   "lat": 18.511,
+   "lon": -67.082,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IISABE18"
+  },
+  "IISABE30": {
+   "last_obs_epoch": 1798350720,
+   "lat": 18.50782,
+   "lon": -67.06325,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IISABE30"
+  },
+  "IJUNCO13": {
+   "last_obs_epoch": 1798401920,
+   "lat": 18.2304,
+   "lon": -65.93144,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJUNCO13"
+  },
+  "IJUNCO21": {
+   "last_obs_epoch": 1798408704,
+   "lat": 18.2597,
+   "lon": -65.9341,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJUNCO21"
+  },
+  "IJUNCO7": {
+   "last_obs_epoch": 1798341632,
+   "lat": 18.231,
+   "lon": -65.931,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJUNCO7"
+  },
+  "ILASPI21": {
+   "last_obs_epoch": 1798406144,
+   "lat": 18.18472,
+   "lon": -65.8394,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILASPI21"
+  },
+  "ILASPI38": {
+   "last_obs_epoch": 1798333952,
+   "lat": 18.18108,
+   "lon": -65.85998,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILASPI38"
+  },
+  "ISALIN57": {
+   "last_obs_epoch": 1798370688,
+   "lat": 17.95346,
+   "lon": -66.2303,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISALIN57"
+  },
+  "ISALIN61": {
+   "last_obs_epoch": 1798403200,
+   "lat": 17.97674,
+   "lon": -66.2412,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISALIN61"
+  },
+  "ISALIN64": {
+   "last_obs_epoch": 1798368384,
+   "lat": 18.06282,
+   "lon": -66.24038,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/ISALIN64"
+  },
+  "ISANAN63": {
+   "last_obs_epoch": 1798416512,
+   "lat": 18.49464,
+   "lon": -67.08979,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISANAN63"
+  },
+  "KNAGUABO4": {
+   "last_obs_epoch": 1798344832,
+   "lat": 18.22046,
+   "lon": -65.82147,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/KNAGUABO4"
+  }
+ },
+ "stats": {
+  "matched": 16,
+  "sites": 17,
+  "stations": 32,
+  "truncated": 2,
+  "unmatched": 1
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "bbox": {
+  "max_lat": -15.9275,
+  "max_lon": -5.7065,
+  "min_lat": -15.9921,
+  "min_lon": -5.7707
+ },
+ "country": "sh",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:22850": {
+   "alt": "689",
+   "lat": -15.9721,
+   "lon": -5.72645,
+   "name": "St Paul's",
+   "stations": []
+  },
+  "pge:22850-lz": {
+   "alt": "234",
+   "lat": -15.9475,
+   "lon": -5.75066,
+   "name": "landing",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 2,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 2
+ }
+}

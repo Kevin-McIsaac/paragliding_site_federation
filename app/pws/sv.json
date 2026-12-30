@@ -1,0 +1,211 @@
+{
+ "bbox": {
+  "max_lat": 13.9037,
+  "max_lon": -89.5487,
+  "min_lat": 13.8506,
+  "min_lon": -89.6599
+ },
+ "country": "sv",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:15852": {
+   "alt": "168",
+   "lat": 13.5003,
+   "lon": -89.5353,
+   "name": "Balsamar",
+   "stations": []
+  },
+  "pge:15852-lz": {
+   "alt": "9",
+   "lat": 13.5017,
+   "lon": -89.5456,
+   "name": "Balsamar Landing",
+   "stations": []
+  },
+  "pge:15858": {
+   "alt": "757",
+   "lat": 13.6668,
+   "lon": -88.8399,
+   "name": "k 51",
+   "stations": []
+  },
+  "pge:15858-lz": {
+   "alt": "537",
+   "lat": 13.6597,
+   "lon": -88.8356,
+   "name": "k 51 Landing",
+   "stations": []
+  },
+  "pge:15865": {
+   "alt": "1004",
+   "lat": 13.8779,
+   "lon": -89.5176,
+   "name": "Coatepeque",
+   "stations": []
+  },
+  "pge:15865-lz": {
+   "alt": "741",
+   "lat": 13.8862,
+   "lon": -89.5276,
+   "name": "Coatepeque Landing",
+   "stations": [
+    {
+     "distance_m": 4760,
+     "id": "ISANTA1591",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15866": {
+   "alt": "844",
+   "lat": 13.684,
+   "lon": -88.7817,
+   "name": "San Esteban",
+   "stations": []
+  },
+  "pge:15867": {
+   "alt": "216",
+   "lat": 13.5006,
+   "lon": -89.4316,
+   "name": "El Zonte",
+   "stations": []
+  },
+  "pge:15867-lz": {
+   "alt": "7",
+   "lat": 13.4952,
+   "lon": -89.4378,
+   "name": "El Zonte Landing",
+   "stations": []
+  },
+  "pge:15868": {
+   "alt": "767",
+   "lat": 13.7117,
+   "lon": -89.5961,
+   "name": "San Julian",
+   "stations": []
+  },
+  "pge:15868-lz": {
+   "alt": "523",
+   "lat": 13.7204,
+   "lon": -89.5897,
+   "name": "San Julian Landing",
+   "stations": []
+  },
+  "pge:15869": {
+   "alt": "802",
+   "lat": 13.6017,
+   "lon": -89.4148,
+   "name": "Loma Kerim",
+   "stations": []
+  },
+  "pge:15869-lz": {
+   "alt": "542",
+   "lat": 13.5877,
+   "lon": -89.4071,
+   "name": "Loma Kerim Landing",
+   "stations": []
+  },
+  "pge:15870": {
+   "alt": "1148",
+   "lat": 13.2718,
+   "lon": -87.8475,
+   "name": "Conchagua",
+   "stations": []
+  },
+  "pge:15870-lz": {
+   "alt": "11",
+   "lat": 13.2797,
+   "lon": -87.7935,
+   "name": "Conchagua Landing",
+   "stations": []
+  },
+  "pge:15871": {
+   "alt": "1637",
+   "lat": 13.8919,
+   "lon": -89.7773,
+   "name": "La Milpa",
+   "stations": []
+  },
+  "pge:15871-lz": {
+   "alt": "1510",
+   "lat": 13.8942,
+   "lon": -89.7706,
+   "name": "La Milpa Landing",
+   "stations": []
+  },
+  "pge:15874": {
+   "alt": "1806",
+   "lat": 13.8963,
+   "lon": -89.7605,
+   "name": "El Cuyanausul",
+   "stations": []
+  },
+  "pge:15875": {
+   "alt": "2209",
+   "lat": 13.8455,
+   "lon": -89.6259,
+   "name": "Volcan de Santa Ana",
+   "stations": [
+    {
+     "distance_m": 4514,
+     "id": "ICHALC5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15875-lz": {
+   "alt": "1845",
+   "lat": 13.8332,
+   "lon": -89.6285,
+   "name": "Volcan de Santa Ana Landing",
+   "stations": []
+  },
+  "pge:17088": {
+   "alt": "8",
+   "lat": 13.2919,
+   "lon": -87.7802,
+   "name": "Punta Chiquirrin",
+   "stations": []
+  },
+  "pge:17088-lz": {
+   "alt": "7",
+   "lat": 13.2923,
+   "lon": -87.7813,
+   "name": "Punta Chiquirrin Landing",
+   "stations": []
+  },
+  "pge:17333": {
+   "alt": "622",
+   "lat": 13.7078,
+   "lon": -89.0606,
+   "name": "Ilopango",
+   "stations": []
+  }
+ },
+ "stations": {
+  "ICHALC5": {
+   "last_obs_epoch": 1798418944,
+   "lat": 13.88375,
+   "lon": -89.6399,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICHALC5"
+  },
+  "ISANTA1591": {
+   "last_obs_epoch": 1798340608,
+   "lat": 13.87059,
+   "lon": -89.56866,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISANTA1591"
+  }
+ },
+ "stats": {
+  "matched": 2,
+  "sites": 23,
+  "stations": 2,
+  "truncated": 0,
+  "unmatched": 21
+ }
+}

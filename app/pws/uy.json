@@ -1,0 +1,133 @@
+{
+ "bbox": {
+  "max_lat": -34.7571,
+  "max_lon": -54.9699,
+  "min_lat": -34.9238,
+  "min_lon": -55.8477
+ },
+ "country": "uy",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10187": {
+   "alt": "17",
+   "lat": -34.7706,
+   "lon": -55.7784,
+   "name": "El \u00c1guila",
+   "stations": [
+    {
+     "distance_m": 4561,
+     "id": "IMARIN111",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10189": {
+   "alt": "228",
+   "lat": -34.5726,
+   "lon": -54.93,
+   "name": "sierra de los caracoles",
+   "stations": []
+  },
+  "pge:10190": {
+   "alt": "375",
+   "lat": -34.8094,
+   "lon": -55.2591,
+   "name": "pan de azucar",
+   "stations": []
+  },
+  "pge:10191": {
+   "alt": "40",
+   "lat": -34.9104,
+   "lon": -55.0431,
+   "name": "Punta ballena",
+   "stations": [
+    {
+     "distance_m": 3544,
+     "id": "IMALDO104",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4903,
+     "id": "IMALDO125",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10365": {
+   "alt": "217",
+   "lat": -34.5178,
+   "lon": -55.3498,
+   "name": "Cerro de la virgen  de los inmaculados salesianos",
+   "stations": []
+  },
+  "pge:11397": {
+   "alt": "31",
+   "lat": -34.6994,
+   "lon": -56.7375,
+   "name": "Kiyu",
+   "stations": []
+  },
+  "pge:20024": {
+   "alt": "223",
+   "lat": -34.1476,
+   "lon": -55.2854,
+   "name": "Cerro Largo",
+   "stations": []
+  },
+  "pge:20025": {
+   "alt": "235",
+   "lat": -34.6634,
+   "lon": -55.0605,
+   "name": "Cerro Negro",
+   "stations": []
+  },
+  "pge:20110": {
+   "alt": "133",
+   "lat": -32.5311,
+   "lon": -56.2425,
+   "name": "Peralta",
+   "stations": []
+  },
+  "pge:20147": {
+   "alt": "29",
+   "lat": -32.66,
+   "lon": -53.6273,
+   "name": "Fazenda Robert",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IMALDO104": {
+   "last_obs_epoch": 1798497408,
+   "lat": -34.88117,
+   "lon": -55.02762,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMALDO104"
+  },
+  "IMALDO125": {
+   "last_obs_epoch": 1798419712,
+   "lat": -34.90376,
+   "lon": -54.98995,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMALDO125"
+  },
+  "IMARIN111": {
+   "last_obs_epoch": 1798481024,
+   "lat": -34.7771,
+   "lon": -55.82771,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMARIN111"
+  }
+ },
+ "stats": {
+  "matched": 2,
+  "sites": 10,
+  "stations": 3,
+  "truncated": 0,
+  "unmatched": 8
+ }
+}

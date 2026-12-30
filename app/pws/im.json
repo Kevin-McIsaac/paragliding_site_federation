@@ -1,0 +1,872 @@
+{
+ "bbox": {
+  "max_lat": 54.3856,
+  "max_lon": -4.3265,
+  "min_lat": 54.051,
+  "min_lon": -4.7778
+ },
+ "country": "im",
+ "generated_utc": "2026-12-17T00:30:29Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:21532": {
+   "alt": "34",
+   "lat": 54.3069,
+   "lon": -4.58171,
+   "name": "Orrisdale Head",
+   "stations": []
+  },
+  "pge:21533": {
+   "alt": "37",
+   "lat": 54.3692,
+   "lon": -4.37586,
+   "name": "Shellag Point",
+   "stations": [
+    {
+     "distance_m": 1048,
+     "id": "IISLEOFM10",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3640,
+     "id": "IRAMSE16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4664,
+     "id": "IRAMSE14",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4918,
+     "id": "IANDRE23",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21534": {
+   "alt": "148",
+   "lat": 54.2475,
+   "lon": -4.36913,
+   "name": "Bulgham Bay",
+   "stations": [
+    {
+     "distance_m": 4155,
+     "id": "IGARFF2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21535": {
+   "alt": "13",
+   "lat": 54.3441,
+   "lon": -4.38423,
+   "name": "Dog Mills",
+   "stations": [
+    {
+     "distance_m": 798,
+     "id": "IRAMSE16",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1870,
+     "id": "IRAMSE14",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2003,
+     "id": "IISLEOFM10",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3017,
+     "id": "IRAMSE13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3017,
+     "id": "IRAMSE17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3133,
+     "id": "IRAMSE6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4799,
+     "id": "IGARFF1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4973,
+     "id": "IANDRE23",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21536": {
+   "alt": "549",
+   "lat": 54.2901,
+   "lon": -4.39376,
+   "name": "North Barrule",
+   "stations": [
+    {
+     "distance_m": 2962,
+     "id": "IRAMSE6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2969,
+     "id": "IGARFF5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3087,
+     "id": "IRAMSE13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3087,
+     "id": "IRAMSE17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3593,
+     "id": "IGARFF1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4361,
+     "id": "IRAMSE14",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21537": {
+   "alt": "539",
+   "lat": 54.2443,
+   "lon": -4.48605,
+   "name": "Beinn y Phott",
+   "stations": [
+    {
+     "distance_m": 3593,
+     "id": "IGARFF4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21537-lz": {
+   "alt": "434",
+   "lat": 54.2437,
+   "lon": -4.4747,
+   "name": "Top landing area",
+   "stations": [
+    {
+     "distance_m": 2960,
+     "id": "IGARFF4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21538": {
+   "alt": "409",
+   "lat": 54.2124,
+   "lon": -4.56104,
+   "name": "Slieau Ruy",
+   "stations": [
+    {
+     "distance_m": 3020,
+     "id": "IMAROW5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3512,
+     "id": "IGERMA23",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3589,
+     "id": "IMAROW1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3595,
+     "id": "IGERMA31",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3804,
+     "id": "IMAROWNG2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21538-lz": {
+   "alt": "241",
+   "lat": 54.2017,
+   "lon": -4.5528,
+   "name": "Slieau Ruy midpoint landing area",
+   "stations": [
+    {
+     "distance_m": 1717,
+     "id": "IMAROW5",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2311,
+     "id": "IMAROW1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2585,
+     "id": "IMAROWNG2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4338,
+     "id": "IONCHA15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4808,
+     "id": "IGERMA23",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4888,
+     "id": "IGERMA31",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21539": {
+   "alt": "476",
+   "lat": 54.1494,
+   "lon": -4.6691,
+   "name": "South Barrule",
+   "stations": [
+    {
+     "distance_m": 4618,
+     "id": "IPATRI8",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4678,
+     "id": "IMAROW2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21540": {
+   "alt": "336",
+   "lat": 54.2132,
+   "lon": -4.47195,
+   "name": "Keppel Gate",
+   "stations": [
+    {
+     "distance_m": 2567,
+     "id": "IGARFF4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2748,
+     "id": "IONCHA15",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3569,
+     "id": "ILONAN1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4288,
+     "id": "IGARFF2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21541": {
+   "alt": "402",
+   "lat": 54.2452,
+   "lon": -4.51384,
+   "name": "The site with no name",
+   "stations": [
+    {
+     "distance_m": 4995,
+     "id": "IGERMA23",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21542": {
+   "alt": "430",
+   "lat": 54.2518,
+   "lon": -4.56104,
+   "name": "Sartfell",
+   "stations": [
+    {
+     "distance_m": 2354,
+     "id": "IGERMA23",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2400,
+     "id": "IGERMA31",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21542-lz": {
+   "alt": "248",
+   "lat": 54.25,
+   "lon": -4.57394,
+   "name": "Main PG bottom landing area",
+   "stations": [
+    {
+     "distance_m": 1601,
+     "id": "IGERMA23",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1629,
+     "id": "IGERMA31",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:21543": {
+   "alt": "278",
+   "lat": 54.2846,
+   "lon": -4.55263,
+   "name": "Slieau Curn",
+   "stations": []
+  },
+  "pge:21544": {
+   "alt": "404",
+   "lat": 54.242,
+   "lon": -4.54268,
+   "name": "Slieau Maggle",
+   "stations": [
+    {
+     "distance_m": 3091,
+     "id": "IGERMA23",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3174,
+     "id": "IGERMA31",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21545": {
+   "alt": "366",
+   "lat": 54.1332,
+   "lon": -4.72361,
+   "name": "Cronk ny Arrey Laa",
+   "stations": [
+    {
+     "distance_m": 3994,
+     "id": "IARBOR20",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21546": {
+   "alt": "2",
+   "lat": 54.272,
+   "lon": -4.60851,
+   "name": "Glen Mooar",
+   "stations": [
+    {
+     "distance_m": 3788,
+     "id": "IGERMA31",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3854,
+     "id": "IGERMA23",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21547": {
+   "alt": "14",
+   "lat": 54.2901,
+   "lon": -4.59095,
+   "name": "Balleira Beach",
+   "stations": []
+  },
+  "pge:21548": {
+   "alt": "613",
+   "lat": 54.2631,
+   "lon": -4.46071,
+   "name": "Snaefell",
+   "stations": [
+    {
+     "distance_m": 4280,
+     "id": "IGARFF4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21548-lz": {
+   "alt": "301",
+   "lat": 54.2669,
+   "lon": -4.48525,
+   "name": "Tholtywill landing area",
+   "stations": []
+  },
+  "pge:21550": {
+   "alt": "222",
+   "lat": 54.3069,
+   "lon": -4.51976,
+   "name": "Ballaugh",
+   "stations": []
+  },
+  "pge:21550-lz": {
+   "alt": "15",
+   "lat": 54.3174,
+   "lon": -4.50537,
+   "name": "Quarry Bends landing fields",
+   "stations": [
+    {
+     "distance_m": 4438,
+     "id": "IJURBY1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21551": {
+   "alt": "400",
+   "lat": 54.293,
+   "lon": -4.38157,
+   "name": "North Barrule",
+   "stations": [
+    {
+     "distance_m": 2133,
+     "id": "IGARFF5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2552,
+     "id": "IRAMSE6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2669,
+     "id": "IRAMSE13",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2669,
+     "id": "IRAMSE17",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2754,
+     "id": "IGARFF1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4166,
+     "id": "IRAMSE14",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4901,
+     "id": "IRAMSE16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21552": {
+   "alt": "21",
+   "lat": 54.3731,
+   "lon": -4.52176,
+   "name": "Jurby",
+   "stations": [
+    {
+     "distance_m": 1944,
+     "id": "IJURBY1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4625,
+     "id": "IANDRE23",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21553": {
+   "alt": "14",
+   "lat": 54.3665,
+   "lon": -4.53469,
+   "name": "Sartfield",
+   "stations": [
+    {
+     "distance_m": 1367,
+     "id": "IJURBY1",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:21554": {
+   "alt": "36",
+   "lat": 54.2229,
+   "lon": -4.70314,
+   "name": "Peel Hill",
+   "stations": [
+    {
+     "distance_m": 1043,
+     "id": "IPEEL21",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1257,
+     "id": "IPEEL23",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1732,
+     "id": "IGERMA26",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2721,
+     "id": "IGERMA36",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4187,
+     "id": "IPATRI8",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21555": {
+   "alt": "436",
+   "lat": 54.2523,
+   "lon": -4.56068,
+   "name": "Sartfell NW",
+   "stations": [
+    {
+     "distance_m": 2406,
+     "id": "IGERMA23",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2451,
+     "id": "IGERMA31",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21556": {
+   "alt": "20",
+   "lat": 54.088,
+   "lon": -4.75928,
+   "name": "Port Erin beach",
+   "stations": [
+    {
+     "distance_m": 368,
+     "id": "IPORTE124",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 602,
+     "id": "IPORTE66",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 605,
+     "id": "IPORTE13",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2006,
+     "id": "IPORTS100",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3757,
+     "id": "IARBOR20",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21749": {
+   "alt": "31",
+   "lat": 54.3724,
+   "lon": -4.42015,
+   "name": "Andreas Airfield (Paramotor)",
+   "stations": [
+    {
+     "distance_m": 2169,
+     "id": "IANDRE23",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2468,
+     "id": "IISLEOFM10",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4516,
+     "id": "IRAMSE16",
+     "tier": "extended"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "IANDRE23": {
+   "last_obs_epoch": 1797435904,
+   "lat": 54.3656,
+   "lon": -4.45153,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IANDRE23"
+  },
+  "IARBOR20": {
+   "last_obs_epoch": 1797405952,
+   "lat": 54.09901,
+   "lon": -4.70482,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IARBOR20"
+  },
+  "IGARFF1": {
+   "last_obs_epoch": 1797447168,
+   "lat": 54.30696,
+   "lon": -4.34652,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGARFF1"
+  },
+  "IGARFF2": {
+   "last_obs_epoch": 1797446912,
+   "lat": 54.21711,
+   "lon": -4.40634,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IGARFF2"
+  },
+  "IGARFF4": {
+   "last_obs_epoch": 1797437696,
+   "lat": 54.2266,
+   "lon": -4.4398,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IGARFF4"
+  },
+  "IGARFF5": {
+   "last_obs_epoch": 1797453824,
+   "lat": 54.29564,
+   "lon": -4.34901,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGARFF5"
+  },
+  "IGERMA23": {
+   "last_obs_epoch": 1797401856,
+   "lat": 54.23907,
+   "lon": -4.58999,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGERMA23"
+  },
+  "IGERMA26": {
+   "last_obs_epoch": 1797385600,
+   "lat": 54.21304,
+   "lon": -4.68252,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IGERMA26"
+  },
+  "IGERMA31": {
+   "last_obs_epoch": 1797437184,
+   "lat": 54.23945,
+   "lon": -4.59133,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGERMA31"
+  },
+  "IGERMA36": {
+   "last_obs_epoch": 1797444352,
+   "lat": 54.23239,
+   "lon": -4.66455,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGERMA36"
+  },
+  "IISLEOFM10": {
+   "last_obs_epoch": 1797445248,
+   "lat": 54.36207,
+   "lon": -4.38643,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IISLEOFM10"
+  },
+  "IJURBY1": {
+   "last_obs_epoch": 1797434880,
+   "lat": 54.3557,
+   "lon": -4.52462,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJURBY1"
+  },
+  "ILONAN1": {
+   "last_obs_epoch": 1797448320,
+   "lat": 54.19859,
+   "lon": -4.42309,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/ILONAN1"
+  },
+  "IMAROW1": {
+   "last_obs_epoch": 1797405312,
+   "lat": 54.1812,
+   "lon": -4.54693,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IMAROW1"
+  },
+  "IMAROW2": {
+   "last_obs_epoch": 1797404288,
+   "lat": 54.16708,
+   "lon": -4.60391,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMAROW2"
+  },
+  "IMAROW5": {
+   "last_obs_epoch": 1797437824,
+   "lat": 54.18721,
+   "lon": -4.54368,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IMAROW5"
+  },
+  "IMAROWNG2": {
+   "last_obs_epoch": 1797444864,
+   "lat": 54.17846,
+   "lon": -4.55367,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IMAROWNG2"
+  },
+  "IONCHA15": {
+   "last_obs_epoch": 1797424000,
+   "lat": 54.19056,
+   "lon": -4.48889,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IONCHA15"
+  },
+  "IPATRI8": {
+   "last_obs_epoch": 1797455872,
+   "lat": 54.18526,
+   "lon": -4.70488,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPATRI8"
+  },
+  "IPEEL21": {
+   "last_obs_epoch": 1797464704,
+   "lat": 54.22159,
+   "lon": -4.68725,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPEEL21"
+  },
+  "IPEEL23": {
+   "last_obs_epoch": 1797448576,
+   "lat": 54.219,
+   "lon": -4.685,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPEEL23"
+  },
+  "IPORTE124": {
+   "last_obs_epoch": 1797442816,
+   "lat": 54.088,
+   "lon": -4.75364,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPORTE124"
+  },
+  "IPORTE13": {
+   "last_obs_epoch": 1797458048,
+   "lat": 54.08263,
+   "lon": -4.75776,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPORTE13"
+  },
+  "IPORTE66": {
+   "last_obs_epoch": 1797446144,
+   "lat": 54.08326,
+   "lon": -4.75483,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPORTE66"
+  },
+  "IPORTS100": {
+   "last_obs_epoch": 1797441664,
+   "lat": 54.071,
+   "lon": -4.749,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPORTS100"
+  },
+  "IRAMSE13": {
+   "last_obs_epoch": 1797444352,
+   "lat": 54.317,
+   "lon": -4.382,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRAMSE13"
+  },
+  "IRAMSE14": {
+   "last_obs_epoch": 1797446656,
+   "lat": 54.32925,
+   "lon": -4.39777,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRAMSE14"
+  },
+  "IRAMSE16": {
+   "last_obs_epoch": 1797453952,
+   "lat": 54.337,
+   "lon": -4.386,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRAMSE16"
+  },
+  "IRAMSE17": {
+   "last_obs_epoch": 1797431424,
+   "lat": 54.317,
+   "lon": -4.382,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRAMSE17"
+  },
+  "IRAMSE6": {
+   "last_obs_epoch": 1797426688,
+   "lat": 54.31594,
+   "lon": -4.38266,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRAMSE6"
+  }
+ },
+ "stats": {
+  "matched": 25,
+  "sites": 30,
+  "stations": 30,
+  "truncated": 0,
+  "unmatched": 5
+ }
+}

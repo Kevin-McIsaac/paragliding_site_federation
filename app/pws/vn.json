@@ -1,0 +1,329 @@
+{
+ "bbox": {
+  "max_lat": 23.3125,
+  "max_lon": 109.154,
+  "min_lat": 10.5795,
+  "min_lon": 103.584
+ },
+ "country": "vn",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10995": {
+   "alt": "306",
+   "lat": 20.9814,
+   "lon": 105.442,
+   "name": "Vien Nam mountain",
+   "stations": []
+  },
+  "pge:10995-lz": {
+   "alt": "77",
+   "lat": 20.9857,
+   "lon": 105.45,
+   "name": "Vien Nam mountain Landing",
+   "stations": []
+  },
+  "pge:14010": {
+   "alt": "67",
+   "lat": 11.0345,
+   "lon": 108.405,
+   "name": "Hon Hong",
+   "stations": []
+  },
+  "pge:14242": {
+   "alt": "590",
+   "lat": 20.8088,
+   "lon": 105.57,
+   "name": "Doi Bu",
+   "stations": []
+  },
+  "pge:14242-lz": {
+   "alt": "69",
+   "lat": 20.8329,
+   "lon": 105.582,
+   "name": "Doi Bu Landing",
+   "stations": []
+  },
+  "pge:14804": {
+   "alt": "843",
+   "lat": 20.706,
+   "lon": 104.964,
+   "name": "BoBuoi",
+   "stations": []
+  },
+  "pge:14804-lz": {
+   "alt": "185",
+   "lat": 20.6745,
+   "lon": 104.947,
+   "name": "BoBuoi Landing",
+   "stations": []
+  },
+  "pge:15313": {
+   "alt": "189",
+   "lat": 19.8797,
+   "lon": 105.946,
+   "name": "Linh Truong mountain",
+   "stations": []
+  },
+  "pge:15313-lz": {
+   "alt": "11",
+   "lat": 19.8768,
+   "lon": 105.946,
+   "name": "Linh Truong mountain Landing",
+   "stations": []
+  },
+  "pge:16223": {
+   "alt": "1250",
+   "lat": 21.2626,
+   "lon": 104.449,
+   "name": "Ta Xua",
+   "stations": []
+  },
+  "pge:16770": {
+   "alt": "423",
+   "lat": 20.442,
+   "lon": 105.384,
+   "name": "Bai Nha - Ngoc Son",
+   "stations": []
+  },
+  "pge:17078": {
+   "alt": "573",
+   "lat": 16.1179,
+   "lon": 108.274,
+   "name": "Son Tra Peninsula",
+   "stations": []
+  },
+  "pge:17078-lz": {
+   "alt": "6",
+   "lat": 16.1008,
+   "lon": 108.257,
+   "name": "Son Tra Peninsula Landing",
+   "stations": []
+  },
+  "pge:17116": {
+   "alt": "88",
+   "lat": 10.9553,
+   "lon": 108.337,
+   "name": "Mui Ne",
+   "stations": []
+  },
+  "pge:17116-lz": {
+   "alt": "17",
+   "lat": 10.9554,
+   "lon": 108.339,
+   "name": "Mui Ne Landing",
+   "stations": []
+  },
+  "pge:17119": {
+   "alt": "715",
+   "lat": 11.8172,
+   "lon": 107.0,
+   "name": "Bara",
+   "stations": []
+  },
+  "pge:17119-lz": {
+   "alt": "173",
+   "lat": 11.8196,
+   "lon": 106.984,
+   "name": "Bara Landing",
+   "stations": []
+  },
+  "pge:18810": {
+   "alt": "611",
+   "lat": 21.4104,
+   "lon": 106.892,
+   "name": "Dong Cao",
+   "stations": []
+  },
+  "pge:18810-lz": {
+   "alt": "519",
+   "lat": 21.4064,
+   "lon": 106.89,
+   "name": "Dong Cao Landing",
+   "stations": []
+  },
+  "pge:19390": {
+   "alt": "410",
+   "lat": 20.9649,
+   "lon": 105.455,
+   "name": "Ubo",
+   "stations": []
+  },
+  "pge:19390-lz": {
+   "alt": "106",
+   "lat": 20.9683,
+   "lon": 105.469,
+   "name": "Ubo Landing",
+   "stations": []
+  },
+  "pge:19593": {
+   "alt": "1278",
+   "lat": 21.7553,
+   "lon": 104.265,
+   "name": "Khau Pha",
+   "stations": []
+  },
+  "pge:19593-lz": {
+   "alt": "736",
+   "lat": 21.7763,
+   "lon": 104.264,
+   "name": "Lim Thai village",
+   "stations": []
+  },
+  "pge:19667": {
+   "alt": "218",
+   "lat": 21.0319,
+   "lon": 106.819,
+   "name": "Nam Kh\u00ea",
+   "stations": []
+  },
+  "pge:19668": {
+   "alt": "825",
+   "lat": 21.5071,
+   "lon": 107.491,
+   "name": "B\u00ecnh Li\u00eau",
+   "stations": []
+  },
+  "pge:19978": {
+   "alt": "711",
+   "lat": 12.242,
+   "lon": 108.777,
+   "name": "Khanh Le pass",
+   "stations": []
+  },
+  "pge:19983": {
+   "alt": "546",
+   "lat": 12.2281,
+   "lon": 109.131,
+   "name": "Chin Khuc mountain",
+   "stations": []
+  },
+  "pge:20061": {
+   "alt": "403",
+   "lat": 21.1614,
+   "lon": 106.588,
+   "name": "Dong Trieu - Quang Ninh",
+   "stations": []
+  },
+  "pge:21399": {
+   "alt": "1484",
+   "lat": 23.2925,
+   "lon": 105.368,
+   "name": "P\u1ed1 L\u1ed3, \u0110\u1ed3ng V\u0103n",
+   "stations": []
+  },
+  "pge:21412": {
+   "alt": "635",
+   "lat": 20.8086,
+   "lon": 105.568,
+   "name": "833-\u0110\u1ed3i B\u00f9",
+   "stations": []
+  },
+  "pge:21615": {
+   "alt": "1426",
+   "lat": 22.3591,
+   "lon": 103.604,
+   "name": "Tam \u0110\u01b0\u1eddng",
+   "stations": []
+  },
+  "pge:21615-lz": {
+   "alt": "663",
+   "lat": 22.3236,
+   "lon": 103.615,
+   "name": "Tam \u0110\u01b0\u1eddng stadium",
+   "stations": []
+  },
+  "pge:21616": {
+   "alt": "534",
+   "lat": 21.0841,
+   "lon": 107.012,
+   "name": "Ho\u00e0nh B\u1ed3",
+   "stations": []
+  },
+  "pge:21616-lz": {
+   "alt": "24",
+   "lat": 21.0661,
+   "lon": 106.991,
+   "name": "Ho\u00e0nh B\u1ed3 Landing",
+   "stations": []
+  },
+  "pge:21617": {
+   "alt": "781",
+   "lat": 21.0661,
+   "lon": 104.214,
+   "name": "Y\u00ean Ch\u00e2u",
+   "stations": []
+  },
+  "pge:21617-lz": {
+   "alt": "351",
+   "lat": 21.0735,
+   "lon": 104.241,
+   "name": "Y\u00ean Ch\u00e2u Landing",
+   "stations": []
+  },
+  "pge:22551": {
+   "alt": "405",
+   "lat": 18.7571,
+   "lon": 105.537,
+   "name": "\u0110\u1ea1i Tu\u1ec7",
+   "stations": []
+  },
+  "pge:22551-lz": {
+   "alt": "37",
+   "lat": 18.7432,
+   "lon": 105.545,
+   "name": "Military Training Field",
+   "stations": []
+  },
+  "pge:23036": {
+   "alt": "369",
+   "lat": 12.3169,
+   "lon": 109.134,
+   "name": "Fly Nha Trang",
+   "stations": []
+  },
+  "pge:23465": {
+   "alt": "621",
+   "lat": 11.6035,
+   "lon": 107.552,
+   "name": "Dateh Paragliding",
+   "stations": []
+  },
+  "pge:23466": {
+   "alt": "189",
+   "lat": 10.5995,
+   "lon": 107.187,
+   "name": "\bNui Nghe",
+   "stations": []
+  },
+  "pge:7222": {
+   "alt": "1893",
+   "lat": 12.032,
+   "lon": 108.413,
+   "name": "Langbiang",
+   "stations": []
+  },
+  "pge:7223": {
+   "alt": "120",
+   "lat": 11.0351,
+   "lon": 108.404,
+   "name": "Hon Hong",
+   "stations": []
+  },
+  "pge:7223-lz": {
+   "alt": "60",
+   "lat": 11.0354,
+   "lon": 108.409,
+   "name": "Hon Hong Landing",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 44,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 44
+ }
+}

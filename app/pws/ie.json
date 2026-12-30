@@ -1,0 +1,4323 @@
+{
+ "bbox": {
+  "max_lat": 55.1998,
+  "max_lon": -6.0414,
+  "min_lat": 51.5084,
+  "min_lon": -10.476
+ },
+ "country": "ie",
+ "generated_utc": "2026-12-20T00:33:34Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10134": {
+   "alt": "255",
+   "lat": 52.0475,
+   "lon": -9.9802,
+   "name": "Rosbeigh",
+   "stations": [
+    {
+     "distance_m": 945,
+     "id": "IGLANB7",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:10134-lz": {
+   "alt": "1",
+   "lat": 52.0552,
+   "lon": -9.9745,
+   "name": "Rosbeigh Landing",
+   "stations": [
+    {
+     "distance_m": 1833,
+     "id": "IGLANB7",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:10210": {
+   "alt": "136",
+   "lat": 53.2654,
+   "lon": -6.11177,
+   "name": "Killiney Hill",
+   "stations": [
+    {
+     "distance_m": 519,
+     "id": "IKILLI30",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 530,
+     "id": "IKILLI35",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1137,
+     "id": "IDALKE21",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1535,
+     "id": "IBALLY73",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1568,
+     "id": "IKILLI33",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1753,
+     "id": "IDALKE24",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1900,
+     "id": "ICABIN9",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1998,
+     "id": "IDUNLA3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2317,
+     "id": "IDNLAO16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2361,
+     "id": "IDUBLINL2",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:10210-lz": {
+   "alt": "32",
+   "lat": 53.2613,
+   "lon": -6.1105,
+   "name": "Killiney Hill Landing",
+   "stations": [
+    {
+     "distance_m": 910,
+     "id": "IKILLI35",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 968,
+     "id": "IKILLI30",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1242,
+     "id": "IKILLI33",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1495,
+     "id": "IBALLY73",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1553,
+     "id": "IDALKE21",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2083,
+     "id": "IDUBLINL2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2099,
+     "id": "ICABIN9",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2146,
+     "id": "IDALKE24",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2299,
+     "id": "IDUNLA3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2780,
+     "id": "IDNLAO16",
+     "tier": "extended"
+    }
+   ],
+   "truncated": true
+  },
+  "pge:10269": {
+   "alt": "297",
+   "lat": 54.1705,
+   "lon": -6.1885,
+   "name": "Mayobridge",
+   "stations": []
+  },
+  "pge:10269-lz": {
+   "alt": "231",
+   "lat": 54.1729,
+   "lon": -6.1857,
+   "name": "Mayobridge Landing",
+   "stations": []
+  },
+  "pge:10743": {
+   "alt": "534",
+   "lat": 53.1888,
+   "lon": -6.3097,
+   "name": "Lough Bray",
+   "stations": []
+  },
+  "pge:10743-lz": {
+   "alt": "427",
+   "lat": 53.1891,
+   "lon": -6.2992,
+   "name": "Lough Bray Landing",
+   "stations": []
+  },
+  "pge:10899": {
+   "alt": "610",
+   "lat": 52.19,
+   "lon": -7.5887,
+   "name": "Monavullagh",
+   "stations": [
+    {
+     "distance_m": 4449,
+     "id": "ITINNA9",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:10899-lz": {
+   "alt": "205",
+   "lat": 52.1912,
+   "lon": -7.6173,
+   "name": "Monavullagh Landing",
+   "stations": []
+  },
+  "pge:10901": {
+   "alt": "647",
+   "lat": 52.2471,
+   "lon": -7.943,
+   "name": "The Vee",
+   "stations": []
+  },
+  "pge:10901-lz": {
+   "alt": "117",
+   "lat": 52.2634,
+   "lon": -7.9326,
+   "name": "The Vee Landing",
+   "stations": []
+  },
+  "pge:10902": {
+   "alt": "621",
+   "lat": 52.3024,
+   "lon": -7.5945,
+   "name": "Knockanaffrin",
+   "stations": []
+  },
+  "pge:10902-lz": {
+   "alt": "258",
+   "lat": 52.2858,
+   "lon": -7.6125,
+   "name": "Knockanaffrin Landing",
+   "stations": []
+  },
+  "pge:11034": {
+   "alt": "293",
+   "lat": 54.2608,
+   "lon": -8.5773,
+   "name": "Knocknarea",
+   "stations": []
+  },
+  "pge:11034-lz": {
+   "alt": "38",
+   "lat": 54.2697,
+   "lon": -8.5889,
+   "name": "Knocknarea Landing",
+   "stations": []
+  },
+  "pge:11232": {
+   "alt": "143",
+   "lat": 53.1875,
+   "lon": -6.0802,
+   "name": "Bray Head",
+   "stations": [
+    {
+     "distance_m": 3244,
+     "id": "IBRAY10",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3572,
+     "id": "IKILMA28",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3619,
+     "id": "ISHANK20",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3788,
+     "id": "IKILMA128",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4251,
+     "id": "IWICKL10",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4350,
+     "id": "IDELGA1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4408,
+     "id": "IENNIS16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4688,
+     "id": "IDELGA3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4779,
+     "id": "IDELGA5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11232-lz": {
+   "alt": "19",
+   "lat": 53.1992,
+   "lon": -6.0926,
+   "name": "Bray Head Landing",
+   "stations": [
+    {
+     "distance_m": 1991,
+     "id": "IBRAY10",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2197,
+     "id": "ISHANK20",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3115,
+     "id": "IKILMA28",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3168,
+     "id": "IKILMA128",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3745,
+     "id": "IENNIS16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11240": {
+   "alt": "396",
+   "lat": 53.9547,
+   "lon": -10.0292,
+   "name": "Minaun, Achill Island",
+   "stations": []
+  },
+  "pge:11240-lz": {
+   "alt": "10",
+   "lat": 53.9621,
+   "lon": -10.0479,
+   "name": "Minaun, Achill Island Landing",
+   "stations": [
+    {
+     "distance_m": 4027,
+     "id": "ISLIEV3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11287": {
+   "alt": "253",
+   "lat": 52.058,
+   "lon": -9.9,
+   "name": "Seefin NE (Co.Kerry)",
+   "stations": [
+    {
+     "distance_m": 3620,
+     "id": "IGLENBEI2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11287-lz": {
+   "alt": "17",
+   "lat": 52.068,
+   "lon": -9.898,
+   "name": "Seefin NE (Co.Kerry) Landing",
+   "stations": [
+    {
+     "distance_m": 4011,
+     "id": "ICOKERRY3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4603,
+     "id": "IGLENBEI2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11302": {
+   "alt": "9",
+   "lat": 54.4338,
+   "lon": -8.4707,
+   "name": "Trawalua Strand",
+   "stations": []
+  },
+  "pge:11302-lz": {
+   "alt": "1",
+   "lat": 54.4371,
+   "lon": -8.4701,
+   "name": "Trawalua Strand Landing",
+   "stations": []
+  },
+  "pge:11322": {
+   "alt": "442",
+   "lat": 52.049,
+   "lon": -9.094,
+   "name": "Clara",
+   "stations": [
+    {
+     "distance_m": 2553,
+     "id": "IDRISH1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2940,
+     "id": "ICOOML1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11322-lz": {
+   "alt": "157",
+   "lat": 52.056,
+   "lon": -9.103,
+   "name": "Clara Landing",
+   "stations": [
+    {
+     "distance_m": 2104,
+     "id": "ICOOML1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2824,
+     "id": "IDRISH1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11323": {
+   "alt": "422",
+   "lat": 52.017,
+   "lon": -9.117,
+   "name": "Gneeves NE",
+   "stations": [
+    {
+     "distance_m": 3395,
+     "id": "ICAHER16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11323-lz": {
+   "alt": "381",
+   "lat": 52.017,
+   "lon": -9.113,
+   "name": "Gneeves NE Landing",
+   "stations": [
+    {
+     "distance_m": 3668,
+     "id": "ICAHER16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11326": {
+   "alt": "438",
+   "lat": 51.8922,
+   "lon": -9.2756,
+   "name": "Mweelin",
+   "stations": [
+    {
+     "distance_m": 3997,
+     "id": "ICORKCOR18",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11326-lz": {
+   "alt": "169",
+   "lat": 51.87,
+   "lon": -9.262,
+   "name": "Mweelin Landing",
+   "stations": [
+    {
+     "distance_m": 1654,
+     "id": "ICORKCOR18",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:11327": {
+   "alt": "467",
+   "lat": 52.176,
+   "lon": -10.198,
+   "name": "Dingle Bowl",
+   "stations": []
+  },
+  "pge:11327-lz": {
+   "alt": "48",
+   "lat": 52.154,
+   "lon": -10.207,
+   "name": "Dingle Bowl Landing",
+   "stations": []
+  },
+  "pge:11336": {
+   "alt": "417",
+   "lat": 51.798,
+   "lon": -10.0854,
+   "name": "Caherdaniel - Cahernageeha Mtn.",
+   "stations": []
+  },
+  "pge:11336-lz": {
+   "alt": "104",
+   "lat": 51.7838,
+   "lon": -10.0889,
+   "name": "Caherdaniel - Cahernageeha Mtn. Landing",
+   "stations": []
+  },
+  "pge:11366": {
+   "alt": "20",
+   "lat": 52.4633,
+   "lon": -6.29728,
+   "name": "Ballyvaldon beach",
+   "stations": [
+    {
+     "distance_m": 561,
+     "id": "IBALLY102",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:11366-lz": {
+   "alt": "13",
+   "lat": 52.4629,
+   "lon": -6.2966,
+   "name": "Ballyvaldon beach Landing",
+   "stations": [
+    {
+     "distance_m": 617,
+     "id": "IBALLY102",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:11627": {
+   "alt": "319",
+   "lat": 51.9479,
+   "lon": -9.9334,
+   "name": "Ballaghasheen Gap",
+   "stations": []
+  },
+  "pge:11627-lz": {
+   "alt": "174",
+   "lat": 51.9532,
+   "lon": -9.9203,
+   "name": "Ballaghasheen Gap Landing",
+   "stations": []
+  },
+  "pge:12133": {
+   "alt": "437",
+   "lat": 52.951,
+   "lon": -6.58948,
+   "name": "Keadeen",
+   "stations": [
+    {
+     "distance_m": 3456,
+     "id": "IIMAEL2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4705,
+     "id": "IDONAG22",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:12151": {
+   "alt": "573",
+   "lat": 51.9935,
+   "lon": -9.74492,
+   "name": "Devils' Ladder  (Carrauntoohill Mtn)",
+   "stations": []
+  },
+  "pge:12567": {
+   "alt": "348",
+   "lat": 51.702,
+   "lon": -9.33058,
+   "name": "Mullaghmesha Mtn. (W)",
+   "stations": []
+  },
+  "pge:14217": {
+   "alt": "627",
+   "lat": 52.0143,
+   "lon": -8.9803,
+   "name": "Musheramore (W)",
+   "stations": []
+  },
+  "pge:14217-lz": {
+   "alt": "373",
+   "lat": 52.0098,
+   "lon": -8.993,
+   "name": "Musheramore (W) Landing",
+   "stations": []
+  },
+  "pge:14335": {
+   "alt": "385",
+   "lat": 51.5586,
+   "lon": -9.5402,
+   "name": "Mt.Gabriel",
+   "stations": [
+    {
+     "distance_m": 1927,
+     "id": "ISKULL3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4282,
+     "id": "IBALLY100",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14335-lz": {
+   "alt": "195",
+   "lat": 51.5635,
+   "lon": -9.5448,
+   "name": "Mt.Gabriel Landing",
+   "stations": [
+    {
+     "distance_m": 2524,
+     "id": "ISKULL3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4907,
+     "id": "IBALLY100",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14336": {
+   "alt": "29",
+   "lat": 51.5795,
+   "lon": -8.7506,
+   "name": "Dunworly Bay",
+   "stations": [
+    {
+     "distance_m": 1174,
+     "id": "IABBEY4",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:14336-lz": {
+   "alt": "44",
+   "lat": 51.5791,
+   "lon": -8.7499,
+   "name": "Dunworly Bay Landing",
+   "stations": [
+    {
+     "distance_m": 1240,
+     "id": "IABBEY4",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:14337": {
+   "alt": "81",
+   "lat": 51.6204,
+   "lon": -8.5451,
+   "name": "Old Head of Kinsale (Cork)",
+   "stations": [
+    {
+     "distance_m": 4278,
+     "id": "IBALLI100",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14337-lz": {
+   "alt": "87",
+   "lat": 51.6211,
+   "lon": -8.5439,
+   "name": "Old Head of Kinsale (Cork) Landing",
+   "stations": [
+    {
+     "distance_m": 4231,
+     "id": "IBALLI100",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14338": {
+   "alt": "161",
+   "lat": 53.3842,
+   "lon": -9.6772,
+   "name": "Aconeera or Cnoc Mordain",
+   "stations": []
+  },
+  "pge:14338-lz": {
+   "alt": "4",
+   "lat": 53.3777,
+   "lon": -9.6736,
+   "name": "Aconeera or Cnoc Mordain Landing",
+   "stations": []
+  },
+  "pge:14339": {
+   "alt": "504",
+   "lat": 53.4864,
+   "lon": -9.85902,
+   "name": "Benglenesky",
+   "stations": []
+  },
+  "pge:14340": {
+   "alt": "286",
+   "lat": 53.5068,
+   "lon": -9.93678,
+   "name": "Cregg Mt.",
+   "stations": []
+  },
+  "pge:14341": {
+   "alt": "308",
+   "lat": 53.3954,
+   "lon": -9.49724,
+   "name": "Lackadunna",
+   "stations": []
+  },
+  "pge:14342": {
+   "alt": "342",
+   "lat": 53.4943,
+   "lon": -9.664,
+   "name": "Maumturk Mts",
+   "stations": []
+  },
+  "pge:14342-lz": {
+   "alt": "98",
+   "lat": 53.4839,
+   "lon": -9.66979,
+   "name": "Maumturk Mts Landing",
+   "stations": []
+  },
+  "pge:14343": {
+   "alt": "327",
+   "lat": 53.583,
+   "lon": -10.0037,
+   "name": "Tully Mtn.",
+   "stations": [
+    {
+     "distance_m": 2442,
+     "id": "IRINVY1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14344": {
+   "alt": "91",
+   "lat": 54.0391,
+   "lon": -8.0,
+   "name": "Bencroy or Gubnaveagh",
+   "stations": [
+    {
+     "distance_m": 2418,
+     "id": "IDRUMS3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3479,
+     "id": "ILEITR1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14345": {
+   "alt": "220",
+   "lat": 54.2637,
+   "lon": -7.98465,
+   "name": "Englishman's",
+   "stations": []
+  },
+  "pge:14346": {
+   "alt": "220",
+   "lat": 54.3639,
+   "lon": -8.28459,
+   "name": "Glenade Lough",
+   "stations": []
+  },
+  "pge:14347": {
+   "alt": "345",
+   "lat": 54.4035,
+   "lon": -8.28641,
+   "name": "Keeloges",
+   "stations": []
+  },
+  "pge:14348": {
+   "alt": "28",
+   "lat": 54.2183,
+   "lon": -8.30659,
+   "name": "O'Donnell's",
+   "stations": [
+    {
+     "distance_m": 1852,
+     "id": "IDRUMA1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4591,
+     "id": "IBALLI121",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14349": {
+   "alt": "191",
+   "lat": 54.4082,
+   "lon": -8.14476,
+   "name": "Sheenun",
+   "stations": []
+  },
+  "pge:14350": {
+   "alt": "741",
+   "lat": 53.7599,
+   "lon": -9.65878,
+   "name": "Croagh Patrick",
+   "stations": [
+    {
+     "distance_m": 3276,
+     "id": "IKILSA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14351": {
+   "alt": "409",
+   "lat": 53.926,
+   "lon": -9.3741,
+   "name": "Croaghmoyle",
+   "stations": []
+  },
+  "pge:14351-lz": {
+   "alt": "41",
+   "lat": 53.927,
+   "lon": -9.3993,
+   "name": "Croaghmoyle Landing",
+   "stations": []
+  },
+  "pge:14352": {
+   "alt": "605",
+   "lat": 53.6011,
+   "lon": -9.63744,
+   "name": "Devil's Mother",
+   "stations": [
+    {
+     "distance_m": 3658,
+     "id": "ILETTE24",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3673,
+     "id": "ILETTE3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14353": {
+   "alt": "663",
+   "lat": 53.6202,
+   "lon": -9.55053,
+   "name": "Maumtrasna",
+   "stations": []
+  },
+  "pge:14354": {
+   "alt": "795",
+   "lat": 54.0124,
+   "lon": -9.36828,
+   "name": "Nephin",
+   "stations": []
+  },
+  "pge:14356": {
+   "alt": "519",
+   "lat": 54.3651,
+   "lon": -8.47229,
+   "name": "Ben Bulbin",
+   "stations": []
+  },
+  "pge:14357": {
+   "alt": "303",
+   "lat": 54.2598,
+   "lon": -8.5767,
+   "name": "Knocknarea",
+   "stations": []
+  },
+  "pge:14357-lz": {
+   "alt": "69",
+   "lat": 54.2692,
+   "lon": -8.5745,
+   "name": "Knocknarea Landing",
+   "stations": []
+  },
+  "pge:14358": {
+   "alt": "222",
+   "lat": 54.131,
+   "lon": -8.75874,
+   "name": "Ox Mts.",
+   "stations": []
+  },
+  "pge:14359": {
+   "alt": "640",
+   "lat": 54.3745,
+   "lon": -8.37084,
+   "name": "Truskmore",
+   "stations": []
+  },
+  "pge:14360": {
+   "alt": "314",
+   "lat": 54.0537,
+   "lon": -8.37561,
+   "name": "Bricklieve Mts",
+   "stations": []
+  },
+  "pge:14361": {
+   "alt": "168",
+   "lat": 54.0617,
+   "lon": -8.42302,
+   "name": "Kesh Corann",
+   "stations": []
+  },
+  "pge:14363": {
+   "alt": "407",
+   "lat": 53.2365,
+   "lon": -6.37801,
+   "name": "Bournabrena",
+   "stations": [
+    {
+     "distance_m": 1213,
+     "id": "IDUBLIND34",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3618,
+     "id": "IBALLI16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4291,
+     "id": "ISAGGA2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4944,
+     "id": "IFIRHO7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14364": {
+   "alt": "270",
+   "lat": 53.8069,
+   "lon": -7.71464,
+   "name": "Corn Hill",
+   "stations": []
+  },
+  "pge:14365": {
+   "alt": "499",
+   "lat": 54.0794,
+   "lon": -6.32086,
+   "name": "Black Mt",
+   "stations": [
+    {
+     "distance_m": 4103,
+     "id": "IRAVEN209",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4185,
+     "id": "IDRUMM29",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4265,
+     "id": "IRAVEN118",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4938,
+     "id": "IRAVEN131",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14366": {
+   "alt": "544",
+   "lat": 54.0429,
+   "lon": -6.21547,
+   "name": "Carlingford Mt.",
+   "stations": [
+    {
+     "distance_m": 1581,
+     "id": "IRATHC23",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2294,
+     "id": "ICARLI145",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2953,
+     "id": "ICARLI144",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4879,
+     "id": "ICARLI106",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14367": {
+   "alt": "0",
+   "lat": 53.6521,
+   "lon": -6.21992,
+   "name": "Gormanstown Dunes",
+   "stations": [
+    {
+     "distance_m": 3791,
+     "id": "ISTAMU2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3878,
+     "id": "ISTAMU3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4399,
+     "id": "IJULIA66",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14368": {
+   "alt": "435",
+   "lat": 52.752,
+   "lon": -6.37088,
+   "name": "Annagh Hill",
+   "stations": []
+  },
+  "pge:14369": {
+   "alt": "84",
+   "lat": 52.7695,
+   "lon": -6.15093,
+   "name": "Arklow Rock",
+   "stations": [
+    {
+     "distance_m": 2349,
+     "id": "IARKLO1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2758,
+     "id": "IARKLO11",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4063,
+     "id": "IWICKLOW14",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14370": {
+   "alt": "533",
+   "lat": 53.054,
+   "lon": -6.58472,
+   "name": "Church Mt.",
+   "stations": [
+    {
+     "distance_m": 4047,
+     "id": "IDONAR1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14371": {
+   "alt": "581",
+   "lat": 52.7954,
+   "lon": -6.3233,
+   "name": "Croghan Mountain",
+   "stations": []
+  },
+  "pge:14372": {
+   "alt": "709",
+   "lat": 53.1303,
+   "lon": -6.24007,
+   "name": "Djouce Mtn.",
+   "stations": []
+  },
+  "pge:14373": {
+   "alt": "313",
+   "lat": 53.0556,
+   "lon": -6.11782,
+   "name": "Dunran Hill",
+   "stations": [
+    {
+     "distance_m": 2143,
+     "id": "INEWCA1410",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4020,
+     "id": "INEWCA1404",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4089,
+     "id": "INEWCA1352",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4361,
+     "id": "IKILLI18",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14374": {
+   "alt": "361",
+   "lat": 53.0831,
+   "lon": -6.15095,
+   "name": "Mt. Kennedy",
+   "stations": [
+    {
+     "distance_m": 2085,
+     "id": "INEWCA1410",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2325,
+     "id": "IALTID2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4205,
+     "id": "INEWCA1408",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14375": {
+   "alt": "458",
+   "lat": 53.1541,
+   "lon": -6.1494,
+   "name": "Sugar Loaf Mountain",
+   "stations": [
+    {
+     "distance_m": 1054,
+     "id": "IKILMA56",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2391,
+     "id": "IKILMA98",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3685,
+     "id": "IKILMA28",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3912,
+     "id": "IENNIS16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 3968,
+     "id": "IKILMA128",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4206,
+     "id": "IDELGA3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4223,
+     "id": "IDELGA1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4465,
+     "id": "IDELGA4",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4534,
+     "id": "IDELGA5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14376": {
+   "alt": "790",
+   "lat": 53.0532,
+   "lon": -6.38191,
+   "name": "Tonelagee",
+   "stations": []
+  },
+  "pge:14377": {
+   "alt": "9",
+   "lat": 53.118,
+   "lon": -9.2879,
+   "name": "Fanore",
+   "stations": []
+  },
+  "pge:14377-lz": {
+   "alt": "34",
+   "lat": 53.118,
+   "lon": -9.2895,
+   "name": "Fanore Landing",
+   "stations": []
+  },
+  "pge:14378": {
+   "alt": "233",
+   "lat": 53.1289,
+   "lon": -9.2063,
+   "name": "Gleninagh Mt.",
+   "stations": []
+  },
+  "pge:14378-lz": {
+   "alt": "24",
+   "lat": 53.1355,
+   "lon": -9.2118,
+   "name": "Gleninagh Mt. Landing",
+   "stations": []
+  },
+  "pge:14379": {
+   "alt": "496",
+   "lat": 52.8239,
+   "lon": -8.55183,
+   "name": "Slieve Bernagh",
+   "stations": []
+  },
+  "pge:14379-lz": {
+   "alt": "183",
+   "lat": 52.8118,
+   "lon": -8.5534,
+   "name": "Slieve Bernagh Landing",
+   "stations": []
+  },
+  "pge:14380": {
+   "alt": "339",
+   "lat": 53.0835,
+   "lon": -9.2685,
+   "name": "Slieve Elva",
+   "stations": []
+  },
+  "pge:14381": {
+   "alt": "13",
+   "lat": 51.5563,
+   "lon": -8.9653,
+   "name": "Castlefreke",
+   "stations": [
+    {
+     "distance_m": 3990,
+     "id": "IARDFI4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14381-lz": {
+   "alt": "0",
+   "lat": 51.5551,
+   "lon": -8.9638,
+   "name": "Castlefreke Landing",
+   "stations": [
+    {
+     "distance_m": 3932,
+     "id": "IARDFI4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14382": {
+   "alt": "256",
+   "lat": 51.7247,
+   "lon": -9.75836,
+   "name": "Healy Pass",
+   "stations": [
+    {
+     "distance_m": 4735,
+     "id": "IGLANM18",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4748,
+     "id": "IGLANM16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14383": {
+   "alt": "260",
+   "lat": 51.676,
+   "lon": -9.76515,
+   "name": "Hungry Hill",
+   "stations": []
+  },
+  "pge:14384": {
+   "alt": "47",
+   "lat": 51.5981,
+   "lon": -8.86156,
+   "name": "Inchadoney",
+   "stations": [
+    {
+     "distance_m": 933,
+     "id": "ICLONAKI5",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2479,
+     "id": "ITEMPL63",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4845,
+     "id": "IARDFI4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14385": {
+   "alt": "455",
+   "lat": 51.6417,
+   "lon": -10.0007,
+   "name": "Knockgour / Allihies",
+   "stations": []
+  },
+  "pge:14386": {
+   "alt": "214",
+   "lat": 51.6996,
+   "lon": -9.69374,
+   "name": "Mass Mt.",
+   "stations": []
+  },
+  "pge:14387": {
+   "alt": "640",
+   "lat": 51.983,
+   "lon": -9.14256,
+   "name": "Mullaghanish",
+   "stations": [
+    {
+     "distance_m": 3841,
+     "id": "ICAHER16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14388": {
+   "alt": "322",
+   "lat": 51.5989,
+   "lon": -9.69576,
+   "name": "Seefin - Bantry Bay",
+   "stations": [
+    {
+     "distance_m": 1881,
+     "id": "ISEEFI1",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:14389": {
+   "alt": "381",
+   "lat": 51.8012,
+   "lon": -10.321,
+   "name": "Bolus Head",
+   "stations": []
+  },
+  "pge:14390": {
+   "alt": "317",
+   "lat": 51.8184,
+   "lon": -9.5908,
+   "name": "Castle (Castlegoat) Rock",
+   "stations": []
+  },
+  "pge:14390-lz": {
+   "alt": "91",
+   "lat": 51.8216,
+   "lon": -9.5966,
+   "name": "Castle (Castlegoat) Rock Landing",
+   "stations": []
+  },
+  "pge:14391": {
+   "alt": "378",
+   "lat": 52.1495,
+   "lon": -10.4311,
+   "name": "Cruach Marthain",
+   "stations": [
+    {
+     "distance_m": 1117,
+     "id": "IDUNUR1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1748,
+     "id": "IDUNUR2",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:14392": {
+   "alt": "503",
+   "lat": 52.1172,
+   "lon": -10.4308,
+   "name": "Eagle Mountain",
+   "stations": [
+    {
+     "distance_m": 2310,
+     "id": "IDUNQU5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4420,
+     "id": "IDUNUR1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4677,
+     "id": "IDUNUR2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14393": {
+   "alt": "680",
+   "lat": 51.9927,
+   "lon": -10.1751,
+   "name": "Knocknadobar",
+   "stations": []
+  },
+  "pge:14394": {
+   "alt": "658",
+   "lat": 51.8936,
+   "lon": -9.93492,
+   "name": "Knocknagantee / Finnararagh",
+   "stations": []
+  },
+  "pge:14396": {
+   "alt": "365",
+   "lat": 51.8675,
+   "lon": -10.3331,
+   "name": "Portmagee",
+   "stations": [
+    {
+     "distance_m": 2150,
+     "id": "IPORTM127",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14397": {
+   "alt": "409",
+   "lat": 52.2125,
+   "lon": -9.71465,
+   "name": "Slieve Mish Mts.",
+   "stations": [
+    {
+     "distance_m": 4976,
+     "id": "IKILNA5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14398": {
+   "alt": "333",
+   "lat": 51.7846,
+   "lon": -9.58679,
+   "name": "Turner's Rock - Esk Mt.",
+   "stations": []
+  },
+  "pge:14399": {
+   "alt": "479",
+   "lat": 52.3469,
+   "lon": -8.25679,
+   "name": "Galty Mountains",
+   "stations": []
+  },
+  "pge:14400": {
+   "alt": "517",
+   "lat": 52.3136,
+   "lon": -8.522,
+   "name": "Seefin - Ballyhoura Mts.",
+   "stations": []
+  },
+  "pge:14401": {
+   "alt": "440",
+   "lat": 52.3779,
+   "lon": -8.40382,
+   "name": "Slievereagh",
+   "stations": []
+  },
+  "pge:14402": {
+   "alt": "436",
+   "lat": 52.8467,
+   "lon": -8.39407,
+   "name": "Arra",
+   "stations": [
+    {
+     "distance_m": 4087,
+     "id": "IBALLI26",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14402-lz": {
+   "alt": "242",
+   "lat": 52.8402,
+   "lon": -8.3986,
+   "name": "Arra Landing",
+   "stations": [
+    {
+     "distance_m": 3347,
+     "id": "IBALLI26",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14403": {
+   "alt": "243",
+   "lat": 52.4342,
+   "lon": -8.17643,
+   "name": "Carrigeenina (Slievenamuck)",
+   "stations": [
+    {
+     "distance_m": 2028,
+     "id": "ICLONB12",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4495,
+     "id": "ITIPPE5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14404": {
+   "alt": "467",
+   "lat": 52.8207,
+   "lon": -7.91397,
+   "name": "Devil's Bit Mountain",
+   "stations": []
+  },
+  "pge:14405": {
+   "alt": "676",
+   "lat": 52.7512,
+   "lon": -8.26064,
+   "name": "Keeper Hill / Slievekimalta",
+   "stations": [
+    {
+     "distance_m": 2059,
+     "id": "ILACKA3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14406": {
+   "alt": "713",
+   "lat": 52.4272,
+   "lon": -7.56192,
+   "name": "Slievenamon",
+   "stations": []
+  },
+  "pge:14407": {
+   "alt": "179",
+   "lat": 54.1197,
+   "lon": -6.30853,
+   "name": "Fathom Wood",
+   "stations": [
+    {
+     "distance_m": 4405,
+     "id": "INEWRY60",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4841,
+     "id": "IDRUMM29",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4947,
+     "id": "INEWRY40",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14408": {
+   "alt": "562",
+   "lat": 54.1223,
+   "lon": -6.43232,
+   "name": "Slieve Gullion",
+   "stations": []
+  },
+  "pge:14409": {
+   "alt": "378",
+   "lat": 54.72,
+   "lon": -8.07914,
+   "name": "Banagher Hill",
+   "stations": []
+  },
+  "pge:14410": {
+   "alt": "303",
+   "lat": 55.1374,
+   "lon": -8.26028,
+   "name": "Bloody Foreland",
+   "stations": []
+  },
+  "pge:14411": {
+   "alt": "251",
+   "lat": 54.6207,
+   "lon": -8.58206,
+   "name": "Croaghmuckros",
+   "stations": []
+  },
+  "pge:14412": {
+   "alt": "423",
+   "lat": 54.6453,
+   "lon": -8.51271,
+   "name": "Crownarad",
+   "stations": [
+    {
+     "distance_m": 4751,
+     "id": "IKILLY3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14413": {
+   "alt": "700",
+   "lat": 55.0343,
+   "lon": -8.1126,
+   "name": "Errigal Mt.",
+   "stations": []
+  },
+  "pge:14414": {
+   "alt": "382",
+   "lat": 54.7461,
+   "lon": -8.46274,
+   "name": "Glengesh Hill",
+   "stations": [
+    {
+     "distance_m": 2677,
+     "id": "IINISH4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14415": {
+   "alt": "50",
+   "lat": 55.0613,
+   "lon": -7.91549,
+   "name": "Kingarrow Mtn",
+   "stations": []
+  },
+  "pge:14416": {
+   "alt": "340",
+   "lat": 55.1658,
+   "lon": -7.61244,
+   "name": "Knockalla Mountain",
+   "stations": [
+    {
+     "distance_m": 2617,
+     "id": "IROSNA6",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4788,
+     "id": "IKNOCK6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14417": {
+   "alt": "236",
+   "lat": 54.7362,
+   "lon": -8.02329,
+   "name": "Lough Aderry",
+   "stations": []
+  },
+  "pge:14418": {
+   "alt": "393",
+   "lat": 55.2372,
+   "lon": -7.49071,
+   "name": "Mamore - Urris Hills",
+   "stations": []
+  },
+  "pge:14419": {
+   "alt": "272",
+   "lat": 55.1023,
+   "lon": -7.44543,
+   "name": "Mouldy Hill",
+   "stations": [
+    {
+     "distance_m": 2345,
+     "id": "IBUNCR5",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2565,
+     "id": "IBUNCR2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4703,
+     "id": "IINCHI1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14420": {
+   "alt": "90",
+   "lat": 55.1035,
+   "lon": -7.9389,
+   "name": "Muckish Mt.",
+   "stations": []
+  },
+  "pge:14421": {
+   "alt": "309",
+   "lat": 54.732,
+   "lon": -8.39117,
+   "name": "Mulmosog Mountain",
+   "stations": []
+  },
+  "pge:14422": {
+   "alt": "331",
+   "lat": 55.0918,
+   "lon": -7.32654,
+   "name": "Rocky Hill",
+   "stations": []
+  },
+  "pge:14423": {
+   "alt": "411",
+   "lat": 54.8601,
+   "lon": -8.10277,
+   "name": "Scraigs",
+   "stations": []
+  },
+  "pge:14424": {
+   "alt": "459",
+   "lat": 54.7617,
+   "lon": -8.5934,
+   "name": "Slievetooey",
+   "stations": []
+  },
+  "pge:14435": {
+   "alt": "484",
+   "lat": 52.0231,
+   "lon": -8.9553,
+   "name": "Mushera (N)",
+   "stations": []
+  },
+  "pge:14435-lz": {
+   "alt": "427",
+   "lat": 52.0244,
+   "lon": -8.9461,
+   "name": "Mushera (N) Landing",
+   "stations": []
+  },
+  "pge:14662": {
+   "alt": "315",
+   "lat": 52.6578,
+   "lon": -6.77283,
+   "name": "West Carpark take off  Mt. Leinster",
+   "stations": []
+  },
+  "pge:14857": {
+   "alt": "207",
+   "lat": 54.817,
+   "lon": -8.3189,
+   "name": "Loughcrillan RTE Transmitter",
+   "stations": [
+    {
+     "distance_m": 4170,
+     "id": "IGLENT17",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14857-lz": {
+   "alt": "64",
+   "lat": 54.8117,
+   "lon": -8.3309,
+   "name": "Loughcrillan RTE Transmitter Landing",
+   "stations": [
+    {
+     "distance_m": 4979,
+     "id": "IGLENT17",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14899": {
+   "alt": "277",
+   "lat": 53.7053,
+   "lon": -9.74153,
+   "name": "Lachta",
+   "stations": []
+  },
+  "pge:15449": {
+   "alt": "111",
+   "lat": 53.5006,
+   "lon": -10.0962,
+   "name": "Sky Road",
+   "stations": [
+    {
+     "distance_m": 4764,
+     "id": "IGALWAYC2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15449-lz": {
+   "alt": "111",
+   "lat": 53.5006,
+   "lon": -10.0962,
+   "name": "Sky Road Landing",
+   "stations": [
+    {
+     "distance_m": 4764,
+     "id": "IGALWAYC2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15459": {
+   "alt": "216",
+   "lat": 53.1128,
+   "lon": -9.27447,
+   "name": "Ballyelly",
+   "stations": []
+  },
+  "pge:15459-lz": {
+   "alt": "13",
+   "lat": 53.1181,
+   "lon": -9.2858,
+   "name": "Ballyelly Landing",
+   "stations": []
+  },
+  "pge:15606": {
+   "alt": "1",
+   "lat": 53.2503,
+   "lon": -9.1224,
+   "name": "Silver Strand",
+   "stations": [
+    {
+     "distance_m": 3513,
+     "id": "IGALWA15",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15606-lz": {
+   "alt": "2",
+   "lat": 53.2518,
+   "lon": -9.1265,
+   "name": "Silver Strand Landing",
+   "stations": [
+    {
+     "distance_m": 3712,
+     "id": "IGALWA15",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15637": {
+   "alt": "210",
+   "lat": 53.1402,
+   "lon": -9.0478,
+   "name": "Abbey Hill",
+   "stations": []
+  },
+  "pge:15637-lz": {
+   "alt": "56",
+   "lat": 53.1426,
+   "lon": -9.0563,
+   "name": "Abbey Hill Landing",
+   "stations": []
+  },
+  "pge:15939": {
+   "alt": "81",
+   "lat": 52.145,
+   "lon": -9.99,
+   "name": "Inch Beach - This site is currently CLOSED to all Flying",
+   "stations": []
+  },
+  "pge:15939-lz": {
+   "alt": "64",
+   "lat": 52.142,
+   "lon": -9.984,
+   "name": "Inch Beach - This site is currently CLOSED to all Flying Landing",
+   "stations": []
+  },
+  "pge:15941": {
+   "alt": "395",
+   "lat": 52.19,
+   "lon": -9.988,
+   "name": "Knocknakilton",
+   "stations": []
+  },
+  "pge:15941-lz": {
+   "alt": "190",
+   "lat": 52.1825,
+   "lon": -9.991,
+   "name": "Knocknakilton Landing",
+   "stations": []
+  },
+  "pge:15942": {
+   "alt": "267",
+   "lat": 51.772,
+   "lon": -9.582,
+   "name": "Glengarriff",
+   "stations": [
+    {
+     "distance_m": 4440,
+     "id": "IGLENG16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15942-lz": {
+   "alt": "234",
+   "lat": 51.77,
+   "lon": -9.575,
+   "name": "Glengarriff Landing",
+   "stations": [
+    {
+     "distance_m": 3909,
+     "id": "IGLENG16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15943": {
+   "alt": "454",
+   "lat": 52.0275,
+   "lon": -9.125,
+   "name": "Gneeves (E)",
+   "stations": [
+    {
+     "distance_m": 3193,
+     "id": "ICAHER16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15943-lz": {
+   "alt": "333",
+   "lat": 52.02,
+   "lon": -9.112,
+   "name": "Gneeves (E) Landing",
+   "stations": [
+    {
+     "distance_m": 3778,
+     "id": "ICAHER16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15944": {
+   "alt": "341",
+   "lat": 52.0078,
+   "lon": -9.015,
+   "name": "Knocknakilla    -   NW-N",
+   "stations": []
+  },
+  "pge:15944-lz": {
+   "alt": "314",
+   "lat": 52.007,
+   "lon": -9.025,
+   "name": "Knocknakilla    -   NW-N Landing",
+   "stations": []
+  },
+  "pge:15956": {
+   "alt": "463",
+   "lat": 53.7635,
+   "lon": -9.6356,
+   "name": "Croagh Patrick East Site",
+   "stations": [
+    {
+     "distance_m": 4206,
+     "id": "IKILSA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15956-lz": {
+   "alt": "15",
+   "lat": 53.7804,
+   "lon": -9.6404,
+   "name": "Croagh Patrick East Site Landing",
+   "stations": [
+    {
+     "distance_m": 3340,
+     "id": "IKILSA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15957": {
+   "alt": "546",
+   "lat": 53.7577,
+   "lon": -9.6868,
+   "name": "Ben Goram",
+   "stations": [
+    {
+     "distance_m": 2751,
+     "id": "IKILSA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15957-lz": {
+   "alt": "102",
+   "lat": 53.7527,
+   "lon": -9.7074,
+   "name": "Ben Goram Landing",
+   "stations": [
+    {
+     "distance_m": 3462,
+     "id": "IKILSA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:15979": {
+   "alt": "424",
+   "lat": 52.7771,
+   "lon": -8.2524,
+   "name": "Silvermine Mts.",
+   "stations": [
+    {
+     "distance_m": 1692,
+     "id": "ILACKA3",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:15979-lz": {
+   "alt": "116",
+   "lat": 52.7918,
+   "lon": -8.2602,
+   "name": "Silvermine Mts. Landing",
+   "stations": [
+    {
+     "distance_m": 3381,
+     "id": "ILACKA3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16038": {
+   "alt": "173",
+   "lat": 53.1081,
+   "lon": -9.014,
+   "name": "Slivecarran",
+   "stations": []
+  },
+  "pge:16038-lz": {
+   "alt": "34",
+   "lat": 53.1135,
+   "lon": -9.0016,
+   "name": "Slivecarran Landing",
+   "stations": []
+  },
+  "pge:16042": {
+   "alt": "200",
+   "lat": 53.1273,
+   "lon": -9.0241,
+   "name": "Slievecarran North",
+   "stations": []
+  },
+  "pge:16042-lz": {
+   "alt": "23",
+   "lat": 53.1393,
+   "lon": -9.0208,
+   "name": "Slievecarran North Landing",
+   "stations": []
+  },
+  "pge:16062": {
+   "alt": "474",
+   "lat": 53.7624,
+   "lon": -9.635,
+   "name": "Croagh Patrick South take-off",
+   "stations": [
+    {
+     "distance_m": 4302,
+     "id": "IKILSA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16062-lz": {
+   "alt": "244",
+   "lat": 53.7535,
+   "lon": -9.6403,
+   "name": "Croagh Patrick South take-off Landing",
+   "stations": [
+    {
+     "distance_m": 4628,
+     "id": "IKILSA1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:16136": {
+   "alt": "250",
+   "lat": 53.1334,
+   "lon": -9.2221,
+   "name": "Gleninagh Mt. lower launch",
+   "stations": []
+  },
+  "pge:16136-lz": {
+   "alt": "24",
+   "lat": 53.136,
+   "lon": -9.2115,
+   "name": "Gleninagh Mt. lower launch Landing",
+   "stations": []
+  },
+  "pge:16307": {
+   "alt": "449",
+   "lat": 52.9145,
+   "lon": -6.34027,
+   "name": "Croaghanmoira",
+   "stations": []
+  },
+  "pge:16315": {
+   "alt": "408",
+   "lat": 54.1887,
+   "lon": -6.06708,
+   "name": "Spelga",
+   "stations": []
+  },
+  "pge:16490": {
+   "alt": "482",
+   "lat": 54.1185,
+   "lon": -7.92432,
+   "name": "Iron Mount",
+   "stations": []
+  },
+  "pge:16491": {
+   "alt": "351",
+   "lat": 52.8238,
+   "lon": -6.45197,
+   "name": "Ballinglen",
+   "stations": []
+  },
+  "pge:16561": {
+   "alt": "4",
+   "lat": 53.857,
+   "lon": -6.24422,
+   "name": "Dunany",
+   "stations": []
+  },
+  "pge:16601": {
+   "alt": "442",
+   "lat": 52.5472,
+   "lon": -6.81693,
+   "name": "Blackstair Mountains",
+   "stations": []
+  },
+  "pge:16697": {
+   "alt": "352",
+   "lat": 53.4729,
+   "lon": -9.6186,
+   "name": "Shannakeela Mt.",
+   "stations": []
+  },
+  "pge:16697-lz": {
+   "alt": "100",
+   "lat": 53.4621,
+   "lon": -9.6244,
+   "name": "Shannakeela Mt. Landing",
+   "stations": []
+  },
+  "pge:16698": {
+   "alt": "382",
+   "lat": 53.4742,
+   "lon": -9.6067,
+   "name": "Redeemed Siner",
+   "stations": []
+  },
+  "pge:16698-lz": {
+   "alt": "97",
+   "lat": 53.4628,
+   "lon": -9.6226,
+   "name": "Redeemed Siner Landing",
+   "stations": []
+  },
+  "pge:16893": {
+   "alt": "402",
+   "lat": 51.9096,
+   "lon": -9.8458,
+   "name": "Faher Mountain",
+   "stations": []
+  },
+  "pge:17021": {
+   "alt": "252",
+   "lat": 53.6546,
+   "lon": -9.5519,
+   "name": "Ben Wee",
+   "stations": []
+  },
+  "pge:17021-lz": {
+   "alt": "37",
+   "lat": 53.6696,
+   "lon": -9.5506,
+   "name": "Ben Wee Landing",
+   "stations": []
+  },
+  "pge:17089": {
+   "alt": "233",
+   "lat": 53.129,
+   "lon": -9.2064,
+   "name": "Gleninagh North",
+   "stations": []
+  },
+  "pge:17089-lz": {
+   "alt": "24",
+   "lat": 53.1355,
+   "lon": -9.2116,
+   "name": "Gleninagh North Landing",
+   "stations": []
+  },
+  "pge:17136": {
+   "alt": "354",
+   "lat": 52.0152,
+   "lon": -9.7813,
+   "name": "Breanlee (Hydro Road)",
+   "stations": []
+  },
+  "pge:17136-lz": {
+   "alt": "250",
+   "lat": 52.0211,
+   "lon": -9.7832,
+   "name": "Breanlee (Hydro Road) Landing",
+   "stations": []
+  },
+  "pge:17137": {
+   "alt": "310",
+   "lat": 52.0384,
+   "lon": -9.6478,
+   "name": "Gap of Dunloe",
+   "stations": []
+  },
+  "pge:17137-lz": {
+   "alt": "34",
+   "lat": 52.0537,
+   "lon": -9.6353,
+   "name": "Gap of Dunloe Landing",
+   "stations": []
+  },
+  "pge:17138": {
+   "alt": "355",
+   "lat": 51.8436,
+   "lon": -9.3249,
+   "name": "Gougane Barra",
+   "stations": [
+    {
+     "distance_m": 3931,
+     "id": "ICORKCOR18",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17138-lz": {
+   "alt": "166",
+   "lat": 51.8383,
+   "lon": -9.3214,
+   "name": "Gougane Barra Landing",
+   "stations": [
+    {
+     "distance_m": 3970,
+     "id": "ICORKCOR18",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17141": {
+   "alt": "114",
+   "lat": 51.7714,
+   "lon": -10.5394,
+   "name": "Skellig Michael",
+   "stations": []
+  },
+  "pge:17141-lz": {
+   "alt": "114",
+   "lat": 51.7714,
+   "lon": -10.5394,
+   "name": "Skellig Michael Landing",
+   "stations": []
+  },
+  "pge:17142": {
+   "alt": "286",
+   "lat": 51.8439,
+   "lon": -9.428,
+   "name": "Parkana",
+   "stations": []
+  },
+  "pge:17142-lz": {
+   "alt": "288",
+   "lat": 51.8428,
+   "lon": -9.4292,
+   "name": "Parkana Landing",
+   "stations": []
+  },
+  "pge:17279": {
+   "alt": "1",
+   "lat": 53.9778,
+   "lon": -6.16952,
+   "name": "The Grasshoppers",
+   "stations": [
+    {
+     "distance_m": 4852,
+     "id": "IJENKI5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17404": {
+   "alt": "372",
+   "lat": 51.9915,
+   "lon": -9.6355,
+   "name": "Madman's Seat",
+   "stations": []
+  },
+  "pge:17404-lz": {
+   "alt": "241",
+   "lat": 51.9937,
+   "lon": -9.6431,
+   "name": "Madman's Seat Landing",
+   "stations": []
+  },
+  "pge:17407": {
+   "alt": "187",
+   "lat": 52.0268,
+   "lon": -9.572,
+   "name": "Minister's Fall (Tomies Wood)",
+   "stations": []
+  },
+  "pge:17407-lz": {
+   "alt": "34",
+   "lat": 52.0529,
+   "lon": -9.6109,
+   "name": "Minister's Fall (Tomies Wood) Landing",
+   "stations": []
+  },
+  "pge:17408": {
+   "alt": "156",
+   "lat": 52.4052,
+   "lon": -9.8928,
+   "name": "Triskbeg (Kerry Head)",
+   "stations": []
+  },
+  "pge:17408-lz": {
+   "alt": "167",
+   "lat": 52.4065,
+   "lon": -9.8933,
+   "name": "Triskbeg (Kerry Head) Landing",
+   "stations": []
+  },
+  "pge:17409": {
+   "alt": "171",
+   "lat": 52.416,
+   "lon": -9.8608,
+   "name": "Maulin Mtn (Kerry Head",
+   "stations": []
+  },
+  "pge:17409-lz": {
+   "alt": "59",
+   "lat": 52.4221,
+   "lon": -9.8427,
+   "name": "Maulin Mtn (Kerry Head Landing",
+   "stations": []
+  },
+  "pge:17410": {
+   "alt": "67",
+   "lat": 52.4122,
+   "lon": -9.9429,
+   "name": "Kerry Head (West)",
+   "stations": []
+  },
+  "pge:17410-lz": {
+   "alt": "81",
+   "lat": 52.4129,
+   "lon": -9.9406,
+   "name": "Kerry Head (West) Landing",
+   "stations": []
+  },
+  "pge:17411": {
+   "alt": "56",
+   "lat": 52.43,
+   "lon": -9.9139,
+   "name": "Kerry Head (NW-N)",
+   "stations": []
+  },
+  "pge:17411-lz": {
+   "alt": "66",
+   "lat": 52.4293,
+   "lon": -9.9128,
+   "name": "Kerry Head (NW-N) Landing",
+   "stations": []
+  },
+  "pge:17412": {
+   "alt": "55",
+   "lat": 52.4279,
+   "lon": -9.8714,
+   "name": "Kerry Head (Northeast)",
+   "stations": []
+  },
+  "pge:17412-lz": {
+   "alt": "58",
+   "lat": 52.4275,
+   "lon": -9.8724,
+   "name": "Kerry Head (Northeast) Landing",
+   "stations": []
+  },
+  "pge:17413": {
+   "alt": "11",
+   "lat": 52.3926,
+   "lon": -9.8545,
+   "name": "Ballyheigue",
+   "stations": []
+  },
+  "pge:17413-lz": {
+   "alt": "18",
+   "lat": 52.3926,
+   "lon": -9.8701,
+   "name": "Ballyheigue Landing",
+   "stations": []
+  },
+  "pge:17430": {
+   "alt": "436",
+   "lat": 51.8958,
+   "lon": -9.271,
+   "name": "Mweelin N-E",
+   "stations": [
+    {
+     "distance_m": 4388,
+     "id": "ICORKCOR18",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17430-lz": {
+   "alt": "252",
+   "lat": 51.9006,
+   "lon": -9.2654,
+   "name": "Mweelin N-E Landing",
+   "stations": [
+    {
+     "distance_m": 4939,
+     "id": "ICORKCOR18",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17431": {
+   "alt": "350",
+   "lat": 51.8985,
+   "lon": -9.3189,
+   "name": "Sillaherdane",
+   "stations": []
+  },
+  "pge:17431-lz": {
+   "alt": "185",
+   "lat": 51.9069,
+   "lon": -9.3255,
+   "name": "Sillaherdane Landing",
+   "stations": []
+  },
+  "pge:17432": {
+   "alt": "590",
+   "lat": 51.8247,
+   "lon": -9.4251,
+   "name": "Knockboy (Caoinkeen)",
+   "stations": []
+  },
+  "pge:17432-lz": {
+   "alt": "250",
+   "lat": 51.8367,
+   "lon": -9.4207,
+   "name": "Knockboy (Caoinkeen) Landing",
+   "stations": []
+  },
+  "pge:17433": {
+   "alt": "346",
+   "lat": 51.8354,
+   "lon": -9.383,
+   "name": "Priest's Leap",
+   "stations": []
+  },
+  "pge:17433-lz": {
+   "alt": "131",
+   "lat": 51.8222,
+   "lon": -9.3798,
+   "name": "Priest's Leap Landing",
+   "stations": []
+  },
+  "pge:17434": {
+   "alt": "145",
+   "lat": 51.9018,
+   "lon": -8.8837,
+   "name": "Caum",
+   "stations": []
+  },
+  "pge:17434-lz": {
+   "alt": "69",
+   "lat": 51.8986,
+   "lon": -8.8884,
+   "name": "Caum Landing",
+   "stations": []
+  },
+  "pge:17435": {
+   "alt": "500",
+   "lat": 52.034,
+   "lon": -9.1446,
+   "name": "Stookeen",
+   "stations": [
+    {
+     "distance_m": 2653,
+     "id": "ICAHER16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17435-lz": {
+   "alt": "215",
+   "lat": 52.0478,
+   "lon": -9.1487,
+   "name": "Stookeen Landing",
+   "stations": [
+    {
+     "distance_m": 3920,
+     "id": "ICAHER16",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4369,
+     "id": "ICOOML1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17436": {
+   "alt": "308",
+   "lat": 52.0413,
+   "lon": -9.1126,
+   "name": "Top of Bealach (Millstreet)",
+   "stations": [
+    {
+     "distance_m": 3802,
+     "id": "ICOOML1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4086,
+     "id": "IDRISH1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4753,
+     "id": "ICAHER16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17436-lz": {
+   "alt": "170",
+   "lat": 52.0483,
+   "lon": -9.1182,
+   "name": "Top of Bealach (Millstreet) Landing",
+   "stations": [
+    {
+     "distance_m": 3150,
+     "id": "ICOOML1",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4070,
+     "id": "IDRISH1",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17437": {
+   "alt": "357",
+   "lat": 52.0324,
+   "lon": -9.3167,
+   "name": "Rossacroo",
+   "stations": []
+  },
+  "pge:17437-lz": {
+   "alt": "133",
+   "lat": 52.0417,
+   "lon": -9.3146,
+   "name": "Rossacroo Landing",
+   "stations": []
+  },
+  "pge:17438": {
+   "alt": "682",
+   "lat": 52.0154,
+   "lon": -9.275,
+   "name": "The Paps",
+   "stations": []
+  },
+  "pge:17438-lz": {
+   "alt": "247",
+   "lat": 52.0307,
+   "lon": -9.2501,
+   "name": "The Paps Landing",
+   "stations": []
+  },
+  "pge:17439": {
+   "alt": "551",
+   "lat": 52.0033,
+   "lon": -9.2731,
+   "name": "The Paps (Southwest site)",
+   "stations": []
+  },
+  "pge:17439-lz": {
+   "alt": "224",
+   "lat": 51.9958,
+   "lon": -9.2656,
+   "name": "The Paps (Southwest site) Landing",
+   "stations": []
+  },
+  "pge:17440": {
+   "alt": "576",
+   "lat": 52.0135,
+   "lon": -9.2323,
+   "name": "Knocknabro",
+   "stations": [
+    {
+     "distance_m": 4510,
+     "id": "ICAHER16",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17440-lz": {
+   "alt": "264",
+   "lat": 52.033,
+   "lon": -9.2587,
+   "name": "Knocknabro Landing",
+   "stations": []
+  },
+  "pge:17441": {
+   "alt": "562",
+   "lat": 52.011,
+   "lon": -9.1847,
+   "name": "Knocknagowan",
+   "stations": [
+    {
+     "distance_m": 1303,
+     "id": "ICAHER16",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:17441-lz": {
+   "alt": "326",
+   "lat": 51.9998,
+   "lon": -9.1748,
+   "name": "Knocknagowan Landing",
+   "stations": [
+    {
+     "distance_m": 1708,
+     "id": "ICAHER16",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:17442": {
+   "alt": "324",
+   "lat": 51.9891,
+   "lon": -9.3135,
+   "name": "Killeen",
+   "stations": []
+  },
+  "pge:17442-lz": {
+   "alt": "81",
+   "lat": 51.9822,
+   "lon": -9.3226,
+   "name": "Killeen Landing",
+   "stations": []
+  },
+  "pge:17443": {
+   "alt": "400",
+   "lat": 51.9967,
+   "lon": -9.3145,
+   "name": "Coolcurtoga",
+   "stations": []
+  },
+  "pge:17443-lz": {
+   "alt": "68",
+   "lat": 51.9972,
+   "lon": -9.3357,
+   "name": "Coolcurtoga Landing",
+   "stations": []
+  },
+  "pge:17444": {
+   "alt": "627",
+   "lat": 51.9911,
+   "lon": -9.3829,
+   "name": "Crohane",
+   "stations": []
+  },
+  "pge:17444-lz": {
+   "alt": "176",
+   "lat": 52.0098,
+   "lon": -9.395,
+   "name": "Crohane Landing",
+   "stations": []
+  },
+  "pge:17445": {
+   "alt": "516",
+   "lat": 51.9982,
+   "lon": -9.5215,
+   "name": "Torc",
+   "stations": []
+  },
+  "pge:17445-lz": {
+   "alt": "26",
+   "lat": 52.0072,
+   "lon": -9.5083,
+   "name": "Torc Landing",
+   "stations": []
+  },
+  "pge:17446": {
+   "alt": "8",
+   "lat": 52.0642,
+   "lon": -9.9735,
+   "name": "Rosbeigh Dunes",
+   "stations": [
+    {
+     "distance_m": 2721,
+     "id": "IGLANB7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17446-lz": {
+   "alt": "0",
+   "lat": 52.064,
+   "lon": -9.9752,
+   "name": "Rosbeigh Dunes Landing",
+   "stations": [
+    {
+     "distance_m": 2652,
+     "id": "IGLANB7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17447": {
+   "alt": "315",
+   "lat": 51.9356,
+   "lon": -10.2173,
+   "name": "Bentee",
+   "stations": []
+  },
+  "pge:17447-lz": {
+   "alt": "17",
+   "lat": 51.9471,
+   "lon": -10.2014,
+   "name": "Bentee Landing",
+   "stations": []
+  },
+  "pge:17448": {
+   "alt": "430",
+   "lat": 51.904,
+   "lon": -10.1747,
+   "name": "Aghatubride",
+   "stations": []
+  },
+  "pge:17448-lz": {
+   "alt": "70",
+   "lat": 51.8899,
+   "lon": -10.1974,
+   "name": "Aghatubride Landing",
+   "stations": []
+  },
+  "pge:17449": {
+   "alt": "362",
+   "lat": 51.9228,
+   "lon": -10.1153,
+   "name": "Knockavahaun",
+   "stations": []
+  },
+  "pge:17449-lz": {
+   "alt": "217",
+   "lat": 51.9418,
+   "lon": -10.1165,
+   "name": "Knockavahaun Landing",
+   "stations": []
+  },
+  "pge:17450": {
+   "alt": "227",
+   "lat": 51.9562,
+   "lon": -10.1366,
+   "name": "Coomduff",
+   "stations": []
+  },
+  "pge:17450-lz": {
+   "alt": "69",
+   "lat": 51.9553,
+   "lon": -10.1538,
+   "name": "Coomduff Landing",
+   "stations": []
+  },
+  "pge:17451": {
+   "alt": "366",
+   "lat": 51.868,
+   "lon": -10.3326,
+   "name": "Kilkeaveragh",
+   "stations": [
+    {
+     "distance_m": 2087,
+     "id": "IPORTM127",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17451-lz": {
+   "alt": "356",
+   "lat": 51.8664,
+   "lon": -10.3354,
+   "name": "Kilkeaveragh Landing",
+   "stations": [
+    {
+     "distance_m": 2348,
+     "id": "IPORTM127",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17452": {
+   "alt": "292",
+   "lat": 51.8569,
+   "lon": -10.3806,
+   "name": "Coonanaspig",
+   "stations": []
+  },
+  "pge:17452-lz": {
+   "alt": "310",
+   "lat": 51.8558,
+   "lon": -10.3786,
+   "name": "Coonanaspig Landing",
+   "stations": []
+  },
+  "pge:17453": {
+   "alt": "93",
+   "lat": 51.8722,
+   "lon": -10.3868,
+   "name": "Foilnageragh",
+   "stations": []
+  },
+  "pge:17453-lz": {
+   "alt": "92",
+   "lat": 51.8719,
+   "lon": -10.3865,
+   "name": "Foilnageragh Landing",
+   "stations": []
+  },
+  "pge:17454": {
+   "alt": "405",
+   "lat": 52.1809,
+   "lon": -10.2063,
+   "name": "Connor Pass",
+   "stations": []
+  },
+  "pge:17454-lz": {
+   "alt": "101",
+   "lat": 52.2099,
+   "lon": -10.1646,
+   "name": "Connor Pass Landing",
+   "stations": [
+    {
+     "distance_m": 3663,
+     "id": "ICLOGH14",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17507": {
+   "alt": "776",
+   "lat": 53.6373,
+   "lon": -9.8316,
+   "name": "Mweelrea",
+   "stations": []
+  },
+  "pge:17507-lz": {
+   "alt": "41",
+   "lat": 53.6547,
+   "lon": -9.8693,
+   "name": "Mweelrea Landing",
+   "stations": []
+  },
+  "pge:17508": {
+   "alt": "761",
+   "lat": 53.6388,
+   "lon": -9.8282,
+   "name": "Mweelrea Mt. North",
+   "stations": []
+  },
+  "pge:17508-lz": {
+   "alt": "36",
+   "lat": 53.6542,
+   "lon": -9.8702,
+   "name": "Mweelrea Mt. North Landing",
+   "stations": []
+  },
+  "pge:17516": {
+   "alt": "541",
+   "lat": 53.1729,
+   "lon": -6.3,
+   "name": "Lough Bray Upper",
+   "stations": []
+  },
+  "pge:17516-lz": {
+   "alt": "436",
+   "lat": 53.176,
+   "lon": -6.29328,
+   "name": "Lough Bray Upper Landing",
+   "stations": []
+  },
+  "pge:17688": {
+   "alt": "646",
+   "lat": 52.2479,
+   "lon": -10.2607,
+   "name": "Brandon Mtn",
+   "stations": []
+  },
+  "pge:17688-lz": {
+   "alt": "61",
+   "lat": 52.2409,
+   "lon": -10.3004,
+   "name": "Brandon Mtn Landing",
+   "stations": []
+  },
+  "pge:17721": {
+   "alt": "601",
+   "lat": 52.1741,
+   "lon": -10.1752,
+   "name": "Croagh Sceirde",
+   "stations": []
+  },
+  "pge:17721-lz": {
+   "alt": "85",
+   "lat": 52.1449,
+   "lon": -10.1416,
+   "name": "Croagh Sceirde Landing",
+   "stations": []
+  },
+  "pge:17875": {
+   "alt": "184",
+   "lat": 53.5391,
+   "lon": -9.79007,
+   "name": "Hill",
+   "stations": [
+    {
+     "distance_m": 4237,
+     "id": "ICRUMP7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:17921": {
+   "alt": "290",
+   "lat": 52.8219,
+   "lon": -7.00737,
+   "name": "POISON 3",
+   "stations": []
+  },
+  "pge:17923": {
+   "alt": "461",
+   "lat": 53.0584,
+   "lon": -6.29873,
+   "name": "Drummin Double Dysza",
+   "stations": [
+    {
+     "distance_m": 1711,
+     "id": "IWICKLOW2",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 4316,
+     "id": "IGLEND27",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18040": {
+   "alt": "313",
+   "lat": 52.6537,
+   "lon": -6.70208,
+   "name": "MARIUS",
+   "stations": []
+  },
+  "pge:18109": {
+   "alt": "633",
+   "lat": 52.0153,
+   "lon": -9.7253,
+   "name": "The Hags' Teeth",
+   "stations": []
+  },
+  "pge:18109-lz": {
+   "alt": "179",
+   "lat": 52.0268,
+   "lon": -9.7105,
+   "name": "The Hags' Teeth Landing",
+   "stations": []
+  },
+  "pge:18110": {
+   "alt": "335",
+   "lat": 52.0321,
+   "lon": -9.9314,
+   "name": "The Windy Gap",
+   "stations": [
+    {
+     "distance_m": 3740,
+     "id": "IGLENBEI2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4234,
+     "id": "IGLANB7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18110-lz": {
+   "alt": "100",
+   "lat": 52.023,
+   "lon": -9.9064,
+   "name": "The Windy Gap Landing",
+   "stations": [
+    {
+     "distance_m": 2107,
+     "id": "IGLENBEI2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18389": {
+   "alt": "387",
+   "lat": 53.518,
+   "lon": -9.5356,
+   "name": "Mum",
+   "stations": []
+  },
+  "pge:18389-lz": {
+   "alt": "11",
+   "lat": 53.5129,
+   "lon": -9.5524,
+   "name": "Mum Landing",
+   "stations": []
+  },
+  "pge:18502": {
+   "alt": "408",
+   "lat": 52.2627,
+   "lon": -7.5094,
+   "name": "Comeragh N-NE",
+   "stations": []
+  },
+  "pge:18623": {
+   "alt": "270",
+   "lat": 54.4631,
+   "lon": -7.9287,
+   "name": "Lough Navar",
+   "stations": []
+  },
+  "pge:18623-lz": {
+   "alt": "61",
+   "lat": 54.468,
+   "lon": -7.9441,
+   "name": "Lough Navar Landing",
+   "stations": []
+  },
+  "pge:18710": {
+   "alt": "335",
+   "lat": 52.7823,
+   "lon": -6.55568,
+   "name": "Shillelagh",
+   "stations": []
+  },
+  "pge:18712": {
+   "alt": "289",
+   "lat": 52.3137,
+   "lon": -8.3097,
+   "name": "Galtymore  Anteny NW,N",
+   "stations": []
+  },
+  "pge:18722": {
+   "alt": "500",
+   "lat": 52.3731,
+   "lon": -8.16928,
+   "name": "Galtymore NE ,N",
+   "stations": []
+  },
+  "pge:18729": {
+   "alt": "485",
+   "lat": 52.223,
+   "lon": -7.55237,
+   "name": "Comeragh S, SE",
+   "stations": []
+  },
+  "pge:18731": {
+   "alt": "118",
+   "lat": 52.2378,
+   "lon": -10.1276,
+   "name": "Farrandalouge",
+   "stations": [
+    {
+     "distance_m": 3013,
+     "id": "ICLOGH14",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18732": {
+   "alt": "150",
+   "lat": 52.7217,
+   "lon": -7.02853,
+   "name": "Rafal's Marius ESE",
+   "stations": []
+  },
+  "pge:18807": {
+   "alt": "482",
+   "lat": 52.6394,
+   "lon": -6.8017,
+   "name": "Nine Stones",
+   "stations": [
+    {
+     "distance_m": 3717,
+     "id": "IRATHA5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18807-lz": {
+   "alt": "419",
+   "lat": 52.6381,
+   "lon": -6.7949,
+   "name": "Nine Stones Landing",
+   "stations": [
+    {
+     "distance_m": 4191,
+     "id": "IRATHA5",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18859": {
+   "alt": "42",
+   "lat": 51.598,
+   "lon": -8.7025,
+   "name": "BallyMac.@Seven Heads Bay",
+   "stations": [
+    {
+     "distance_m": 4418,
+     "id": "IABBEY4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18859-lz": {
+   "alt": "60",
+   "lat": 51.5978,
+   "lon": -8.7051,
+   "name": "BallyMac.@Seven Heads Bay Landing",
+   "stations": [
+    {
+     "distance_m": 4240,
+     "id": "IABBEY4",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18860": {
+   "alt": "99",
+   "lat": 51.6031,
+   "lon": -8.695,
+   "name": "Coolim Cliffs @ Seven HEads Bay",
+   "stations": []
+  },
+  "pge:18860-lz": {
+   "alt": "102",
+   "lat": 51.603,
+   "lon": -8.6962,
+   "name": "Coolim Cliffs @ Seven HEads Bay Landing",
+   "stations": []
+  },
+  "pge:19278": {
+   "alt": "95",
+   "lat": 53.0655,
+   "lon": -7.206,
+   "name": "The Heat",
+   "stations": [
+    {
+     "distance_m": 4498,
+     "id": "IPORTL143",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19278-lz": {
+   "alt": "99",
+   "lat": 53.0653,
+   "lon": -7.2073,
+   "name": "The Heat Landing",
+   "stations": [
+    {
+     "distance_m": 4412,
+     "id": "IPORTL143",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19302": {
+   "alt": "76",
+   "lat": 53.1142,
+   "lon": -7.2446,
+   "name": "Limetree",
+   "stations": [
+    {
+     "distance_m": 4957,
+     "id": "IHAMME78",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19302-lz": {
+   "alt": "77",
+   "lat": 53.1142,
+   "lon": -7.2442,
+   "name": "Limetree Landing",
+   "stations": [
+    {
+     "distance_m": 4956,
+     "id": "IHAMME78",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19394": {
+   "alt": "513",
+   "lat": 52.0196,
+   "lon": -9.5746,
+   "name": "Shehy Mtn",
+   "stations": []
+  },
+  "pge:19454": {
+   "alt": "409",
+   "lat": 54.4149,
+   "lon": -8.2435,
+   "name": "Arroo",
+   "stations": []
+  },
+  "pge:19454-lz": {
+   "alt": "252",
+   "lat": 54.4122,
+   "lon": -8.2185,
+   "name": "Arroo Landing",
+   "stations": []
+  },
+  "pge:19483": {
+   "alt": "645",
+   "lat": 53.9595,
+   "lon": -9.6843,
+   "name": "Corranabinnia",
+   "stations": []
+  },
+  "pge:19483-lz": {
+   "alt": "57",
+   "lat": 53.9175,
+   "lon": -9.6688,
+   "name": "Corranabinnia Landing",
+   "stations": []
+  },
+  "pge:19738": {
+   "alt": "370",
+   "lat": 53.6738,
+   "lon": -9.4101,
+   "name": "Ballybanaun",
+   "stations": []
+  },
+  "pge:19738-lz": {
+   "alt": "265",
+   "lat": 53.671,
+   "lon": -9.4119,
+   "name": "Ballybanaun Landing",
+   "stations": []
+  },
+  "pge:19764": {
+   "alt": "510",
+   "lat": 53.5749,
+   "lon": -9.699,
+   "name": "Leenaun",
+   "stations": [
+    {
+     "distance_m": 2078,
+     "id": "ILETTE3",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2659,
+     "id": "ILETTE24",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:19764-lz": {
+   "alt": "57",
+   "lat": 53.5883,
+   "lon": -9.6903,
+   "name": "Leenaun Landing",
+   "stations": [
+    {
+     "distance_m": 532,
+     "id": "ILETTE3",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1147,
+     "id": "ILETTE24",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:19797": {
+   "alt": "30",
+   "lat": 53.9864,
+   "lon": -6.2289,
+   "name": "Gyles Quay",
+   "stations": [
+    {
+     "distance_m": 1327,
+     "id": "IJENKI5",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:19985": {
+   "alt": "10",
+   "lat": 53.192,
+   "lon": -8.91327,
+   "name": "Good Lad",
+   "stations": [
+    {
+     "distance_m": 2380,
+     "id": "IDRUMA3",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:20083": {
+   "alt": "18",
+   "lat": 53.0135,
+   "lon": -9.39033,
+   "name": "Doolin 2",
+   "stations": []
+  },
+  "pge:20095": {
+   "alt": "9",
+   "lat": 53.5908,
+   "lon": -6.1549,
+   "name": "Skerries",
+   "stations": [
+    {
+     "distance_m": 1144,
+     "id": "IHOLMP1",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 1176,
+     "id": "IHOLMP2",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 3195,
+     "id": "IBALBR14",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6703": {
+   "alt": "441",
+   "lat": 53.1383,
+   "lon": -6.4418,
+   "name": "Sorrel Hill",
+   "stations": []
+  },
+  "pge:6703-lz": {
+   "alt": "276",
+   "lat": 53.137,
+   "lon": -6.4603,
+   "name": "Sorrel Hill Landing",
+   "stations": [
+    {
+     "distance_m": 4038,
+     "id": "ILACKA6",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:6721": {
+   "alt": "775",
+   "lat": 52.6188,
+   "lon": -6.78205,
+   "name": "Mount Leinster",
+   "stations": []
+  }
+ },
+ "stations": {
+  "IABBEY4": {
+   "last_obs_epoch": 1797728768,
+   "lat": 51.58629,
+   "lon": -8.76362,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IABBEY4"
+  },
+  "IALTID2": {
+   "last_obs_epoch": 1797693824,
+   "lat": 53.10091,
+   "lon": -6.1692,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IALTID2"
+  },
+  "IARDFI4": {
+   "last_obs_epoch": 1797695104,
+   "lat": 51.56661,
+   "lon": -8.91002,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IARDFI4"
+  },
+  "IARKLO1": {
+   "last_obs_epoch": 1797710336,
+   "lat": 52.78549,
+   "lon": -6.17376,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IARKLO1"
+  },
+  "IARKLO11": {
+   "last_obs_epoch": 1797719296,
+   "lat": 52.7943,
+   "lon": -6.15188,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IARKLO11"
+  },
+  "IBALBR14": {
+   "last_obs_epoch": 1797688704,
+   "lat": 53.605,
+   "lon": -6.197,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBALBR14"
+  },
+  "IBALLI100": {
+   "last_obs_epoch": 1797679360,
+   "lat": 51.65692,
+   "lon": -8.56459,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBALLI100"
+  },
+  "IBALLI121": {
+   "last_obs_epoch": 1797725184,
+   "lat": 54.199,
+   "lon": -8.369,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBALLI121"
+  },
+  "IBALLI16": {
+   "last_obs_epoch": 1797688448,
+   "lat": 53.26711,
+   "lon": -6.39646,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBALLI16"
+  },
+  "IBALLI26": {
+   "last_obs_epoch": 1797668096,
+   "lat": 52.81865,
+   "lon": -8.43339,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBALLI26"
+  },
+  "IBALLY100": {
+   "last_obs_epoch": 1797706368,
+   "lat": 51.5284,
+   "lon": -9.50178,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBALLY100"
+  },
+  "IBALLY102": {
+   "last_obs_epoch": 1797716608,
+   "lat": 52.46461,
+   "lon": -6.30527,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBALLY102"
+  },
+  "IBALLY73": {
+   "last_obs_epoch": 1797672192,
+   "lat": 53.25973,
+   "lon": -6.13282,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBALLY73"
+  },
+  "IBRAY10": {
+   "last_obs_epoch": 1797728384,
+   "lat": 53.20247,
+   "lon": -6.12199,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBRAY10"
+  },
+  "IBUNCR2": {
+   "last_obs_epoch": 1797707008,
+   "lat": 55.12536,
+   "lon": -7.44623,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBUNCR2"
+  },
+  "IBUNCR5": {
+   "last_obs_epoch": 1797721344,
+   "lat": 55.1227,
+   "lon": -7.45478,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBUNCR5"
+  },
+  "ICABIN9": {
+   "last_obs_epoch": 1797703552,
+   "lat": 53.268,
+   "lon": -6.14,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICABIN9"
+  },
+  "ICAHER16": {
+   "last_obs_epoch": 1797715200,
+   "lat": 52.01427,
+   "lon": -9.16641,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICAHER16"
+  },
+  "ICARLI106": {
+   "last_obs_epoch": 1797709312,
+   "lat": 54.02393,
+   "lon": -6.1481,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICARLI106"
+  },
+  "ICARLI144": {
+   "last_obs_epoch": 1797674752,
+   "lat": 54.02678,
+   "lon": -6.17954,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICARLI144"
+  },
+  "ICARLI145": {
+   "last_obs_epoch": 1797700352,
+   "lat": 54.04204,
+   "lon": -6.18037,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICARLI145"
+  },
+  "ICLOGH14": {
+   "last_obs_epoch": 1797668992,
+   "lat": 52.2426,
+   "lon": -10.17115,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICLOGH14"
+  },
+  "ICLONAKI5": {
+   "last_obs_epoch": 1797695232,
+   "lat": 51.60258,
+   "lon": -8.87299,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICLONAKI5"
+  },
+  "ICLONB12": {
+   "last_obs_epoch": 1797694208,
+   "lat": 52.41798,
+   "lon": -8.16276,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICLONB12"
+  },
+  "ICOKERRY3": {
+   "last_obs_epoch": 1797646336,
+   "lat": 52.10387,
+   "lon": -9.89184,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICOKERRY3"
+  },
+  "ICOOML1": {
+   "last_obs_epoch": 1797690240,
+   "lat": 52.07492,
+   "lon": -9.10246,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICOOML1"
+  },
+  "ICORKCOR18": {
+   "last_obs_epoch": 1797713408,
+   "lat": 51.85634,
+   "lon": -9.27152,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICORKCOR18"
+  },
+  "ICRUMP7": {
+   "last_obs_epoch": 1797700992,
+   "lat": 53.56572,
+   "lon": -9.83596,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICRUMP7"
+  },
+  "IDALKE21": {
+   "last_obs_epoch": 1797678976,
+   "lat": 53.27305,
+   "lon": -6.12311,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDALKE21"
+  },
+  "IDALKE24": {
+   "last_obs_epoch": 1797707904,
+   "lat": 53.27966,
+   "lon": -6.10053,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDALKE24"
+  },
+  "IDELGA1": {
+   "last_obs_epoch": 1797723136,
+   "lat": 53.14858,
+   "lon": -6.08675,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDELGA1"
+  },
+  "IDELGA3": {
+   "last_obs_epoch": 1797695360,
+   "lat": 53.1456,
+   "lon": -6.08794,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDELGA3"
+  },
+  "IDELGA4": {
+   "last_obs_epoch": 1797714688,
+   "lat": 53.13569,
+   "lon": -6.0899,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDELGA4"
+  },
+  "IDELGA5": {
+   "last_obs_epoch": 1797728256,
+   "lat": 53.14456,
+   "lon": -6.0833,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDELGA5"
+  },
+  "IDNLAO16": {
+   "last_obs_epoch": 1797709312,
+   "lat": 53.286,
+   "lon": -6.117,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDNLAO16"
+  },
+  "IDONAG22": {
+   "last_obs_epoch": 1797715456,
+   "lat": 52.98126,
+   "lon": -6.63858,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDONAG22"
+  },
+  "IDONAR1": {
+   "last_obs_epoch": 1797666816,
+   "lat": 53.024,
+   "lon": -6.619,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDONAR1"
+  },
+  "IDRISH1": {
+   "last_obs_epoch": 1797643520,
+   "lat": 52.06149,
+   "lon": -9.06267,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDRISH1"
+  },
+  "IDRUMA1": {
+   "last_obs_epoch": 1797710336,
+   "lat": 54.23489,
+   "lon": -8.30413,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDRUMA1"
+  },
+  "IDRUMA3": {
+   "last_obs_epoch": 1797701632,
+   "lat": 53.21062,
+   "lon": -8.89566,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDRUMA3"
+  },
+  "IDRUMM29": {
+   "last_obs_epoch": 1797645952,
+   "lat": 54.08766,
+   "lon": -6.25826,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDRUMM29"
+  },
+  "IDRUMS3": {
+   "last_obs_epoch": 1797646080,
+   "lat": 54.051,
+   "lon": -8.031,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDRUMS3"
+  },
+  "IDUBLIND34": {
+   "last_obs_epoch": 1797711360,
+   "lat": 53.24731,
+   "lon": -6.37556,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IDUBLIND34"
+  },
+  "IDUBLINL2": {
+   "last_obs_epoch": 1797692416,
+   "lat": 53.24867,
+   "lon": -6.13363,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDUBLINL2"
+  },
+  "IDUNLA3": {
+   "last_obs_epoch": 1797725696,
+   "lat": 53.273,
+   "lon": -6.139,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDUNLA3"
+  },
+  "IDUNQU5": {
+   "last_obs_epoch": 1797645184,
+   "lat": 52.10335,
+   "lon": -10.45601,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDUNQU5"
+  },
+  "IDUNUR1": {
+   "last_obs_epoch": 1793365488,
+   "lat": 52.1562,
+   "lon": -10.44329,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDUNUR1"
+  },
+  "IDUNUR2": {
+   "last_obs_epoch": 1797700608,
+   "lat": 52.15683,
+   "lon": -10.45376,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IDUNUR2"
+  },
+  "IENNIS16": {
+   "last_obs_epoch": 1797708544,
+   "lat": 53.18923,
+   "lon": -6.14629,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IENNIS16"
+  },
+  "IFIRHO7": {
+   "last_obs_epoch": 1797692672,
+   "lat": 53.27362,
+   "lon": -6.3371,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IFIRHO7"
+  },
+  "IGALWA15": {
+   "last_obs_epoch": 1797656448,
+   "lat": 53.26216,
+   "lon": -9.07346,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGALWA15"
+  },
+  "IGALWAYC2": {
+   "last_obs_epoch": 1797709184,
+   "lat": 53.48486,
+   "lon": -10.02922,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IGALWAYC2"
+  },
+  "IGLANB7": {
+   "last_obs_epoch": 1797708928,
+   "lat": 52.04224,
+   "lon": -9.99106,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGLANB7"
+  },
+  "IGLANM16": {
+   "last_obs_epoch": 1797646464,
+   "lat": 51.76111,
+   "lon": -9.79439,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGLANM16"
+  },
+  "IGLANM18": {
+   "last_obs_epoch": 1797646592,
+   "lat": 51.76144,
+   "lon": -9.79313,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGLANM18"
+  },
+  "IGLENBEI2": {
+   "last_obs_epoch": 1797723392,
+   "lat": 52.02867,
+   "lon": -9.87702,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IGLENBEI2"
+  },
+  "IGLEND27": {
+   "last_obs_epoch": 1797700480,
+   "lat": 53.031,
+   "lon": -6.253,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGLEND27"
+  },
+  "IGLENG16": {
+   "last_obs_epoch": 1797724032,
+   "lat": 51.75458,
+   "lon": -9.52395,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGLENG16"
+  },
+  "IGLENT17": {
+   "last_obs_epoch": 1797710336,
+   "lat": 54.81735,
+   "lon": -8.25381,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IGLENT17"
+  },
+  "IHAMME78": {
+   "last_obs_epoch": 1797672320,
+   "lat": 53.15875,
+   "lon": -7.24208,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHAMME78"
+  },
+  "IHOLMP1": {
+   "last_obs_epoch": 1797670144,
+   "lat": 53.58065,
+   "lon": -6.15208,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHOLMP1"
+  },
+  "IHOLMP2": {
+   "last_obs_epoch": 1797707008,
+   "lat": 53.585,
+   "lon": -6.14,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHOLMP2"
+  },
+  "IIMAEL2": {
+   "last_obs_epoch": 1797698304,
+   "lat": 52.98111,
+   "lon": -6.57667,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IIMAEL2"
+  },
+  "IINCHI1": {
+   "last_obs_epoch": 1797709312,
+   "lat": 55.08256,
+   "lon": -7.5108,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IINCHI1"
+  },
+  "IINISH4": {
+   "last_obs_epoch": 1797707008,
+   "lat": 54.75999,
+   "lon": -8.49682,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IINISH4"
+  },
+  "IJENKI5": {
+   "last_obs_epoch": 1797683328,
+   "lat": 53.99767,
+   "lon": -6.23559,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJENKI5"
+  },
+  "IJULIA66": {
+   "last_obs_epoch": 1797558016,
+   "lat": 53.68879,
+   "lon": -6.24489,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IJULIA66"
+  },
+  "IKILLI18": {
+   "last_obs_epoch": 1797663360,
+   "lat": 53.01639,
+   "lon": -6.11641,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKILLI18"
+  },
+  "IKILLI30": {
+   "last_obs_epoch": 1797681536,
+   "lat": 53.26944,
+   "lon": -6.11567,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKILLI30"
+  },
+  "IKILLI33": {
+   "last_obs_epoch": 1797647488,
+   "lat": 53.253,
+   "lon": -6.123,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKILLI33"
+  },
+  "IKILLI35": {
+   "last_obs_epoch": 1797716096,
+   "lat": 53.26793,
+   "lon": -6.11853,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKILLI35"
+  },
+  "IKILLY3": {
+   "last_obs_epoch": 1797715968,
+   "lat": 54.64024,
+   "lon": -8.4394,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKILLY3"
+  },
+  "IKILMA128": {
+   "last_obs_epoch": 1797673088,
+   "lat": 53.189,
+   "lon": -6.137,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKILMA128"
+  },
+  "IKILMA28": {
+   "last_obs_epoch": 1797681024,
+   "lat": 53.18588,
+   "lon": -6.13374,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/IKILMA28"
+  },
+  "IKILMA56": {
+   "last_obs_epoch": 1797719936,
+   "lat": 53.145,
+   "lon": -6.145,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKILMA56"
+  },
+  "IKILMA98": {
+   "last_obs_epoch": 1797679232,
+   "lat": 53.13335,
+   "lon": -6.15881,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKILMA98"
+  },
+  "IKILNA5": {
+   "last_obs_epoch": 1797701120,
+   "lat": 52.19213,
+   "lon": -9.64964,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKILNA5"
+  },
+  "IKILSA1": {
+   "last_obs_epoch": 1797671936,
+   "lat": 53.78231,
+   "lon": -9.69113,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKILSA1"
+  },
+  "IKNOCK6": {
+   "last_obs_epoch": 1797711360,
+   "lat": 55.14592,
+   "lon": -7.54559,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKNOCK6"
+  },
+  "ILACKA3": {
+   "last_obs_epoch": 1797694464,
+   "lat": 52.76425,
+   "lon": -8.23894,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILACKA3"
+  },
+  "ILACKA6": {
+   "last_obs_epoch": 1797685760,
+   "lat": 53.15405,
+   "lon": -6.51376,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILACKA6"
+  },
+  "ILEITR1": {
+   "last_obs_epoch": 1797716736,
+   "lat": 54.01213,
+   "lon": -8.02701,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILEITR1"
+  },
+  "ILETTE24": {
+   "last_obs_epoch": 1797667584,
+   "lat": 53.59852,
+   "lon": -9.69271,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILETTE24"
+  },
+  "ILETTE3": {
+   "last_obs_epoch": 1797643392,
+   "lat": 53.59304,
+   "lon": -9.69142,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ILETTE3"
+  },
+  "INEWCA1352": {
+   "last_obs_epoch": 1797664000,
+   "lat": 53.06985,
+   "lon": -6.06141,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INEWCA1352"
+  },
+  "INEWCA1404": {
+   "last_obs_epoch": 1797711232,
+   "lat": 53.06851,
+   "lon": -6.06162,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INEWCA1404"
+  },
+  "INEWCA1408": {
+   "last_obs_epoch": 1797707264,
+   "lat": 53.11141,
+   "lon": -6.10919,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INEWCA1408"
+  },
+  "INEWCA1410": {
+   "last_obs_epoch": 1797683584,
+   "lat": 53.07461,
+   "lon": -6.12312,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/INEWCA1410"
+  },
+  "INEWRY40": {
+   "last_obs_epoch": 1797707520,
+   "lat": 54.15504,
+   "lon": -6.2624,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/INEWRY40"
+  },
+  "INEWRY60": {
+   "last_obs_epoch": 1797667072,
+   "lat": 54.15917,
+   "lon": -6.31433,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/INEWRY60"
+  },
+  "IPORTL143": {
+   "last_obs_epoch": 1797680896,
+   "lat": 53.044,
+   "lon": -7.263,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPORTL143"
+  },
+  "IPORTM127": {
+   "last_obs_epoch": 1797719808,
+   "lat": 51.88114,
+   "lon": -10.3109,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPORTM127"
+  },
+  "IRATHA5": {
+   "last_obs_epoch": 1797699328,
+   "lat": 52.64334,
+   "lon": -6.85641,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRATHA5"
+  },
+  "IRATHC23": {
+   "last_obs_epoch": 1797645056,
+   "lat": 54.03761,
+   "lon": -6.23795,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRATHC23"
+  },
+  "IRAVEN118": {
+   "last_obs_epoch": 1797678592,
+   "lat": 54.04105,
+   "lon": -6.32015,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRAVEN118"
+  },
+  "IRAVEN131": {
+   "last_obs_epoch": 1797643520,
+   "lat": 54.035,
+   "lon": -6.322,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRAVEN131"
+  },
+  "IRAVEN209": {
+   "last_obs_epoch": 1797709312,
+   "lat": 54.04269,
+   "lon": -6.31448,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRAVEN209"
+  },
+  "IRINVY1": {
+   "last_obs_epoch": 1797690624,
+   "lat": 53.59633,
+   "lon": -9.97429,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IRINVY1"
+  },
+  "IROSNA6": {
+   "last_obs_epoch": 1797694464,
+   "lat": 55.17978,
+   "lon": -7.6456,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IROSNA6"
+  },
+  "ISAGGA2": {
+   "last_obs_epoch": 1797705856,
+   "lat": 53.2458,
+   "lon": -6.44059,
+   "network": "wu-pws",
+   "qc": 0,
+   "url": "https://www.wunderground.com/dashboard/pws/ISAGGA2"
+  },
+  "ISEEFI1": {
+   "last_obs_epoch": 1797717376,
+   "lat": 51.5833,
+   "lon": -9.70629,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISEEFI1"
+  },
+  "ISHANK20": {
+   "last_obs_epoch": 1797668608,
+   "lat": 53.20854,
+   "lon": -6.12166,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISHANK20"
+  },
+  "ISKULL3": {
+   "last_obs_epoch": 1797723136,
+   "lat": 51.54146,
+   "lon": -9.53605,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISKULL3"
+  },
+  "ISLIEV3": {
+   "last_obs_epoch": 1797680896,
+   "lat": 53.97267,
+   "lon": -10.10679,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISLIEV3"
+  },
+  "ISTAMU2": {
+   "last_obs_epoch": 1797655808,
+   "lat": 53.63044,
+   "lon": -6.26434,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISTAMU2"
+  },
+  "ISTAMU3": {
+   "last_obs_epoch": 1797664000,
+   "lat": 53.632,
+   "lon": -6.268,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ISTAMU3"
+  },
+  "ITEMPL63": {
+   "last_obs_epoch": 1797697792,
+   "lat": 51.59604,
+   "lon": -8.82582,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITEMPL63"
+  },
+  "ITINNA9": {
+   "last_obs_epoch": 1797700480,
+   "lat": 52.17615,
+   "lon": -7.52748,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITINNA9"
+  },
+  "ITIPPE5": {
+   "last_obs_epoch": 1797696384,
+   "lat": 52.46798,
+   "lon": -8.13999,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ITIPPE5"
+  },
+  "IWICKL10": {
+   "last_obs_epoch": 1797711360,
+   "lat": 53.15064,
+   "lon": -6.06329,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IWICKL10"
+  },
+  "IWICKLOW14": {
+   "last_obs_epoch": 1797700736,
+   "lat": 52.80598,
+   "lon": -6.14754,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IWICKLOW14"
+  },
+  "IWICKLOW2": {
+   "last_obs_epoch": 1797657344,
+   "lat": 53.05309,
+   "lon": -6.2747,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IWICKLOW2"
+  }
+ },
+ "stats": {
+  "matched": 112,
+  "sites": 328,
+  "stations": 112,
+  "truncated": 2,
+  "unmatched": 216
+ }
+}

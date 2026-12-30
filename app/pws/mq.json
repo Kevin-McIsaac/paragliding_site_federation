@@ -1,0 +1,28 @@
+{
+ "bbox": {
+  "max_lat": 14.485,
+  "max_lon": -60.879,
+  "min_lat": 14.445,
+  "min_lon": -60.919
+ },
+ "country": "mq",
+ "generated_utc": "2026-12-29T00:30:20Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:19676": {
+   "alt": "243",
+   "lat": 14.465,
+   "lon": -60.899,
+   "name": "Morne Gommier",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 1,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 1
+ }
+}

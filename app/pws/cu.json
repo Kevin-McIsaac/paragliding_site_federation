@@ -1,0 +1,434 @@
+{
+ "bbox": {
+  "max_lat": 23.1776,
+  "max_lon": -74.787,
+  "min_lat": 19.8761,
+  "min_lon": -83.7863
+ },
+ "country": "cu",
+ "generated_utc": "2026-12-27T00:31:44Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10528": {
+   "alt": "41",
+   "lat": 23.1466,
+   "lon": -81.8693,
+   "name": "El Fraile - Santa Cruz del Norte",
+   "stations": []
+  },
+  "pge:10529": {
+   "alt": "229",
+   "lat": 20.3083,
+   "lon": -76.4576,
+   "name": "El Bolo",
+   "stations": []
+  },
+  "pge:10530": {
+   "alt": "347",
+   "lat": 20.0982,
+   "lon": -75.8068,
+   "name": "Boniato Restaurante",
+   "stations": []
+  },
+  "pge:10531": {
+   "alt": "309",
+   "lat": 20.2488,
+   "lon": -76.4218,
+   "name": "Tia Nena Rio Once",
+   "stations": []
+  },
+  "pge:10531-lz": {
+   "alt": "219",
+   "lat": 20.2536,
+   "lon": -76.4209,
+   "name": "Tia Nena Rio Once Landing",
+   "stations": []
+  },
+  "pge:10532": {
+   "alt": "390",
+   "lat": 19.9142,
+   "lon": -77.403,
+   "name": "Dos Bocas - Pilon",
+   "stations": []
+  },
+  "pge:12165": {
+   "alt": "90",
+   "lat": 23.1462,
+   "lon": -81.8004,
+   "name": "Canasi - Playa Amarilla",
+   "stations": []
+  },
+  "pge:12782": {
+   "alt": "348",
+   "lat": 20.2451,
+   "lon": -76.509,
+   "name": "Corralillo Guisa",
+   "stations": []
+  },
+  "pge:15107": {
+   "alt": "317",
+   "lat": 22.6174,
+   "lon": -83.7663,
+   "name": "El Americano - Valle de Vinales",
+   "stations": []
+  },
+  "pge:15107-lz": {
+   "alt": "134",
+   "lat": 22.6085,
+   "lon": -83.755,
+   "name": "El Americano - Valle de Vinales Landing",
+   "stations": []
+  },
+  "pge:15662": {
+   "alt": "380",
+   "lat": 22.1616,
+   "lon": -78.9651,
+   "name": "Chambas",
+   "stations": []
+  },
+  "pge:19437": {
+   "alt": "382",
+   "lat": 20.0985,
+   "lon": -75.8044,
+   "name": "Puerto Boniato Monte",
+   "stations": []
+  },
+  "pge:19437-lz": {
+   "alt": "110",
+   "lat": 20.0907,
+   "lon": -75.7975,
+   "name": "Puerto Boniato Monte Landing",
+   "stations": []
+  },
+  "pge:19481": {
+   "alt": "90",
+   "lat": 22.3773,
+   "lon": -78.8332,
+   "name": "San Juan - Punta Alegre",
+   "stations": []
+  },
+  "pge:19535": {
+   "alt": "467",
+   "lat": 20.2292,
+   "lon": -76.4694,
+   "name": "Ortega",
+   "stations": []
+  },
+  "pge:19535-lz": {
+   "alt": "273",
+   "lat": 20.2353,
+   "lon": -76.4642,
+   "name": "Ortega Landing",
+   "stations": []
+  },
+  "pge:21502": {
+   "alt": "101",
+   "lat": 20.6329,
+   "lon": -75.1829,
+   "name": "Quemado de Aguacate",
+   "stations": []
+  },
+  "pge:21508": {
+   "alt": "47",
+   "lat": 20.5827,
+   "lon": -75.21,
+   "name": "Marieta",
+   "stations": []
+  },
+  "pge:21509": {
+   "alt": "175",
+   "lat": 20.5331,
+   "lon": -75.2581,
+   "name": "Mucaral",
+   "stations": []
+  },
+  "pge:21672": {
+   "alt": "312",
+   "lat": 20.2471,
+   "lon": -76.4336,
+   "name": "Las Cajitas",
+   "stations": []
+  },
+  "pge:21843": {
+   "alt": "441",
+   "lat": 19.9145,
+   "lon": -77.4043,
+   "name": "Alto del Mamey",
+   "stations": []
+  },
+  "pge:22168": {
+   "alt": "327",
+   "lat": 20.2484,
+   "lon": -76.5309,
+   "name": "Guisa El Mirador Campo Beisbol",
+   "stations": []
+  },
+  "pge:22169": {
+   "alt": "207",
+   "lat": 20.3472,
+   "lon": -76.3618,
+   "name": "Jiguany El Yarey",
+   "stations": []
+  },
+  "pge:22169-lz": {
+   "alt": "154",
+   "lat": 20.3446,
+   "lon": -76.3535,
+   "name": "Jiguany El Yarey Landing",
+   "stations": []
+  },
+  "pge:22170": {
+   "alt": "309",
+   "lat": 20.2649,
+   "lon": -76.4238,
+   "name": "Charco Redondo Minas H.",
+   "stations": []
+  },
+  "pge:22171": {
+   "alt": "314",
+   "lat": 20.2583,
+   "lon": -76.4213,
+   "name": "Ri\u00edto - Vista El Cepillo",
+   "stations": []
+  },
+  "pge:22171-lz": {
+   "alt": "285",
+   "lat": 20.259,
+   "lon": -76.4216,
+   "name": "aterizaje",
+   "stations": []
+  },
+  "pge:22172": {
+   "alt": "309",
+   "lat": 20.2686,
+   "lon": -76.4243,
+   "name": "El Cacao",
+   "stations": []
+  },
+  "pge:22173": {
+   "alt": "340",
+   "lat": 20.2468,
+   "lon": -76.4232,
+   "name": "Tia Nena Cepillo Sur",
+   "stations": []
+  },
+  "pge:22173-lz": {
+   "alt": "318",
+   "lat": 20.2482,
+   "lon": -76.4317,
+   "name": "Tia Nena Cepillo Sur Landing",
+   "stations": []
+  },
+  "pge:22174": {
+   "alt": "227",
+   "lat": 19.9579,
+   "lon": -76.5894,
+   "name": "Uvero",
+   "stations": []
+  },
+  "pge:22175": {
+   "alt": "145",
+   "lat": 19.9844,
+   "lon": -76.3261,
+   "name": "Sierra Mar",
+   "stations": []
+  },
+  "pge:22176": {
+   "alt": "439",
+   "lat": 22.7262,
+   "lon": -83.1432,
+   "name": "Pinga Prieta",
+   "stations": []
+  },
+  "pge:22176-lz": {
+   "alt": "83",
+   "lat": 22.7139,
+   "lon": -83.1196,
+   "name": "Pinga Prieta Landing",
+   "stations": []
+  },
+  "pge:22177": {
+   "alt": "310",
+   "lat": 20.8939,
+   "lon": -76.2832,
+   "name": "El fraile de Holgu\u00edn",
+   "stations": []
+  },
+  "pge:22178": {
+   "alt": "612",
+   "lat": 20.3823,
+   "lon": -75.5719,
+   "name": "Piedra Labrada - San Benito de Mayar\u00ed",
+   "stations": []
+  },
+  "pge:22179": {
+   "alt": "415",
+   "lat": 20.9067,
+   "lon": -76.0469,
+   "name": "Melones Punto Fijo",
+   "stations": []
+  },
+  "pge:22180": {
+   "alt": "192",
+   "lat": 19.9257,
+   "lon": -77.2125,
+   "name": "Marea del Portillo",
+   "stations": []
+  },
+  "pge:22181": {
+   "alt": "300",
+   "lat": 20.1016,
+   "lon": -74.807,
+   "name": "San Antonio del Sur Mariana",
+   "stations": []
+  },
+  "pge:22182": {
+   "alt": "157",
+   "lat": 20.0478,
+   "lon": -74.8249,
+   "name": "San Antonio del Sur Pol\u00edgono",
+   "stations": []
+  },
+  "pge:22183": {
+   "alt": "270",
+   "lat": 19.954,
+   "lon": -76.7651,
+   "name": "La mula",
+   "stations": []
+  },
+  "pge:22184": {
+   "alt": "267",
+   "lat": 20.3012,
+   "lon": -76.4557,
+   "name": "El Cencerro",
+   "stations": []
+  },
+  "pge:22184-lz": {
+   "alt": "181",
+   "lat": 20.3014,
+   "lon": -76.4464,
+   "name": "El Cencerro Landing",
+   "stations": []
+  },
+  "pge:22185": {
+   "alt": "1086",
+   "lat": 20.1494,
+   "lon": -76.4605,
+   "name": "Victorino El Gigante",
+   "stations": []
+  },
+  "pge:22306": {
+   "alt": "158",
+   "lat": 21.8805,
+   "lon": -82.7785,
+   "name": "Loma de Caballos",
+   "stations": []
+  },
+  "pge:22307": {
+   "alt": "72",
+   "lat": 23.1576,
+   "lon": -82.1069,
+   "name": "Guanabo Viejo",
+   "stations": []
+  },
+  "pge:22308": {
+   "alt": "78",
+   "lat": 19.8961,
+   "lon": -77.0434,
+   "name": "the road runner vs wiley e. coyote",
+   "stations": []
+  },
+  "pge:22309": {
+   "alt": "249",
+   "lat": 20.2295,
+   "lon": -76.5631,
+   "name": "La presa",
+   "stations": []
+  },
+  "pge:22310": {
+   "alt": "594",
+   "lat": 20.0797,
+   "lon": -75.5529,
+   "name": "Santa Mar\u00eda del Loreto - Yerba Guinea",
+   "stations": []
+  },
+  "pge:22311": {
+   "alt": "227",
+   "lat": 20.8766,
+   "lon": -75.91,
+   "name": "Bijaru",
+   "stations": []
+  },
+  "pge:22311-lz": {
+   "alt": "94",
+   "lat": 20.8785,
+   "lon": -75.9057,
+   "name": "Bijaru Landing",
+   "stations": []
+  },
+  "pge:22385": {
+   "alt": "263",
+   "lat": 22.2114,
+   "lon": -79.8746,
+   "name": "Santa Elena",
+   "stations": []
+  },
+  "pge:22750": {
+   "alt": "274",
+   "lat": 20.9003,
+   "lon": -76.2674,
+   "name": "Loma de la cruz de Holgu\u00edn",
+   "stations": []
+  },
+  "pge:23487": {
+   "alt": "398",
+   "lat": 20.2199,
+   "lon": -76.5495,
+   "name": "El Macho",
+   "stations": []
+  },
+  "pge:23532": {
+   "alt": "337",
+   "lat": 22.7117,
+   "lon": -83.1818,
+   "name": "Aspiro",
+   "stations": []
+  },
+  "pge:7273": {
+   "alt": "70",
+   "lat": 23.1465,
+   "lon": -81.8003,
+   "name": "Canas\u00ed - Playa Amarilla",
+   "stations": []
+  },
+  "pge:7273-lz": {
+   "alt": "0",
+   "lat": 23.1479,
+   "lon": -81.7984,
+   "name": "Canas\u00ed - Playa Amarilla Landing",
+   "stations": []
+  },
+  "pge:7274": {
+   "alt": "332",
+   "lat": 22.2571,
+   "lon": -79.8204,
+   "name": "Santa Clara - Primero Enero",
+   "stations": []
+  },
+  "pge:7274-lz": {
+   "alt": "193",
+   "lat": 22.24,
+   "lon": -79.79,
+   "name": "Santa Clara - Primero Enero Landing",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 59,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 59
+ }
+}

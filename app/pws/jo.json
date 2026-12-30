@@ -1,0 +1,287 @@
+{
+ "bbox": {
+  "max_lat": 32.229,
+  "max_lon": 35.8717,
+  "min_lat": 29.4159,
+  "min_lon": 35.3777
+ },
+ "country": "jo",
+ "generated_utc": "2026-12-28T00:31:14Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:10130": {
+   "alt": "941",
+   "lat": 31.2714,
+   "lon": 35.6936,
+   "name": "Wadi bin hammad",
+   "stations": []
+  },
+  "pge:10130-lz": {
+   "alt": "755",
+   "lat": 31.2733,
+   "lon": 35.6835,
+   "name": "Wadi bin hammad Landing",
+   "stations": []
+  },
+  "pge:10330": {
+   "alt": "467",
+   "lat": 31.5641,
+   "lon": 35.6,
+   "name": "Mukawir",
+   "stations": []
+  },
+  "pge:10331": {
+   "alt": "780",
+   "lat": 31.4269,
+   "lon": 35.804,
+   "name": "Wadi Mujib - East face",
+   "stations": []
+  },
+  "pge:10364": {
+   "alt": "703",
+   "lat": 31.5122,
+   "lon": 35.7321,
+   "name": "Wadi Mujib West / Hidan",
+   "stations": []
+  },
+  "pge:10364-lz": {
+   "alt": "388",
+   "lat": 31.5087,
+   "lon": 35.721,
+   "name": "Wadi Mujib West / Hidan Landing",
+   "stations": []
+  },
+  "pge:106": {
+   "alt": "1596",
+   "lat": 29.58,
+   "lon": 35.4,
+   "name": "Djebel Rum",
+   "stations": []
+  },
+  "pge:11757": {
+   "alt": "1133",
+   "lat": 29.4359,
+   "lon": 35.3977,
+   "name": "Malefictum gloria",
+   "stations": []
+  },
+  "pge:134": {
+   "alt": "1229",
+   "lat": 31.0116,
+   "lon": 35.7117,
+   "name": "Wadi Hasa",
+   "stations": []
+  },
+  "pge:134-lz": {
+   "alt": "997",
+   "lat": 31.012,
+   "lon": 35.702,
+   "name": "Wadi Hasa Landing",
+   "stations": []
+  },
+  "pge:21359": {
+   "alt": "691",
+   "lat": 31.5779,
+   "lon": 35.6245,
+   "name": "Zarqa Maain",
+   "stations": []
+  },
+  "pge:21359-lz": {
+   "alt": "292",
+   "lat": 31.5927,
+   "lon": 35.6207,
+   "name": "Zarqa Maain Landing",
+   "stations": []
+  },
+  "pge:21360": {
+   "alt": "1527",
+   "lat": 30.5475,
+   "lon": 35.5207,
+   "name": "Gharq\u0101",
+   "stations": []
+  },
+  "pge:22364": {
+   "alt": "526",
+   "lat": 31.6704,
+   "lon": 35.6516,
+   "name": "Rally Track",
+   "stations": []
+  },
+  "pge:22364-lz": {
+   "alt": "295",
+   "lat": 31.6734,
+   "lon": 35.64,
+   "name": "Rally Track Landing",
+   "stations": []
+  },
+  "pge:61": {
+   "alt": "365",
+   "lat": 32.209,
+   "lon": 35.8517,
+   "name": "King Talal Dam",
+   "stations": []
+  },
+  "pge:6174": {
+   "alt": "1360",
+   "lat": 29.4729,
+   "lon": 35.5,
+   "name": "Burdha Arch",
+   "stations": []
+  },
+  "pge:6175": {
+   "alt": "1023",
+   "lat": 29.5288,
+   "lon": 35.4212,
+   "name": "Small rock north of Khazali",
+   "stations": []
+  },
+  "pge:6186": {
+   "alt": "1039",
+   "lat": 31.223,
+   "lon": 35.69,
+   "name": "Kerak",
+   "stations": []
+  },
+  "pge:6186-lz": {
+   "alt": "625",
+   "lat": 31.216,
+   "lon": 35.671,
+   "name": "Kerak Landing",
+   "stations": []
+  },
+  "pge:7245": {
+   "alt": "727",
+   "lat": 31.4756,
+   "lon": 35.7802,
+   "name": "Wadi Mujib - South face",
+   "stations": []
+  },
+  "pge:7245-lz": {
+   "alt": "445",
+   "lat": 31.4664,
+   "lon": 35.7794,
+   "name": "Wadi Mujib - South face Landing",
+   "stations": []
+  },
+  "pge:7246": {
+   "alt": "781",
+   "lat": 31.434,
+   "lon": 35.7845,
+   "name": "Wadi Mujib - North face",
+   "stations": []
+  },
+  "pge:7246-lz": {
+   "alt": "392",
+   "lat": 31.4427,
+   "lon": 35.787,
+   "name": "Wadi Mujib - North face Landing",
+   "stations": []
+  },
+  "pge:7248": {
+   "alt": "1571",
+   "lat": 30.4006,
+   "lon": 35.4783,
+   "name": "Beida - South West",
+   "stations": []
+  },
+  "pge:7248-lz": {
+   "alt": "1125",
+   "lat": 30.3895,
+   "lon": 35.4631,
+   "name": "Beida - South West Landing",
+   "stations": []
+  },
+  "pge:7251": {
+   "alt": "1428",
+   "lat": 30.3856,
+   "lon": 35.4857,
+   "name": "Beida - West 1400 (parking)",
+   "stations": []
+  },
+  "pge:7430": {
+   "alt": "1390",
+   "lat": 30.3614,
+   "lon": 35.475,
+   "name": "Beida North-West",
+   "stations": []
+  },
+  "pge:7430-lz": {
+   "alt": "1093",
+   "lat": 30.375,
+   "lon": 35.4645,
+   "name": "Beida North-West Landing",
+   "stations": []
+  },
+  "pge:7431": {
+   "alt": "1389",
+   "lat": 30.2819,
+   "lon": 35.4534,
+   "name": "Palaces road",
+   "stations": []
+  },
+  "pge:7431-lz": {
+   "alt": "1389",
+   "lat": 30.2818,
+   "lon": 35.4534,
+   "name": "Palaces road Landing",
+   "stations": []
+  },
+  "pge:7556": {
+   "alt": "886",
+   "lat": 29.5895,
+   "lon": 35.5874,
+   "name": "Disi sand dune",
+   "stations": []
+  },
+  "pge:7556-lz": {
+   "alt": "814",
+   "lat": 29.592,
+   "lon": 35.582,
+   "name": "Disi sand dune Landing",
+   "stations": []
+  },
+  "pge:7591": {
+   "alt": "664",
+   "lat": 32.136,
+   "lon": 35.7655,
+   "name": "Zai",
+   "stations": []
+  },
+  "pge:78": {
+   "alt": "1556",
+   "lat": 30.674,
+   "lon": 35.6175,
+   "name": "Dana",
+   "stations": []
+  },
+  "pge:78-lz": {
+   "alt": "1311",
+   "lat": 30.6722,
+   "lon": 35.6123,
+   "name": "Dana Landing",
+   "stations": []
+  },
+  "pge:79": {
+   "alt": "1654",
+   "lat": 30.3828,
+   "lon": 35.4923,
+   "name": "Little Petra / Beida - West 1700 (top)",
+   "stations": []
+  },
+  "pge:81": {
+   "alt": "656",
+   "lat": 31.766,
+   "lon": 35.7195,
+   "name": "Mount Nebo",
+   "stations": []
+  }
+ },
+ "stations": {},
+ "stats": {
+  "matched": 0,
+  "sites": 38,
+  "stations": 0,
+  "truncated": 0,
+  "unmatched": 38
+ }
+}

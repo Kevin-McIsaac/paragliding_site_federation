@@ -1,0 +1,448 @@
+{
+ "bbox": {
+  "max_lat": 42.7538,
+  "max_lon": 19.8125,
+  "min_lat": 42.1009,
+  "min_lon": 18.5003
+ },
+ "country": "me",
+ "generated_utc": "2026-12-25T00:32:51Z",
+ "radius_m": 5000.0,
+ "sites": {
+  "pge:11281": {
+   "alt": "640",
+   "lat": 42.2037,
+   "lon": 18.9932,
+   "name": "Buljarica",
+   "stations": [
+    {
+     "distance_m": 4111,
+     "id": "IBUDVA7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11281-lz": {
+   "alt": "0",
+   "lat": 42.1944,
+   "lon": 18.9649,
+   "name": "Buljarica Landing",
+   "stations": [
+    {
+     "distance_m": 2251,
+     "id": "IBUDVA7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11283": {
+   "alt": "1173",
+   "lat": 42.1533,
+   "lon": 19.0858,
+   "name": "Vrsuta",
+   "stations": [
+    {
+     "distance_m": 3684,
+     "id": "IBAR323",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11283-lz": {
+   "alt": "5",
+   "lat": 42.1043,
+   "lon": 19.0913,
+   "name": "Landing",
+   "stations": [
+    {
+     "distance_m": 2200,
+     "id": "IBAR323",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:11284": {
+   "alt": "1601",
+   "lat": 42.9493,
+   "lon": 19.5108,
+   "name": "Mojkovac",
+   "stations": []
+  },
+  "pge:11284-lz": {
+   "alt": "800",
+   "lat": 42.9564,
+   "lon": 19.5802,
+   "name": "Mojkovac Landing",
+   "stations": []
+  },
+  "pge:14488": {
+   "alt": "882",
+   "lat": 42.487,
+   "lon": 18.5684,
+   "name": "Dizdarica",
+   "stations": [
+    {
+     "distance_m": 4250,
+     "id": "IHERCE7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14488-lz": {
+   "alt": "5",
+   "lat": 42.4582,
+   "lon": 18.5777,
+   "name": "Dizdarica Landing",
+   "stations": [
+    {
+     "distance_m": 4983,
+     "id": "IHERCE7",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:14847": {
+   "alt": "2305",
+   "lat": 43.1226,
+   "lon": 19.0812,
+   "name": "Savin kuk",
+   "stations": []
+  },
+  "pge:14847-lz": {
+   "alt": "1506",
+   "lat": 43.123,
+   "lon": 19.1045,
+   "name": "Savin kuk Landing",
+   "stations": []
+  },
+  "pge:14848": {
+   "alt": "2036",
+   "lat": 43.1885,
+   "lon": 19.0567,
+   "name": "Stuoc",
+   "stations": []
+  },
+  "pge:14848-lz": {
+   "alt": "661",
+   "lat": 43.2141,
+   "lon": 19.0795,
+   "name": "Stuoc Landing",
+   "stations": []
+  },
+  "pge:14852": {
+   "alt": "1737",
+   "lat": 43.1681,
+   "lon": 19.08,
+   "name": "Momcilov grad",
+   "stations": []
+  },
+  "pge:15633": {
+   "alt": "1821",
+   "lat": 42.8816,
+   "lon": 19.1448,
+   "name": "Krnovo",
+   "stations": []
+  },
+  "pge:15633-lz": {
+   "alt": "1493",
+   "lat": 42.8854,
+   "lon": 19.1181,
+   "name": "Krnovo Landing",
+   "stations": []
+  },
+  "pge:16073": {
+   "alt": "939",
+   "lat": 42.8724,
+   "lon": 19.892,
+   "name": "Jejavica",
+   "stations": []
+  },
+  "pge:16073-lz": {
+   "alt": "673",
+   "lat": 42.8656,
+   "lon": 19.8896,
+   "name": "Jejavica Landing",
+   "stations": []
+  },
+  "pge:16074": {
+   "alt": "1468",
+   "lat": 42.8304,
+   "lon": 19.7841,
+   "name": "Konjsko",
+   "stations": []
+  },
+  "pge:16074-lz": {
+   "alt": "650",
+   "lat": 42.8323,
+   "lon": 19.8592,
+   "name": "Konjsko Landing",
+   "stations": []
+  },
+  "pge:16075": {
+   "alt": "954",
+   "lat": 42.8641,
+   "lon": 19.8552,
+   "name": "Strane",
+   "stations": []
+  },
+  "pge:16075-lz": {
+   "alt": "692",
+   "lat": 42.8538,
+   "lon": 19.8626,
+   "name": "Strane Landing",
+   "stations": []
+  },
+  "pge:16076": {
+   "alt": "1534",
+   "lat": 42.9822,
+   "lon": 20.0022,
+   "name": "Bukvica",
+   "stations": []
+  },
+  "pge:16076-lz": {
+   "alt": "893",
+   "lat": 42.9292,
+   "lon": 19.9676,
+   "name": "Bukvica Landing",
+   "stations": []
+  },
+  "pge:16077": {
+   "alt": "1215",
+   "lat": 42.6064,
+   "lon": 19.9761,
+   "name": "Kofilja\u010da",
+   "stations": []
+  },
+  "pge:16077-lz": {
+   "alt": "911",
+   "lat": 42.5884,
+   "lon": 19.9308,
+   "name": "Kofilja\u010da Landing",
+   "stations": []
+  },
+  "pge:18241": {
+   "alt": "1543",
+   "lat": 42.7429,
+   "lon": 19.8202,
+   "name": "Balj",
+   "stations": [
+    {
+     "distance_m": 2479,
+     "id": "IANDRI22",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:18241-lz": {
+   "alt": "700",
+   "lat": 42.7438,
+   "lon": 19.7892,
+   "name": "Balj Landing",
+   "stations": [
+    {
+     "distance_m": 1139,
+     "id": "IANDRI22",
+     "tier": "nearby"
+    }
+   ]
+  },
+  "pge:19537": {
+   "alt": "1847",
+   "lat": 42.6018,
+   "lon": 19.8942,
+   "name": "Visitor",
+   "stations": []
+  },
+  "pge:19537-lz": {
+   "alt": "911",
+   "lat": 42.5886,
+   "lon": 19.9308,
+   "name": "Visitor Landing",
+   "stations": []
+  },
+  "pge:21681": {
+   "alt": "1297",
+   "lat": 42.4059,
+   "lon": 18.7964,
+   "name": "Kotor",
+   "stations": [
+    {
+     "distance_m": 4124,
+     "id": "ICETINJE2",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 4700,
+     "id": "IKOTOR12",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:21681-lz": {
+   "alt": "3",
+   "lat": 42.4219,
+   "lon": 18.7642,
+   "name": "Kotor paragliding landing",
+   "stations": [
+    {
+     "distance_m": 2063,
+     "id": "IKOTOR12",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22899": {
+   "alt": "477",
+   "lat": 42.4632,
+   "lon": 19.3241,
+   "name": "Sjenice",
+   "stations": [
+    {
+     "distance_m": 1747,
+     "id": "IPODGO13",
+     "tier": "nearby"
+    },
+    {
+     "distance_m": 2819,
+     "id": "IPODGO10",
+     "tier": "extended"
+    },
+    {
+     "distance_m": 2975,
+     "id": "I16POTKR2",
+     "tier": "extended"
+    }
+   ]
+  },
+  "pge:22900": {
+   "alt": "383",
+   "lat": 42.3505,
+   "lon": 19.3567,
+   "name": "De\u010di\u0107",
+   "stations": []
+  },
+  "pge:23644": {
+   "alt": "1128",
+   "lat": 42.9699,
+   "lon": 19.591,
+   "name": "Bojna Niva",
+   "stations": []
+  },
+  "pge:23644-lz": {
+   "alt": "810",
+   "lat": 42.9628,
+   "lon": 19.5775,
+   "name": "Town park field",
+   "stations": []
+  },
+  "pge:7302": {
+   "alt": "759",
+   "lat": 42.3019,
+   "lon": 18.8914,
+   "name": "brajici",
+   "stations": []
+  },
+  "pge:7302-lz": {
+   "alt": "0",
+   "lat": 42.2818,
+   "lon": 18.8732,
+   "name": "brajici Landing",
+   "stations": [
+    {
+     "distance_m": 3642,
+     "id": "IBUDVA5",
+     "tier": "extended"
+    }
+   ]
+  }
+ },
+ "stations": {
+  "I16POTKR2": {
+   "last_obs_epoch": 1798086016,
+   "lat": 42.44821,
+   "lon": 19.29407,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/I16POTKR2"
+  },
+  "IANDRI22": {
+   "last_obs_epoch": 1798119680,
+   "lat": 42.73384,
+   "lon": 19.79247,
+   "network": "wu-pws",
+   "qc": 1,
+   "url": "https://www.wunderground.com/dashboard/pws/IANDRI22"
+  },
+  "IBAR323": {
+   "last_obs_epoch": 1798120064,
+   "lat": 42.12086,
+   "lon": 19.0767,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBAR323"
+  },
+  "IBUDVA5": {
+   "last_obs_epoch": 1798124032,
+   "lat": 42.29042,
+   "lon": 18.83049,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBUDVA5"
+  },
+  "IBUDVA7": {
+   "last_obs_epoch": 1798152192,
+   "lat": 42.20698,
+   "lon": 18.94349,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IBUDVA7"
+  },
+  "ICETINJE2": {
+   "last_obs_epoch": 1798126208,
+   "lat": 42.43746,
+   "lon": 18.82278,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/ICETINJE2"
+  },
+  "IHERCE7": {
+   "last_obs_epoch": 1798155264,
+   "lat": 42.47282,
+   "lon": 18.52027,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IHERCE7"
+  },
+  "IKOTOR12": {
+   "last_obs_epoch": 1798121600,
+   "lat": 42.44044,
+   "lon": 18.7634,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IKOTOR12"
+  },
+  "IPODGO10": {
+   "last_obs_epoch": 1798116480,
+   "lat": 42.45216,
+   "lon": 19.29316,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPODGO10"
+  },
+  "IPODGO13": {
+   "last_obs_epoch": 1798120832,
+   "lat": 42.46972,
+   "lon": 19.30472,
+   "network": "wu-pws",
+   "qc": -1,
+   "url": "https://www.wunderground.com/dashboard/pws/IPODGO13"
+  }
+ },
+ "stats": {
+  "matched": 12,
+  "sites": 37,
+  "stations": 10,
+  "truncated": 0,
+  "unmatched": 25
+ }
+}
